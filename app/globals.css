@@ -7092,50 +7092,22 @@ dialog::backdrop {
 }
 
 /* =========================================================================
-   15. Cinematic 35mm Vintage Film-Roll Destination Gallery (Hero Reel)
+   15. Seamless Sliding Destination Photo Gallery (Directly Above Hero)
    ========================================================================= */
 .heritage-film-strip-section {
   position: relative;
   width: 100%;
-  background: linear-gradient(180deg, #12100e 0%, #1b1713 50%, #0f0d0b 100%);
-  border-top: 1px solid rgba(245, 158, 11, 0.22);
-  border-bottom: 1px solid rgba(245, 158, 11, 0.28);
-  box-shadow: 0 10px 26px -12px rgba(15, 10, 5, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  background: transparent;
   overflow: hidden;
   user-select: none;
   contain: layout style;
-}
-
-.film-perforations-track {
-  position: relative;
-  height: 11px;
-  width: 100%;
-  background-color: #0c0a08;
-  background-image: repeating-linear-gradient(
-    to right,
-    transparent 0 6px,
-    rgba(241, 234, 218, 0.84) 6px 15px,
-    transparent 15px 22px
-  );
-  background-size: 22px 6px;
-  background-repeat: repeat-x;
-  background-position: left center;
-  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.75);
-}
-
-.film-perforations-top {
-  border-bottom: 1px solid rgba(217, 178, 116, 0.14);
-}
-
-.film-perforations-bottom {
-  border-top: 1px solid rgba(217, 178, 116, 0.14);
 }
 
 .film-strip-stage {
   position: relative;
   width: 100%;
   overflow: hidden;
-  padding: 6px 0;
+  padding: 12px 0 6px;
 }
 
 .film-strip-viewport {
@@ -7179,33 +7151,23 @@ dialog::backdrop {
 
 .film-frame-slot {
   flex-shrink: 0;
-  padding: 0 5px;
+  padding: 4px 5px;
 }
 
 .film-frame-card {
   position: relative;
   display: block;
-  width: 180px;
-  height: 110px;
-  border-radius: 5px;
+  width: 136px;
+  height: 91px;
+  border-radius: 10px;
   overflow: hidden;
-  background: #1a1612;
-  border: 1.5px solid rgba(217, 178, 116, 0.4);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.09);
   text-decoration: none;
   transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1),
               box-shadow 240ms ease,
               border-color 220ms ease;
-}
-
-.film-frame-card::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  background: radial-gradient(ellipse at center, transparent 74%, rgba(10, 8, 6, 0.14) 100%);
-  transition: opacity 220ms ease;
 }
 
 .film-frame-img {
@@ -7215,9 +7177,7 @@ dialog::backdrop {
   object-fit: cover;
   object-position: center;
   image-rendering: auto;
-  filter: contrast(1.03) saturate(1.08) brightness(1.02);
-  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
-              filter 240ms ease;
+  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .film-frame-caption {
@@ -7226,38 +7186,32 @@ dialog::backdrop {
   right: 0;
   bottom: 0;
   z-index: 3;
-  padding: 14px 6px 4px;
-  background: linear-gradient(180deg, transparent 0%, rgba(8, 7, 6, 0.9) 65%);
-  color: #fef3c7;
-  font-size: 10px;
+  padding: 18px 10px 6px;
+  background: linear-gradient(180deg, transparent 0%, rgba(11, 15, 20, 0.88) 70%);
+  color: #ffffff;
+  font-size: 11.5px;
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.25;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
   opacity: 0;
-  transform: translateY(3px);
+  transform: translateY(4px);
   transition: opacity 200ms ease, transform 200ms ease;
   pointer-events: none;
 }
 
 .film-frame-card:hover,
 .film-frame-card:focus-visible {
-  transform: translateY(-2px) scale(1.06);
+  transform: translateY(-3px) scale(1.04);
   z-index: 6;
-  border-color: #f59e0b;
-  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.68), 0 10px 22px rgba(0, 0, 0, 0.72);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.45), 0 12px 24px rgba(15, 23, 42, 0.18);
   outline: none;
-}
-
-.film-frame-card:hover::before,
-.film-frame-card:focus-visible::before {
-  opacity: 0.3;
 }
 
 .film-frame-card:hover .film-frame-img,
 .film-frame-card:focus-visible .film-frame-img {
-  filter: sepia(0) contrast(1.04) saturate(1.14) brightness(1.04);
   transform: scale(1.05);
 }
 
@@ -7272,75 +7226,55 @@ dialog::backdrop {
   position: absolute;
   top: 0;
   bottom: 0;
-  width: clamp(24px, 5vw, 72px);
+  width: clamp(20px, 4vw, 64px);
   z-index: 3;
   pointer-events: none;
 }
 
 .film-vignette-left {
   left: 0;
-  background: linear-gradient(90deg, #12100e 0%, rgba(18, 16, 14, 0) 100%);
+  background: linear-gradient(90deg, var(--bg) 0%, transparent 100%);
 }
 
 .film-vignette-right {
   right: 0;
-  background: linear-gradient(270deg, #12100e 0%, rgba(18, 16, 14, 0) 100%);
+  background: linear-gradient(270deg, var(--bg) 0%, transparent 100%);
 }
 
-/* Keep opening hero compact directly below the film-roll strip */
+/* Keep opening hero compact directly below the sliding photo strip */
 .hero.hero-with-film-strip {
-  padding-top: 26px;
+  padding-top: 22px;
 }
 
 @media (max-width: 900px) {
-  .film-perforations-track {
-    height: 10px;
-    background-size: 18px 5px;
-    background-image: repeating-linear-gradient(
-      to right,
-      transparent 0 5px,
-      rgba(241, 234, 218, 0.82) 5px 12px,
-      transparent 12px 18px
-    );
-  }
-
-  .film-frame-card {
-    width: 144px;
-    height: 88px;
-  }
-
-  .hero.hero-with-film-strip {
-    padding-top: 22px;
-  }
-}
-
-@media (max-width: 600px) {
-  .film-perforations-track {
-    height: 9px;
-    background-size: 16px 5px;
-    background-image: repeating-linear-gradient(
-      to right,
-      transparent 0 4px,
-      rgba(241, 234, 218, 0.8) 4px 10px,
-      transparent 10px 16px
-    );
-  }
-
-  .film-strip-stage {
-    padding: 5px 0;
-  }
-
-  .film-frame-slot {
-    padding: 0 4px;
-  }
-
   .film-frame-card {
     width: 120px;
-    height: 74px;
+    height: 80px;
+    border-radius: 9px;
   }
 
   .hero.hero-with-film-strip {
     padding-top: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .film-strip-stage {
+    padding: 8px 0 4px;
+  }
+
+  .film-frame-slot {
+    padding: 4px 4px;
+  }
+
+  .film-frame-card {
+    width: 105px;
+    height: 70px;
+    border-radius: 8px;
+  }
+
+  .hero.hero-with-film-strip {
+    padding-top: 16px;
   }
 }
 

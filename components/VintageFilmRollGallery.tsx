@@ -47,9 +47,9 @@ export default function VintageFilmRollGallery({ places }: VintageFilmRollGaller
               <Image
                 src={place.image_url}
                 alt={isClone ? '' : label}
-                width={360}
-                height={220}
-                sizes="(max-width: 600px) 120px, (max-width: 900px) 144px, 180px"
+                width={408}
+                height={272}
+                sizes="(max-width: 600px) 105px, (max-width: 900px) 120px, 136px"
                 loading={isInitialVisible ? 'eager' : 'lazy'}
                 decoding="async"
                 fetchPriority={isInitialVisible ? undefined : 'low'}
@@ -68,11 +68,8 @@ export default function VintageFilmRollGallery({ places }: VintageFilmRollGaller
   return (
     <section
       className="heritage-film-strip-section"
-      aria-label={isMr ? 'पुणे वारसा स्थळे फिल्म-रोल गॅलरी' : 'Explore Pune Heritage 35mm Destination Film Reel'}
+      aria-label={isMr ? 'पुणे पर्यटन स्थळे छायाचित्र गॅलरी' : 'Explore Pune Destinations Photo Gallery'}
     >
-      {/* Top 35mm Film Perforations */}
-      <div className="film-perforations-track film-perforations-top" aria-hidden="true" />
-
       <div className="film-strip-stage">
         <div className="film-strip-viewport">
           <div className="film-strip-track">
@@ -81,13 +78,10 @@ export default function VintageFilmRollGallery({ places }: VintageFilmRollGaller
           </div>
         </div>
 
-        {/* Soft Cinema Edge Vignettes */}
+        {/* Soft Edge Fade matching site background */}
         <div className="film-vignette-left" aria-hidden="true" />
         <div className="film-vignette-right" aria-hidden="true" />
       </div>
-
-      {/* Bottom 35mm Film Perforations */}
-      <div className="film-perforations-track film-perforations-bottom" aria-hidden="true" />
     </section>
   );
 }

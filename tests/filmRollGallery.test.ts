@@ -32,9 +32,9 @@ describe('Cinematic 35mm Vintage Film-Roll Destination Gallery', () => {
     }
   });
 
-  it('implements top/bottom perforations, seamless duplicate track, click links, and excludes frame numbers/pause overlays', () => {
-    expect(componentSrc).toContain('film-perforations-top');
-    expect(componentSrc).toContain('film-perforations-bottom');
+  it('implements clean image slider, seamless duplicate track, click links, and excludes film perforations/numbers/pause overlays', () => {
+    expect(componentSrc).not.toContain('film-perforations-top');
+    expect(componentSrc).not.toContain('film-perforations-bottom');
     expect(componentSrc).toContain('renderSegment(false)');
     expect(componentSrc).toContain('renderSegment(true)');
     expect(componentSrc).toContain('href={`/places/${encodeURIComponent(place.slug)}`}');
@@ -45,9 +45,9 @@ describe('Cinematic 35mm Vintage Film-Roll Destination Gallery', () => {
     expect(componentSrc).not.toContain('FRAMES');
   });
 
-  it('optimizes image quality, crisp 2x dimensions, and lazy loading to prevent CLS and LCP contention', () => {
-    expect(componentSrc).toContain('width={360}');
-    expect(componentSrc).toContain('height={220}');
+  it('optimizes image quality, crisp 35mm 3:2 Retina dimensions, and lazy loading to prevent CLS and LCP contention', () => {
+    expect(componentSrc).toContain('width={408}');
+    expect(componentSrc).toContain('height={272}');
     expect(componentSrc).toContain("loading={isInitialVisible ? 'eager' : 'lazy'}");
     expect(componentSrc).toContain("fetchPriority={isInitialVisible ? undefined : 'low'}");
     expect(componentSrc).toContain('decoding="async"');
