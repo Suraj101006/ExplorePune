@@ -5,13 +5,11 @@ import React, { useState, useMemo } from 'react';
 import {
   Calendar,
   Sparkles,
-  MapPin,
   Film,
-  Camera,
   Trophy,
-  Clock,
   ArrowRight,
-  CheckCircle2,
+  Share2,
+  FileDown,
 } from 'lucide-react';
 import { DayJourney } from '@/lib/journeyStorage';
 import { MemoryMediaItem, DestinationVisitRecord } from '@/lib/memoryAlbumStorage';
@@ -25,6 +23,8 @@ interface MonthlyJourneyViewProps {
   isMr: boolean;
   onLaunchMonthlyReel: (options: { monthPrefix: string; durationTier: 'short' | 'full' | 'extended' }) => void;
   onSelectPlaceDetails: (place: StructuredPlace) => void;
+  onShareJourney?: (journey: DayJourney) => void;
+  onDownloadMemoryPdf?: (edition: 'personal' | 'public') => void;
 }
 
 export default function MonthlyJourneyView({
@@ -35,6 +35,8 @@ export default function MonthlyJourneyView({
   isMr,
   onLaunchMonthlyReel,
   onSelectPlaceDetails,
+  onShareJourney,
+  onDownloadMemoryPdf,
 }: MonthlyJourneyViewProps) {
   // Current month prefix default e.g. "2026-11"
   const [selectedMonth, setSelectedMonth] = useState<string>(() => {
@@ -56,21 +58,33 @@ export default function MonthlyJourneyView({
     return list;
   }, []);
 
-  // Filter visits and memories for selected month
+  // Filter visits, journeys, and memories for selected month
   const monthVisits = useMemo(() => {
-    return allVisits.filter((v) => v.visitedDate?.startsWith(selectedMonth));
+    return allVisits.filter((v) => (v.visitDate || v.visitedDate || '').startsWith(selectedMonth));
   }, [allVisits, selectedMonth]);
 
+  const monthJourneys = useMemo(() => {
+    return journeys.filter((j) => (j.date || '').startsWith(selectedMonth));
+  }, [journeys, selectedMonth]);
+
   const monthMemories = useMemo(() => {
-    return allMemories.filter((m) => m.capturedDate?.startsWith(selectedMonth));
+    return allMemories.filter((m) => (m.capturedDate || m.visitDate || '').startsWith(selectedMonth));
   }, [allMemories, selectedMonth]);
 
   // Unique places visited this month
   const monthPlaceIds = useMemo(() => {
     const set = new Set<string>();
-    for (const v of monthVisits) set.add(v.placeId);
+    for (const v of monthVisits) {
+      if (v.placeId) set.add(v.placeId);
+      if (v.placeSlug) set.add(v.placeSlug);
+    }
+    for (const j of monthJourneys) {
+      for (const s of j.places) {
+        if (s.isVisited && s.placeId) set.add(s.placeId);
+      }
+    }
     return set;
-  }, [monthVisits]);
+  }, [monthVisits, monthJourneys]);
 
   const monthPlaces = useMemo(() => {
     return allPlaces.filter((p) => monthPlaceIds.has(p.id) || monthPlaceIds.has(p.slug));
@@ -103,8 +117,15 @@ export default function MonthlyJourneyView({
       }
     });
     monthMemories.forEach((m) => {
-      if (m.capturedDate) {
-        const dayNum = parseInt(m.capturedDate.slice(8, 10), 10);
+      const mDate = m.capturedDate || m.visitDate;
+      if (mDate) {
+        const dayNum = parseInt(mDate.slice(8, 10), 10);
+        if (!isNaN(dayNum)) activeDates.add(dayNum);
+      }
+    });
+    monthJourneys.forEach((j) => {
+      if (j.date) {
+        const dayNum = parseInt(j.date.slice(8, 10), 10);
         if (!isNaN(dayNum)) activeDates.add(dayNum);
       }
     });
@@ -113,23 +134,23 @@ export default function MonthlyJourneyView({
       day: i + 1,
       hasActivity: activeDates.has(i + 1),
     }));
-  }, [selectedMonth, monthVisits, monthMemories]);
+  }, [selectedMonth, monthVisits, monthMemories, monthJourneys]);
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 24, width: '100%' }}>
       {/* Month Selector Banner */}
       <div
         style={{
-          background: '#ffffff',
+          background: 'var(--card)',
           borderRadius: 20,
-          border: '1px solid #e2e8f0',
+          border: '1px solid var(--border)',
           padding: '22px 24px',
           display: 'flex',
           justifyContent: 'space-between',
           alignItems: 'center',
           flexWrap: 'wrap',
           gap: 16,
-          boxShadow: '0 4px 16px -4px rgba(15, 23, 42, 0.04)',
+          boxShadow: 'var(--shadow-sm)',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
@@ -138,7 +159,7 @@ export default function MonthlyJourneyView({
               width: 44,
               height: 44,
               borderRadius: 12,
-              backgroundColor: '#eff6ff',
+              backgroundColor: 'var(--surface-secondary)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -147,10 +168,10 @@ export default function MonthlyJourneyView({
             <Calendar size={24} color="#2563eb" />
           </div>
           <div>
-            <h2 style={{ fontSize: 20, fontWeight: 900, margin: 0, color: '#0f172a' }}>
+            <h2 style={{ fontSize: 20, fontWeight: 900, margin: 0, color: 'var(--ink)' }}>
               {isMr ? 'मासिक प्रवास (MY MONTH IN PUNE)' : 'My Month in Pune (Monthly Journey)'}
             </h2>
-            <span style={{ fontSize: 13, color: '#64748b' }}>
+            <span style={{ fontSize: 13, color: 'var(--muted)' }}>
               {isMr
                 ? 'महिन्यातील प्रवास आढावा, कॅलेंडर व सिनेमॅटिक मासिक रील'
                 : 'Monthly exploration summary, calendar highlights, and recap reels.'}
@@ -158,19 +179,20 @@ export default function MonthlyJourneyView({
           </div>
         </div>
 
-        {/* Month Dropdown */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+        {/* Month Dropdown & Share/PDF */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
           <select
+            aria-label="Select exploration month"
             value={selectedMonth}
             onChange={(e) => setSelectedMonth(e.target.value)}
             style={{
               padding: '8px 14px',
               borderRadius: 10,
-              border: '1px solid #cbd5e1',
+              border: '1px solid var(--border)',
               fontSize: 13,
               fontWeight: 700,
-              color: '#1e293b',
-              background: '#ffffff',
+              color: 'var(--ink)',
+              background: 'var(--input)',
               outline: 'none',
               cursor: 'pointer',
             }}
@@ -181,6 +203,80 @@ export default function MonthlyJourneyView({
               </option>
             ))}
           </select>
+
+          {onDownloadMemoryPdf && (
+            <button
+              type="button"
+              onClick={() => onDownloadMemoryPdf('personal')}
+              style={{
+                padding: '8px 12px',
+                borderRadius: 10,
+                border: '1px solid var(--border)',
+                background: 'var(--surface-secondary)',
+                color: 'var(--ink)',
+                fontSize: 12.5,
+                fontWeight: 700,
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 5,
+                cursor: 'pointer',
+              }}
+            >
+              <FileDown size={14} color="#059669" />
+              <span>{isMr ? 'PDF' : 'Journal PDF'}</span>
+            </button>
+          )}
+
+          {onShareJourney && (
+            <button
+              type="button"
+              onClick={() => {
+                const monthlySummaryJourney: DayJourney = monthJourneys[0] || {
+                  id: `month_${selectedMonth}`,
+                  date: `${selectedMonth}-01`,
+                  dateLabelEn: monthOptions.find((m) => m.value === selectedMonth)?.label || selectedMonth,
+                  dateLabelMr: selectedMonth,
+                  title: `Monthly Recap • ${monthOptions.find((m) => m.value === selectedMonth)?.label || selectedMonth}`,
+                  startLocation: 'Pune District',
+                  travelMode: 'driving',
+                  status: 'completed',
+                  places: monthPlaces.slice(0, 6).map((p, idx) => ({
+                    placeId: p.id,
+                    placeSlug: p.slug,
+                    placeName: p.name,
+                    placeNameMr: p.name_mr,
+                    category: p.category,
+                    image_url: p.image_url,
+                    latitude: p.latitude,
+                    longitude: p.longitude,
+                    isVisited: true,
+                    order: idx + 1,
+                  })),
+                  totalDistanceKm: Math.round(
+                    monthJourneys.reduce((acc, j) => acc + (j.totalDistanceKm || 0), 0) * 10
+                  ) / 10,
+                  totalDurationMinutes: 0,
+                };
+                onShareJourney(monthlySummaryJourney);
+              }}
+              style={{
+                padding: '8px 12px',
+                borderRadius: 10,
+                border: '1px solid var(--border)',
+                background: 'var(--surface-secondary)',
+                color: 'var(--ink)',
+                fontSize: 12.5,
+                fontWeight: 700,
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 5,
+                cursor: 'pointer',
+              }}
+            >
+              <Share2 size={14} color="#2563eb" />
+              <span>{isMr ? 'कार्ड शेअर' : 'Share Month Card'}</span>
+            </button>
+          )}
         </div>
       </div>
 

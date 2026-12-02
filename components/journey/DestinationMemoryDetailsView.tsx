@@ -22,15 +22,19 @@ import {
   Wand2,
   Copy,
   Check,
+  Lock,
+  Globe,
 } from 'lucide-react';
 import { StructuredPlace } from '@/lib/chatKnowledgeEngine';
 import {
   MemoryMediaItem,
   DestinationVisitRecord,
+  MemoryVisibility,
   saveMemoryItem,
   deleteMemoryItem,
   addDestinationVisit,
   deleteDestinationVisit,
+  getJournalDefaultVisibility,
 } from '@/lib/memoryAlbumStorage';
 import { recommendReelSong, ReelSongTrack } from '@/lib/reelSongLibrary';
 import { findReelTemplate } from '@/lib/reelTemplates106';
@@ -138,8 +142,13 @@ export default function DestinationMemoryDetailsView({
       placeName: place.name,
       placeSlug: place.slug,
       visitedDate: newVisitDate,
+      visitDate: newVisitDate,
       notes: newVisitNotes,
       rating: newVisitRating,
+      locationName: place.address || `${place.name}, Pune`,
+      latitude: place.latitude,
+      longitude: place.longitude,
+      visibility: getJournalDefaultVisibility(userId),
       userId: userId || undefined,
     });
     setNewVisitNotes('');
@@ -147,15 +156,26 @@ export default function DestinationMemoryDetailsView({
   };
 
   // Handle adding a memory photo
+  const [newPhotoVisibility, setNewPhotoVisibility] = useState<MemoryVisibility>(() =>
+    getJournalDefaultVisibility(userId)
+  );
   const handleAddMemoryPhoto = () => {
     if (!newPhotoUrl.trim()) return;
     saveMemoryItem({
       placeId: place.id,
+      placeSlug: place.slug,
       placeName: place.name,
       url: newPhotoUrl.trim(),
+      mediaUrl: newPhotoUrl.trim(),
       type: 'photo',
+      mediaType: 'photo',
       caption: newPhotoCaption.trim() || undefined,
       capturedDate: new Date().toISOString().slice(0, 10),
+      visitDate: new Date().toISOString().slice(0, 10),
+      locationName: place.address || `${place.name}, Pune`,
+      latitude: place.latitude,
+      longitude: place.longitude,
+      visibility: newPhotoVisibility,
       userId: userId || undefined,
     });
     setNewPhotoUrl('');
@@ -543,6 +563,32 @@ export default function DestinationMemoryDetailsView({
               />
             </div>
 
+            <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+              <button
+                type="button"
+                onClick={() => setNewPhotoVisibility(newPhotoVisibility === 'private' ? 'public' : 'private')}
+                style={{
+                  padding: '6px 12px',
+                  borderRadius: 8,
+                  border: '1px solid #cbd5e1',
+                  background: newPhotoVisibility === 'public' ? '#ecfdf5' : '#fff7ed',
+                  color: newPhotoVisibility === 'public' ? '#065f46' : '#c2410c',
+                  fontSize: 12,
+                  fontWeight: 700,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 5,
+                  cursor: 'pointer',
+                }}
+              >
+                {newPhotoVisibility === 'public' ? <Globe size={13} /> : <Lock size={13} />}
+                <span>
+                  {newPhotoVisibility === 'public'
+                    ? isMr ? 'सार्वजनिक (Public)' : 'Public Memory'
+                    : isMr ? 'खाजगी (Private)' : 'Private Memory'}
+                </span>
+              </button>
+            </div>
             <div style={{ display: 'flex', gap: 8, justifyContent: 'flex-end' }}>
               <button
                 type="button"
@@ -735,6 +781,32 @@ export default function DestinationMemoryDetailsView({
                 background: '#ffffff',
               }}
             />
+            <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+              <button
+                type="button"
+                onClick={() => setNewPhotoVisibility(newPhotoVisibility === 'private' ? 'public' : 'private')}
+                style={{
+                  padding: '6px 12px',
+                  borderRadius: 8,
+                  border: '1px solid #cbd5e1',
+                  background: newPhotoVisibility === 'public' ? '#ecfdf5' : '#fff7ed',
+                  color: newPhotoVisibility === 'public' ? '#065f46' : '#c2410c',
+                  fontSize: 12,
+                  fontWeight: 700,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 5,
+                  cursor: 'pointer',
+                }}
+              >
+                {newPhotoVisibility === 'public' ? <Globe size={13} /> : <Lock size={13} />}
+                <span>
+                  {newPhotoVisibility === 'public'
+                    ? isMr ? 'सार्वजनिक (Public)' : 'Public Memory'
+                    : isMr ? 'खाजगी (Private)' : 'Private Memory'}
+                </span>
+              </button>
+            </div>
             <div style={{ display: 'flex', gap: 8, justifyContent: 'flex-end' }}>
               <button
                 type="button"

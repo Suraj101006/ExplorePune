@@ -57,4 +57,21 @@ describe('Login & Registration Authentication Architecture (app/login/page.tsx)'
     expect(loginContent).toContain('Prefer mobile sign-in?');
     expect(loginContent).toContain('Prefer email sign-in?');
   });
+
+  it('8. Includes modern website auth UX: Show/Hide Password toggles, Password Strength Meter, Forgot Password view, Remember Me & WebOTP', () => {
+    expect(loginContent).toContain('showSignInPw');
+    expect(loginContent).toContain('showSignUpPw');
+    expect(loginContent).toContain('aria-pressed=');
+    expect(loginContent).toContain('evaluatePasswordStrength');
+    expect(loginContent).toContain('auth-strength-bars');
+    expect(loginContent).toContain('forgotView');
+    expect(loginContent).toContain('Reset Your Password');
+    expect(loginContent).toContain('rememberMe');
+    expect(loginContent).toContain('browserLocalPersistence');
+    expect(loginContent).toContain('OTPCredential');
+    expect(loginContent).toContain('auth-split-shell');
+
+    const signupPath = path.join(process.cwd(), 'app/signup/page.tsx');
+    expect(fs.existsSync(signupPath)).toBe(true);
+  });
 });

@@ -139,6 +139,17 @@ export const EXPLORE_PUNE_COOKIE_CATALOG: CookieItem[] = [
     purposeEn: 'Provides intelligent personalized suggestions for nearby forts and Peshwa trails based on places you recently explored.',
     purposeMr: 'तुम्ही नुकत्याच पाहिलेल्या स्थळांनुसार जवळचे किल्ले व ऐतिहासिक वाड्यांची हुशार शिफारस करते.',
   },
+  {
+    id: 'my-journey-journal',
+    name: 'explore_pune_memories_v2 / visits / privacy',
+    category: 'functional',
+    provider: 'Explore Pune (First-party)',
+    type: 'LocalStorage',
+    expiry: 'Persistent (Until cleared)',
+    expiryMr: 'कायमस्वरूपी (हटवेपर्यंत)',
+    purposeEn: 'Stores your My Journey travel timeline, compressed photo memories, visit logs, reel drafts, and Private/Public default settings locally in your browser.',
+    purposeMr: 'तुमची My Journey प्रवास टाइमलाइन, फोटो आठवणी, भेटींच्या नोंदी, रील मसुदे आणि खाजगी/सार्वजनिक गोपनीयता सेटिंग्ज ब्राउझरमध्ये सुरक्षित ठेवते.',
+  },
 ];
 
 /**

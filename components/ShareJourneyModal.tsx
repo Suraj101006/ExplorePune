@@ -73,52 +73,101 @@ export default function ShareJourneyModal({
       canvas.width = width;
       canvas.height = height;
 
-      // Draw background gradient
-      const grad = ctx.createLinearGradient(0, 0, 0, height);
+      // Base heritage emerald backdrop gradient
+      const grad = ctx.createLinearGradient(0, 0, width, height);
       grad.addColorStop(0, '#064e3b');
-      grad.addColorStop(0.7, '#022c22');
-      grad.addColorStop(1, '#01140e');
+      grad.addColorStop(0.65, '#022c22');
+      grad.addColorStop(1, '#090d16');
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, width, height);
 
-      // Draw subtle header
-      ctx.fillStyle = '#6ee7b7';
-      ctx.font = 'bold 28px sans-serif';
-      ctx.fillText(isMr ? 'पुणे प्रवास आठवण' : 'EXPLORE PUNE JOURNEY', 60, 90);
+      // Blend landmark hero photo subtly if available
+      try {
+        const bgImg = new Image();
+        bgImg.crossOrigin = 'anonymous';
+        await new Promise<void>((res, rej) => {
+          bgImg.onload = () => res();
+          bgImg.onerror = () => rej();
+          bgImg.src = heroImage;
+        });
+        ctx.save();
+        ctx.globalAlpha = 0.24;
+        const scale = Math.max(width / bgImg.width, height / bgImg.height);
+        const dw = bgImg.width * scale;
+        const dh = bgImg.height * scale;
+        ctx.drawImage(bgImg, (width - dw) / 2, (height - dh) / 2, dw, dh);
+        ctx.restore();
+      } catch {
+        // Proceed smoothly with gradient if cross-origin photo fails
+      }
 
-      // Title & User
+      // Contrast scrim
+      const scrim = ctx.createLinearGradient(0, 0, 0, height);
+      scrim.addColorStop(0, 'rgba(2, 44, 34, 0.72)');
+      scrim.addColorStop(1, 'rgba(9, 13, 22, 0.92)');
+      ctx.fillStyle = scrim;
+      ctx.fillRect(0, 0, width, height);
+
+      // Header Pill
+      ctx.fillStyle = 'rgba(16, 185, 129, 0.22)';
+      ctx.beginPath();
+      ctx.roundRect(60, 56, 360, 44, 22);
+      ctx.fill();
+
+      ctx.fillStyle = '#6ee7b7';
+      ctx.font = 'bold 22px sans-serif';
+      ctx.fillText(isMr ? 'EXPLORE PUNE • प्रवास कार्ड' : 'EXPLORE PUNE JOURNEY', 82, 86);
+
+      // Title & Date
       ctx.fillStyle = '#ffffff';
-      ctx.font = 'bold 48px sans-serif';
-      const title = `${userName}'s Pune Journey`;
-      ctx.fillText(title, 60, 160);
+      ctx.font = 'bold 50px sans-serif';
+      ctx.fillText(`${userName}'s Pune Journey`, 60, 165);
 
       ctx.fillStyle = '#a7f3d0';
-      ctx.font = '32px sans-serif';
-      ctx.fillText(journey.dateLabelEn, 60, 215);
+      ctx.font = '28px sans-serif';
+      ctx.fillText(`${journey.title}  •  ${journey.dateLabelEn}`, 60, 212);
 
-      // Stats pills
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.15)';
+      // Landmarks cards list
+      let listY = 270;
+      const cardRowW = width - 120;
+      topPlaces.forEach((p, idx) => {
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.11)';
+        ctx.beginPath();
+        ctx.roundRect(60, listY, cardRowW, 64, 14);
+        ctx.fill();
+
+        ctx.fillStyle = '#34d399';
+        ctx.font = 'bold 24px sans-serif';
+        ctx.fillText(`0${idx + 1}`, 82, listY + 40);
+
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 26px sans-serif';
+        ctx.fillText(p.placeName || 'Pune Landmark', 135, listY + 40);
+        listY += 80;
+      });
+
+      // Stats pill
+      const statsY = Math.max(listY + 24, height - 210);
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.14)';
       ctx.beginPath();
-      ctx.roundRect(60, 260, 480, 70, 16);
+      ctx.roundRect(60, statsY, Math.min(540, width - 120), 66, 16);
       ctx.fill();
 
       ctx.fillStyle = '#34d399';
-      ctx.font = 'bold 36px sans-serif';
-      ctx.fillText(`${placeCount} Places  •  ${totalKm} km`, 90, 310);
+      ctx.font = 'bold 32px sans-serif';
+      ctx.fillText(`${placeCount} Places Visited  •  ${totalKm} km`, 88, statsY + 44);
 
-      // Quote
-      ctx.fillStyle = '#e2e8f0';
-      ctx.font = 'italic 30px sans-serif';
-      ctx.fillText('“Pune isn’t just a destination, it’s a journey created.”', 60, height - 120);
+      // Branding Footer
+      ctx.fillStyle = '#cbd5e1';
+      ctx.font = 'italic 24px sans-serif';
+      ctx.fillText('“Pune isn’t just a destination, it’s a journey remembered.”', 60, height - 92);
 
-      // Branding
       ctx.fillStyle = '#94a3b8';
-      ctx.font = '24px sans-serif';
-      ctx.fillText('🏛️ Explore Pune • punetrail.web.app', 60, height - 60);
+      ctx.font = '22px sans-serif';
+      ctx.fillText('Explore Pune • explorepune-guide.vercel.app', 60, height - 48);
 
-      // Export canvas to PNG
       const link = document.createElement('a');
-      link.download = `pune-journey-${journey.date}.png`;
+      link.download = `pune-journey-${journey.date}-${aspectRatio}.png`;
       link.href = canvas.toDataURL('image/png');
       link.click();
     } catch (err) {
@@ -237,8 +286,8 @@ export default function ShareJourneyModal({
                   padding: '10px 12px',
                   borderRadius: 12,
                   border: aspectRatio === fmt.id ? '2px solid #10b981' : '1px solid var(--border)',
-                  background: aspectRatio === fmt.id ? '#ecfdf5' : '#ffffff',
-                  color: aspectRatio === fmt.id ? '#065f46' : 'var(--ink)',
+                  background: aspectRatio === fmt.id ? 'var(--primary-light)' : 'var(--surface-secondary)',
+                  color: aspectRatio === fmt.id ? 'var(--primary)' : 'var(--ink)',
                   fontWeight: aspectRatio === fmt.id ? 700 : 500,
                   fontSize: 13,
                   cursor: 'pointer',
@@ -365,27 +414,68 @@ export default function ShareJourneyModal({
           </div>
         </div>
 
-        {/* Privacy Note (Requirement 14 & 19) */}
+        {/* Interactive Privacy Control */}
         <div
           style={{
-            display: 'flex',
-            alignItems: 'flex-start',
-            gap: 10,
             padding: '12px 14px',
-            background: '#f8fafc',
-            border: '1px solid #e2e8f0',
+            background: 'var(--surface-secondary)',
+            border: '1px solid var(--border)',
             borderRadius: 12,
-            marginBottom: 20,
-            fontSize: 12.5,
-            color: '#475569',
+            marginBottom: 18,
+            display: 'flex',
+            flexDirection: 'column',
+            gap: 10,
           }}
         >
-          <Lock size={16} style={{ color: '#059669', marginTop: 2, flexShrink: 0 }} />
-          <div>
-            <strong style={{ color: '#0f172a' }}>{isMr ? 'गोपनीयता सुरक्षित' : 'Privacy Protected'}: </strong>
-            {isMr
-              ? 'हे कार्ड केवळ निवडलेली प्रेक्षणीय स्थळे दर्शवते. तुमचा अचूक जीपीएस इतिहास, घराचे स्थान किंवा खाजगी वेळ सुरक्षित आणि गुप्त राहतात.'
-              : 'This share card shows only selected landmarks and summary stats. Your exact home location, private GPS history, and personal timestamps are never exposed.'}
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+            <span style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--ink)', display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+              {visibility === 'shareable' ? <Globe size={15} color="#059669" /> : <Lock size={15} color="#ea580c" />}
+              <span>{isMr ? 'गोपनीयता नियंत्रण' : 'Share Privacy Control'}</span>
+            </span>
+            <div style={{ display: 'inline-flex', padding: 3, borderRadius: 9, background: 'var(--card)', border: '1px solid var(--border)', gap: 4 }}>
+              <button
+                type="button"
+                onClick={() => setVisibility('shareable')}
+                style={{
+                  padding: '4px 10px',
+                  borderRadius: 6,
+                  border: 0,
+                  fontSize: 11.5,
+                  fontWeight: 700,
+                  background: visibility === 'shareable' ? '#059669' : 'transparent',
+                  color: visibility === 'shareable' ? '#ffffff' : 'var(--muted)',
+                  cursor: 'pointer',
+                }}
+              >
+                {isMr ? 'सार्वजनिक' : 'Public Card'}
+              </button>
+              <button
+                type="button"
+                onClick={() => setVisibility('private')}
+                style={{
+                  padding: '4px 10px',
+                  borderRadius: 6,
+                  border: 0,
+                  fontSize: 11.5,
+                  fontWeight: 700,
+                  background: visibility === 'private' ? '#ea580c' : 'transparent',
+                  color: visibility === 'private' ? '#ffffff' : 'var(--muted)',
+                  cursor: 'pointer',
+                }}
+              >
+                {isMr ? 'खाजगी' : 'Private (Locked)'}
+              </button>
+            </div>
+          </div>
+
+          <div style={{ fontSize: 12, color: 'var(--muted)', lineHeight: 1.45 }}>
+            {visibility === 'shareable'
+              ? isMr
+                ? 'हे कार्ड केवळ निवडलेली सार्वजनिक स्थळे दर्शवते. खाजगी आठवणी व घरचे GPS स्थान लपवलेले राहतात.'
+                : 'Share card includes only public landmarks & summary stats. Exact GPS logs & private memories stay hidden.'
+              : isMr
+              ? 'खाजगी मोड सक्रिय आहे — सार्वजनिक लिंक आणि समुदाय पोस्ट लॉक केलेले आहेत. फक्त तुम्ही PNG जतन करू शकता.'
+              : 'Private mode active — public link copying and community posting are disabled. You can still download a personal PNG.'}
           </div>
         </div>
 
@@ -418,6 +508,7 @@ export default function ShareJourneyModal({
           <button
             type="button"
             onClick={handleCopyLink}
+            disabled={visibility === 'private'}
             style={{
               display: 'flex',
               alignItems: 'center',
@@ -425,38 +516,64 @@ export default function ShareJourneyModal({
               gap: 8,
               padding: '12px 16px',
               borderRadius: 14,
-              background: copied ? '#ecfdf5' : '#f1f5f9',
+              background: copied ? '#ecfdf5' : 'var(--surface-secondary)',
               color: copied ? '#059669' : 'var(--ink)',
               border: copied ? '1.5px solid #10b981' : '1px solid var(--border)',
               fontWeight: 600,
               fontSize: 13.5,
-              cursor: 'pointer',
+              opacity: visibility === 'private' ? 0.5 : 1,
+              cursor: visibility === 'private' ? 'not-allowed' : 'pointer',
             }}
           >
             {copied ? <Check size={16} /> : <Copy size={16} />}
             {copied ? (isMr ? 'लिंक कॉपी झाली!' : 'Link Copied!') : isMr ? 'लिंक कॉपी' : 'Copy Link'}
           </button>
 
-          <Link
-            href={`/community?shareJourney=${journey.id}&title=${encodeURIComponent(journey.title)}&places=${placeCount}`}
-            onClick={onClose}
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: 8,
-              padding: '12px 16px',
-              borderRadius: 14,
-              background: '#0f172a',
-              color: '#ffffff',
-              fontWeight: 600,
-              fontSize: 13.5,
-              textDecoration: 'none',
-            }}
-          >
-            <Globe size={16} />
-            {isMr ? 'समुदायात शेअर' : 'Post to Community'}
-          </Link>
+          {visibility === 'shareable' ? (
+            <Link
+              href={`/community?shareJourney=${journey.id}&title=${encodeURIComponent(journey.title)}&places=${placeCount}`}
+              onClick={onClose}
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: 8,
+                padding: '12px 16px',
+                borderRadius: 14,
+                background: '#0f172a',
+                color: '#ffffff',
+                fontWeight: 600,
+                fontSize: 13.5,
+                textDecoration: 'none',
+              }}
+            >
+              <Globe size={16} />
+              {isMr ? 'समुदायात शेअर' : 'Post to Community'}
+            </Link>
+          ) : (
+            <button
+              type="button"
+              disabled
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: 8,
+                padding: '12px 16px',
+                borderRadius: 14,
+                background: 'var(--surface-secondary)',
+                color: 'var(--muted)',
+                border: '1px solid var(--border)',
+                fontWeight: 600,
+                fontSize: 13.5,
+                opacity: 0.55,
+                cursor: 'not-allowed',
+              }}
+            >
+              <Lock size={16} />
+              {isMr ? 'समुदाय लॉक' : 'Locked (Private)'}
+            </button>
+          )}
         </div>
         </div>{/* end scrollable body */}
       </div>

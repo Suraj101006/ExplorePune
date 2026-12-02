@@ -114,6 +114,15 @@ export default async function HomePage({
     })),
   };
 
+  const filmStripPlaces = rawPlaces
+    .filter((p) => p?.image_url && (p.slug || p.id))
+    .map((p) => ({
+      slug: p.slug || p.id,
+      name: p.name,
+      name_mr: p.name_mr || '',
+      image_url: p.image_url,
+    }));
+
   return (
     <main>
       <script
@@ -129,6 +138,7 @@ export default async function HomePage({
         totalPages={pages}
         totalCount={count}
         masterCount={rawPlaces.length}
+        filmStripPlaces={filmStripPlaces}
       />
     </main>
   );

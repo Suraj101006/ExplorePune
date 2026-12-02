@@ -16,9 +16,12 @@ import {
   Heart,
   Clock,
   Share2,
+  FileDown,
+  Lock,
+  Globe,
 } from 'lucide-react';
 import { StructuredPlace } from '@/lib/chatKnowledgeEngine';
-import { MemoryMediaItem, DestinationVisitRecord } from '@/lib/memoryAlbumStorage';
+import { MemoryMediaItem, DestinationVisitRecord, resolveVisibility } from '@/lib/memoryAlbumStorage';
 import { DayJourney } from '@/lib/journeyStorage';
 import { JourneyViewKey } from './JourneySidebar';
 
@@ -35,6 +38,9 @@ interface JourneyDashboardViewProps {
   onOpenAddMemory: () => void;
   onOpenPlanJourney: () => void;
   onSelectPlaceDetails: (place: StructuredPlace) => void;
+  onShareJourney?: (journey?: DayJourney) => void;
+  onDownloadMemoryPdf?: (edition: 'personal' | 'public') => void;
+  pdfBusy?: boolean;
 }
 
 export default function JourneyDashboardView({
@@ -50,13 +56,18 @@ export default function JourneyDashboardView({
   onOpenAddMemory,
   onOpenPlanJourney,
   onSelectPlaceDetails,
+  onShareJourney,
+  onDownloadMemoryPdf,
+  pdfBusy = false,
 }: JourneyDashboardViewProps) {
   const userName = user?.displayName || user?.email?.split('@')[0] || (isMr ? 'पुणेकर प्रवासी' : 'Pune Explorer');
 
   // Calculate actual user statistics
   const totalVisited = visitedPlaces.length;
-  const totalPhotos = allMemories.filter((m) => m.type === 'photo').length;
-  const totalVideos = allMemories.filter((m) => m.type === 'video').length;
+  const totalPhotos = allMemories.filter((m) => (m.mediaType || m.type) === 'photo').length;
+  const totalVideos = allMemories.filter((m) => (m.mediaType || m.type) === 'video').length;
+  const publicCount = allMemories.filter((m) => resolveVisibility(m) === 'public').length;
+  const privateCount = allMemories.length - publicCount;
   const favoriteMemories = allMemories.filter((m) => m.isFavorite);
 
   // Calculate unique exploration days
@@ -170,8 +181,87 @@ export default function JourneyDashboardView({
           >
             {isMr
               ? 'तुम्ही अनुभवलेला प्रत्येक ऐतिहासिक गड, संस्कृती आणि ठिकाण एक अजरामर गोष्ट बनते. तुमची वैयक्तिक प्रवास दैनंदिनी.'
-              : 'Every place you explore becomes a story worth remembering. Track your visits, relive moments, and export cinematic 9:16 reels.'}
+              : 'Your personal travel journal for Pune. Track visited timelines, capture photo memories with location, manage privacy, and export your memory PDF or 9:16 reels.'}
           </p>
+
+          {/* Direct Travel Journal Action Pills */}
+          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 4 }}>
+            {onDownloadMemoryPdf && (
+              <button
+                type="button"
+                disabled={pdfBusy}
+                onClick={() => onDownloadMemoryPdf('personal')}
+                style={{
+                  padding: '9px 16px',
+                  borderRadius: 12,
+                  background: '#10b981',
+                  color: '#ffffff',
+                  border: 'none',
+                  fontSize: 13,
+                  fontWeight: 800,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 7,
+                  cursor: pdfBusy ? 'wait' : 'pointer',
+                  boxShadow: '0 4px 14px rgba(16, 185, 129, 0.35)',
+                }}
+              >
+                <FileDown size={15} />
+                <span>
+                  {pdfBusy
+                    ? isMr ? 'PDF तयार होत आहे…' : 'Building Memory PDF…'
+                    : isMr ? 'प्रवास आठवणी PDF डाउनलोड' : 'Download Travel Memory PDF'}
+                </span>
+              </button>
+            )}
+
+            {onShareJourney && (
+              <button
+                type="button"
+                onClick={() => onShareJourney(journeys[0])}
+                style={{
+                  padding: '9px 16px',
+                  borderRadius: 12,
+                  background: 'rgba(255, 255, 255, 0.14)',
+                  color: '#ffffff',
+                  border: '1px solid rgba(255, 255, 255, 0.25)',
+                  backdropFilter: 'blur(6px)',
+                  fontSize: 13,
+                  fontWeight: 700,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 7,
+                  cursor: 'pointer',
+                }}
+              >
+                <Share2 size={15} color="#6ee7b7" />
+                <span>{isMr ? 'प्रवास कार्ड शेअर करा' : 'Share Journey Card'}</span>
+              </button>
+            )}
+
+            <button
+              type="button"
+              onClick={() => onNavigate('settings')}
+              style={{
+                padding: '9px 14px',
+                borderRadius: 12,
+                background: 'rgba(255, 255, 255, 0.08)',
+                color: '#e2e8f0',
+                border: '1px solid rgba(255, 255, 255, 0.18)',
+                fontSize: 12.5,
+                fontWeight: 700,
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 6,
+                cursor: 'pointer',
+              }}
+            >
+              {privateCount >= publicCount ? <Lock size={14} color="#fb923c" /> : <Globe size={14} color="#34d399" />}
+              <span>
+                {privateCount} {isMr ? 'खाजगी' : 'Private'} • {publicCount} {isMr ? 'सार्वजनिक' : 'Public'}
+              </span>
+            </button>
+          </div>
 
           {/* Quick Metrics Bar */}
           <div

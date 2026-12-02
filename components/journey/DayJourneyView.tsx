@@ -5,17 +5,15 @@ import React, { useState, useMemo } from 'react';
 import {
   Calendar,
   Sun,
-  MapPin,
   Clock,
   Film,
-  Camera,
   Sparkles,
-  ArrowRight,
   Plus,
   Bus,
   Train,
   Footprints,
-  Car,
+  Share2,
+  FileDown,
 } from 'lucide-react';
 import { DayJourney } from '@/lib/journeyStorage';
 import { MemoryMediaItem } from '@/lib/memoryAlbumStorage';
@@ -28,6 +26,8 @@ interface DayJourneyViewProps {
   isMr: boolean;
   onOpenCreateReelForJourney: (journey: DayJourney) => void;
   onPlanNewJourney: () => void;
+  onShareJourney?: (journey: DayJourney) => void;
+  onDownloadMemoryPdf?: (edition: 'personal' | 'public') => void;
 }
 
 export default function DayJourneyView({
@@ -37,6 +37,8 @@ export default function DayJourneyView({
   isMr,
   onOpenCreateReelForJourney,
   onPlanNewJourney,
+  onShareJourney,
+  onDownloadMemoryPdf,
 }: DayJourneyViewProps) {
   // Available dates from journeys
   const availableDates = useMemo(() => {
@@ -55,7 +57,7 @@ export default function DayJourneyView({
 
   // Photos taken on this selected date
   const dayMemories = useMemo(() => {
-    return allMemories.filter((m) => m.capturedDate?.startsWith(selectedDate));
+    return allMemories.filter((m) => (m.capturedDate || m.visitDate || '').startsWith(selectedDate));
   }, [allMemories, selectedDate]);
 
   // AI evocative day story generator
@@ -107,10 +109,10 @@ export default function DayJourneyView({
               <Sun size={24} color="#ea580c" />
             </div>
             <div>
-              <h2 style={{ fontSize: 20, fontWeight: 900, margin: 0, color: '#0f172a' }}>
+              <h2 style={{ fontSize: 20, fontWeight: 900, margin: 0, color: 'var(--ink)' }}>
                 {isMr ? 'माझा आजचा दिवस (MY DAY IN PUNE)' : 'My Day in Pune (Single Day Journey)'}
               </h2>
-              <span style={{ fontSize: 13, color: '#64748b' }}>
+              <span style={{ fontSize: 13, color: 'var(--muted)' }}>
                 {isMr ? 'दैनिक प्रवास क्रम, वेळ व छायाचित्रे' : 'Daily timeline, transit distance, and captured memories.'}
               </span>
             </div>
@@ -189,10 +191,10 @@ export default function DayJourneyView({
 
             <div style={{ padding: '10px 14px', borderRadius: 12, background: 'var(--surface-secondary)' }}>
               <span style={{ fontSize: 11, fontWeight: 700, color: 'var(--muted)', textTransform: 'uppercase' }}>
-                {isMr ? 'अंदाजे अंतर' : 'Est. Distance'}
+                {isMr ? 'अंदाजे अंतर' : 'Distance Covered'}
               </span>
               <strong style={{ display: 'block', fontSize: 18, color: '#2563eb', marginTop: 2 }}>
-                ~{Math.max(12, currentJourney.places.length * 6.5).toFixed(1)} km
+                ~{(currentJourney.totalDistanceKm || Math.max(6, currentJourney.places.length * 4.5)).toFixed(1)} km
               </strong>
             </div>
 
@@ -232,17 +234,63 @@ export default function DayJourneyView({
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-          <Sparkles size={18} color="#7c3aed" />
-          <h3 style={{ margin: 0, fontSize: 15, fontWeight: 800, color: '#581c87' }}>
+          <Sparkles size={18} color="#a855f7" />
+          <h3 style={{ margin: 0, fontSize: 15, fontWeight: 800, color: 'var(--ink)' }}>
             {isMr ? 'पुणे प्रवास कथा (AI Day Story Recap)' : 'AI Evocative Day Story Recap'}
           </h3>
         </div>
-        <p style={{ margin: 0, fontSize: 14, color: '#4c1d95', lineHeight: 1.65 }}>
+        <p style={{ margin: 0, fontSize: 14, color: 'var(--ink-secondary)', lineHeight: 1.65 }}>
           {generatedDayStory}
         </p>
 
         {currentJourney && (
-          <div style={{ marginTop: 8, display: 'flex', justifyContent: 'flex-end' }}>
+          <div style={{ marginTop: 8, display: 'flex', justifyContent: 'flex-end', gap: 8, flexWrap: 'wrap' }}>
+            {onDownloadMemoryPdf && (
+              <button
+                type="button"
+                onClick={() => onDownloadMemoryPdf('personal')}
+                style={{
+                  padding: '9px 15px',
+                  borderRadius: 10,
+                  background: 'var(--card)',
+                  color: 'var(--ink)',
+                  border: '1px solid var(--border)',
+                  fontSize: 13,
+                  fontWeight: 700,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 6,
+                  cursor: 'pointer',
+                }}
+              >
+                <FileDown size={14} color="#059669" />
+                <span>{isMr ? 'प्रवास PDF' : 'Journal PDF'}</span>
+              </button>
+            )}
+
+            {onShareJourney && (
+              <button
+                type="button"
+                onClick={() => onShareJourney(currentJourney)}
+                style={{
+                  padding: '9px 15px',
+                  borderRadius: 10,
+                  background: 'var(--card)',
+                  color: 'var(--ink)',
+                  border: '1px solid var(--border)',
+                  fontSize: 13,
+                  fontWeight: 700,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 6,
+                  cursor: 'pointer',
+                }}
+              >
+                <Share2 size={14} color="#2563eb" />
+                <span>{isMr ? 'दिवसाचे कार्ड शेअर' : 'Share Day Card'}</span>
+              </button>
+            )}
+
             <button
               type="button"
               onClick={() => onOpenCreateReelForJourney(currentJourney)}
@@ -322,25 +370,25 @@ export default function DayJourneyView({
                     flex: 1,
                     padding: '16px 18px',
                     borderRadius: 14,
-                    backgroundColor: '#f8fafc',
-                    border: '1px solid #e2e8f0',
+                    backgroundColor: 'var(--surface-secondary)',
+                    border: '1px solid var(--border)',
                     display: 'flex',
                     flexDirection: 'column',
                     gap: 8,
                   }}
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                    <h4 style={{ margin: 0, fontSize: 15, fontWeight: 800, color: '#0f172a' }}>
+                    <h4 style={{ margin: 0, fontSize: 15, fontWeight: 800, color: 'var(--ink)' }}>
                       {isMr && place.placeNameMr ? place.placeNameMr : place.placeName}
                     </h4>
-                    <span style={{ fontSize: 12, color: '#64748b', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                    <span style={{ fontSize: 12, color: 'var(--muted)', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                       <Clock size={12} />
                       {place.arrivalTime || `Stop #${idx + 1}`}
                     </span>
                   </div>
 
                   {place.note && (
-                    <p style={{ margin: 0, fontSize: 13, color: '#475569' }}>
+                    <p style={{ margin: 0, fontSize: 13, color: 'var(--ink-secondary)' }}>
                       {place.note}
                     </p>
                   )}

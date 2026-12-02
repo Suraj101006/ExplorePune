@@ -30,8 +30,9 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
   const [gpsError, setGpsError] = useState('');
 
   // 1. Google Maps Universal Precision Embed
-  // Using exact lat,lng coordinates + name pin marker with zoom 16 (100% free, zero authorization errors)
-  const googleMapEmbedUrl = `https://maps.google.com/maps?q=${lat},${lng}+(${encodeURIComponent(name + ' Pune')})&t=${mapView === 'satellite' ? 'k' : ''}&z=16&ie=UTF8&iwloc=B&output=embed`;
+  // Sanitize nested parentheses from landmark labels so Google Maps embed parses exact coordinates cleanly
+  const safeLabel = name.replace(/[()]/g, ' ').replace(/\s+/g, ' ').trim();
+  const googleMapEmbedUrl = `https://maps.google.com/maps?q=${lat},${lng}+(${encodeURIComponent(safeLabel + ' Pune')})&ll=${lat},${lng}&t=${mapView === 'satellite' ? 'k' : ''}&z=16&ie=UTF8&iwloc=B&output=embed`;
 
   // 2. OpenStreetMap Precision Marker Embed (100% free, guaranteed pin on landmark)
   const osmEmbedUrl = `https://www.openstreetmap.org/export/embed.html?bbox=${(lng - 0.006).toFixed(5)}%2C${(lat - 0.004).toFixed(5)}%2C${(lng + 0.006).toFixed(5)}%2C${(lat + 0.004).toFixed(5)}&layer=mapnik&marker=${lat.toFixed(5)}%2C${lng.toFixed(5)}`;
@@ -82,44 +83,35 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
       <div
         style={{
           width: '100%',
-          height: 380,
           borderRadius: 14,
           overflow: 'hidden',
-          border: '1.5px solid #cbd5e1',
-          background: '#f8fafc',
-          position: 'relative',
-          boxShadow: '0 4px 16px rgba(0,0,0,0.06)',
+          border: '1.5px solid var(--border)',
+          background: 'var(--card)',
+          boxShadow: '0 4px 16px rgba(0,0,0,0.08)',
         }}
       >
-        {/* Floating Controls Overlay */}
+        {/* Integrated Map Engine & Layer Toolbar (kept above iframe so controls never overlap native map cards) */}
         <div
           style={{
-            position: 'absolute',
-            top: 10,
-            left: 10,
-            right: 10,
-            zIndex: 5,
             display: 'flex',
             justifyContent: 'space-between',
             alignItems: 'center',
             flexWrap: 'wrap',
             gap: 8,
-            pointerEvents: 'none',
+            padding: '10px 12px',
+            background: 'var(--surface-secondary)',
+            borderBottom: '1px solid var(--border)',
           }}
         >
           {/* Map Engine Toggle */}
           <div
             style={{
-              pointerEvents: 'auto',
-              background: 'rgba(255, 255, 255, 0.95)',
-              backdropFilter: 'blur(8px)',
-              WebkitBackdropFilter: 'blur(8px)',
-              padding: '2px',
+              background: 'var(--card)',
+              padding: '3px',
               borderRadius: 999,
-              boxShadow: '0 2px 8px rgba(0,0,0,0.12)',
               display: 'inline-flex',
-              gap: 2,
-              border: '1px solid #e2e8f0',
+              gap: 3,
+              border: '1px solid var(--border)',
             }}
           >
             <button
@@ -127,11 +119,11 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
               onClick={() => setMapEngine('google')}
               style={{
                 border: 'none',
-                background: mapEngine === 'google' ? '#1e293b' : 'transparent',
-                color: mapEngine === 'google' ? '#ffffff' : '#475569',
-                padding: '4px 10px',
+                background: mapEngine === 'google' ? '#047857' : 'transparent',
+                color: mapEngine === 'google' ? '#ffffff' : 'var(--muted)',
+                padding: '5px 12px',
                 borderRadius: 999,
-                fontSize: 11,
+                fontSize: 11.5,
                 fontWeight: 700,
                 cursor: 'pointer',
                 transition: 'all 0.15s ease',
@@ -145,10 +137,10 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
               style={{
                 border: 'none',
                 background: mapEngine === 'osm' ? '#059669' : 'transparent',
-                color: mapEngine === 'osm' ? '#ffffff' : '#475569',
-                padding: '4px 10px',
+                color: mapEngine === 'osm' ? '#ffffff' : 'var(--muted)',
+                padding: '5px 12px',
                 borderRadius: 999,
-                fontSize: 11,
+                fontSize: 11.5,
                 fontWeight: 700,
                 cursor: 'pointer',
                 transition: 'all 0.15s ease',
@@ -162,16 +154,12 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
           {mapEngine === 'google' && (
             <div
               style={{
-                pointerEvents: 'auto',
-                background: 'rgba(255, 255, 255, 0.95)',
-                backdropFilter: 'blur(8px)',
-                WebkitBackdropFilter: 'blur(8px)',
-                padding: '2px',
+                background: 'var(--card)',
+                padding: '3px',
                 borderRadius: 999,
-                boxShadow: '0 2px 8px rgba(0,0,0,0.12)',
                 display: 'inline-flex',
-                gap: 2,
-                border: '1px solid #e2e8f0',
+                gap: 3,
+                border: '1px solid var(--border)',
               }}
             >
               <button
@@ -180,10 +168,10 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
                 style={{
                   border: 'none',
                   background: mapView === 'roadmap' ? '#065f46' : 'transparent',
-                  color: mapView === 'roadmap' ? '#ffffff' : '#475569',
-                  padding: '4px 10px',
+                  color: mapView === 'roadmap' ? '#ffffff' : 'var(--muted)',
+                  padding: '5px 12px',
                   borderRadius: 999,
-                  fontSize: 11,
+                  fontSize: 11.5,
                   fontWeight: 700,
                   cursor: 'pointer',
                   transition: 'all 0.15s ease',
@@ -197,10 +185,10 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
                 style={{
                   border: 'none',
                   background: mapView === 'satellite' ? '#065f46' : 'transparent',
-                  color: mapView === 'satellite' ? '#ffffff' : '#475569',
-                  padding: '4px 10px',
+                  color: mapView === 'satellite' ? '#ffffff' : 'var(--muted)',
+                  padding: '5px 12px',
                   borderRadius: 999,
-                  fontSize: 11,
+                  fontSize: 11.5,
                   fontWeight: 700,
                   cursor: 'pointer',
                   transition: 'all 0.15s ease',
@@ -212,38 +200,47 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
           )}
         </div>
 
-        {/* Map Loading State Placeholder */}
         <div
           style={{
-            position: 'absolute',
-            inset: 0,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            gap: 8,
-            color: '#64748b',
-            fontSize: 12.5,
-            fontWeight: 600,
-            background: '#f8fafc',
-            zIndex: 1,
-            pointerEvents: 'none',
+            width: '100%',
+            height: 360,
+            position: 'relative',
+            background: 'var(--surface-secondary)',
           }}
         >
-          <span>{mapEngine === 'osm' ? '🗺️ Loading OpenStreetMap…' : '🗺️ Loading Google Maps…'}</span>
-        </div>
+          {/* Map Loading State Placeholder */}
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: 8,
+              color: 'var(--muted)',
+              fontSize: 12.5,
+              fontWeight: 600,
+              background: 'var(--surface-secondary)',
+              zIndex: 1,
+              pointerEvents: 'none',
+            }}
+          >
+            <span>{mapEngine === 'osm' ? '🗺️ Loading OpenStreetMap…' : '🗺️ Loading Google Maps…'}</span>
+          </div>
 
-        {/* Map Embed Iframe */}
-        <iframe
-          key={`${mapEngine}-${mapView}`}
-          title={mapEngine === 'osm' ? `OpenStreetMap of ${name}` : `Google Maps of ${name}`}
-          width="100%"
-          height="100%"
-          style={{ border: 0, width: '100%', height: '100%', position: 'relative', zIndex: 2 }}
-          loading="lazy"
-          allowFullScreen
-          referrerPolicy="no-referrer-when-downgrade"
-          src={currentEmbedUrl}
-        />
+          {/* Map Embed Iframe */}
+          <iframe
+            key={`${mapEngine}-${mapView}-${lat}-${lng}`}
+            title={mapEngine === 'osm' ? `OpenStreetMap of ${name}` : `Google Maps of ${name}`}
+            width="100%"
+            height="100%"
+            style={{ border: 0, width: '100%', height: '100%', display: 'block', position: 'relative', zIndex: 2 }}
+            loading="lazy"
+            allowFullScreen
+            referrerPolicy="no-referrer-when-downgrade"
+            src={currentEmbedUrl}
+          />
+        </div>
       </div>
 
       {/* Live Device GPS Proximity Bar */}
@@ -254,8 +251,8 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
           alignItems: 'center',
           flexWrap: 'wrap',
           gap: 10,
-          background: gpsDistance ? '#ecfdf5' : '#f8fafc',
-          border: gpsDistance ? '1px solid #10b981' : '1px solid #e2e8f0',
+          background: gpsDistance ? 'var(--primary-light)' : 'var(--surface-secondary)',
+          border: gpsDistance ? '1px solid #10b981' : '1px solid var(--border)',
           borderRadius: 10,
           padding: '8px 14px',
         }}
@@ -264,7 +261,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
           <span>🎯</span>
           {gpsDistance ? (
             <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
-              <span style={{ color: '#065f46', fontWeight: 600 }}>
+              <span style={{ color: 'var(--primary)', fontWeight: 600 }}>
                 You are <strong>{gpsDistance.km} km</strong> away from {name}
               </span>
               <LocationAccuracyIndicator
@@ -273,7 +270,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
               />
             </div>
           ) : (
-            <span style={{ color: '#475569' }}>
+            <span style={{ color: 'var(--muted)' }}>
               Want to see how far you are right now?
             </span>
           )}
@@ -288,9 +285,9 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
             padding: '4px 12px',
             fontSize: 12,
             borderRadius: 999,
-            background: '#ffffff',
+            background: 'var(--card)',
             borderColor: '#059669',
-            color: '#065f46',
+            color: 'var(--primary)',
             fontWeight: 700,
             cursor: 'pointer',
           }}
@@ -406,9 +403,9 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
               alignItems: 'center',
               gap: 5,
               textDecoration: 'none',
-              background: mapEngine === 'osm' ? '#ecfdf5' : '#f8fafc',
+              background: mapEngine === 'osm' ? 'var(--primary-light)' : 'var(--surface-secondary)',
               borderColor: mapEngine === 'osm' ? '#10b981' : undefined,
-              color: mapEngine === 'osm' ? '#065f46' : undefined,
+              color: mapEngine === 'osm' ? 'var(--primary)' : 'var(--ink)',
               fontWeight: mapEngine === 'osm' ? 700 : 500,
             }}
           >
@@ -428,7 +425,8 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
               alignItems: 'center',
               gap: 5,
               textDecoration: 'none',
-              background: '#f8fafc',
+              background: 'var(--surface-secondary)',
+              color: 'var(--ink)',
             }}
           >
             <span>🔍</span>

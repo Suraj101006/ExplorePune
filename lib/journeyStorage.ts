@@ -50,6 +50,7 @@ export interface DayJourney {
   totalDurationMinutes: number;
   notes?: string;
   coverImage?: string;
+  visibility?: 'private' | 'public';
 }
 
 export interface JourneyStats {

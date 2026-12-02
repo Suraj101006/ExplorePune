@@ -158,11 +158,11 @@ export default function JourneySidebar({
       style={{
         width: '100%',
         maxWidth: 260,
-        backgroundColor: '#ffffff',
+        backgroundColor: 'var(--card)',
         borderRadius: 20,
-        border: '1px solid #e2e8f0',
+        border: '1px solid var(--border)',
         padding: '16px 12px',
-        boxShadow: '0 4px 20px -4px rgba(15, 23, 42, 0.05)',
+        boxShadow: 'var(--shadow-sm)',
         display: 'flex',
         flexDirection: 'column',
         gap: 6,
@@ -171,7 +171,7 @@ export default function JourneySidebar({
         top: 84,
       }}
     >
-      <div style={{ padding: '4px 10px 10px', borderBottom: '1px solid #f1f5f9', marginBottom: 4 }}>
+      <div style={{ padding: '4px 10px 10px', borderBottom: '1px solid var(--border)', marginBottom: 4 }}>
         <span
           style={{
             fontSize: 11,
@@ -203,8 +203,8 @@ export default function JourneySidebar({
                 padding: '9px 12px',
                 borderRadius: 12,
                 border: 'none',
-                background: isActive ? '#fff7ed' : 'transparent',
-                color: isActive ? '#ea580c' : '#334155',
+                background: isActive ? 'var(--primary-light)' : 'transparent',
+                color: isActive ? 'var(--primary)' : 'var(--ink-secondary)',
                 fontWeight: isActive ? 700 : 500,
                 fontSize: 13.5,
                 cursor: 'pointer',
@@ -212,7 +212,7 @@ export default function JourneySidebar({
                 transition: 'all 0.16s ease',
               }}
               onMouseEnter={(e) => {
-                if (!isActive) e.currentTarget.style.backgroundColor = '#f8fafc';
+                if (!isActive) e.currentTarget.style.backgroundColor = 'var(--hover-background)';
               }}
               onMouseLeave={(e) => {
                 if (!isActive) e.currentTarget.style.backgroundColor = 'transparent';

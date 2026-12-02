@@ -37,6 +37,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '@/lib/LanguageContext';
 import HeroWatermarkAnimation from '@/components/HeroWatermarkAnimation';
+import VintageFilmRollGallery, { FilmStripPlace } from '@/components/VintageFilmRollGallery';
 import WeatherWidget from '@/components/WeatherWidget';
 import { calculateDistanceKm } from '@/lib/publicTransit';
 import { getOperatingStatus } from '@/lib/operatingHours';
@@ -160,6 +161,7 @@ interface HomeExplorerProps {
   totalCount: number;
   masterCount?: number;
   isDestinationsPage?: boolean;
+  filmStripPlaces?: FilmStripPlace[];
 }
 
 export default function HomeExplorer({
@@ -172,6 +174,7 @@ export default function HomeExplorer({
   totalCount,
   masterCount,
   isDestinationsPage,
+  filmStripPlaces,
 }: HomeExplorerProps) {
   const { isMr, t } = useLanguage();
   const pathname = usePathname();
@@ -486,8 +489,13 @@ export default function HomeExplorer({
         </section>
       ) : (
         <>
+          {/* Cinematic 35mm Destination Film-Roll Gallery below Navbar & above Field Guide Heading */}
+          {filmStripPlaces && filmStripPlaces.length > 0 && (
+            <VintageFilmRollGallery places={filmStripPlaces} />
+          )}
+
           {/* Hero Section: Authoritative Heritage Guide */}
-          <section className="hero wrap">
+          <section className={`hero wrap${filmStripPlaces && filmStripPlaces.length > 0 ? ' hero-with-film-strip' : ''}`}>
         <div style={{ position: 'relative', zIndex: 2 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap', marginBottom: 16 }}>
             <div

@@ -11,7 +11,7 @@ export default function PrivacyPolicyPage() {
   const isMr = activeLang === 'mr';
 
   return (
-    <main className="wrap" style={{ paddingTop: 40, paddingBottom: 80, maxWidth: 860 }}>
+    <main className="wrap" style={{ paddingTop: 40, paddingBottom: 80, maxWidth: 880 }}>
       {/* Top Breadcrumb & Language Switcher */}
       <div
         style={{
@@ -43,10 +43,10 @@ export default function PrivacyPolicyPage() {
         <div
           style={{
             display: 'inline-flex',
-            background: '#f1f5f9',
+            background: 'var(--surface-secondary)',
             padding: 3,
             borderRadius: 999,
-            border: '1px solid var(--line)',
+            border: '1px solid var(--border)',
           }}
         >
           <button
@@ -56,8 +56,8 @@ export default function PrivacyPolicyPage() {
               padding: '6px 14px',
               borderRadius: 999,
               border: 'none',
-              background: !isMr ? '#ffffff' : 'transparent',
-              color: !isMr ? '#047857' : 'var(--muted)',
+              background: !isMr ? 'var(--card)' : 'transparent',
+              color: !isMr ? 'var(--primary)' : 'var(--muted)',
               fontWeight: !isMr ? 800 : 600,
               fontSize: 12.5,
               cursor: 'pointer',
@@ -73,8 +73,8 @@ export default function PrivacyPolicyPage() {
               padding: '6px 14px',
               borderRadius: 999,
               border: 'none',
-              background: isMr ? '#ffffff' : 'transparent',
-              color: isMr ? '#047857' : 'var(--muted)',
+              background: isMr ? 'var(--card)' : 'transparent',
+              color: isMr ? 'var(--primary)' : 'var(--muted)',
               fontWeight: isMr ? 800 : 600,
               fontSize: 12.5,
               cursor: 'pointer',
@@ -115,13 +115,13 @@ export default function PrivacyPolicyPage() {
         <h1 style={{ fontSize: 'clamp(28px, 4vw, 38px)', margin: '0 0 10px', color: '#ffffff', fontWeight: 800 }}>
           {isMr ? 'गोपनीयता धोरण (Privacy Policy)' : 'Privacy Policy & Data Protection Notice'}
         </h1>
-        <p style={{ margin: 0, fontSize: 14.5, opacity: 0.94, lineHeight: 1.6, maxWidth: 700 }}>
+        <p style={{ margin: 0, fontSize: 14.5, opacity: 0.94, lineHeight: 1.6, maxWidth: 720, color: '#f8fafc' }}>
           {isMr
-            ? 'एक्सप्लोर पुणे (Explore Pune) हे व्यासपीठ भारतीय डिजिटल वैयक्तिक डेटा संरक्षण कायदा, २०२३ (DPDP Act 2023) अंतर्गत आपल्या गोपनीयतेचा आणि वैयक्तिक माहितीच्या अधिकारांचा पूर्ण आदर करते.'
-            : 'Explore Pune is committed to protecting your personal data and upholding your statutory rights in strict adherence with the Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023 of India).'}
+            ? 'एक्सप्लोर पुणे (Explore Pune) हे व्यासपीठ भारतीय डिजिटल वैयक्तिक डेटा संरक्षण कायदा, २०२३ (DPDP Act 2023) आणि माहिती तंत्रज्ञान कायदा, २००० अंतर्गत आपल्या गोपनीयतेचा व वैयक्तिक माहितीच्या अधिकारांचा पूर्ण आदर करते.'
+            : 'Explore Pune is committed to protecting your personal data, private travel journals, and statutory rights in accordance with India’s Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023) and the Information Technology Act, 2000.'}
         </p>
-        <div style={{ marginTop: 16, fontSize: 12.5, opacity: 0.82 }}>
-          {isMr ? 'अंतिम सुधारणा तारीख: २२ ऑक्टोबर २०२६ • आवृत्ती २.०' : 'Effective & Last Updated: 22 October 2026 • Version 2.0 (DPDPA Compliant)'}
+        <div style={{ marginTop: 16, fontSize: 12.5, opacity: 0.88, color: '#d1fae5' }}>
+          {isMr ? 'प्रभावी व अंतिम अद्यतन: डिसेंबर २०२६ • आवृत्ती ३.० (DPDP प्रमाणित)' : 'Effective & Last Updated: December 2026 • Version 3.0 (DPDPA Compliant)'}
         </div>
       </header>
 
@@ -129,10 +129,10 @@ export default function PrivacyPolicyPage() {
       <article
         style={{
           background: 'var(--card)',
-          border: '1px solid var(--line)',
+          border: '1px solid var(--border)',
           borderRadius: 'var(--radius-lg)',
           padding: '36px 32px',
-          lineHeight: 1.7,
+          lineHeight: 1.72,
           fontSize: 15,
           color: 'var(--ink)',
           boxShadow: 'var(--shadow-sm)',
@@ -146,151 +146,182 @@ export default function PrivacyPolicyPage() {
           <p>
             {isMr ? (
               <>
-                DPDP कायदा २०२३ च्या कलम २(i) नुसार, <strong>Explore Pune</strong> हे व्यासपीठ डेटा फिड्युशियरी (Data Fiduciary) म्हणून काम करते. हे व्यासपीठ <strong>सुरज ढोक (Suraj Dhok)</strong>, <strong>साहिल जाधव (Sahil Jadhav)</strong> आणि गुणवत्ता हमी (QA) व दस्तऐवजीकरण प्रमुख <strong>ईशान काकडे (Ishan Kakade)</strong> (ExplorePune team) यांच्या सहकार्याने पुणे पर्यटन, वारसा आणि सार्वजनिक वाहतूक मार्गदर्शनासाठी संचालित केले जाते.
+                DPDP कायदा २०२३ च्या कलम २(i) नुसार, <strong>Explore Pune</strong> हे व्यासपीठ डेटा फिड्युशियरी (Data Fiduciary) म्हणून काम करते. हे व्यासपीठ <strong>सुरज ढोक (Suraj Dhok)</strong>, <strong>साहिल जाधव (Sahil Jadhav)</strong> आणि गुणवत्ता हमी (QA) व दस्तऐवजीकरण प्रमुख <strong>ईशान काकडे (Ishan Kakade)</strong> (ExplorePune टीम) यांच्याद्वारे पुणे पर्यटन, ऐतिहासिक वारसा आणि सार्वजनिक वाहतूक मार्गदर्शनासाठी संचालित केले जाते.
               </>
             ) : (
               <>
-                Pursuant to Section 2(i) of the Digital Personal Data Protection Act, 2023, <strong>Explore Pune</strong> operates as the Data Fiduciary responsible for determining the purpose and means of processing personal data. The platform is founded and engineered by <strong>Suraj Dhok</strong>, <strong>Sahil Jadhav</strong>, and quality assurance & documentation lead <strong>Ishan Kakade</strong> (ExplorePune team) for public tourism, heritage education, and civic transit navigation in Pune, Maharashtra.
+                Pursuant to Section 2(i) of the Digital Personal Data Protection Act, 2023, <strong>Explore Pune</strong> acts as the Data Fiduciary determining the purpose and means of processing personal data on this platform. Explore Pune is developed and maintained by <strong>Suraj Dhok</strong>, <strong>Sahil Jadhav</strong>, and QA &amp; Documentation Lead <strong>Ishan Kakade</strong> (ExplorePune team) for civic tourism, heritage education, and transit navigation across Pune, Maharashtra.
               </>
             )}
           </p>
-          <div style={{ background: '#f8fafc', padding: 16, borderRadius: 10, border: '1px solid #e2e8f0', fontSize: 13.5 }}>
+          <div style={{ background: 'var(--surface-secondary)', padding: 16, borderRadius: 12, border: '1px solid var(--border)', fontSize: 13.5, color: 'var(--ink)' }}>
             <strong>{isMr ? 'संपर्क पत्ता:' : 'Registered Contact Address:'}</strong> Explore Pune Initiative, Pune, Maharashtra 411047, India.<br />
-            <strong>{isMr ? 'अधिकृत ईमेल:' : 'Official Communications:'}</strong> <a href="mailto:surajdhok1010@gmail.com" style={{ color: '#047857', fontWeight: 700 }}>surajdhok1010@gmail.com</a> • <a href="mailto:sj176644@gmail.com" style={{ color: '#047857', fontWeight: 700 }}>sj176644@gmail.com</a> • <a href="mailto:1ishankakade@gmail.com" style={{ color: '#047857', fontWeight: 700 }}>1ishankakade@gmail.com</a>
+            <strong>{isMr ? 'अधिकृत ईमेल:' : 'Official Communications:'}</strong>{' '}
+            <a href="mailto:explorepune232@gmail.com" style={{ color: 'var(--primary)', fontWeight: 700 }}>explorepune232@gmail.com</a> •{' '}
+            <a href="mailto:surajdhok1010@gmail.com" style={{ color: 'var(--primary)', fontWeight: 700 }}>surajdhok1010@gmail.com</a> •{' '}
+            <a href="mailto:sj176644@gmail.com" style={{ color: 'var(--primary)', fontWeight: 700 }}>sj176644@gmail.com</a> •{' '}
+            <a href="mailto:1ishankakade@gmail.com" style={{ color: 'var(--primary)', fontWeight: 700 }}>1ishankakade@gmail.com</a>
           </div>
         </section>
 
-        {/* Section 2: Grounds for Processing & Clear Consent */}
+        {/* Section 2: Grounds for Processing & Personal Data Collected */}
         <section style={{ marginBottom: 32 }}>
-          <h2 style={{ fontSize: 20, color: '#0f172a', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span>📝</span> {isMr ? '२. संमती व वैयक्तिक डेटा संकलन (Consent & Personal Data Collected)' : '2. Grounds for Processing & Clear Consent (Section 6)'}
+          <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <span>📝</span> {isMr ? '२. संमती व संकलित वैयक्तिक डेटा (Consent & Data Collected)' : '2. Grounds for Processing & Personal Data Collected (Section 6)'}
           </h2>
           <p>
             {isMr
-              ? 'DPDP कायद्याच्या कलम ६ नुसार, आम्ही कोणत्याही वापरकर्त्याची माहिती केवळ स्पष्ट, मुक्त आणि सकारात्मक संमतीने (Affirmative Action Checkbox) गोळा करतो. आम्ही खालील मर्यादित डेटा गोळा करतो:'
-              : 'Under Section 6 of the DPDP Act 2023, personal data is processed solely with your prior, freely given, specific, informed, unconditional, and unambiguous consent indicated through affirmative action (such as the mandatory checkbox during sign-in):'}
+              ? 'DPDP कायद्याच्या कलम ६ नुसार, आम्ही वैयक्तिक डेटा केवळ स्पष्ट, मुक्त, विशिष्ट आणि सकारात्मक संमतीनेच (उदा. साइन-इन व नोंदणीवरील अनिवार्य चेकबॉक्स आणि ऐच्छिक कुकी/ब्राउझर परवानग्या) संकलित करतो:'
+              : 'Under Section 6 of the DPDP Act 2023, personal data is processed strictly upon your prior, free, specific, informed, and unambiguous consent provided through affirmative action (such as the policy acceptance checkbox on Sign In / Registration, optional browser permission prompts, and our DPDP cookie preference center):'}
           </p>
-          <ul style={{ paddingLeft: 22, marginTop: 8 }}>
+          <ul style={{ paddingLeft: 22, marginTop: 10, display: 'grid', gap: 8 }}>
             <li>
-              <strong>{isMr ? 'खाते माहिती (Identity & Authentication):' : 'Identity & Account Data:'}</strong>{' '}
-              {isMr ? 'तुमचे नाव, ईमेल पत्ता आणि पासवर्ड किंवा गुगल ऑथेंटिकेशन टोकन्स (फायरबेस ऑथद्वारे सुरक्षित).' : 'Name, email address, profile avatar, and authentication tokens via Google OAuth or Firebase Auth.'}
+              <strong>{isMr ? 'ओळख व प्रमाणीकरण माहिती (Authentication Data):' : 'Identity & Authentication Data:'}</strong>{' '}
+              {isMr
+                ? 'तुमचे नाव, ईमेल पत्ता, प्रोफाइल अवतार, आणि ईमेल ६-अंकी OTP पडताळणी, मोबाईल क्रमांक SMS OTP (Firebase Phone Auth व Google reCAPTCHA), किंवा Google OAuth द्वारे तयार होणारे सुरक्षित सत्र टोकन.'
+                : 'Display name, email address, profile avatar, phone number (if using Mobile SMS OTP via Firebase Phone Auth and Google reCAPTCHA protection), email 6-digit OTP verification tokens, and session tokens for Email/Password or Google OAuth sign-in.'}
             </li>
             <li>
-              <strong>{isMr ? 'स्थान व जीपीएस डेटा (Browser Geolocation):' : 'Precise Geolocation Data:'}</strong>{' '}
-              {isMr ? 'केवळ तुम्ही स्वेच्छेने परवानगी दिल्यास, जवळची ठिकाणे आणि अचूक बस/मेट्रो मार्ग शोधण्यासाठी ब्राउझरचा ऑन-डिव्हाइस GPS वापरला जातो. हा डेटा आमच्या सर्व्हरवर विकला किंवा ट्रॅक केला जात नाही.' : 'With explicit browser permission, device coordinates are accessed strictly on-device to calculate route distance to Pune landmarks, Metro stations, and PMPML bus terminals. We never track your background location or sell geolocation data.'}
+              <strong>{isMr ? 'माझा प्रवास (My Journey) व्यक्तिगत डायरी व फोटो आठवणी:' : 'My Journey Personal Travel Journal & Photo Memories:'}</strong>{' '}
+              {isMr
+                ? 'तुम्ही स्वतः नोंदवलेली भेट दिलेली ठिकाणे, भेटीची तारीख, वैयक्तिक प्रवास नोंदी, फोटो आठवणी, दिवसाचे/महिन्याचे रील प्रकल्प, शेअर करण्यायोग्य प्रवास कार्ड्स आणि PDF मेमरी पुस्तिका. हे फोटो व नोंदी ब्राउझरमध्ये कॉम्प्रेस करून LocalStorage मध्ये साठवले जातात व लॉग-इन वापरकर्त्यांसाठी Firebase Firestore सह सिंक होतात. नवीन प्रत्येक आठवण व भेट डीफॉल्टनुसार "खाजगी (Private)" ठेवली जाते.'
+                : 'Your self-logged visited landmarks timeline, visit dates, travel notes, compressed photo memories (with optional capture dates and location names/coordinates), Day & Monthly Journey Reel drafts, Shareable Journey Cards, and client-side Travel Memory PDF exports. Journal entries and photos are stored locally in your browser (localStorage) and synced to Cloud Firestore when signed in. All new memories and visits default strictly to "Private (Only Me)" visibility unless you explicitly toggle them Public.'}
             </li>
             <li>
-              <strong>{isMr ? 'वापरकर्त्याचा सहभाग व फोटो (User Generated Content):' : 'User Exploration Data & Photo Proofs:'}</strong>{' '}
-              {isMr ? 'यशोगाथा (Milestones) व "I Have Been Here" भेटीची नोंद करताना तुम्ही स्वेच्छेने अपलोड केलेले फोटो, भेटीची तारीख व प्रवास वर्णने (खाजगी किंवा सार्वजनिक पर्याय).' : 'Attraction visit check-ins, personal trekking notes, user-uploaded landmark photos for milestone validation, and travel reviews.'}
+              <strong>{isMr ? 'अचूक जीपीएस स्थान (Optional Browser Geolocation):' : 'Optional Geolocation Data:'}</strong>{' '}
+              {isMr
+                ? 'केवळ तुम्ही परवानगी दिल्यास, जवळची स्थळे, अंतर व अचूक बस/मेट्रो मार्ग दाखवण्यासाठी किंवा फोटो आठवणीला स्थान जोडण्यासाठी डिव्हाइस GPS वापरले जाते. आम्ही कधीही पार्श्वभूमी (Background) ट्रॅकिंग करत नाही किंवा स्थान डेटा विकत नाही.'
+                : 'Only when you explicitly grant browser location permission (such as clicking "Measure From My GPS", location tags in My Memories, or live Transit routing), device coordinates are used on-device or sent to our routing/reverse-geocoding endpoints to compute distances and nearby transit options. We never perform continuous background location tracking or sell location histories.'}
             </li>
             <li>
-              <strong>{isMr ? 'संपर्क व अभिप्राय (Feedback & Communications):' : 'Feedback & Itinerary Email Requests:'}</strong>{' '}
-              {isMr ? 'अभिप्राय संदेश, रेटिंग्ज आणि ट्रिप प्लॅनरद्वारे सानुकूल PDF वेळापत्रक ईमेलने प्राप्त करण्याची विनंती.' : 'Feedback ratings, suggestions, and itinerary email dispatch requests along with generated PDF schedules.'}
+              <strong>{isMr ? 'कम्युनिटी पोस्ट व Ask Pune AI संवाद:' : 'Community Submissions, AI Chat & Communications:'}</strong>{' '}
+              {isMr
+                ? 'तुम्ही सार्वजनिक केलेले कम्युनिटी प्रवास लेख, ब्लॉग्स, यशोगाथा पडताळणी फोटो, अभिप्राय संदेश, ट्रिप प्लॅनर ईमेल PDF विनंत्या आणि Ask Pune AI चॅटबॉक्समध्ये विचारलेले प्रश्न. कृपया Ask Pune AI मध्ये आधार क्रमांक, बँक माहिती किंवा पासवर्ड अशी संवेदनशील माहिती टाकू नका.'
+                : 'Public community blogs/posts, milestone proof submissions, feedback messages, itinerary email PDF dispatch requests, and travel questions sent to Ask Pune AI. Please avoid entering sensitive personal, government ID (e.g., Aadhaar/PAN), financial, or password details into AI chat prompts.'}
             </li>
           </ul>
         </section>
 
-        {/* Section 3: Specified Purpose of Processing */}
+        {/* Section 3: Specified Purpose & Journal Privacy */}
         <section style={{ marginBottom: 32 }}>
-          <h2 style={{ fontSize: 20, color: '#0f172a', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span>🎯</span> {isMr ? '३. माहिती प्रक्रियेचा उद्देश (Specified Purpose of Processing - Section 5)' : '3. Purpose Limitation (Section 5)'}
+          <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <span>🎯</span> {isMr ? '३. माहिती प्रक्रियेचा उद्देश व गोपनीयता नियंत्रण (Section 5)' : '3. Purpose Limitation & Privacy-by-Default Controls (Section 5)'}
           </h2>
           <p>
             {isMr
-              ? 'डेटा फक्त खालील वैध आणि निर्दिष्ट उद्देशांसाठीच वापरला जातो:'
-              : 'Your personal data is collected and processed strictly for the following legitimate purposes:'}
+              ? 'तुमचा डेटा फक्त खालील स्पष्ट आणि मर्यादित उद्देशांसाठी वापरला जातो:'
+              : 'Your personal data is processed strictly for transparent, user-initiated platform functions:'}
           </p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 12, marginTop: 12 }}>
-            <div style={{ background: '#f0fdf4', border: '1px solid #bbf7d0', padding: 14, borderRadius: 8 }}>
-              <strong style={{ color: '#065f46', display: 'block', marginBottom: 4 }}>🧭 {isMr ? 'सहलीचे नियोजन व मार्ग' : 'Custom Itinerary Generation'}</strong>
-              <span style={{ fontSize: 13 }}>{isMr ? 'मेट्रो व पीएमपीएमएल बस मार्गांसह सानुकूल प्रवास आराखडा तयार करणे.' : 'Generating personalized multi-stop routes with real Pune Metro & PMPML bus corridors.'}</span>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: 12, marginTop: 12 }}>
+            <div style={{ background: 'var(--primary-light)', border: '1px solid var(--primary-border)', padding: 14, borderRadius: 10 }}>
+              <strong style={{ color: 'var(--primary)', display: 'block', marginBottom: 4 }}>🧭 {isMr ? 'सहलीचे नियोजन व वाहतूक' : 'Itinerary & Transit Guidance'}</strong>
+              <span style={{ fontSize: 13, color: 'var(--ink)' }}>{isMr ? 'पुणे मेट्रो, पीएमपीएमएल बस मार्ग आणि सानुकूल प्रवास आराखडा तयार करणे.' : 'Generating multi-stop Pune routes, transit steps, and optional PDF itinerary dispatches.'}</span>
             </div>
-            <div style={{ background: '#f0fdf4', border: '1px solid #bbf7d0', padding: 14, borderRadius: 8 }}>
-              <strong style={{ color: '#065f46', display: 'block', marginBottom: 4 }}>🏆 {isMr ? 'यशोगाथा व पदके' : 'Milestones & Verification'}</strong>
-              <span style={{ fontSize: 13 }}>{isMr ? 'पुण्यातील गड, वाडे आणि मंदिरांच्या भेटींची नोंद ठेवून पदके देणे.' : 'Verifying completed visits to Sahyadri forts, wadas, and sacred shrines.'}</span>
+            <div style={{ background: 'var(--primary-light)', border: '1px solid var(--primary-border)', padding: 14, borderRadius: 10 }}>
+              <strong style={{ color: 'var(--primary)', display: 'block', marginBottom: 4 }}>📔 {isMr ? 'खाजगी प्रवास डायरी व रील्स' : 'Private Journal & PDF Exports'}</strong>
+              <span style={{ fontSize: 13, color: 'var(--ink)' }}>{isMr ? 'वैयक्तिक टाइमलाइन, नकाशा, रील्स, शेअर कार्ड्स व PDF स्मरणिका—प्रत्येक आठवणीवर खाजगी/सार्वजनिक नियंत्रण.' : 'Managing your timeline, photo memories, reels, and client-side PDFs with Private-by-default & bulk privacy switches.'}</span>
             </div>
-            <div style={{ background: '#f0fdf4', border: '1px solid #bbf7d0', padding: 14, borderRadius: 8 }}>
-              <strong style={{ color: '#065f46', display: 'block', marginBottom: 4 }}>📬 {isMr ? 'ईमेल संप्रेषण' : 'Official Communications'}</strong>
-              <span style={{ fontSize: 13 }}>{isMr ? 'explorepune232@gmail.com द्वारे आभार संदेश व PDF वेळापत्रक पाठवणे.' : 'Dispatching automated Thank-You confirmations and PDF schedules via explorepune232@gmail.com.'}</span>
+            <div style={{ background: 'var(--primary-light)', border: '1px solid var(--primary-border)', padding: 14, borderRadius: 10 }}>
+              <strong style={{ color: 'var(--primary)', display: 'block', marginBottom: 4 }}>🛡️ {isMr ? 'खाते सुरक्षा व समुदाय दर्जा' : 'Security & Content Integrity'}</strong>
+              <span style={{ fontSize: 13, color: 'var(--ink)' }}>{isMr ? 'OTP प्रमाणीकरण, स्पॅम नियंत्रण आणि यशोगाथा पदकांची पडताळणी.' : 'Account verification (OTP/reCAPTCHA), community safety moderation, and milestone badge verification.'}</span>
             </div>
           </div>
         </section>
 
-        {/* Section 4: Data Principal Rights under DPDP Act */}
+        {/* Section 4: Third-Party Service Providers & Data Sharing */}
         <section style={{ marginBottom: 32 }}>
-          <h2 style={{ fontSize: 20, color: '#0f172a', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span>⚖️</span> {isMr ? '४. वापरकर्त्याचे वैधानिक हक्क (Rights of Data Principals - Sections 11-14)' : '4. Your Statutory Rights as Data Principal (Sections 11–14)'}
+          <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <span>🔗</span> {isMr ? '४. त्रयस्थ सेवा प्रदाते व डेटा साठवणूक (Data Processors)' : '4. Authorized Infrastructure & Third-Party Processors'}
+          </h2>
+          <p>
+            {isMr
+              ? 'आम्ही तुमचा डेटा कधीही विकत नाही किंवा जाहिरातदारांना भाड्याने देत नाही. सेवा देण्यासाठी केवळ खालील विश्वासार्ह तांत्रिक सेवा वापरल्या जातात:'
+              : 'We never sell, rent, or trade your personal data. Limited data may be processed by the following essential service providers strictly to operate platform features:'}
+          </p>
+          <ul style={{ paddingLeft: 22, marginTop: 8, display: 'grid', gap: 6, fontSize: 14 }}>
+            <li><strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> {isMr ? 'सुरक्षित लॉग-इन, SMS OTP, वापरकर्ता प्रोफाइल, यशोगाथा व My Journey सिंक.' : 'Secure authentication, phone/email sessions, user profiles, community records, and optional journal sync.'}</li>
+            <li><strong>Google Gemini API:</strong> {isMr ? 'Ask Pune AI पर्यटन प्रश्नोत्तरांसाठी त्वरित उत्तरे देणे.' : 'Processes user-typed queries in Ask Pune AI to generate contextual Pune heritage and travel answers.'}</li>
+            <li><strong>Google Maps, OpenStreetMap (Nominatim) &amp; OSRM:</strong> {isMr ? 'परस्परसंवादी नकाशे, ठिकाणांचे पिन आणि रस्त्यांचे अंतर मोजणे.' : 'Interactive map embeds, reverse geocoding, and route distance calculations.'}</li>
+            <li><strong>Open-Meteo API &amp; Vercel:</strong> {isMr ? 'पुणे हवामान अंदाज (वैयक्तिक ओळख न पाठवता) आणि सुरक्षित वेब होस्टिंग.' : 'Pune weather telemetry (non-personal city coordinates only) and application edge hosting.'}</li>
+          </ul>
+        </section>
+
+        {/* Section 5: Data Principal Rights under DPDP Act */}
+        <section style={{ marginBottom: 32 }}>
+          <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <span>⚖️</span> {isMr ? '५. वापरकर्त्याचे वैधानिक हक्क व डेटा डिलीट (Sections 11–14)' : '5. Your Statutory Rights, Retention & Account Deletion (Sections 11–14)'}
           </h2>
           <p>
             {isMr
               ? 'भारतीय DPDP कायदा २०२३ अंतर्गत तुम्हाला खालील वैधानिक अधिकार प्राप्त आहेत:'
-              : 'Under Chapter III of the Digital Personal Data Protection Act, 2023, you are guaranteed the following enforceable rights:'}
+              : 'Under Chapter III of the Digital Personal Data Protection Act, 2023, you retain full control and enforceable statutory rights over your personal data:'}
           </p>
 
           <div style={{ display: 'grid', gap: 14, marginTop: 14 }}>
             <div style={{ borderLeft: '3.5px solid #047857', paddingLeft: 14 }}>
-              <strong style={{ color: '#0f172a' }}>1. {isMr ? 'माहिती मिळवण्याचा अधिकार (Right to Access Information - Sec 11):' : 'Right to Access Information (Section 11):'}</strong>
-              <p style={{ margin: '4px 0 0', fontSize: 13.5 }}>
-                {isMr ? 'आमच्याकडे तुमच्या कोणत्या वैयक्तिक नोंदी आहेत याची माहिती मिळवण्याचा तुम्हाला अधिकार आहे.' : 'You have the right to obtain a summary of your personal data being processed, the processing activities carried out, and the identities of all data fiduciaries/processors.'}
+              <strong style={{ color: 'var(--ink)' }}>1. {isMr ? 'माहिती मिळवण्याचा व सुधारणेचा अधिकार (Sec 11 & 12):' : 'Right to Access, Correction & Privacy Control (Sections 11–12):'}</strong>
+              <p style={{ margin: '4px 0 0', fontSize: 13.5, color: 'var(--muted)' }}>
+                {isMr
+                  ? 'तुम्ही तुमच्या डेटाचा सारांश मागू शकता, प्रोफाइल अद्ययावत करू शकता आणि My Journey सेटिंग्जमधून एका क्लिकवर सर्व आठवणी खाजगी (Lock All Private) करू शकता.'
+                  : 'You can request a summary of processed personal data, update your profile on /account, and toggle individual or bulk My Journey memories between Private and Public at any time.'}
               </p>
             </div>
 
             <div style={{ borderLeft: '3.5px solid #047857', paddingLeft: 14 }}>
-              <strong style={{ color: '#0f172a' }}>2. {isMr ? 'दुरुस्ती व माहिती नष्ट करण्याचा अधिकार (Right to Correction & Erasure - Sec 12):' : 'Right to Correction & Erasure (Section 12):'}</strong>
-              <p style={{ margin: '4px 0 0', fontSize: 13.5 }}>
-                {isMr ? 'तुम्ही प्रोफाइल माहिती कधीही बदलू शकता किंवा "खाते हटवा" द्वारे सर्व डेटा कायमचा नष्ट करू शकता.' : 'You have the right to request correction of inaccurate data, completion of incomplete data, or complete erasure of your account and visit records via our automated account settings or via email request.'}
+              <strong style={{ color: 'var(--ink)' }}>2. {isMr ? 'माहिती कायमची नष्ट करण्याचा अधिकार (Right to Erasure - Sec 12(3)):' : 'Right to Erasure & Self-Service Deletion (Section 12(3)):'}</strong>
+              <p style={{ margin: '4px 0 0', fontSize: 13.5, color: 'var(--muted)' }}>
+                {isMr
+                  ? 'तुम्ही कोणत्याही वेळी खाते सेटिंग्ज (/account) मधून "Delete Account" वापरून तुमचे खाते कायमचे नष्ट करू शकता किंवा ब्राउझर साठवणूक साफ करू शकता. कायदेशीर अनिवार्य नोंदी वगळता सर्व वैयक्तिक डेटा हटवला जातो.'
+                  : 'You may permanently erase your account and associated cloud profile using the Delete Account action in Account Settings (/account) or clear local journal data from your browser. Personal data is retained only while your account remains active or as required by applicable law.'}
               </p>
             </div>
 
             <div style={{ borderLeft: '3.5px solid #047857', paddingLeft: 14 }}>
-              <strong style={{ color: '#0f172a' }}>3. {isMr ? 'तक्रार निवारण अधिकार (Right of Grievance Redressal - Sec 13):' : 'Right of Grievance Redressal (Section 13):'}</strong>
-              <p style={{ margin: '4px 0 0', fontSize: 13.5 }}>
-                {isMr ? 'डेटा संदर्भात तक्रार असल्यास आमच्या तक्रार निवारण अधिकाऱ्याशी संपर्क साधू शकता. ७ दिवसांच्या आत तक्रार सोडवली जाईल.' : 'You have the right to readily available grievance redressal mechanisms with our designated Grievance Officer, with response provided within 7 business days.'}
+              <strong style={{ color: 'var(--ink)' }}>3. {isMr ? 'संमती मागे घेण्याचा अधिकार (Right to Withdraw Consent - Sec 6(4)):' : 'Right to Withdraw Consent (Section 6(4)):'}</strong>
+              <p style={{ margin: '4px 0 0', fontSize: 13.5, color: 'var(--muted)' }}>
+                {isMr
+                  ? 'तुम्ही दिलेली संमती (कुकी पसंती, GPS परवानगी किंवा खाते संमती) कधीही तितक्याच सहजतेने मागे घेऊ शकता.'
+                  : 'You can withdraw cookie preferences, browser GPS permissions, or account consent at any time with the same ease with which consent was granted.'}
               </p>
             </div>
 
             <div style={{ borderLeft: '3.5px solid #047857', paddingLeft: 14 }}>
-              <strong style={{ color: '#0f172a' }}>4. {isMr ? 'नामनिर्देशन अधिकार (Right to Nominate - Sec 14):' : 'Right to Nominate (Section 14):'}</strong>
-              <p style={{ margin: '4px 0 0', fontSize: 13.5 }}>
-                {isMr ? 'मृत्यू किंवा अपंगत्वाच्या प्रसंगी तुमच्या खात्याचे अधिकार इतर व्यक्तीकडे सोपवण्याचा अधिकार.' : 'You have the right to designate an individual who, in the event of death or incapacity, shall exercise your rights under the Act.'}
-              </p>
-            </div>
-
-            <div style={{ borderLeft: '3.5px solid #047857', paddingLeft: 14 }}>
-              <strong style={{ color: '#0f172a' }}>5. {isMr ? 'संमती मागे घेण्याचा अधिकार (Right to Withdraw Consent - Sec 6(4)):' : 'Right to Withdraw Consent (Section 6(4)):'}</strong>
-              <p style={{ margin: '4px 0 0', fontSize: 13.5 }}>
-                {isMr ? 'तुम्ही दिलेली संमती कोणत्याही क्षणी मागे घेऊ शकता. संमती मागे घेतल्यावर तुमच्या खात्याची माहिती सुरक्षितपणे हटवली जाईल.' : 'You may withdraw your consent at any time with the same ease with which consent was provided. Upon withdrawal, processing ceases and your personal data will be purged.'}
+              <strong style={{ color: 'var(--ink)' }}>4. {isMr ? 'तक्रार निवारण व नामनिर्देशन अधिकार (Sec 13 & 14):' : 'Right to Grievance Redressal & Nomination (Sections 13–14):'}</strong>
+              <p style={{ margin: '4px 0 0', fontSize: 13.5, color: 'var(--muted)' }}>
+                {isMr
+                  ? 'तक्रारींचे ७ कामकाजाच्या दिवसांत निवारण केले जाते; तसेच मृत्यू किंवा अक्षमतेच्या प्रसंगी अधिकार वापरण्यासाठी व्यक्ती नामनिर्देशित करण्याचा अधिकार तुम्हाला आहे.'
+                  : 'You have the right to timely grievance redressal within 7 business days and the right to nominate an individual to exercise your DPDP rights in the event of death or incapacity.'}
               </p>
             </div>
           </div>
         </section>
 
-        {/* Section 5: Children's Data Protection */}
+        {/* Section 6: Children's Data Protection */}
         <section style={{ marginBottom: 32 }}>
-          <h2 style={{ fontSize: 20, color: '#0f172a', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span>👶</span> {isMr ? '५. बालकांच्या डेटाचे संरक्षण (Protection of Children - Section 9)' : "5. Processing of Children's Personal Data (Section 9)"}
+          <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <span>👶</span> {isMr ? '६. बालकांच्या डेटाचे संरक्षण (Protection of Children - Section 9)' : "6. Processing of Children's Personal Data (Section 9)"}
           </h2>
           <p>
             {isMr
-              ? '१८ वर्षांखालील बालकांच्या वैयक्तिक डेटावर प्रक्रिया करताना आम्ही DPDP कायद्याच्या कलम ९ चे काटेकोरपणे पालन करतो. बालकांना लक्ष्य करून जाहिरातबाजी किंवा मानसिक वर्तनाचे ट्रॅकिंग करणे आमच्या प्लॅटफॉर्मवर पूर्णपणे निषिद्ध आहे.'
-              : 'In accordance with Section 9 of the DPDP Act 2023, Explore Pune does not undertake tracking, behavioral monitoring, or targeted advertising directed at children under the age of 18 years. Use by minors is intended strictly under parent or lawful guardian supervision for educational and historical tourism.'}
+              ? '१८ वर्षांखालील बालकांच्या वैयक्तिक डेटावर प्रक्रिया करताना आम्ही DPDP कायद्याच्या कलम ९ चे काटेकोर पालन करतो. बालकांना लक्ष्य करून वर्तणूक ट्रॅकिंग किंवा जाहिरातबाजी आमच्या प्लॅटफॉर्मवर पूर्णपणे निषिद्ध आहे. १८ वर्षांखालील वापरकर्त्यांनी पालकांच्या संमतीने व देखरेखीखाली सेवा वापरावी.'
+              : 'In strict adherence with Section 9 of the DPDP Act 2023, Explore Pune does not engage in behavioral tracking, profiling, or targeted advertising directed at children under 18 years of age. Individuals under 18 may create accounts or upload content only with verifiable parent or lawful guardian supervision.'}
           </p>
         </section>
 
-        {/* Section 6: Cookies, Device Storage & Consent Management */}
+        {/* Section 7: Cookies, Device Storage & Consent Management */}
         <section style={{ marginBottom: 32 }}>
-          <h2 style={{ fontSize: 20, color: '#0f172a', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span>🍪</span> {isMr ? '६. कुकीज, स्थानिक डेटा साठा व संमती व्यवस्थापन (Cookies & Storage)' : '6. Cookies, Device Storage & Consent Management'}
+          <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <span>🍪</span> {isMr ? '७. कुकीज, स्थानिक डेटा साठा व संमती व्यवस्थापन (Cookies & Storage)' : '7. Cookies, Device Storage & Consent Management'}
           </h2>
           <p>
             {isMr
-              ? 'एक्सप्लोर पुणे ऑथेंटिकेशन सुरक्षा, डार्क मोड, मराठी भाषा पसंती आणि ऑफलाइन ट्रॅव्हल बुकमार्क्ससाठी कुकीज आणि स्थानिक साठा वापरते. आम्ही कधीही त्रयस्थ जाहिराती चालवत नाही.'
-              : 'Explore Pune utilizes first-party cookies and modern browser storage to secure authentication sessions, remember your theme and language preferences, and preserve offline saved destinations. We do not participate in third-party advertising networks.'}
+              ? 'एक्सप्लोर पुणे ऑथेंटिकेशन सुरक्षा, डार्क मोड, मराठी भाषा पसंती, ऑफलाइन बुकमार्क्स आणि My Journey आठवणींसाठी प्रथम-पक्ष कुकीज आणि LocalStorage वापरते. आम्ही कधीही त्रयस्थ जाहिरात नेटवर्क चालवत नाही.'
+              : 'Explore Pune utilizes first-party cookies and browser storage to secure sessions, persist your theme and language preferences, store offline saved landmarks, and power your local-first My Journey travel journal. We never participate in third-party advertising networks.'}
           </p>
           <div
             style={{
-              background: '#f8fafc',
-              border: '1.5px solid var(--line, #cbd5e1)',
+              background: 'var(--surface-secondary)',
+              border: '1.5px solid var(--border)',
               borderRadius: 12,
               padding: 18,
               marginTop: 12,
@@ -302,13 +333,13 @@ export default function PrivacyPolicyPage() {
             }}
           >
             <div>
-              <strong style={{ color: 'var(--ink, #0f172a)', display: 'block', fontSize: 14 }}>
+              <strong style={{ color: 'var(--ink)', display: 'block', fontSize: 14 }}>
                 {isMr ? 'तुमच्या कुकी पसंतीचे व्यवस्थापन करा' : 'Manage Your Cookie & Privacy Preferences'}
               </strong>
-              <span style={{ fontSize: 13, color: 'var(--muted, #64748b)' }}>
+              <span style={{ fontSize: 13, color: 'var(--muted)' }}>
                 {isMr
                   ? 'तुम्ही कोणत्याही वेळी पर्यायी कुकीज सुरू किंवा बंद करू शकता.'
-                  : 'You can modify or withdraw your cookie consent at any time.'}
+                  : 'You can modify or withdraw optional cookie consent at any time.'}
               </span>
             </div>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
@@ -333,9 +364,9 @@ export default function PrivacyPolicyPage() {
                 style={{
                   padding: '8px 16px',
                   borderRadius: 8,
-                  background: '#ffffff',
-                  color: '#0f172a',
-                  border: '1px solid var(--line, #cbd5e1)',
+                  background: 'var(--card)',
+                  color: 'var(--ink)',
+                  border: '1px solid var(--border)',
                   fontSize: 13,
                   fontWeight: 600,
                   textDecoration: 'none',
@@ -349,43 +380,49 @@ export default function PrivacyPolicyPage() {
           </div>
         </section>
 
-        {/* Section 7: Grievance Redressal Officer */}
-        <section style={{ background: '#f8fafc', border: '1.5px solid #cbd5e1', borderRadius: 12, padding: 24 }}>
-          <h2 style={{ fontSize: 19, color: '#0f172a', fontWeight: 800, marginTop: 0, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span>📬</span> {isMr ? '७. तक्रार निवारण अधिकारी संपर्क (Grievance Redressal Officer)' : '7. Grievance Redressal Officer (DPDPA Statutory Notice)'}
+        {/* Section 8: Grievance Redressal Officer */}
+        <section style={{ background: 'var(--surface-secondary)', border: '1.5px solid var(--border)', borderRadius: 12, padding: 24 }}>
+          <h2 style={{ fontSize: 19, color: 'var(--ink)', fontWeight: 800, marginTop: 0, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
+            <span>📬</span> {isMr ? '८. तक्रार निवारण अधिकारी संपर्क (Grievance Redressal Officer)' : '8. Grievance Redressal Officer (DPDPA Statutory Notice)'}
           </h2>
-          <p style={{ fontSize: 14, margin: '0 0 14px' }}>
+          <p style={{ fontSize: 14, margin: '0 0 14px', color: 'var(--ink)' }}>
             {isMr
               ? 'डेटा गोपनीयता, अधिकार वापरणे किंवा तक्रारींसाठी आपण आमच्या अधिकृत डेटा संरक्षण व तक्रार निवारण अधिकाऱ्याशी थेट संपर्क साधू शकता:'
-              : 'If you have any questions, wish to exercise any of your statutory rights, or wish to file a data grievance under the DPDP Act 2023, please reach out to our designated Data Protection & Grievance Redressal Officer:'}
+              : 'If you have questions regarding this notice, wish to exercise your statutory rights, or need to submit a data grievance under the DPDP Act 2023, please contact our designated Grievance Redressal Officers:'}
           </p>
-          <div style={{ lineHeight: 1.8, fontSize: 13.5 }}>
-            <strong>{isMr ? 'अधिकारी:' : 'Designated Officer:'}</strong> Suraj Dhok & Sahil Jadhav<br />
+          <div style={{ lineHeight: 1.8, fontSize: 13.5, color: 'var(--ink)' }}>
+            <strong>{isMr ? 'अधिकारी:' : 'Designated Officers:'}</strong> Suraj Dhok, Sahil Jadhav &amp; Ishan Kakade<br />
             <strong>{isMr ? 'संस्था:' : 'Platform:'}</strong> Explore Pune Initiative<br />
             <strong>{isMr ? 'अधिकृत ईमेल:' : 'Designated Grievance Emails:'}</strong>{' '}
-            <a href="mailto:surajdhok1010@gmail.com" style={{ color: '#047857', fontWeight: 800, textDecoration: 'underline' }}>
+            <a href="mailto:explorepune232@gmail.com" style={{ color: 'var(--primary)', fontWeight: 800, textDecoration: 'underline' }}>
+              explorepune232@gmail.com
+            </a>{' '}•{' '}
+            <a href="mailto:surajdhok1010@gmail.com" style={{ color: 'var(--primary)', fontWeight: 800, textDecoration: 'underline' }}>
               surajdhok1010@gmail.com
-            </a>{' '}&{' '}
-            <a href="mailto:sj176644@gmail.com" style={{ color: '#047857', fontWeight: 800, textDecoration: 'underline' }}>
+            </a>{' '}•{' '}
+            <a href="mailto:sj176644@gmail.com" style={{ color: 'var(--primary)', fontWeight: 800, textDecoration: 'underline' }}>
               sj176644@gmail.com
             </a><br />
-            <strong>{isMr ? 'कार्यक्षेत्र:' : 'Jurisdiction:'}</strong> Pune District, Maharashtra, India<br />
-            <strong>{isMr ? 'निवारण कालावधी:' : 'Statutory Resolution Window:'}</strong> {isMr ? '७ कामकाजाच्या दिवसांत उत्तर दिले जाईल.' : 'Guaranteed acknowledgement within 24 hours, resolution within 7 business days.'}
+            <strong>{isMr ? 'कार्यक्षेत्र:' : 'Jurisdiction:'}</strong> Pune District, Maharashtra 411047, India<br />
+            <strong>{isMr ? 'निवारण कालावधी:' : 'Statutory Resolution Window:'}</strong> {isMr ? '२४ तासांत पोचपावती आणि ७ कामकाजाच्या दिवसांत निवारण.' : 'Acknowledgement within 24 hours; resolution within 7 business days.'}
           </div>
-          <p style={{ margin: '14px 0 0', fontSize: 12.5, color: '#64748b' }}>
+          <p style={{ margin: '14px 0 0', fontSize: 12.5, color: 'var(--muted)' }}>
             {isMr
               ? 'जर आमच्या उत्तराने आपले समाधान झाले नाही, तर DPDP कायदा २०२३ अंतर्गत स्थापन झालेल्या भारतीय डेटा संरक्षण मंडळाकडे (Data Protection Board of India - DPBI) तक्रार करण्याचा अधिकार आपणास आहे.'
-              : 'If you are not satisfied with the resolution provided by our Grievance Officer, you have the statutory right to escalate your complaint to the Data Protection Board of India (DPBI) established under the DPDP Act 2023.'}
+              : 'If you are not satisfied with our Grievance Officer’s resolution, you have the statutory right to escalate your complaint to the Data Protection Board of India (DPBI) established under the DPDP Act 2023.'}
           </p>
         </section>
       </article>
 
       {/* Footer Navigation */}
-      <div style={{ textAlign: 'center', marginTop: 32, display: 'flex', justifyContent: 'center', gap: 20 }}>
-        <Link href="/terms" style={{ color: '#047857', fontWeight: 700, fontSize: 14, textDecoration: 'underline' }}>
+      <div style={{ textAlign: 'center', marginTop: 32, display: 'flex', justifyContent: 'center', gap: 20, flexWrap: 'wrap' }}>
+        <Link href="/terms" style={{ color: 'var(--primary)', fontWeight: 700, fontSize: 14, textDecoration: 'underline' }}>
           {isMr ? 'सेवा अटी (Terms of Service) पहा →' : 'View Terms of Service →'}
         </Link>
-        <Link href="/login" style={{ color: '#64748b', fontSize: 14 }}>
+        <Link href="/cookies" style={{ color: 'var(--primary)', fontWeight: 700, fontSize: 14, textDecoration: 'underline' }}>
+          {isMr ? 'कुकी धोरण पहा' : 'Cookie Policy'}
+        </Link>
+        <Link href="/login" style={{ color: 'var(--muted)', fontSize: 14 }}>
           {isMr ? 'खाते साइन इन' : 'Account Sign In'}
         </Link>
       </div>

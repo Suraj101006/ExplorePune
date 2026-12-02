@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import dynamic from 'next/dynamic';
+import { usePathname } from 'next/navigation';
 import ThemeShortcutToast from '@/components/ThemeShortcutToast';
 
 // Non-critical client-side modals and floating widgets deferred with ssr: false
@@ -12,6 +13,8 @@ const CookieConsentBanner = dynamic(() => import('@/components/CookieConsentBann
 
 export default function ClientInteractiveOverlays() {
   const [loadDeferred, setLoadDeferred] = useState(false);
+  const pathname = usePathname();
+  const isAuthRoute = pathname === '/login' || pathname === '/signup';
 
   useEffect(() => {
     // Modern Web Guidance (CRP / INP): Defer non-critical floating overlays to idle time to guarantee 0ms TBT
@@ -29,7 +32,7 @@ export default function ClientInteractiveOverlays() {
       <IntroVideoOverlay />
       {loadDeferred && (
         <>
-          <ChatWidget />
+          {!isAuthRoute && <ChatWidget />}
           <DirectionsModal />
         </>
       )}

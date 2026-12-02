@@ -5,6 +5,8 @@
  * Multi-Visit History, Photo/Video Albums, and Reel Project Drafts.
  */
 
+export type MemoryVisibility = 'private' | 'public';
+
 export interface MemoryMediaItem {
   id: string;
   userId?: string | null;
@@ -21,6 +23,11 @@ export interface MemoryMediaItem {
   visitDate: string; // YYYY-MM-DD
   capturedDate?: string;
   uploadedAt: string; // ISO
+  locationName?: string;
+  latitude?: number;
+  longitude?: number;
+  visibility?: MemoryVisibility;
+  isPublic?: boolean;
   width?: number;
   height?: number;
   durationSec?: number;
@@ -34,6 +41,7 @@ export interface MemoryAlbum {
   description?: string;
   coverUrl?: string;
   placeId?: string;
+  visibility?: MemoryVisibility;
   createdAt: string;
   updatedAt: string;
 }
@@ -48,6 +56,11 @@ export interface DestinationVisitRecord {
   visitedDate?: string;
   notes?: string;
   rating?: number; // 1-5
+  locationName?: string;
+  latitude?: number;
+  longitude?: number;
+  visibility?: MemoryVisibility;
+  isPublic?: boolean;
   createdAt: string;
 }
 
@@ -94,6 +107,37 @@ export const STORAGE_KEY_ALBUMS = 'explore_pune_albums_v2';
 export const STORAGE_KEY_VISIT_RECORDS = 'explore_pune_destination_visits_v2';
 export const STORAGE_KEY_PROJECT_DRAFTS = 'explore_pune_reel_drafts_v2';
 export const STORAGE_KEY_RENDERED_EXPORTS = 'explore_pune_rendered_exports_v2';
+export const STORAGE_KEY_JOURNAL_PRIVACY = 'explore_pune_journal_privacy_v1';
+
+export function getJournalDefaultVisibility(userId?: string | null): MemoryVisibility {
+  if (typeof window === 'undefined') return 'private';
+  try {
+    const val = localStorage.getItem(getKey(STORAGE_KEY_JOURNAL_PRIVACY, userId));
+    return val === 'public' ? 'public' : 'private';
+  } catch {
+    return 'private';
+  }
+}
+
+export function setJournalDefaultVisibility(
+  visibility: MemoryVisibility,
+  userId?: string | null
+): void {
+  if (typeof window === 'undefined') return;
+  try {
+    localStorage.setItem(getKey(STORAGE_KEY_JOURNAL_PRIVACY, userId), visibility);
+    window.dispatchEvent(new CustomEvent('explore-pune-privacy-changed', { detail: { visibility } }));
+  } catch (e) {
+    console.warn('Failed to store journal privacy preference:', e);
+  }
+}
+
+export function resolveVisibility(item?: { visibility?: MemoryVisibility; isPublic?: boolean }): MemoryVisibility {
+  if (!item) return 'private';
+  if (item.visibility === 'public' || item.visibility === 'private') return item.visibility;
+  if (typeof item.isPublic === 'boolean') return item.isPublic ? 'public' : 'private';
+  return 'private';
+}
 
 function getKey(base: string, userId?: string | null): string {
   return userId ? `${base}_${userId}` : base;
@@ -137,6 +181,13 @@ export function saveMemoryItem(item: Partial<MemoryMediaItem> & { placeId: strin
   const mediaUrl = item.mediaUrl || item.url || '';
   const mediaType = item.mediaType || item.type || 'photo';
   const visitDate = item.visitDate || item.capturedDate || new Date().toISOString().slice(0, 10);
+  const resolvedVis: MemoryVisibility =
+    item.visibility ??
+    (typeof item.isPublic === 'boolean'
+      ? item.isPublic
+        ? 'public'
+        : 'private'
+      : getJournalDefaultVisibility(item.userId));
 
   const full: MemoryMediaItem = {
     ...item,
@@ -147,6 +198,8 @@ export function saveMemoryItem(item: Partial<MemoryMediaItem> & { placeId: strin
     type: mediaType,
     visitDate,
     capturedDate: visitDate,
+    visibility: resolvedVis,
+    isPublic: resolvedVis === 'public',
     isFavorite: item.isFavorite ?? false,
     uploadedAt: item.uploadedAt || new Date().toISOString(),
   };
@@ -231,11 +284,21 @@ export function addDestinationVisit(
   visit: Partial<DestinationVisitRecord> & { placeId: string; placeName: string }
 ): DestinationVisitRecord {
   const vDate = visit.visitDate || visit.visitedDate || new Date().toISOString().slice(0, 10);
+  const resolvedVis: MemoryVisibility =
+    visit.visibility ??
+    (typeof visit.isPublic === 'boolean'
+      ? visit.isPublic
+        ? 'public'
+        : 'private'
+      : getJournalDefaultVisibility(visit.userId));
+
   const full: DestinationVisitRecord = {
     ...visit,
     id: visit.id || `visit_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
     visitDate: vDate,
     visitedDate: vDate,
+    visibility: resolvedVis,
+    isPublic: resolvedVis === 'public',
     createdAt: visit.createdAt || new Date().toISOString(),
   };
 
@@ -383,4 +446,83 @@ export function deleteRenderedExport(id: string, userId?: string | null): boolea
     window.dispatchEvent(new CustomEvent('explore-pune-exports-changed', { detail: { id } }));
   }
   return true;
+}
+
+/* =========================================================================
+   5. PRIVACY CONTROLS FOR PRIVATE / PUBLIC MEMORIES & VISITS
+   ========================================================================= */
+
+export function setMemoryVisibility(
+  id: string,
+  visibility: MemoryVisibility,
+  userId?: string | null
+): MemoryMediaItem | null {
+  return updateMemoryItem(id, { visibility, isPublic: visibility === 'public' }, userId);
+}
+
+export function setVisitVisibility(
+  id: string,
+  visibility: MemoryVisibility,
+  userId?: string | null
+): DestinationVisitRecord | null {
+  const key = getKey(STORAGE_KEY_VISIT_RECORDS, userId);
+  const list = safeGet<DestinationVisitRecord>(key);
+  const idx = list.findIndex((v) => v.id === id);
+  if (idx < 0) return null;
+
+  const updated: DestinationVisitRecord = {
+    ...list[idx],
+    visibility,
+    isPublic: visibility === 'public',
+  };
+  list[idx] = updated;
+  safeSet(key, list);
+
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new CustomEvent('explore-pune-visit-logged', { detail: updated }));
+  }
+  return updated;
+}
+
+export function bulkSetJournalPrivacy(
+  visibility: MemoryVisibility,
+  userId?: string | null
+): { memoriesUpdated: number; visitsUpdated: number } {
+  const memKey = getKey(STORAGE_KEY_MEMORIES, userId);
+  const memList = safeGet<MemoryMediaItem>(memKey);
+  const nextMemList = memList.map((m) => ({
+    ...m,
+    visibility,
+    isPublic: visibility === 'public',
+  }));
+  safeSet(memKey, nextMemList);
+
+  const visitKey = getKey(STORAGE_KEY_VISIT_RECORDS, userId);
+  const visitList = safeGet<DestinationVisitRecord>(visitKey);
+  const nextVisitList = visitList.map((v) => ({
+    ...v,
+    visibility,
+    isPublic: visibility === 'public',
+  }));
+  safeSet(visitKey, nextVisitList);
+
+  setJournalDefaultVisibility(visibility, userId);
+
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new CustomEvent('explore-pune-memories-changed'));
+    window.dispatchEvent(new CustomEvent('explore-pune-visit-logged'));
+  }
+
+  return {
+    memoriesUpdated: nextMemList.length,
+    visitsUpdated: nextVisitList.length,
+  };
+}
+
+export function filterPublicMemories(memories: MemoryMediaItem[]): MemoryMediaItem[] {
+  return memories.filter((m) => resolveVisibility(m) === 'public');
+}
+
+export function filterPublicVisits(visits: DestinationVisitRecord[]): DestinationVisitRecord[] {
+  return visits.filter((v) => resolveVisibility(v) === 'public');
 }

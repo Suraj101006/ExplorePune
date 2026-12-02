@@ -16,7 +16,16 @@ import {
   saveRenderedExport,
   getAllRenderedExports,
   deleteRenderedExport,
+  setMemoryVisibility,
+  setVisitVisibility,
+  bulkSetJournalPrivacy,
+  filterPublicMemories,
+  filterPublicVisits,
+  getJournalDefaultVisibility,
+  setJournalDefaultVisibility,
 } from '@/lib/memoryAlbumStorage';
+import { buildTravelMemoryPdfDocument } from '@/lib/generateTravelMemoryPdf';
+import { SEED_JOURNEYS } from '@/lib/journeyStorage';
 import { ALL_STRUCTURED_PLACES } from '@/lib/chatKnowledgeEngine';
 import { getReelTemplateForPlace, findReelTemplate } from '@/lib/reelTemplates106';
 import { recommendReelSong, REAL_SONG_CATALOG } from '@/lib/reelSongLibrary';
@@ -287,6 +296,127 @@ describe('My Journey Rebuild: Full-Stack Platform Test Suite', () => {
       // Cleanup
       deleteProjectDraft(monthDraftShort.id);
       deleteProjectDraft(monthDraftFull.id);
+    });
+  });
+
+  describe('7. Personal Travel Journal Privacy Controls & Memory PDF Export', () => {
+    it('enforces private default visibility and allows toggling private/public memories and visits', () => {
+      expect(getJournalDefaultVisibility()).toBe('private');
+
+      const privateMem = saveMemoryItem({
+        placeId: 'sinhagad-fort',
+        placeName: 'Sinhagad Fort',
+        mediaUrl: '/images/places/sinhagad-fort.jpg',
+        locationName: 'Kalyan Darwaza, Sinhagad',
+        latitude: 18.3664,
+        longitude: 73.7558,
+        caption: 'Private morning diary photo',
+      });
+      expect(privateMem.visibility).toBe('private');
+      expect(privateMem.isPublic).toBe(false);
+      expect(privateMem.locationName).toBe('Kalyan Darwaza, Sinhagad');
+
+      const publicMem = saveMemoryItem({
+        placeId: 'shaniwar-wada',
+        placeName: 'Shaniwar Wada',
+        mediaUrl: '/images/places/shaniwar-wada.jpg',
+        visibility: 'public',
+        caption: 'Public fort view',
+      });
+      expect(publicMem.visibility).toBe('public');
+      expect(publicMem.isPublic).toBe(true);
+
+      // Filter public memories excludes private ones
+      const onlyPublic = filterPublicMemories(getAllMemories());
+      expect(onlyPublic.length).toBe(1);
+      expect(onlyPublic[0].id).toBe(publicMem.id);
+
+      // Toggle visibility on private item -> public
+      const toggled = setMemoryVisibility(privateMem.id, 'public');
+      expect(toggled?.visibility).toBe('public');
+      expect(filterPublicMemories(getAllMemories()).length).toBe(2);
+
+      // Bulk set all private
+      const visit = addDestinationVisit({
+        placeId: 'shaniwar-wada',
+        placeName: 'Shaniwar Wada',
+        visibility: 'public',
+      });
+      expect(filterPublicVisits(getAllDestinationVisits()).length).toBe(1);
+
+      const bulk = bulkSetJournalPrivacy('private');
+      expect(bulk.memoriesUpdated).toBe(2);
+      expect(bulk.visitsUpdated).toBe(1);
+      expect(filterPublicMemories(getAllMemories()).length).toBe(0);
+      expect(filterPublicVisits(getAllDestinationVisits()).length).toBe(0);
+
+      setJournalDefaultVisibility('public');
+      expect(getJournalDefaultVisibility()).toBe('public');
+
+      // Re-test setVisitVisibility
+      const updatedVisit = setVisitVisibility(visit.id, 'public');
+      expect(updatedVisit?.visibility).toBe('public');
+    });
+
+    it('builds valid Downloadable Travel Memory PDFs in both personal and public editions', async () => {
+      const mPriv = saveMemoryItem({
+        placeId: 'sinhagad-fort',
+        placeName: 'Sinhagad Fort',
+        mediaUrl: '/images/places/sinhagad-fort.jpg',
+        caption: 'Private Solo Trek Note',
+        locationName: 'Sinhagad Ridge',
+        visitDate: '2026-11-20',
+        visibility: 'private',
+      });
+      const mPub = saveMemoryItem({
+        placeId: 'shaniwar-wada',
+        placeName: 'Shaniwar Wada',
+        mediaUrl: '/images/places/shaniwar-wada.jpg',
+        caption: 'Public Wada Gate Architecture',
+        locationName: 'Kasba Peth, Pune',
+        visitDate: '2026-11-22',
+        visibility: 'public',
+      });
+
+      const vPriv = addDestinationVisit({
+        placeId: 'sinhagad-fort',
+        placeName: 'Sinhagad Fort',
+        visitDate: '2026-11-20',
+        notes: 'Secret personal thought',
+        rating: 5,
+        visibility: 'private',
+      });
+      const vPub = addDestinationVisit({
+        placeId: 'shaniwar-wada',
+        placeName: 'Shaniwar Wada',
+        visitDate: '2026-11-22',
+        notes: 'Great morning heritage walk',
+        rating: 5,
+        visibility: 'public',
+      });
+
+      const docPersonal = await buildTravelMemoryPdfDocument({
+        userName: 'Suraj Explorer',
+        edition: 'personal',
+        journeys: SEED_JOURNEYS.slice(0, 2),
+        visits: [vPriv, vPub],
+        memories: [mPriv, mPub],
+        visitedPlaces: ALL_STRUCTURED_PLACES.slice(0, 3),
+      });
+
+      const personalStr = docPersonal.output('datauristring');
+      expect(personalStr.startsWith('data:application/pdf')).toBe(true);
+      expect(docPersonal.getNumberOfPages()).toBeGreaterThanOrEqual(1);
+
+      const docPublic = await buildTravelMemoryPdfDocument({
+        userName: 'Suraj Explorer',
+        edition: 'public',
+        journeys: SEED_JOURNEYS.slice(0, 2),
+        visits: [vPriv, vPub],
+        memories: [mPriv, mPub],
+        visitedPlaces: ALL_STRUCTURED_PLACES.slice(0, 3),
+      });
+      expect(docPublic.getNumberOfPages()).toBeGreaterThanOrEqual(1);
     });
   });
 });

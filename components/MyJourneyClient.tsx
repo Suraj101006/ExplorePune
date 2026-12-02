@@ -27,6 +27,7 @@ import {
 } from '@/lib/memoryAlbumStorage';
 import { ALL_STRUCTURED_PLACES, StructuredPlace } from '@/lib/chatKnowledgeEngine';
 import { JourneyReelData, getSavedReels } from '@/lib/journeyReel';
+import { downloadTravelMemoryPdf } from '@/lib/generateTravelMemoryPdf';
 
 // Master Journey Views
 import JourneySidebar, { JourneyViewKey } from '@/components/journey/JourneySidebar';
@@ -80,6 +81,7 @@ export default function MyJourneyClient() {
   const [activePlayerReel, setActivePlayerReel] = useState<any | null>(null);
   const [shareJourney, setShareJourney] = useState<DayJourney | null>(null);
   const [isGuestLockOpen, setIsGuestLockOpen] = useState(false);
+  const [pdfBusy, setPdfBusy] = useState(false);
 
   // Load all user records
   const loadAllData = useCallback(async () => {
@@ -266,13 +268,68 @@ export default function MyJourneyClient() {
     handleNavigateView('studio');
   };
 
+  // Download Personal / Public Travel Memory Journal PDF
+  const handleDownloadMemoryPdf = async (edition: 'personal' | 'public' = 'personal') => {
+    if (pdfBusy) return;
+    setPdfBusy(true);
+    try {
+      await downloadTravelMemoryPdf({
+        userName: user?.displayName || user?.email?.split('@')[0] || (isMr ? 'पुणेकर प्रवासी' : 'Pune Explorer'),
+        userEmail: user?.email || undefined,
+        edition,
+        isMr,
+        journeys,
+        visits,
+        memories,
+        visitedPlaces: visitedPlacesList,
+      });
+    } catch (err) {
+      console.error('Travel Memory PDF generation failed:', err);
+    } finally {
+      setPdfBusy(false);
+    }
+  };
+
+  // Open Shareable Journey Card Modal (with fallback summary journey if none active)
+  const handleOpenShareCard = (targetJourney?: DayJourney) => {
+    if (targetJourney) {
+      setShareJourney(targetJourney);
+      return;
+    }
+    const fallbackJourney: DayJourney = journeys[0] || {
+      id: `journey_${new Date().toISOString().slice(0, 10)}`,
+      date: new Date().toISOString().slice(0, 10),
+      dateLabelEn: new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }),
+      dateLabelMr: new Date().toLocaleDateString('mr-IN'),
+      title: 'My Pune Travel Journal',
+      startLocation: 'Pune City',
+      travelMode: 'driving',
+      status: 'completed',
+      places: visitedPlacesList.slice(0, 5).map((p, idx) => ({
+        placeId: p.id,
+        placeSlug: p.slug,
+        placeName: p.name,
+        placeNameMr: p.name_mr,
+        category: p.category,
+        image_url: p.image_url,
+        latitude: p.latitude,
+        longitude: p.longitude,
+        isVisited: true,
+        order: idx + 1,
+      })),
+      totalDistanceKm: 18.5,
+      totalDurationMinutes: 240,
+    };
+    setShareJourney(fallbackJourney);
+  };
+
   return (
     <div
       style={{
         width: '100%',
         minHeight: '100vh',
-        backgroundColor: '#faf8f5',
-        color: '#0f172a',
+        backgroundColor: 'var(--bg)',
+        color: 'var(--ink)',
         padding: 'clamp(16px, 3vw, 40px) 16px 80px',
       }}
     >
@@ -289,7 +346,7 @@ export default function MyJourneyClient() {
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'minmax(240px, 260px) 1fr',
+            gridTemplateColumns: 'minmax(240px, 260px) minmax(0, 1fr)',
             gap: 24,
             alignItems: 'start',
           }}
@@ -346,6 +403,9 @@ export default function MyJourneyClient() {
                     onOpenAddMemory={() => handleNavigateView('memories')}
                     onOpenPlanJourney={() => setIsCreateJourneyOpen(true)}
                     onSelectPlaceDetails={handleSelectPlaceDetails}
+                    onShareJourney={handleOpenShareCard}
+                    onDownloadMemoryPdf={handleDownloadMemoryPdf}
+                    pdfBusy={pdfBusy}
                   />
                 )}
 
@@ -396,6 +456,7 @@ export default function MyJourneyClient() {
                     isMr={isMr}
                     userId={user?.uid}
                     onOpenCreateReel={() => handleNavigateView('studio')}
+                    onDownloadMemoryPdf={handleDownloadMemoryPdf}
                   />
                 )}
 
@@ -429,6 +490,8 @@ export default function MyJourneyClient() {
                       handleNavigateView('studio');
                     }}
                     onPlanNewJourney={() => setIsCreateJourneyOpen(true)}
+                    onShareJourney={handleOpenShareCard}
+                    onDownloadMemoryPdf={handleDownloadMemoryPdf}
                   />
                 )}
 
@@ -465,6 +528,8 @@ export default function MyJourneyClient() {
                       handleNavigateView('studio');
                     }}
                     onSelectPlaceDetails={handleSelectPlaceDetails}
+                    onShareJourney={handleOpenShareCard}
+                    onDownloadMemoryPdf={handleDownloadMemoryPdf}
                   />
                 )}
 
@@ -499,9 +564,14 @@ export default function MyJourneyClient() {
                 {activeView === 'timeline' && (
                   <TravelTimelineMapView
                     allVisits={visits}
+                    allMemories={memories}
+                    journeys={journeys}
                     allPlaces={ALL_STRUCTURED_PLACES}
                     isMr={isMr}
+                    userId={user?.uid}
                     onSelectPlaceDetails={handleSelectPlaceDetails}
+                    onDownloadMemoryPdf={handleDownloadMemoryPdf}
+                    onShareJourney={handleOpenShareCard}
                   />
                 )}
 
@@ -518,7 +588,11 @@ export default function MyJourneyClient() {
 
                 {/* View 11: Settings & Traveler Profile */}
                 {activeView === 'settings' && (
-                  <JourneySettingsView user={user} isMr={isMr} />
+                  <JourneySettingsView
+                    user={user}
+                    isMr={isMr}
+                    onDownloadMemoryPdf={handleDownloadMemoryPdf}
+                  />
                 )}
               </div>
             )}

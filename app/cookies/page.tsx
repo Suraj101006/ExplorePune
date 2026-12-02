@@ -204,7 +204,7 @@ export default function CookiePolicyPage() {
         </div>
 
         <div style={{ marginTop: 18, fontSize: 12, color: '#94a3b8' }}>
-          {isMr ? 'शेवटचे अद्यतन: नोव्हेंबर २०२६ • आवृत्ती १.०' : 'Last Updated: November 2026 • Version 1.0 (Audit-Verified)'}
+          {isMr ? 'शेवटचे अद्यतन: डिसेंबर २०२६ • आवृत्ती २.० (पडताळणीकृत)' : 'Last Updated: December 2026 • Version 2.0 (Audit-Verified)'}
         </div>
       </header>
 
@@ -426,7 +426,7 @@ export default function CookiePolicyPage() {
             <strong>Explore Pune Lead Development & Data Governance:</strong>
           </div>
           <div style={{ color: 'var(--muted)' }}>
-            Suraj Dhok, Sahil Jadhav & Ishan Kakade • Pune, Maharashtra 411001
+            Suraj Dhok, Sahil Jadhav &amp; Ishan Kakade • explorepune232@gmail.com • Pune, Maharashtra 411047, India
           </div>
           <div style={{ marginTop: 8 }}>
             <Link

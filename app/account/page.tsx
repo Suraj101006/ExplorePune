@@ -30,7 +30,7 @@ import AchievementsGallery from '@/components/AchievementsGallery';
 import ShareAchievementModal from '@/components/ShareAchievementModal';
 import AchievementBadgeMedal from '@/components/AchievementBadgeMedal';
 import { downloadCertificatePdf } from '@/lib/generateCertificatePdf';
-import { Award, Sparkles, Star, Trophy, Cookie } from 'lucide-react';
+import { Award, Sparkles, Star, Trophy, Cookie, Eye, EyeOff, ShieldCheck } from 'lucide-react';
 import { openCookiePreferencesModal } from '@/lib/cookies';
 
 const STATUS: Record<string, string> = {
@@ -48,6 +48,7 @@ export default function AccountPage() {
   const [msg, setMsg] = useState('');
   const [err, setErr] = useState('');
   const [pw, setPw] = useState('');
+  const [showPw, setShowPw] = useState(false);
   const [busy, setBusy] = useState(false);
   const [isAvatarModalOpen, setIsAvatarModalOpen] = useState(false);
   const [isPhotoUpdated, setIsPhotoUpdated] = useState(false);
@@ -150,16 +151,27 @@ export default function AccountPage() {
 
   if (!user) {
     return (
-      <main className="wrap" style={{ paddingTop: 60, maxWidth: 500 }}>
-        <div className="panel" style={{ textAlign: 'center', padding: '40px 24px' }}>
-          <span style={{ fontSize: 40, display: 'block', marginBottom: 12 }}>🔒</span>
-          <h2>Sign in Required</h2>
-          <p style={{ color: 'var(--muted)', margin: '0 0 20px' }}>
-            Please sign in to view your saved places, recorded visits, and blogs.
+      <main className="wrap" style={{ paddingTop: 60, paddingBottom: 60, maxWidth: 500 }}>
+        <div className="panel" style={{ textAlign: 'center', padding: '40px 26px', borderRadius: 20 }}>
+          <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 14 }}>
+            <BrandLogo size={56} withBadge alt="Explore Pune" />
+          </div>
+          <h1 style={{ fontSize: 23, margin: '0 0 8px', fontWeight: 800 }}>
+            {isMr ? 'साइन इन आवश्यक आहे' : 'Sign in Required'}
+          </h1>
+          <p style={{ color: 'var(--muted)', margin: '0 0 22px', fontSize: 14, lineHeight: 1.55 }}>
+            {isMr
+              ? 'तुमची सेव्ह केलेली ठिकाणे, प्रवास नोंदी आणि पदके पाहण्यासाठी कृपया साइन इन करा किंवा नवीन मोफत खाते तयार करा.'
+              : 'Please sign in to view your saved places, recorded visits, explorer badges, and blogs.'}
           </p>
-          <Link href="/login" className="btn">
-            Sign In to Account
-          </Link>
+          <div style={{ display: 'grid', gap: 10 }}>
+            <Link href="/login" className="btn" style={{ justifyContent: 'center', padding: '12px 18px' }}>
+              {isMr ? 'खात्यात साइन इन करा →' : 'Sign In to Account →'}
+            </Link>
+            <Link href="/login?mode=register" className="btn outline" style={{ justifyContent: 'center', padding: '11px 18px' }}>
+              {isMr ? 'नवीन मोफत खाते तयार करा' : 'Create Free Explorer Account'}
+            </Link>
+          </div>
         </div>
       </main>
     );
@@ -202,12 +214,19 @@ export default function AccountPage() {
       setErr('For security, password must be at least 8 characters long.');
       return;
     }
+    setBusy(true);
     try {
       await updatePassword(user!, pw);
       setMsg('✅ Password updated successfully.');
       setPw('');
     } catch (error: any) {
-      setErr(error?.message ?? 'Could not change password.');
+      if (error?.code === 'auth/requires-recent-login') {
+        setErr('For account security, please sign out and sign back in recently before changing your password.');
+      } else {
+        setErr(error?.message ?? 'Could not change password.');
+      }
+    } finally {
+      setBusy(false);
     }
   }
 
@@ -533,23 +552,63 @@ export default function AccountPage() {
         </form>
 
         <form className="panel" onSubmit={changePw}>
-          <h2 style={{ fontSize: 18, marginTop: 0, marginBottom: 16, borderBottom: '1px solid var(--line)', paddingBottom: 8 }}>
-            Security
-          </h2>
-          <div className="field">
-            <label htmlFor="pw">New Password (8+ characters)</label>
-            <input
-              id="pw"
-              type="password"
-              minLength={8}
-              value={pw}
-              onChange={(e) => setPw(e.target.value)}
-              required
-              autoComplete="new-password"
-              placeholder="••••••••"
-            />
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16, borderBottom: '1px solid var(--line)', paddingBottom: 8, gap: 8, flexWrap: 'wrap' }}>
+            <h2 style={{ fontSize: 18, margin: 0 }}>
+              {isMr ? 'खाते सुरक्षा' : 'Security'}
+            </h2>
+            <span
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 5,
+                fontSize: 11.5,
+                fontWeight: 700,
+                padding: '3px 9px',
+                borderRadius: 999,
+                background: 'var(--primary-light)',
+                color: 'var(--primary)',
+                border: '1px solid var(--primary-border)',
+              }}
+            >
+              <ShieldCheck size={13} />
+              <span>
+                {user.providerData?.some((p) => p.providerId === 'google.com')
+                  ? 'Google Connected'
+                  : user.providerData?.some((p) => p.providerId === 'phone')
+                  ? 'Mobile SMS Verified'
+                  : 'Email & Password'}
+              </span>
+            </span>
           </div>
-          <button className="btn outline">Update Password</button>
+          <div className="auth-field">
+            <label htmlFor="pw">{isMr ? 'नवीन पासवर्ड (किमान ८ अक्षरे)' : 'New Password (8+ characters)'}</label>
+            <div className="auth-input-wrap">
+              <input
+                id="pw"
+                type={showPw ? 'text' : 'password'}
+                minLength={8}
+                value={pw}
+                onChange={(e) => setPw(e.target.value)}
+                required
+                autoComplete="new-password"
+                placeholder="••••••••"
+                style={{ paddingLeft: 14 }}
+                className="has-right-btn"
+              />
+              <button
+                type="button"
+                className="auth-password-toggle"
+                aria-pressed={showPw}
+                aria-label={showPw ? 'Hide password' : 'Show password'}
+                onClick={() => setShowPw((prev) => !prev)}
+              >
+                {showPw ? <EyeOff size={17} /> : <Eye size={17} />}
+              </button>
+            </div>
+          </div>
+          <button className="btn outline" disabled={busy}>
+            {busy ? (isMr ? 'अपडेट होत आहे…' : 'Updating…') : (isMr ? 'पासवर्ड बदला' : 'Update Password')}
+          </button>
         </form>
       </div>
 
