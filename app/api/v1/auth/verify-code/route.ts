@@ -1,9 +1,17 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { verifyOtpCode } from '@/lib/authOtpService';
+import { isLimited } from '@/lib/rateLimit';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
+  if (isLimited(req, 'auth-verify-code', 10, 600_000)) {
+    return NextResponse.json(
+      { success: false, error: 'Too many verification attempts. Please request a new code later.' },
+      { status: 429, headers: { 'Retry-After': '600' } }
+    );
+  }
+
   try {
     const body = await req.json().catch(() => ({}));
     const { email, code, name } = body;

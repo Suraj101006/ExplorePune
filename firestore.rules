@@ -2,7 +2,10 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // Helper functions
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
     function isAuthenticated() {
       return request.auth != null;
     }
@@ -32,19 +35,26 @@ service cloud.firestore {
       );
     }
 
-    // Profiles: public read for community contributors.
-    // Users can only manage their own profile and CANNOT escalate their own role to moderator/admin.
+    // Ensures an ownership field (e.g. user_id, author_id) is not reassigned on update.
+    function isOwnerFieldUnchanged(field) {
+      return request.resource.data[field] == resource.data[field];
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Profiles: public read for community contributor attribution.
+    // Users can manage their own profile and CANNOT escalate their own role;
+    // admins can manage any profile including role assignments.
     match /profiles/{userId} {
       allow read: if true;
-      allow create: if isOwner(userId) && (!request.resource.data.keys().hasAny(['role']) || request.resource.data.role == 'member');
-      allow update: if isOwner(userId) && (
-        !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role']) ||
-        isAdmin()
-      );
+      allow create: if (isOwner(userId) && (!('role' in request.resource.data) || request.resource.data.role == 'member')) || isAdmin();
+      allow update: if (isOwner(userId) && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role'])) || isAdmin();
       allow delete: if isOwner(userId) || isAdmin();
     }
 
-    // Places & Categories: public read for all visitors. Only authorized staff/admins can write.
+    // Places & Categories: public read for all visitors; only staff can write.
     match /places/{placeId} {
       allow read: if true;
       allow write: if isStaff();
@@ -54,45 +64,87 @@ service cloud.firestore {
       allow write: if isStaff();
     }
 
-    // Favorites & Visits: strictly user-scoped. Users cannot view, modify, or tamper with others' data.
+    // Favorites & Visits: strictly user-scoped.
+    // Owners cannot reassign user_id on update to hijack or transfer documents.
     match /favorites/{docId} {
       allow read: if isAuthenticated() && (resource.data.user_id == request.auth.uid || isStaff());
       allow create: if isAuthenticated() && request.resource.data.user_id == request.auth.uid;
-      allow update, delete: if isAuthenticated() && (resource.data.user_id == request.auth.uid || isStaff());
+      allow update: if isStaff() || (
+        isAuthenticated() &&
+        resource.data.user_id == request.auth.uid &&
+        isOwnerFieldUnchanged('user_id')
+      );
+      allow delete: if isStaff() || (isAuthenticated() && resource.data.user_id == request.auth.uid);
     }
     match /visits/{docId} {
       allow read: if isAuthenticated() && (resource.data.user_id == request.auth.uid || isStaff());
       allow create: if isAuthenticated() && request.resource.data.user_id == request.auth.uid;
-      allow update, delete: if isAuthenticated() && (resource.data.user_id == request.auth.uid || isStaff());
-    }
-
-    // Reviews: published reviews are publicly readable; owners can manage pending drafts; staff can moderate.
-    match /reviews/{docId} {
-      allow read: if resource.data.status == 'published' || isStaff() || (isAuthenticated() && resource.data.user_id == request.auth.uid);
-      allow create: if isAuthenticated() && request.resource.data.user_id == request.auth.uid;
-      allow update: if isStaff() || (isAuthenticated() && resource.data.user_id == request.auth.uid && request.resource.data.status != 'published');
+      allow update: if isStaff() || (
+        isAuthenticated() &&
+        resource.data.user_id == request.auth.uid &&
+        isOwnerFieldUnchanged('user_id')
+      );
       allow delete: if isStaff() || (isAuthenticated() && resource.data.user_id == request.auth.uid);
     }
 
-    // Blogs: published blogs are public; authors can manage their drafts; staff can moderate.
+    // Reviews: published reviews are publicly readable; owners can manage non-published drafts/pending reviews; staff can moderate.
+    // Non-staff authors cannot self-publish on create/update and cannot change user_id on update.
+    match /reviews/{docId} {
+      allow read: if resource.data.status == 'published' || isStaff() || (isAuthenticated() && resource.data.user_id == request.auth.uid);
+      allow create: if isStaff() || (
+        isAuthenticated() &&
+        request.resource.data.user_id == request.auth.uid &&
+        request.resource.data.status != 'published'
+      );
+      allow update: if isStaff() || (
+        isAuthenticated() &&
+        resource.data.user_id == request.auth.uid &&
+        isOwnerFieldUnchanged('user_id') &&
+        request.resource.data.status != 'published'
+      );
+      allow delete: if isStaff() || (isAuthenticated() && resource.data.user_id == request.auth.uid);
+    }
+
+    // Blogs: published blogs are public; authors can manage their drafts/pending posts; staff can moderate.
+    // Non-staff authors cannot self-publish on create/update and cannot change author_id on update.
     match /blogs/{blogId} {
       allow read: if resource.data.status == 'published' || isStaff() || (isAuthenticated() && resource.data.author_id == request.auth.uid);
-      allow create: if isAuthenticated() && request.resource.data.author_id == request.auth.uid;
-      allow update: if isStaff() || (isAuthenticated() && resource.data.author_id == request.auth.uid);
+      allow create: if isStaff() || (
+        isAuthenticated() &&
+        request.resource.data.author_id == request.auth.uid &&
+        request.resource.data.status != 'published'
+      );
+      allow update: if isStaff() || (
+        isAuthenticated() &&
+        resource.data.author_id == request.auth.uid &&
+        isOwnerFieldUnchanged('author_id') &&
+        request.resource.data.status != 'published'
+      );
       allow delete: if isStaff() || (isAuthenticated() && resource.data.author_id == request.auth.uid);
     }
 
-    // Feedbacks: anyone can submit feedback; only staff can view and manage stored feedback.
+    // Feedbacks: anyone can submit bounded unreviewed feedback; only staff can view and manage stored feedback.
     match /feedbacks/{feedbackId} {
       allow read: if isStaff();
-      allow create: if true;
+      allow create: if (!('reviewed' in request.resource.data) || request.resource.data.reviewed == false) &&
+        request.resource.data.message is string &&
+        request.resource.data.message.size() >= 5 &&
+        request.resource.data.message.size() <= 5000 &&
+        request.resource.data.rating is number &&
+        request.resource.data.rating >= 1 &&
+        request.resource.data.rating <= 5;
       allow update, delete: if isStaff();
     }
 
-    // Reports: authenticated users can report; only staff can read and review.
+    // Reports: authenticated users can submit open reports scoped to their own reporter_id; only staff can read and review.
     match /reports/{reportId} {
       allow read: if isStaff();
-      allow create: if isAuthenticated();
+      allow create: if isAuthenticated() &&
+        request.resource.data.reporter_id == request.auth.uid &&
+        (!('status' in request.resource.data) || request.resource.data.status == 'open') &&
+        request.resource.data.reason is string &&
+        request.resource.data.reason.size() > 0 &&
+        request.resource.data.reason.size() <= 1000;
       allow update, delete: if isStaff();
     }
 
@@ -103,13 +155,16 @@ service cloud.firestore {
     }
 
     // User Milestones: achievements earned by users.
+    // Split create/update/delete so attackers cannot overwrite another user's doc by setting request.resource.data.user_id to their own uid.
     match /user_milestones/{docId} {
       allow read: if true;
-      allow write: if isAuthenticated() && (
-        (request.resource.data.user_id == request.auth.uid) ||
-        (resource != null && resource.data.user_id == request.auth.uid) ||
-        isStaff()
+      allow create: if isStaff() || (isAuthenticated() && request.resource.data.user_id == request.auth.uid);
+      allow update: if isStaff() || (
+        isAuthenticated() &&
+        resource.data.user_id == request.auth.uid &&
+        isOwnerFieldUnchanged('user_id')
       );
+      allow delete: if isStaff() || (isAuthenticated() && resource.data.user_id == request.auth.uid);
     }
 
     // Staging / Import queue: internal admin tools only.
@@ -117,11 +172,14 @@ service cloud.firestore {
       allow read, write: if isStaff();
     }
 
-    // Mail queue for Firebase Trigger Email extension: only backend admin SDK or staff can read.
+    // Mail queue: server Admin SDK (lib/mail.ts) handles mail; no unauthenticated or non-staff client writes allowed.
     match /mail/{mailId} {
-      allow read: if isStaff();
-      allow create: if true;
-      allow update, delete: if isStaff();
+      allow read, write: if isStaff();
+    }
+
+    // Default deny for any unmatched collections
+    match /{document=**} {
+      allow read, write: if false;
     }
   }
 }
