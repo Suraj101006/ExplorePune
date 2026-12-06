@@ -5,10 +5,17 @@ import {
   PUNE_REFERENCE_HUBS,
   RecommendationCriteria,
 } from '@/lib/recommendationEngine';
+import { isLimited } from '@/lib/rateLimit';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: NextRequest) {
+  if (isLimited(req, 'recommendations-get', 60, 60_000)) {
+    return NextResponse.json(
+      { success: false, error: 'Too many requests. Please slow down.' },
+      { status: 429, headers: { 'Retry-After': '60' } }
+    );
+  }
   try {
     const { searchParams } = new URL(req.url);
     const query = searchParams.get('q');
@@ -43,15 +50,21 @@ export async function GET(req: NextRequest) {
     const result = recommendDestinations(criteria);
     return NextResponse.json({ success: true, data: result });
   } catch (err: any) {
-    console.error('Error in /api/v1/recommendations GET:', err);
+    console.error('Error in /api/v1/recommendations GET:', err?.message);
     return NextResponse.json(
-      { success: false, error: err?.message || 'Failed to generate recommendations.' },
+      { success: false, error: 'Failed to generate recommendations.' },
       { status: 500 }
     );
   }
 }
 
 export async function POST(req: NextRequest) {
+  if (isLimited(req, 'recommendations-post', 40, 60_000)) {
+    return NextResponse.json(
+      { success: false, error: 'Too many requests. Please slow down.' },
+      { status: 429, headers: { 'Retry-After': '60' } }
+    );
+  }
   try {
     const body = await req.json().catch(() => ({}));
     let criteria: RecommendationCriteria;
@@ -80,9 +93,9 @@ export async function POST(req: NextRequest) {
     const result = recommendDestinations(criteria);
     return NextResponse.json({ success: true, data: result });
   } catch (err: any) {
-    console.error('Error in /api/v1/recommendations POST:', err);
+    console.error('Error in /api/v1/recommendations POST:', err?.message);
     return NextResponse.json(
-      { success: false, error: err?.message || 'Failed to process recommendation request.' },
+      { success: false, error: 'Failed to process recommendation request.' },
       { status: 500 }
     );
   }

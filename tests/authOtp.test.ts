@@ -233,8 +233,16 @@ describe('Auth OTP Verification Engine (lib/authOtpService & API routes)', () =>
       expect(verifyRes.status).toBe(200);
       expect(verifyJson.success).toBe(true);
       expect(verifyJson.verified).toBe(true);
-      expect(verifyJson.authSecret).toBeDefined();
+      expect(verifyJson.authSecret).toBeUndefined();
       expect(verifyJson.name).toBe('Heritage Lover');
+
+      // Single-use token replay protection: reusing the same verificationToken must fail
+      const replayReq = new NextRequest('http://localhost:3000/api/v1/auth/verify-code', {
+        method: 'POST',
+        body: JSON.stringify({ email, code: testCode, name: 'Heritage Lover', verificationToken: testToken }),
+      });
+      const replayRes = await verifyCodePost(replayReq);
+      expect(replayRes.status).toBe(400);
     });
   });
 });

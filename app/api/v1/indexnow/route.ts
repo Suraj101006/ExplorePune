@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { ALL_STRUCTURED_PLACES } from '@/lib/chatKnowledgeEngine';
 import { db } from '@/lib/firebase';
 import { collection, getDocs } from 'firebase/firestore';
+import { isLimited } from '@/lib/rateLimit';
 
 export const dynamic = 'force-dynamic';
 
@@ -112,11 +113,39 @@ async function submitToIndexNow(urls: string[]) {
   return results;
 }
 
+function filterAllowedHostUrls(urls: string[]): string[] {
+  return urls.filter((u) => {
+    try {
+      const parsed = new URL(u);
+      return parsed.protocol === 'https:' && parsed.host === HOST;
+    } catch {
+      return false;
+    }
+  });
+}
+
 export async function GET(request: NextRequest) {
+  if (isLimited(request, 'indexnow-api', 15, 3600_000)) {
+    return NextResponse.json(
+      { success: false, error: 'Too many IndexNow submissions. Please try again later.' },
+      { status: 429, headers: { 'Retry-After': '600' } }
+    );
+  }
+
   const { searchParams } = new URL(request.url);
   const singleUrl = searchParams.get('url');
 
-  const urlsToSubmit = singleUrl ? [singleUrl] : await getAllCatalogUrls();
+  const urlsToSubmit = singleUrl
+    ? filterAllowedHostUrls([singleUrl])
+    : await getAllCatalogUrls();
+
+  if (singleUrl && urlsToSubmit.length === 0) {
+    return NextResponse.json(
+      { success: false, error: 'URL must belong to the verified Explore Pune host.' },
+      { status: 400 }
+    );
+  }
+
   const results = await submitToIndexNow(urlsToSubmit);
 
   return NextResponse.json({
@@ -130,14 +159,21 @@ export async function GET(request: NextRequest) {
 }
 
 export async function POST(request: NextRequest) {
+  if (isLimited(request, 'indexnow-api', 15, 3600_000)) {
+    return NextResponse.json(
+      { success: false, error: 'Too many IndexNow submissions. Please try again later.' },
+      { status: 429, headers: { 'Retry-After': '600' } }
+    );
+  }
+
   let urlsToSubmit: string[] = [];
 
   try {
     const body = await request.json().catch(() => null);
     if (body?.urls && Array.isArray(body.urls) && body.urls.length > 0) {
-      urlsToSubmit = body.urls;
+      urlsToSubmit = filterAllowedHostUrls(body.urls.slice(0, 500));
     } else if (body?.url && typeof body.url === 'string') {
-      urlsToSubmit = [body.url];
+      urlsToSubmit = filterAllowedHostUrls([body.url]);
     }
   } catch {
     // fallback to full catalog

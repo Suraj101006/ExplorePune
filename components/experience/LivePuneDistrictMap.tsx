@@ -1365,7 +1365,11 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
         const isVisited = visitedPlaceSlugs?.includes(place.slug) || false;
 
         const coordsStr = `${place.latitude.toFixed(4)}, ${place.longitude.toFixed(4)}`;
-        const placeName = lang === 'mr' ? place.name_mr || place.name : place.name;
+        const escapeHtml = (str: string) =>
+          str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+        const rawPlaceName = lang === 'mr' ? place.name_mr || place.name : place.name;
+        const placeName = escapeHtml(String(rawPlaceName || ''));
+        const safeImgUrl = escapeHtml(String(place.image_url || '/images/hero-shaniwar-wada.webp'));
         const taluka = getTalukaOrRegion(place.latitude, place.longitude, place.address);
         const dist = calculateDistanceKm(18.5204, 73.8567, place.latitude, place.longitude);
         const elevation = getElevationEstimate(place.latitude, place.longitude, place.category_slug);
@@ -1375,7 +1379,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
           <!-- Interactive Floating Hover Card -->
           <div class="pointer-events-none absolute bottom-full mb-3 left-1/2 -translate-x-1/2 w-64 p-3 rounded-2xl bg-slate-950/95 backdrop-blur-2xl border shadow-2xl opacity-0 group-hover:opacity-100 group-hover:-translate-y-1 transition-all duration-200 z-50 text-white" style="border-color: ${catCfg.color}88; box-shadow: 0 16px 36px -6px rgba(0,0,0,0.85), 0 0 20px ${catCfg.glowColor};">
             <div class="relative h-24 w-full rounded-xl overflow-hidden bg-zinc-900 mb-2">
-              <img src="${place.image_url || '/images/hero-shaniwar-wada.webp'}" alt="${placeName}" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+              <img src="${safeImgUrl}" alt="${placeName}" class="w-full h-full object-cover" loading="lazy" decoding="async" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
               <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md text-[9px] font-mono font-black uppercase tracking-wider text-white shadow-md" style="background-color: ${catCfg.color};">
                 ${lang === 'mr' ? catCfg.labelMr : catCfg.labelEn}

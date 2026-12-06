@@ -35,8 +35,9 @@ export async function POST(req: Request) {
       ...result,
     });
   } catch (err: any) {
+    console.error('[API community/moderate] Error:', err?.message);
     return NextResponse.json(
-      { error: err?.message || 'Moderation check failed.' },
+      { error: 'Moderation check failed. Please try again.' },
       { status: 500 }
     );
   }

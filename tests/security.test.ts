@@ -206,5 +206,27 @@ describe('Phase 1 Security & Correctness Fixes', () => {
       const pmpmlCode = fs.readFileSync(pmpmlRoutePath, 'utf8');
       expect(pmpmlCode).toContain("isLimited(req, 'pmpml-api'");
     });
+
+    it('verifies production middleware removes unsafe-eval, tightens Vercel CORS origins, and remaining APIs enforce rate limits', () => {
+      const middlewareCode = fs.readFileSync(path.resolve(__dirname, '../middleware.ts'), 'utf8');
+      expect(middlewareCode).toContain("process.env.NODE_ENV === 'development'");
+      expect(middlewareCode).not.toMatch(/script-src 'self' 'unsafe-inline' 'unsafe-eval'/);
+      expect(middlewareCode).toContain('explore-?pune');
+
+      const rateLimitedRoutes = [
+        '../app/api/v1/auth/send-code/route.ts',
+        '../app/api/v1/auth/verify-code/route.ts',
+        '../app/api/v1/weather/route.ts',
+        '../app/api/v1/recommendations/route.ts',
+        '../app/api/v1/indexnow/route.ts',
+      ];
+      for (const relPath of rateLimitedRoutes) {
+        const code = fs.readFileSync(path.resolve(__dirname, relPath), 'utf8');
+        expect(code).toContain('isLimited(');
+      }
+
+      const indexnowCode = fs.readFileSync(path.resolve(__dirname, '../app/api/v1/indexnow/route.ts'), 'utf8');
+      expect(indexnowCode).toContain('filterAllowedHostUrls');
+    });
   });
 });

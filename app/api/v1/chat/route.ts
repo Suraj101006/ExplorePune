@@ -15,13 +15,14 @@ const Schema = z.object({
     .array(
       z.object({
         role: z.enum(['user', 'model']),
-        text: z.string(),
+        text: z.string().max(2000),
       })
     )
+    .max(20)
     .optional(),
   lang: z.enum(['en', 'mr']).default('en').optional(),
   userLocation: z.object({ lat: z.number(), lng: z.number() }).optional(),
-  apiKey: z.string().optional(),
+  apiKey: z.string().max(200).optional(),
 });
 
 function scrubSensitiveOutput(text: string): string {

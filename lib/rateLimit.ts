@@ -11,21 +11,22 @@ const MAX_MAP_SIZE = 10000;
 /**
  * Extracts a dependable client IP from proxy and direct request headers.
  */
-export function getClientIp(req: Request): string {
+export function getClientIp(req?: Request): string {
+  if (!req?.headers) return '127.0.0.1';
+  const cfIp = req.headers.get('cf-connecting-ip');
+  if (cfIp) return cfIp.trim().slice(0, 64);
+  const realIp = req.headers.get('x-real-ip');
+  if (realIp) return realIp.trim().slice(0, 64);
   const forwarded = req.headers.get('x-forwarded-for');
   if (forwarded) {
-    const ips = forwarded.split(',').map((s) => s.trim());
-    if (ips.length > 0 && ips[0]) return ips[0];
+    const ips = forwarded.split(',').map((s) => s.trim()).filter(Boolean);
+    if (ips.length > 0) return ips[0].slice(0, 64);
   }
-  const realIp = req.headers.get('x-real-ip');
-  if (realIp) return realIp.trim();
-  const cfIp = req.headers.get('cf-connecting-ip');
-  if (cfIp) return cfIp.trim();
   return '127.0.0.1';
 }
 
 /**
- * Prunes expired entries instead of blindly clearing active limits.
+ * Prunes expired entries and enforces a hard memory cap against IP-spoofing DDoS.
  */
 function pruneExpired(now: number, windowMs: number): void {
   if (hits.size > MAX_MAP_SIZE / 2) {
@@ -33,6 +34,14 @@ function pruneExpired(now: number, windowMs: number): void {
       if (now - v.t > windowMs) {
         hits.delete(k);
       }
+    }
+  }
+  if (hits.size >= MAX_MAP_SIZE) {
+    const toRemove = Math.ceil(MAX_MAP_SIZE * 0.2);
+    let removed = 0;
+    for (const key of hits.keys()) {
+      hits.delete(key);
+      if (++removed >= toRemove) break;
     }
   }
 }

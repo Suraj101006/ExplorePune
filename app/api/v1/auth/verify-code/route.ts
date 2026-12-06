@@ -49,7 +49,6 @@ export async function POST(req: NextRequest) {
       success: true,
       verified: true,
       email: trimmedEmail,
-      authSecret: result.authSecret,
       name: name?.trim() || null,
       message: 'Verification code confirmed.',
     });

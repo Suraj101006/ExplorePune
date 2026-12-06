@@ -1,4 +1,5 @@
-import { NextResponse } from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
+import { isLimited } from '@/lib/rateLimit';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 900; // Cache for 15 minutes at the edge
@@ -14,7 +15,13 @@ const FALLBACK_WEATHER = {
   adviceMr: 'बाहेरील पर्यटनासाठी उत्तम वेळ',
 };
 
-export async function GET() {
+export async function GET(req?: NextRequest) {
+  if (req && isLimited(req, 'weather-api', 60, 60_000)) {
+    return NextResponse.json(
+      { error: 'Too many weather requests. Please try again shortly.' },
+      { status: 429, headers: { 'Retry-After': '60' } }
+    );
+  }
   try {
     const res = await fetch(
       'https://api.open-meteo.com/v1/forecast?latitude=18.5204&longitude=73.8567&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m',

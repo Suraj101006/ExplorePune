@@ -12,13 +12,24 @@ interface StoredOtpRecord {
 // In-memory OTP storage with 10-minute expiry (fallback for local testing)
 const OTP_STORE = new Map<string, StoredOtpRecord>();
 const RATE_LIMIT_STORE = new Map<string, number[]>();
+const CONSUMED_TOKENS = new Set<string>();
+const MAX_CONSUMED_TOKENS = 5000;
 
 const OTP_TTL_MS = 10 * 60 * 1000; // 10 minutes
 const MAX_ATTEMPTS = 5;
 const MAX_CODES_PER_WINDOW = 4;
 const RATE_WINDOW_MS = 10 * 60 * 1000;
 
-const OTP_SECRET = process.env.OTP_SECRET || 'explore-pune-secure-otp-auth-secret-key-2026';
+const EPHEMERAL_DEV_SECRET = crypto.randomBytes(32).toString('hex');
+const OTP_SECRET =
+  process.env.OTP_SECRET ||
+  (process.env.FIREBASE_PRIVATE_KEY
+    ? crypto.createHash('sha256').update(process.env.FIREBASE_PRIVATE_KEY).digest('hex')
+    : EPHEMERAL_DEV_SECRET);
+
+if (!process.env.OTP_SECRET && process.env.NODE_ENV === 'production') {
+  console.warn('[authOtpService] OTP_SECRET env var is not set; configure OTP_SECRET in production environment variables.');
+}
 
 function normalizeEmail(email: string): string {
   return email.trim().toLowerCase();
@@ -90,6 +101,9 @@ export function verifyOtpToken(
   token: string
 ): { valid: boolean; reason?: string; authSecret?: string } {
   try {
+    if (CONSUMED_TOKENS.has(token)) {
+      return { valid: false, reason: 'This verification code has already been used. Please request a new code.' };
+    }
     const norm = normalizeEmail(email);
     const decoded = Buffer.from(token, 'base64url').toString('utf8');
     const dotIndex = decoded.lastIndexOf('.');
@@ -123,6 +137,10 @@ export function verifyOtpToken(
     const expectedBuf = Buffer.from(expectedHmac, 'hex');
 
     if (hmacBuf.length === expectedBuf.length && crypto.timingSafeEqual(hmacBuf, expectedBuf)) {
+      if (CONSUMED_TOKENS.size >= MAX_CONSUMED_TOKENS) {
+        CONSUMED_TOKENS.clear();
+      }
+      CONSUMED_TOKENS.add(token);
       const authSecret = deriveEmailAuthSecret(norm);
       return { valid: true, authSecret };
     } else {

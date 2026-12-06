@@ -31,6 +31,15 @@ export interface ItineraryEmailParams {
 export const DEFAULT_EXPLORE_EMAIL = 'explorepune232@gmail.com';
 export const DEFAULT_EXPLORE_SENDER_NAME = 'ExplorePune Team';
 
+function escapeEmailHtml(val: unknown): string {
+  return String(val ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 export function getExplorePuneFromHeader(): string {
   const senderName = process.env.FEEDBACK_SENDER_NAME || DEFAULT_EXPLORE_SENDER_NAME;
   const senderEmail =
@@ -172,8 +181,8 @@ export async function sendFeedbackConfirmationEmail(params: FeedbackEmailParams)
       <p style="font-size: 15px; line-height: 1.6; color: #334155; margin: 0 0 16px;">
         ${
           isMarathi
-            ? `सस्नेह नमस्कार <strong>${userName || 'पर्यटक मित्र'}</strong>,`
-            : `Dear <strong>${userName || 'Explorer'}</strong>,`
+            ? `सस्नेह नमस्कार <strong>${escapeEmailHtml(userName || 'पर्यटक मित्र')}</strong>,`
+            : `Dear <strong>${escapeEmailHtml(userName || 'Explorer')}</strong>,`
         }
       </p>
 
@@ -208,10 +217,10 @@ export async function sendFeedbackConfirmationEmail(params: FeedbackEmailParams)
           <strong>${isMarathi ? 'अनुभव / रेटिंग:' : 'Experience Rating:'}</strong> <span style="color: #d97706; font-size: 16px;">${stars}</span> (${rating}/5)
         </div>
         <div style="font-size: 14px; margin-bottom: 8px; color: #334155;">
-          <strong>${isMarathi ? 'वर्गवारी:' : 'Category:'}</strong> ${isMarathi ? categoryName.mr : categoryName.en}
+          <strong>${isMarathi ? 'वर्गवारी:' : 'Category:'}</strong> ${escapeEmailHtml(isMarathi ? categoryName.mr : categoryName.en)}
         </div>
         <div style="font-size: 14px; color: #0f172a; margin-top: 10px; font-style: italic; background: #ffffff; padding: 12px 14px; border-radius: 8px; border: 1px solid #cbd5e1; line-height: 1.5;">
-          &ldquo;${message}&rdquo;
+          &ldquo;${escapeEmailHtml(message)}&rdquo;
         </div>
       </div>
 
@@ -345,7 +354,7 @@ export async function sendFeedbackAdminNotificationEmail(params: FeedbackAdminNo
 <html>
 <head>
   <meta charset="utf-8">
-  <title>${subject}</title>
+  <title>${escapeEmailHtml(subject)}</title>
 </head>
 <body style="font-family: Arial, sans-serif; background-color: #f8fafc; padding: 24px; color: #1e293b;">
   <div style="max-width: 600px; margin: 0 auto; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; padding: 24px;">
@@ -367,19 +376,19 @@ export async function sendFeedbackAdminNotificationEmail(params: FeedbackAdminNo
     <table style="width: 100%; border-collapse: collapse; font-size: 14px; margin-bottom: 16px;">
       <tr>
         <td style="padding: 6px 0; color: #64748b; font-weight: bold; width: 140px;">Explorer Name:</td>
-        <td style="padding: 6px 0; color: #0f172a; font-weight: bold;">${userName || 'Anonymous'}</td>
+        <td style="padding: 6px 0; color: #0f172a; font-weight: bold;">${escapeEmailHtml(userName || 'Anonymous')}</td>
       </tr>
       <tr>
         <td style="padding: 6px 0; color: #64748b; font-weight: bold;">Explorer Email:</td>
-        <td style="padding: 6px 0; color: #0f172a;"><a href="mailto:${userEmail}">${userEmail}</a></td>
+        <td style="padding: 6px 0; color: #0f172a;"><a href="mailto:${escapeEmailHtml(userEmail)}">${escapeEmailHtml(userEmail)}</a></td>
       </tr>
       <tr>
         <td style="padding: 6px 0; color: #64748b; font-weight: bold;">User ID:</td>
-        <td style="padding: 6px 0; color: #64748b; font-family: monospace;">${userId || 'Guest'}</td>
+        <td style="padding: 6px 0; color: #64748b; font-family: monospace;">${escapeEmailHtml(userId || 'Guest')}</td>
       </tr>
       <tr>
         <td style="padding: 6px 0; color: #64748b; font-weight: bold;">Category:</td>
-        <td style="padding: 6px 0; color: #0f172a;">${categoryName.en} (${categoryName.mr})</td>
+        <td style="padding: 6px 0; color: #0f172a;">${escapeEmailHtml(categoryName.en)} (${escapeEmailHtml(categoryName.mr)})</td>
       </tr>
       <tr>
         <td style="padding: 6px 0; color: #64748b; font-weight: bold;">Rating:</td>
@@ -392,7 +401,7 @@ export async function sendFeedbackAdminNotificationEmail(params: FeedbackAdminNo
       ${feedbackId ? `
       <tr>
         <td style="padding: 6px 0; color: #64748b; font-weight: bold;">Feedback ID:</td>
-        <td style="padding: 6px 0; color: #64748b; font-family: monospace;">${feedbackId}</td>
+        <td style="padding: 6px 0; color: #64748b; font-family: monospace;">${escapeEmailHtml(feedbackId)}</td>
       </tr>` : ''}
     </table>
 
@@ -401,7 +410,7 @@ export async function sendFeedbackAdminNotificationEmail(params: FeedbackAdminNo
         Feedback Message:
       </div>
       <div style="font-size: 14.5px; line-height: 1.6; color: #0f172a; white-space: pre-wrap;">
-${message}
+${escapeEmailHtml(message)}
       </div>
     </div>
 
@@ -510,7 +519,7 @@ export async function sendItineraryEmail(params: ItineraryEmailParams) {
 
   const stopsHtml = (itineraryData.stops || [])
     .map((stop, i) => {
-      const name = isMarathi && stop.nameMr ? stop.nameMr : stop.name;
+      const name = escapeEmailHtml(isMarathi && stop.nameMr ? stop.nameMr : stop.name);
       return `
       <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-bottom: 12px;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
@@ -518,7 +527,7 @@ export async function sendItineraryEmail(params: ItineraryEmailParams) {
             ${i + 1}. ${name}
           </strong>
           <span style="background: #ffedd5; color: #9a3412; font-weight: 700; font-size: 11.5px; padding: 2px 8px; borderRadius: 999px;">
-            ${stop.arrivalTime || 'Flexible'} - ${stop.departureTime || ''}
+            ${escapeEmailHtml(stop.arrivalTime || 'Flexible')} - ${escapeEmailHtml(stop.departureTime || '')}
           </span>
         </div>
         <div style="font-size: 12.5px; color: #475569; margin-bottom: 4px;">
@@ -529,7 +538,7 @@ export async function sendItineraryEmail(params: ItineraryEmailParams) {
         ${
           stop.transitSummary
             ? `<div style="font-size: 12px; color: #047857; background: #ecfdf5; padding: 6px 10px; border-radius: 6px; margin-top: 6px;">
-                🚌 <strong>${isMarathi ? 'सार्वजनिक वाहतूक:' : 'Transit:'}</strong> ${stop.transitSummary}
+                🚌 <strong>${isMarathi ? 'सार्वजनिक वाहतूक:' : 'Transit:'}</strong> ${escapeEmailHtml(stop.transitSummary)}
               </div>`
             : ''
         }
@@ -544,7 +553,7 @@ export async function sendItineraryEmail(params: ItineraryEmailParams) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${subject}</title>
+  <title>${escapeEmailHtml(subject)}</title>
 </head>
 <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f8fafc; margin: 0; padding: 24px; color: #1e293b;">
   <div style="max-width: 620px; margin: 0 auto; background: #ffffff; border-radius: 16px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 20px rgba(0,0,0,0.06);">
