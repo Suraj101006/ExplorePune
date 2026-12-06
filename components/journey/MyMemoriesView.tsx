@@ -2,6 +2,7 @@
 
 /* eslint-disable @next/next/no-img-element */
 import React, { useState, useMemo, useRef, useEffect } from 'react';
+import { validateImageFile, isSafeImageUrl } from '@/lib/fileSecurity';
 import {
   Camera,
   Heart,
@@ -237,6 +238,11 @@ export default function MyMemoriesView({
     setUploadError('');
     setUploadBusy(true);
     try {
+      const check = await validateImageFile(file);
+      if (!check.valid) {
+        setUploadError(check.reason || 'Invalid or unsupported photo file.');
+        return;
+      }
       const compressed = await compressImageFile(file);
       setUploadUrl(compressed);
     } catch (err: any) {
@@ -276,6 +282,10 @@ export default function MyMemoriesView({
     setUploadError('');
     if (!uploadUrl.trim()) {
       setUploadError(isMr ? 'कृपया फोटो निवडा किंवा URL प्रविष्ट करा.' : 'Please choose a photo file or enter an image URL.');
+      return;
+    }
+    if (!isSafeImageUrl(uploadUrl.trim())) {
+      setUploadError(isMr ? 'असुरक्षित किंवा अवैध इमेज URL.' : 'Unsafe or invalid image URL. Use https:// or upload a JPG/PNG/WebP file.');
       return;
     }
 

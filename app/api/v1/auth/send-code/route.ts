@@ -2,11 +2,13 @@ import { NextRequest, NextResponse } from 'next/server';
 import { checkSendRateLimit, createAndStoreOtp, createOtpVerificationToken } from '@/lib/authOtpService';
 import { sendAuthVerificationCodeEmail } from '@/lib/mail';
 import { isLimited } from '@/lib/rateLimit';
+import { logSecurityEvent } from '@/lib/securityLogger';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
   if (isLimited(req, 'auth-send-code', 10, 600_000)) {
+    logSecurityEvent('AUTH_OTP_RATE_LIMITED', 'warn', { route: '/api/v1/auth/send-code' });
     return NextResponse.json(
       { success: false, error: 'Too many verification requests from this network. Please try again later.' },
       { status: 429, headers: { 'Retry-After': '600' } }

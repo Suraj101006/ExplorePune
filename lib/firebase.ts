@@ -28,3 +28,20 @@ export const app: FirebaseApp = hasFirebaseConfig
 
 export const auth: Auth = hasFirebaseConfig ? getAuth(app) : (null as unknown as Auth);
 export const db: Firestore = hasFirebaseConfig ? getFirestore(app) : (null as unknown as Firestore);
+
+// Optional Firebase App Check (auto-activates in browser when NEXT_PUBLIC_FIREBASE_APP_CHECK_SITE_KEY is set)
+if (
+  typeof window !== 'undefined' &&
+  hasFirebaseConfig &&
+  app &&
+  process.env.NEXT_PUBLIC_FIREBASE_APP_CHECK_SITE_KEY
+) {
+  import('firebase/app-check')
+    .then(({ initializeAppCheck, ReCaptchaV3Provider }) => {
+      initializeAppCheck(app, {
+        provider: new ReCaptchaV3Provider(process.env.NEXT_PUBLIC_FIREBASE_APP_CHECK_SITE_KEY!),
+        isTokenAutoRefreshEnabled: true,
+      });
+    })
+    .catch(() => {});
+}

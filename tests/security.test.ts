@@ -228,5 +228,25 @@ describe('Phase 1 Security & Correctness Fixes', () => {
       const indexnowCode = fs.readFileSync(path.resolve(__dirname, '../app/api/v1/indexnow/route.ts'), 'utf8');
       expect(indexnowCode).toContain('filterAllowedHostUrls');
     });
+
+    it('validates media signatures, safe image URLs, security logging redaction, prompt injection guard, and CI security workflows', async () => {
+      const { hasValidImageMagicBytes, isSafeImageUrl, sanitizeFilename } = await import('@/lib/fileSecurity');
+      // JPEG magic bytes
+      expect(hasValidImageMagicBytes(new Uint8Array([0xff, 0xd8, 0xff, 0xe0, 0, 0, 0, 0, 0, 0, 0, 0]))).toBe(true);
+      // ELF / EXE disguised binary rejected
+      expect(hasValidImageMagicBytes(new Uint8Array([0x7f, 0x45, 0x4c, 0x46, 0, 0, 0, 0, 0, 0, 0, 0]))).toBe(false);
+      // Reject javascript: and SVG data URIs
+      expect(isSafeImageUrl('javascript:alert(1)')).toBe(false);
+      expect(isSafeImageUrl('data:image/svg+xml,<svg onload=alert(1)>')).toBe(false);
+      expect(isSafeImageUrl('https://explorepune-guide.vercel.app/images/places/sinhagad-fort.jpg')).toBe(true);
+      // Path traversal filename sanitization
+      expect(sanitizeFilename('../../etc/passwd.jpg')).toBe('passwd.jpg');
+
+      const chatCode = fs.readFileSync(path.resolve(__dirname, '../app/api/v1/chat/route.ts'), 'utf8');
+      expect(chatCode).toContain('isPromptInjectionAttempt');
+
+      expect(fs.existsSync(path.resolve(__dirname, '../.github/dependabot.yml'))).toBe(true);
+      expect(fs.existsSync(path.resolve(__dirname, '../.github/workflows/security.yml'))).toBe(true);
+    });
   });
 });

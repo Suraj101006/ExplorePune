@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { adminAuth, adminDb } from '@/lib/firebaseAdmin';
 import { isLimited } from '@/lib/rateLimit';
+import { logSecurityEvent } from '@/lib/securityLogger';
 
 // Deletes the signed-in user's auth account and their Firestore data.
 export async function POST(req: NextRequest) {
@@ -14,6 +15,7 @@ export async function POST(req: NextRequest) {
 
   const token = (req.headers.get('authorization') ?? '').replace(/^Bearer /i, '');
   if (!token) {
+    logSecurityEvent('ACCOUNT_DELETE_UNAUTHORIZED', 'warn', { route: '/api/v1/account/delete' });
     return NextResponse.json({ error: { code: 'UNAUTHORIZED', message: 'Please sign in again.' } }, { status: 401 });
   }
 
@@ -42,6 +44,7 @@ export async function POST(req: NextRequest) {
 
     // Delete the auth user
     await adminAuth.deleteUser(uid);
+    logSecurityEvent('ACCOUNT_DELETED', 'info', { uidPrefix: uid.slice(0, 6) });
 
     return NextResponse.json({ data: { deleted: true } });
   } catch (error: any) {

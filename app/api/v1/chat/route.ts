@@ -8,6 +8,18 @@ import { isLimited } from '@/lib/rateLimit';
 import { getPublicTransitRoute, calculateDistanceKm } from '@/lib/publicTransit';
 import { generateGeminiReply } from '@/lib/gemini';
 import { resolveLocalKnowledge } from '@/lib/chatKnowledgeEngine';
+import { logSecurityEvent } from '@/lib/securityLogger';
+
+const PROMPT_INJECTION_PATTERNS = [
+  /ignore\s+(all\s+)?(previous|prior|above)\s+instructions/i,
+  /reveal\s+(your\s+)?(system\s+prompt|instructions|api\s*key|secret|env)/i,
+  /(print|dump|show|output)\s+(your\s+)?(system\s+prompt|environment\s+variables|process\.env)/i,
+  /\bjailbreak\b|\bDAN\s+mode\b/i,
+];
+
+function isPromptInjectionAttempt(msg: string): boolean {
+  return PROMPT_INJECTION_PATTERNS.some((rx) => rx.test(msg));
+}
 
 const Schema = z.object({
   message: z.string().min(1).max(1000),
@@ -58,6 +70,18 @@ export async function POST(req: NextRequest) {
 
     const { message, userLocation, history, apiKey: bodyApiKey } = parsed.data;
     const clientKey = req.headers.get('x-gemini-key') || bodyApiKey;
+
+    if (isPromptInjectionAttempt(message)) {
+      logSecurityEvent('CHAT_PROMPT_INJECTION_BLOCKED', 'warn', {
+        path: '/api/v1/chat',
+        msgLength: message.length,
+      });
+      return NextResponse.json({
+        reply:
+          'I can only help with Pune heritage, forts, temples, transit, and travel planning. Please ask a Pune travel question!',
+        model: 'security-guardrail',
+      });
+    }
 
     // Detect language
     const isDevanagari = /[\u0900-\u097F]/.test(message);

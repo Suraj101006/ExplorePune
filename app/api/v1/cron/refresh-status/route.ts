@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { refreshAllMonitoredDestinationsStatus } from '@/lib/liveStatusService';
+import { logSecurityEvent } from '@/lib/securityLogger';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -9,6 +10,7 @@ export async function GET(request: NextRequest) {
   if (cronSecret) {
     const authHeader = request.headers.get('authorization');
     if (authHeader !== `Bearer ${cronSecret}`) {
+      logSecurityEvent('CRON_UNAUTHORIZED', 'warn', { route: '/api/v1/cron/refresh-status' });
       return NextResponse.json(
         { error: 'Unauthorized cron trigger.' },
         { status: 401, headers: { 'Cache-Control': 'no-store' } }

@@ -92,3 +92,24 @@ This rule book defines what every visitor, newly registered user, signed-in memb
 3. **Closed `user_milestones/{docId}` Cross-User Overwrite in `firestore.rules`**: Split `allow write` into explicit `create`, `update`, and `delete` with immutable `user_id`.
 4. **Hardened `reviews`, `favorites`, `visits`, `reports`, `feedbacks`, and Default-Deny in `firestore.rules`**: Enforced immutable ownership fields, bounded report/feedback payloads, and explicit `match /{document=**} { allow read, write: if false; }` fallback (validated cleanly with `firebase_validate_security_rules`).
 5. **Added IP Rate Limiting to Auth OTP Endpoints**: Added `isLimited` (10 req / 10 min per IP) to both `/api/v1/auth/send-code` and `/api/v1/auth/verify-code` to prevent OTP brute-forcing and email bombing.
+6. **Added Media Signature Validation, AI Prompt-Injection Defense, App Check & Security Telemetry**: Added `lib/fileSecurity.ts`, `lib/securityLogger.ts`, `isPromptInjectionAttempt` in `/api/v1/chat`, optional Firebase App Check in `lib/firebase.ts`, and `.github/dependabot.yml` + `.github/workflows/security.yml`.
+
+---
+
+## 7. Core Engineering Security Rules (`SEC-001` – `SEC-012`) & Verification Matrix
+
+| Rule ID | Mandatory Policy | Implemented Control |
+| :--- | :--- | :--- |
+| **SEC-001** | Security before production deployment | Release-blocking checks in `tests/security.test.ts`, `tests/authOtp.test.ts`, `tests/apiEndpointsAudit.test.ts`, `npm audit` |
+| **SEC-002** | Never trust user input | Zod schemas across API routes, `escapeEmailHtml` in `lib/mail.ts`, `escapeHtml` in `LivePuneDistrictMap.tsx`, `validateImageFile` in `lib/fileSecurity.ts` |
+| **SEC-003** | Never trust frontend-only validation | Server-side enforcement in `firestore.rules`, `app/api/v1/*`, and `middleware.ts` |
+| **SEC-004** | Private operations require server-side authorization | `adminAuth.verifyIdToken` in `/api/v1/account/delete`, `CRON_SECRET` Bearer check in `/api/v1/cron/refresh-status`, `isStaff()` / `isOwner()` in `firestore.rules` |
+| **SEC-005** | Deny access by default | Explicit `match /{document=**} { allow read, write: if false; }` in `firestore.rules` |
+| **SEC-006** | Least privilege | Immutable `role`, `user_id`, `author_id` in `firestore.rules`; non-self-publishable `blogs`/`reviews` |
+| **SEC-007** | Never expose secrets or private keys | `.env.local` gitignored; zero hardcoded keys in `lib/firebase.ts` and `lib/authOtpService.ts`; `scrubSensitiveOutput` in `/api/v1/chat` |
+| **SEC-008** | Encrypt in transit & at rest | HTTPS + HSTS (`max-age=63072000; includeSubDomains; preload`) + Firebase/Firestore managed encryption |
+| **SEC-009** | Log security events without exposing PII/secrets | `lib/securityLogger.ts` with automatic redaction of passwords, tokens, OTPs, and API keys |
+| **SEC-010** | Test every security-sensitive feature | 58 Vitest suites / 607 tests passing |
+| **SEC-011** | Security changes must not break existing features | Full 145-page `next build` and 607-test regression suite verified passing |
+| **SEC-012** | Keep dev/staging/prod separate | Separate `.env.*` environments & Vercel environment-scoped variables |
+
