@@ -225,6 +225,42 @@ export default function LiveDestinationAlertsSection({
                           <span>{isMarathi ? 'अधिकृत शासकीय आदेश' : 'Official Authority Order'}</span>
                         </span>
                       )}
+
+                      {!alert.isOfficialOrder && alert.isTrustedSource && (
+                        <span
+                          style={{
+                            fontSize: '11px',
+                            fontWeight: 700,
+                            padding: '3px 8px',
+                            borderRadius: '6px',
+                            background: 'rgba(2, 132, 199, 0.1)',
+                            border: '1px solid rgba(2, 132, 199, 0.28)',
+                            color: '#0369a1',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: 3,
+                          }}
+                        >
+                          <ShieldCheck size={11} />
+                          <span>{isMarathi ? 'विश्वसनीय स्रोत तपासलेला' : 'Trusted Source Verified'}</span>
+                        </span>
+                      )}
+
+                      {alert.retentionPolicy === 'today_only' && (
+                        <span
+                          style={{
+                            fontSize: '11px',
+                            fontWeight: 700,
+                            padding: '3px 8px',
+                            borderRadius: '6px',
+                            background: 'rgba(225, 29, 72, 0.08)',
+                            border: '1px solid rgba(225, 29, 72, 0.25)',
+                            color: '#be123c',
+                          }}
+                        >
+                          {isMarathi ? 'केवळ आजसाठी (IST)' : 'Today Only (IST)'}
+                        </span>
+                      )}
                     </div>
 
                     <span style={{ fontSize: '11.5px', color: '#64748b' }}>
@@ -414,7 +450,9 @@ export default function LiveDestinationAlertsSection({
               borderRadius: 4,
             }}
           >
-            {isMarathi ? 'माध्यम अहवाल (प्रशासकीय आदेशांहून वेगळे)' : 'Press Coverage (Distinct from Official Orders)'}
+            {isMarathi
+              ? 'केवळ विश्वसनीय वृत्तपत्रे • मागील ३ दिवस'
+              : 'Trusted Press Only • Last 3 Days'}
           </span>
         </div>
 
@@ -437,9 +475,14 @@ export default function LiveDestinationAlertsSection({
                 }}
               >
                 <div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '11px', color: 'var(--muted)', marginBottom: 4 }}>
-                    <span style={{ fontWeight: 700, color: 'var(--primary, #047857)' }}>{news.sourceName}</span>
-                    <span>{formatIstTimestamp(news.effectiveFrom).split(',')[0]}</span>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6, fontSize: '11px', color: 'var(--muted)', marginBottom: 4 }}>
+                    <span style={{ fontWeight: 700, color: 'var(--primary, #047857)', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                      <span>✓</span>
+                      <span>{news.sourceName}</span>
+                    </span>
+                    <span style={{ whiteSpace: 'nowrap' }}>
+                      {formatIstTimestamp(news.effectiveFrom).split(',')[0]}
+                    </span>
                   </div>
                   <h4 style={{ margin: '0 0 6px', fontSize: '13.5px', fontWeight: 700, lineHeight: 1.4, color: 'var(--ink)' }}>
                     {news.title}
@@ -451,7 +494,7 @@ export default function LiveDestinationAlertsSection({
                   )}
                 </div>
 
-                <div style={{ paddingTop: 6, borderTop: '1px solid #f1f5f9' }}>
+                <div style={{ paddingTop: 6, borderTop: '1px solid var(--line, #f1f5f9)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
                   <a
                     href={news.sourceUrl}
                     target="_blank"
@@ -469,15 +512,18 @@ export default function LiveDestinationAlertsSection({
                     <span>{isMarathi ? 'सविस्तर बातमी वाचा' : 'Read Article'}</span>
                     <ExternalLink size={11} />
                   </a>
+                  <span style={{ fontSize: '10.5px', color: 'var(--muted)', fontWeight: 600 }}>
+                    {isMarathi ? '३-दिवसीय पर्यटन माहिती' : '3-Day Tourism Window'}
+                  </span>
                 </div>
               </article>
             ))}
           </div>
         ) : (
-          <div style={{ padding: '14px', background: '#f8fafc', borderRadius: 8, border: '1px solid #e2e8f0', fontSize: '12.5px', color: '#64748b' }}>
+          <div style={{ padding: '14px', background: 'var(--surface-secondary, var(--bg, #f8fafc))', borderRadius: 8, border: '1px solid var(--line, #e2e8f0)', fontSize: '12.5px', color: 'var(--muted, #64748b)' }}>
             ℹ️ {isMarathi
-              ? 'गेल्या काही आठवड्यांत या ठिकाणाबाबत कोणतीही प्रतिकूल बातमी किंवा निर्बंध नोंदवले गेलेले नाहीत.'
-              : 'No adverse incidents, road blockages, or emergency alerts reported in leading Pune press over recent weeks.'}
+              ? 'मागील ३ दिवसांत विश्वसनीय पुणे व महाराष्ट्र वृत्तपत्रांमध्ये या ठिकाणाबाबत कोणताही प्रतिकूल प्रसंग, मार्ग बंद किंवा आपत्कालीन सूचना नोंदवलेली नाही.'
+              : 'No adverse incidents, road blockages, or tourism advisories reported in verified Pune press over the last 3 days.'}
           </div>
         )}
       </div>

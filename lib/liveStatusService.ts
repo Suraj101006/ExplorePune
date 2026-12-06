@@ -1,6 +1,8 @@
 /**
  * Live Destination Status & Safety Alert Service
- * Server-side fetching, caching, deduplication, RSS news aggregation, and status determination.
+ * Server-side fetching, trusted-source verification, anti-rumor filtering,
+ * strict retention windows (1-day for restrictions/closures, 3-day for helpful tourism updates),
+ * latest-first sorting, and daily/regular cache revalidation.
  */
 
 import {
@@ -11,6 +13,9 @@ import {
   OFFICIAL_STANDING_REGULATIONS,
   isAlertExpired,
   formatIstTimestamp,
+  formatIstDateKey,
+  isSameIstDay,
+  getIstEndOfDayIso,
   DestinationKeywordsProfile,
 } from './liveStatus';
 import { ALL_STRUCTURED_PLACES } from './chatKnowledgeEngine';
@@ -18,11 +23,182 @@ import { ALL_STRUCTURED_PLACES } from './chatKnowledgeEngine';
 interface CachedStatusEntry {
   summary: DestinationLiveStatusSummary;
   timestamp: number;
+  istDayKey: string;
 }
 
-// In-memory cache with 15-minute TTL
+// In-memory cache with 15-minute TTL + automatic IST calendar-day rollover invalidation
 const STATUS_CACHE = new Map<string, CachedStatusEntry>();
 const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
+const TOURISM_NEWS_MAX_AGE_MS = 3 * 24 * 60 * 60 * 1000; // 3 days (72 hours)
+
+/**
+ * Official Indian Government / Municipal / Civic / Heritage authority domains.
+ */
+export const TRUSTED_OFFICIAL_DOMAINS = [
+  '.gov.in',
+  '.nic.in',
+  'pune.gov.in',
+  'pmc.gov.in',
+  'pcmcindia.gov.in',
+  'mahaforest.gov.in',
+  'maharashtra.gov.in',
+  'maharashtratourism.gov.in',
+  'asi.nic.in',
+  'imd.gov.in',
+  'mausam.imd.gov.in',
+  'pib.gov.in',
+  'punepolice.gov.in',
+  'punemetrorail.org',
+  'pmpml.org',
+  'dagdushethganpati.com',
+  'alanditemple.org',
+  'bhimashankar.in',
+] as const;
+
+/**
+ * Verified trusted national, Maharashtra, and Pune news publishers & wire agencies.
+ * Unlisted blogs, anonymous aggregators, and rumor mills are rejected.
+ */
+export const TRUSTED_PRESS_DOMAINS = [
+  'thehindu.com',
+  'indianexpress.com',
+  'hindustantimes.com',
+  'timesofindia.indiatimes.com',
+  'timesofindia.com',
+  'punemirror.com',
+  'esakal.com',
+  'sakaltimes.com',
+  'lokmat.com',
+  'loksatta.com',
+  'maharashtratimes.com',
+  'pudhari.news',
+  'deccanherald.com',
+  'ndtv.com',
+  'business-standard.com',
+  'freepressjournal.in',
+  'mid-day.com',
+  'theprint.in',
+  'scroll.in',
+  'news18.com',
+  'abplive.com',
+  'tv9marathi.com',
+  'zeenews.india.com',
+  'ptinews.com',
+  'aninews.in',
+  'livemint.com',
+  'punekarnews.in',
+  'mypunepulse.com',
+] as const;
+
+export const TRUSTED_PUBLISHER_NAMES = [
+  'the hindu',
+  'the indian express',
+  'indian express',
+  'hindustan times',
+  'the times of india',
+  'times of india',
+  'toi',
+  'pune mirror',
+  'sakal',
+  'esakal',
+  'sakal times',
+  'lokmat',
+  'loksatta',
+  'maharashtra times',
+  'pudhari',
+  'deccan herald',
+  'ndtv',
+  'business standard',
+  'the free press journal',
+  'free press journal',
+  'mid-day',
+  'theprint',
+  'the print',
+  'scroll.in',
+  'news18',
+  'cnn-news18',
+  'abp majha',
+  'abp live',
+  'tv9 marathi',
+  'zee 24 taas',
+  'saam tv',
+  'press trust of india',
+  'pti',
+  'ani',
+  'dd news',
+  'pib',
+  'mint',
+  'livemint',
+  'punekar news',
+  'pune pulse',
+] as const;
+
+const RUMOR_AND_CLICKBAIT_PATTERNS = [
+  'rumour',
+  'rumor',
+  'unconfirmed',
+  'hoax',
+  'fake news',
+  'viral claim',
+  'viral forward',
+  'whatsapp forward',
+  'netizens claim',
+  'gossip',
+  'prank',
+  'morphed',
+  'misleading claim',
+  'unverified',
+  'speculation',
+  'allegedly',
+  'horoscope',
+  'astrology',
+  'bigg boss',
+  'box office',
+  'share price',
+  'stock market',
+  'cricket score',
+];
+
+const HELPFUL_TOURISM_PATTERNS = [
+  'open',
+  'reopen',
+  'festival',
+  'utsav',
+  'fair',
+  'exhibition',
+  'timing',
+  'timings',
+  'schedule',
+  'ticket',
+  'darshan',
+  'heritage',
+  'tourism',
+  'tourist',
+  'visitors',
+  'trek',
+  'trekking',
+  'trail',
+  'light and sound',
+  'event',
+  'bus',
+  'metro',
+  'shuttle',
+  'parking',
+  'facility',
+  'restoration',
+  'conserve',
+  'guide',
+  'monsoon',
+  'winter',
+  'sunrise',
+  'travel',
+  'yatra',
+  'aarti',
+  'darshan',
+  'palkhi',
+  'ganeshotsav',
+  'tourism advisory',
+];
 
 /**
  * Decode common HTML entities from RSS text.
@@ -30,6 +206,7 @@ const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
 function decodeHtmlEntities(str: string): string {
   if (!str) return '';
   return str
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
     .replace(/&amp;/g, '&')
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
@@ -38,21 +215,24 @@ function decodeHtmlEntities(str: string): string {
     .replace(/&apos;/g, "'")
     .replace(/&nbsp;/g, ' ')
     .replace(/<[^>]*>/g, '') // strip any residual HTML tags
+    .replace(/\s+/g, ' ')
     .trim();
 }
 
-interface RawRssItem {
+export interface RawRssItem {
   title: string;
   link: string;
   pubDate: string;
   source: string;
+  sourceUrlAttr?: string;
   description: string;
 }
 
 /**
  * Fast, lightweight, zero-dependency XML/RSS Item Parser.
+ * Extracts <source url="..."> attribute when provided by Google News RSS.
  */
-function parseRssXml(xml: string): RawRssItem[] {
+export function parseRssXml(xml: string): RawRssItem[] {
   const items: RawRssItem[] = [];
   const itemRegex = /<item>([\s\S]*?)<\/item>/g;
   let match: RegExpExecArray | null;
@@ -63,17 +243,21 @@ function parseRssXml(xml: string): RawRssItem[] {
     const titleMatch = block.match(/<title>([\s\S]*?)<\/title>/);
     const linkMatch = block.match(/<link>([\s\S]*?)<\/link>/);
     const pubDateMatch = block.match(/<pubDate>([\s\S]*?)<\/pubDate>/);
-    const sourceMatch = block.match(/<source[^>]*>([\s\S]*?)<\/source>/);
+    const sourceMatch = block.match(/<source([^>]*)>([\s\S]*?)<\/source>/);
     const descMatch = block.match(/<description>([\s\S]*?)<\/description>/);
 
+    const sourceAttrs = sourceMatch ? sourceMatch[1] : '';
+    const sourceHrefMatch = sourceAttrs.match(/url=["']([^"']+)["']/i);
+    const sourceUrlAttr = sourceHrefMatch ? sourceHrefMatch[1].trim() : undefined;
+
     const title = decodeHtmlEntities(titleMatch ? titleMatch[1] : '');
-    const link = linkMatch ? linkMatch[1].trim() : '';
+    const link = linkMatch ? decodeHtmlEntities(linkMatch[1]) : '';
     const pubDate = pubDateMatch ? pubDateMatch[1].trim() : '';
-    const source = decodeHtmlEntities(sourceMatch ? sourceMatch[1] : 'News Publisher');
+    const source = decodeHtmlEntities(sourceMatch ? sourceMatch[2] : '');
     const description = decodeHtmlEntities(descMatch ? descMatch[1] : '');
 
     if (title && link) {
-      items.push({ title, link, pubDate, source, description });
+      items.push({ title, link, pubDate, source, sourceUrlAttr, description });
     }
   }
 
@@ -81,19 +265,83 @@ function parseRssXml(xml: string): RawRssItem[] {
 }
 
 /**
+ * Extract normalized hostname from a URL safely.
+ */
+function extractHostname(urlStr?: string): string {
+  if (!urlStr) return '';
+  try {
+    return new URL(urlStr).hostname.toLowerCase().replace(/^www\./, '');
+  } catch {
+    return '';
+  }
+}
+
+/**
+ * Verify that an RSS item comes from an official authority or trusted press outlet (anti-rumor check).
+ */
+export function isTrustedNewsSource(item: Pick<RawRssItem, 'source' | 'sourceUrlAttr' | 'link'>): {
+  trusted: boolean;
+  tier: 'official_govt' | 'trusted_press' | 'untrusted';
+  domain: string;
+} {
+  const attrHost = extractHostname(item.sourceUrlAttr);
+  const linkHost = extractHostname(item.link);
+  const candidateHost = attrHost || (linkHost !== 'news.google.com' ? linkHost : '');
+
+  // 1. Official Government / Municipal / Civic / Heritage domains
+  if (
+    candidateHost &&
+    TRUSTED_OFFICIAL_DOMAINS.some((d) =>
+      d.startsWith('.') ? candidateHost.endsWith(d) : candidateHost === d || candidateHost.endsWith(`.${d}`)
+    )
+  ) {
+    return { trusted: true, tier: 'official_govt', domain: candidateHost };
+  }
+
+  // 2. Trusted National / Pune Press Domains
+  if (
+    candidateHost &&
+    TRUSTED_PRESS_DOMAINS.some((d) => candidateHost === d || candidateHost.endsWith(`.${d}`))
+  ) {
+    return { trusted: true, tier: 'trusted_press', domain: candidateHost };
+  }
+
+  // 3. Publisher Display Name verification (strict match / prefix / suffix with word boundary)
+  const cleanSource = (item.source || '')
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, '')
+    .trim();
+
+  if (
+    cleanSource &&
+    TRUSTED_PUBLISHER_NAMES.some(
+      (pub) => cleanSource === pub || cleanSource.startsWith(`${pub} `) || cleanSource.endsWith(` ${pub}`)
+    )
+  ) {
+    return { trusted: true, tier: 'trusted_press', domain: candidateHost || cleanSource };
+  }
+
+  return { trusted: false, tier: 'untrusted', domain: candidateHost || cleanSource || 'unknown' };
+}
+
+/**
+ * Reject rumors, clickbait, gossip, and unverified social claims.
+ */
+export function isLikelyRumorOrClickbait(text: string): boolean {
+  const lower = text.toLowerCase();
+  return RUMOR_AND_CLICKBAIT_PATTERNS.some((pat) => lower.includes(pat));
+}
+
+/**
  * Strict destination relevance filter.
  * Ensures an alert or news item only attaches to the exact matched destination.
  */
-function isItemRelevantToDestination(
-  text: string,
-  profile: DestinationKeywordsProfile
-): boolean {
+function isItemRelevantToDestination(text: string, profile: DestinationKeywordsProfile): boolean {
   const lower = text.toLowerCase();
 
   // 1. Negative matching: Reject if another distinct destination is the primary subject
   if (profile.negativeMatchKeywords && profile.negativeMatchKeywords.length > 0) {
     for (const neg of profile.negativeMatchKeywords) {
-      // If text mentions another fort/temple but NOT our destination name explicitly, reject
       if (lower.includes(neg.toLowerCase())) {
         const hasSelf =
           profile.aliases.some((a) => lower.includes(a.toLowerCase())) ||
@@ -104,108 +352,249 @@ function isItemRelevantToDestination(
   }
 
   // 2. Direct match against aliases or Marathi keywords
-  const matchedAlias = profile.aliases.some((alias) => lower.includes(alias.toLowerCase()));
-  if (matchedAlias) return true;
-
-  const matchedMarathi = profile.marathiKeywords.some((mk) => text.includes(mk));
-  if (matchedMarathi) return true;
-
-  // 3. Match specific landmark keywords
-  const matchedKeyword = profile.keywords.some((kw) => lower.includes(kw.toLowerCase()));
-  if (matchedKeyword) return true;
+  if (profile.aliases.some((alias) => lower.includes(alias.toLowerCase()))) return true;
+  if (profile.marathiKeywords.some((mk) => text.includes(mk))) return true;
+  if (profile.keywords.some((kw) => lower.includes(kw.toLowerCase()))) return true;
 
   return false;
 }
 
-/**
- * Classifies news report impact and determines whether it represents an active safety alert.
- */
-function classifyNewsImpact(
-  item: RawRssItem,
-  profile: DestinationKeywordsProfile
-): {
-  isAlert: boolean;
+export interface EvaluatedNewsResult {
+  accepted: boolean;
+  reason?: 'untrusted_source' | 'rumor_or_clickbait' | 'not_relevant' | 'expired_window' | 'not_tourism_relevant';
+  kind?: 'alert' | 'tourism_news';
   alert?: DestinationAlert;
-} {
-  const titleLower = item.title.toLowerCase();
-  const descLower = item.description.toLowerCase();
-  const combined = `${titleLower} ${descLower}`;
+}
 
-  // Keywords indicating official emergency restrictions or severe hazards
-  const closureKeywords = ['closed', 'shut', 'prohibits entry', 'ban on entry', 'section 144', 'banned', 'restricted entry'];
-  const hazardKeywords = ['landslide', 'leopard', 'drowning', 'heavy rain', 'red alert', 'water level', 'flash flood', 'accident', 'danger'];
+/**
+ * Evaluates a single news item against:
+ * 1. Trusted source verification (no rumors / random blogs)
+ * 2. Anti-rumor & anti-clickbait filter
+ * 3. Destination relevance match
+ * 4. Retention policy:
+ *    - High-priority restriction / closure / hazard ("closed", "restricted", safety emergency):
+ *      ONLY active on the SAME IST calendar day ("today_only"). Older closures auto-expire at midnight IST.
+ *    - Helpful tourism news (timings, festivals, heritage, transit, travel info):
+ *      Retained for up to 3 days / 72 hours ("three_days").
+ */
+export function evaluateNewsArticle(
+  item: RawRssItem,
+  profile: DestinationKeywordsProfile,
+  now: Date = new Date()
+): EvaluatedNewsResult {
+  // 1. Trusted Source Gate
+  const sourceCheck = isTrustedNewsSource(item);
+  if (!sourceCheck.trusted) {
+    return { accepted: false, reason: 'untrusted_source' };
+  }
 
-  const isClosure = closureKeywords.some((k) => combined.includes(k));
-  const isHazard = hazardKeywords.some((k) => combined.includes(k));
+  const combinedText = `${item.title} ${item.description}`.trim();
 
-  // Check if it is an authoritative announcement vs general tourist story
-  const isAuthorityQuoted =
-    combined.includes('forest department') ||
-    combined.includes('police') ||
-    combined.includes('district collector') ||
-    combined.includes('administration') ||
-    combined.includes('asi') ||
-    combined.includes('trust');
+  // 2. Anti-Rumor & Clickbait Filter
+  if (isLikelyRumorOrClickbait(combinedText)) {
+    return { accepted: false, reason: 'rumor_or_clickbait' };
+  }
 
+  // 3. Exact Destination Relevance
+  if (!isItemRelevantToDestination(combinedText, profile)) {
+    return { accepted: false, reason: 'not_relevant' };
+  }
+
+  // 4. Publication timestamp check
   const pubDateObj = new Date(item.pubDate);
-  const now = new Date();
-  const isRecent = !isNaN(pubDateObj.getTime()) && now.getTime() - pubDateObj.getTime() < 30 * 24 * 3600 * 1000; // within 30 days
+  if (isNaN(pubDateObj.getTime())) {
+    return { accepted: false, reason: 'expired_window' };
+  }
 
-  // If recent and reports an active hazard or official closure
-  if (isRecent && (isClosure || isHazard)) {
-    const statusImpact: DestinationStatusType = isClosure ? 'restricted' : 'warning';
-    const severity = isClosure ? 'urgent' : 'moderate';
+  const ageMs = now.getTime() - pubDateObj.getTime();
+  // Reject wildly future-dated items (> 2 hours)
+  if (ageMs < -2 * 3600 * 1000) {
+    return { accepted: false, reason: 'expired_window' };
+  }
 
-    // Build the alert
+  const combinedLower = combinedText.toLowerCase();
+
+  // High-priority restriction / closure indicators
+  const explicitClosurePhrases = [
+    'closed for tourists',
+    'closed for visitors',
+    'closed today',
+    'shut for visitors',
+    'prohibits entry',
+    'ban on entry',
+    'entry banned',
+    'entry restricted',
+    'restricted entry',
+    'no entry',
+    'section 144',
+    'curfew',
+    'temporarily closed',
+    'temporarily shut',
+    'public entry barred',
+    'shut to public',
+    'प्रवेश बंद',
+    'बंद राहणार',
+  ];
+  const strongRestrictionSignals = ['closed', 'shut', 'banned', 'restricted'];
+  const corroboratingAuthorityOrCivic = [
+    'forest department',
+    'police',
+    'district collector',
+    'collector',
+    'administration',
+    'asi',
+    'archaeological survey',
+    'trust',
+    'pmc',
+    'pcmc',
+    'pwd',
+    'imd',
+    'red alert',
+    'orange alert',
+    'order',
+    'advisory',
+    'notice',
+    'traffic',
+    'maintenance',
+  ];
+  const hazardKeywords = [
+    'landslide',
+    'flash flood',
+    'red alert',
+    'heavy rain',
+    'leopard',
+    'drowning',
+    'road collapse',
+    'boulder',
+    'fog warning',
+  ];
+
+  const hasCorroboration =
+    sourceCheck.tier === 'official_govt' ||
+    corroboratingAuthorityOrCivic.some((k) => combinedLower.includes(k));
+
+  const isConfirmedClosure =
+    explicitClosurePhrases.some((p) => combinedLower.includes(p)) ||
+    (strongRestrictionSignals.some((k) => combinedLower.includes(k)) && hasCorroboration);
+
+  const isUrgentHazard = hazardKeywords.some((k) => combinedLower.includes(k));
+
+  const safePubIso = pubDateObj.toISOString();
+  const baseId = Buffer.from(item.link).toString('base64').slice(0, 16);
+
+  // HIGH-PRIORITY CLOSURE / RESTRICTION / HAZARD -> TODAY ONLY (Same IST calendar day)
+  if (isConfirmedClosure || isUrgentHazard) {
+    if (!isSameIstDay(pubDateObj, now)) {
+      // Yesterday's or older restriction/closure news must NOT mark the place closed today!
+      return { accepted: false, reason: 'expired_window' };
+    }
+
+    const fullyClosed =
+      explicitClosurePhrases.some((p) => combinedLower.includes(p)) &&
+      (combinedLower.includes('closed') || combinedLower.includes('prohibits entry') || combinedLower.includes('ban on entry') || combinedLower.includes('प्रवेश बंद'));
+
+    const statusImpact: DestinationStatusType = fullyClosed ? 'closed' : isConfirmedClosure ? 'restricted' : 'warning';
+    const severity: DestinationAlert['severity'] = fullyClosed || isUrgentHazard ? 'urgent' : 'moderate';
+    const endOfDayIso = getIstEndOfDayIso(pubDateObj);
+
     const alert: DestinationAlert = {
-      id: `news-alert-${Buffer.from(item.link).toString('base64').slice(0, 16)}`,
+      id: `news-alert-${baseId}`,
       destinationSlug: profile.slug,
       destinationName: profile.primaryNameEn,
       destinationNameMr: profile.primaryNameMr,
       title: item.title,
       severity,
-      category: isClosure ? 'closure' : 'weather',
-      sourceType: isAuthorityQuoted ? 'authority_advisory' : 'news_report',
-      isOfficialOrder: false, // news report, not raw official gazette
+      category: isConfirmedClosure ? 'closure' : 'weather',
+      sourceType: sourceCheck.tier === 'official_govt' ? 'official_order' : hasCorroboration ? 'authority_advisory' : 'news_report',
+      isOfficialOrder: sourceCheck.tier === 'official_govt',
       statusImpact,
       summary: item.description || item.title,
-      canEnter: isClosure ? false : true,
-      canTrek: isClosure ? false : null,
-      canDarshan: isClosure ? false : null,
-      effectiveFrom: item.pubDate ? new Date(item.pubDate).toISOString() : now.toISOString(),
-      effectiveUntil: null,
-      issuingAuthority: isAuthorityQuoted ? `${item.source} (Reporting Official Directive)` : `${item.source} Press Report`,
-      authorityType: 'news_publisher',
-      sourceName: item.source,
+      canEnter: fullyClosed ? false : true,
+      canTrek: fullyClosed ? false : null,
+      canDarshan: fullyClosed ? false : null,
+      effectiveFrom: safePubIso,
+      effectiveUntil: endOfDayIso, // Strictly expires at 23:59:59 IST today
+      issuingAuthority:
+        sourceCheck.tier === 'official_govt'
+          ? item.source || profile.administrativeBody
+          : `${item.source || sourceCheck.domain} (Verified Press Report)`,
+      authorityType: sourceCheck.tier === 'official_govt' ? 'district_admin' : 'news_publisher',
+      sourceName: item.source || sourceCheck.domain,
       sourceUrl: item.link,
+      sourceDomain: sourceCheck.domain,
+      isTrustedSource: true,
+      retentionPolicy: 'today_only',
       verifiedAt: now.toISOString(),
       isExpired: false,
     };
 
-    return { isAlert: true, alert };
+    return { accepted: true, kind: 'alert', alert };
   }
 
-  // Not an active restriction alert, treat as general news update
-  return { isAlert: false };
+  // HELPFUL TOURISM NEWS -> 3 DAYS (72 HOURS) MAX RETENTION
+  if (ageMs > TOURISM_NEWS_MAX_AGE_MS) {
+    return { accepted: false, reason: 'expired_window' };
+  }
+
+  const isHelpfulTourismInfo =
+    sourceCheck.tier === 'official_govt' ||
+    HELPFUL_TOURISM_PATTERNS.some((p) => combinedLower.includes(p)) ||
+    isItemRelevantToDestination(item.title, profile);
+
+  if (!isHelpfulTourismInfo) {
+    return { accepted: false, reason: 'not_tourism_relevant' };
+  }
+
+  const threeDayExpiryIso = new Date(pubDateObj.getTime() + TOURISM_NEWS_MAX_AGE_MS).toISOString();
+
+  const newsAlert: DestinationAlert = {
+    id: `news-${baseId}`,
+    destinationSlug: profile.slug,
+    destinationName: profile.primaryNameEn,
+    destinationNameMr: profile.primaryNameMr,
+    title: item.title,
+    severity: 'advisory',
+    category: 'general',
+    sourceType: sourceCheck.tier === 'official_govt' ? 'authority_advisory' : 'news_report',
+    isOfficialOrder: sourceCheck.tier === 'official_govt',
+    statusImpact: 'open',
+    summary: item.description || item.title,
+    canEnter: null,
+    canTrek: null,
+    canDarshan: null,
+    effectiveFrom: safePubIso,
+    effectiveUntil: threeDayExpiryIso, // Strictly 3-day tourism news window
+    issuingAuthority: item.source || sourceCheck.domain,
+    authorityType: sourceCheck.tier === 'official_govt' ? 'district_admin' : 'news_publisher',
+    sourceName: item.source || sourceCheck.domain,
+    sourceUrl: item.link,
+    sourceDomain: sourceCheck.domain,
+    isTrustedSource: true,
+    retentionPolicy: 'three_days',
+    verifiedAt: now.toISOString(),
+    isExpired: false,
+  };
+
+  return { accepted: true, kind: 'tourism_news', alert: newsAlert };
 }
 
 /**
- * Fetch live news for a destination from Google News RSS with timeout protection.
+ * Fetch live recent news (last 3 days) for a destination from Google News RSS with timeout protection.
  */
 async function fetchDestinationNewsRss(profile: DestinationKeywordsProfile): Promise<RawRssItem[]> {
   try {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 2600); // 2.6s safety timeout
 
-    // Build targeted search query
+    // Query strictly for the last 3 days so outdated incidents never flood results
     const mainName = profile.aliases[0] || profile.primaryNameEn.split(' (')[0];
-    const queryStr = `"${mainName}" Pune when:45d`;
+    const queryStr = `"${mainName}" Pune when:3d`;
     const url = `https://news.google.com/rss/search?q=${encodeURIComponent(queryStr)}&hl=en-IN&gl=IN&ceid=IN:en`;
 
     const res = await fetch(url, {
       signal: controller.signal,
       headers: {
-        'User-Agent': 'ExplorePune-SafetyMonitor/2.0 (Pune Tourism Safety Engine; info@explorepune.org)',
+        'User-Agent': 'ExplorePune-SafetyMonitor/3.0 (Pune Tourism Verified News Engine)',
         Accept: 'application/rss+xml, application/xml, text/xml',
       },
       next: { revalidate: 900 }, // 15 minutes Next.js ISR cache
@@ -218,14 +607,8 @@ async function fetchDestinationNewsRss(profile: DestinationKeywordsProfile): Pro
     }
 
     const xml = await res.text();
-    const parsed = parseRssXml(xml);
-
-    // Filter items strictly relevant to this destination
-    return parsed.filter((item) =>
-      isItemRelevantToDestination(`${item.title} ${item.description}`, profile)
-    );
+    return parseRssXml(xml);
   } catch (err) {
-    // Network failure or timeout: log quietly and return empty
     console.warn(`[liveStatusService] RSS fetch skipped or timed out for ${profile.slug}:`, (err as any)?.message);
     return [];
   }
@@ -242,7 +625,6 @@ export function getOrCreateDestinationProfile(slug: string): DestinationKeywords
     return DESTINATION_PROFILES[cleanSlug];
   }
 
-  // Check aliases and slugs across all predefined destination profiles
   for (const prof of Object.values(DESTINATION_PROFILES)) {
     if (
       prof.slug === cleanSlug ||
@@ -255,7 +637,6 @@ export function getOrCreateDestinationProfile(slug: string): DestinationKeywords
     }
   }
 
-  // Fallback to ALL_STRUCTURED_PLACES
   const place = ALL_STRUCTURED_PLACES.find(
     (p) =>
       p.slug === cleanSlug ||
@@ -285,90 +666,85 @@ export function getOrCreateDestinationProfile(slug: string): DestinationKeywords
 }
 
 /**
- * Evaluates the overall Live Destination Status.
- * 
- * Rules:
- * 1. If an active official order or confirmed restriction dictates closure -> 'closed'
- * 2. If an active official regulation limits hours / routes -> 'restricted'
- * 3. If an active severe hazard warning exists -> 'warning'
- * 4. If recent data was verified (< 48 hrs) and no restrictions are active -> 'open'
- * 5. If data is stale or sources could not be reached -> 'unconfirmed'
+ * Evaluates the overall Live Destination Status for today (IST).
+ * Automatically invalidates cache across IST midnight rollover or after 15 minutes.
  */
 export async function getDestinationLiveStatus(
   slug: string,
-  forceRefresh = false
+  forceRefresh = false,
+  nowOverride?: Date
 ): Promise<DestinationLiveStatusSummary> {
   const cleanSlug = slug.toLowerCase().trim();
   const profile = getOrCreateDestinationProfile(cleanSlug);
-  const now = Date.now();
+  const nowDate = nowOverride || new Date();
+  const nowMs = nowDate.getTime();
+  const todayIstKey = formatIstDateKey(nowDate);
 
-  // Check cache first unless forceRefresh is true
+  // Check cache unless forceRefresh OR IST calendar day rolled over since cache entry
   if (!forceRefresh) {
     const cached = STATUS_CACHE.get(profile.slug) || STATUS_CACHE.get(cleanSlug);
-    if (cached && now - cached.timestamp < CACHE_TTL_MS) {
+    if (cached && nowMs - cached.timestamp < CACHE_TTL_MS && cached.istDayKey === todayIstKey) {
       return cached.summary;
     }
   }
-
-  const nowDate = new Date();
 
   // 1. Collect Standing Official Orders strictly for this destination
   const standingOrders = OFFICIAL_STANDING_REGULATIONS.filter((alert) => {
     if (alert.destinationSlug !== profile.slug && alert.destinationSlug !== cleanSlug) return false;
     return !isAlertExpired(alert, nowDate);
-  });
+  }).map((order) => ({
+    ...order,
+    isTrustedSource: true,
+    retentionPolicy: order.effectiveUntil ? ('three_days' as const) : ('standing_order' as const),
+  }));
 
-  // 2. Fetch live news & administrative updates via RSS
+  // 2. Fetch live news & apply Trusted-Source, Anti-Rumor, and 1-Day / 3-Day Window Rules
   const rawNewsItems = await fetchDestinationNewsRss(profile);
 
   const activeAlerts: DestinationAlert[] = [...standingOrders];
   const newsUpdates: DestinationAlert[] = [];
 
   for (const item of rawNewsItems) {
-    const classification = classifyNewsImpact(item, profile);
+    const evaluation = evaluateNewsArticle(item, profile, nowDate);
+    if (!evaluation.accepted || !evaluation.alert) continue;
 
-    if (classification.isAlert && classification.alert) {
-      activeAlerts.push(classification.alert);
+    if (evaluation.kind === 'alert') {
+      activeAlerts.push(evaluation.alert);
     } else {
-      // General news article
-      newsUpdates.push({
-        id: `news-${Buffer.from(item.link).toString('base64').slice(0, 16)}`,
-        destinationSlug: cleanSlug,
-        destinationName: profile.primaryNameEn,
-        destinationNameMr: profile.primaryNameMr,
-        title: item.title,
-        severity: 'advisory',
-        category: 'general',
-        sourceType: 'news_report',
-        isOfficialOrder: false,
-        statusImpact: 'open',
-        summary: item.description || item.title,
-        canEnter: null,
-        canTrek: null,
-        canDarshan: null,
-        effectiveFrom: item.pubDate ? new Date(item.pubDate).toISOString() : new Date().toISOString(),
-        effectiveUntil: null,
-        issuingAuthority: item.source,
-        authorityType: 'news_publisher',
-        sourceName: item.source,
-        sourceUrl: item.link,
-        verifiedAt: new Date().toISOString(),
-        isExpired: false,
-      });
+      newsUpdates.push(evaluation.alert);
     }
   }
 
-  // Deduplicate active alerts by title or sourceUrl
+  // Deduplicate by URL & normalized title
   const seenAlertUrls = new Set<string>();
+  const seenAlertTitles = new Set<string>();
   const dedupedAlerts = activeAlerts.filter((a) => {
-    if (seenAlertUrls.has(a.sourceUrl)) return false;
+    const normTitle = a.title.toLowerCase().trim();
+    if (seenAlertUrls.has(a.sourceUrl) || seenAlertTitles.has(normTitle)) return false;
     seenAlertUrls.add(a.sourceUrl);
+    seenAlertTitles.add(normTitle);
     return true;
   });
 
-  // Sort alerts: urgent first, then moderate, then advisory
-  const severityScore = { urgent: 3, moderate: 2, advisory: 1 };
-  dedupedAlerts.sort((a, b) => severityScore[b.severity] - severityScore[a.severity]);
+  const seenNewsKeys = new Set<string>();
+  const dedupedNews = newsUpdates
+    .filter((n) => {
+      const normTitle = n.title.toLowerCase().trim();
+      if (seenNewsKeys.has(n.sourceUrl) || seenNewsKeys.has(normTitle)) return false;
+      seenNewsKeys.add(n.sourceUrl);
+      seenNewsKeys.add(normTitle);
+      return true;
+    })
+    // Latest news always appears first
+    .sort((a, b) => new Date(b.effectiveFrom).getTime() - new Date(a.effectiveFrom).getTime());
+
+  // Sort active alerts: urgent > moderate > advisory, then newest first
+  const severityScore: Record<DestinationAlert['severity'], number> = { urgent: 3, moderate: 2, advisory: 1 };
+  dedupedAlerts.sort((a, b) => {
+    const diff = severityScore[b.severity] - severityScore[a.severity];
+    if (diff !== 0) return diff;
+    return new Date(b.effectiveFrom).getTime() - new Date(a.effectiveFrom).getTime();
+  });
 
   // 3. Determine Overall Status
   let overallStatus: DestinationStatusType = 'open';
@@ -382,7 +758,6 @@ export async function getDestinationLiveStatus(
   let canTrek: boolean | null = profile.category === 'forts' ? true : null;
   let canDarshan: boolean | null = profile.category === 'temples' ? true : null;
 
-  // Highest severity impact wins
   const hasClosure = dedupedAlerts.some((a) => a.statusImpact === 'closed');
   const hasRestricted = dedupedAlerts.some((a) => a.statusImpact === 'restricted');
   const hasWarning = dedupedAlerts.some((a) => a.statusImpact === 'warning');
@@ -420,7 +795,6 @@ export async function getDestinationLiveStatus(
     if (warnAlert?.canEnter !== undefined) canEnter = warnAlert.canEnter;
     if (warnAlert?.canTrek !== undefined) canTrek = warnAlert.canTrek;
   } else {
-    // Open — No active restriction found
     overallStatus = 'open';
     badgeClass = 'status-open';
     statusLabelEn = 'Open — No active restriction found';
@@ -429,7 +803,7 @@ export async function getDestinationLiveStatus(
     headlineMr = 'ताज्या उपलब्ध स्रोतांमध्ये कोणताही सक्रिय निर्बंध आढळलेला नाही.';
   }
 
-  const lastVerifiedIso = new Date().toISOString();
+  const lastVerifiedIso = nowDate.toISOString();
   const lastVerifiedAt = formatIstTimestamp(lastVerifiedIso);
 
   const summary: DestinationLiveStatusSummary = {
@@ -446,18 +820,67 @@ export async function getDestinationLiveStatus(
     canTrek,
     canDarshan,
     activeAlerts: dedupedAlerts,
-    newsUpdates: newsUpdates.slice(0, 5), // top 5 most relevant news items
+    newsUpdates: dedupedNews.slice(0, 5), // top 5 latest verified tourism news items
     lastVerifiedAt,
     lastVerifiedIso,
-    sourceCount: dedupedAlerts.length + newsUpdates.length,
+    sourceCount: dedupedAlerts.length + Math.min(dedupedNews.length, 5),
     isStale: false,
   };
 
-  // Cache result
-  STATUS_CACHE.set(profile.slug, { summary, timestamp: now });
-  if (cleanSlug !== profile.slug) {
-    STATUS_CACHE.set(cleanSlug, { summary, timestamp: now });
+  if (!nowOverride) {
+    STATUS_CACHE.set(profile.slug, { summary, timestamp: nowMs, istDayKey: todayIstKey });
+    if (cleanSlug !== profile.slug) {
+      STATUS_CACHE.set(cleanSlug, { summary, timestamp: nowMs, istDayKey: todayIstKey });
+    }
   }
 
   return summary;
+}
+
+/**
+ * Clears in-memory status cache (used by daily cron or test resets).
+ */
+export function clearStatusCache(): void {
+  STATUS_CACHE.clear();
+}
+
+/**
+ * Refreshes live status & trusted news across all monitored destination profiles.
+ * Designed to run daily/regularly via scheduled cron and background checks.
+ */
+export async function refreshAllMonitoredDestinationsStatus(
+  targetSlugs?: string[]
+): Promise<{
+  checkedAtIst: string;
+  istDayKey: string;
+  refreshedCount: number;
+  flaggedCount: number;
+  results: Array<{
+    slug: string;
+    status: DestinationStatusType;
+    alerts: number;
+    newsCount: number;
+  }>;
+}> {
+  const slugs = targetSlugs && targetSlugs.length > 0 ? targetSlugs : Object.keys(DESTINATION_PROFILES);
+  const now = new Date();
+  const results = await Promise.all(
+    slugs.map(async (s) => {
+      const summary = await getDestinationLiveStatus(s, true);
+      return {
+        slug: summary.destinationSlug,
+        status: summary.status,
+        alerts: summary.activeAlerts.length,
+        newsCount: summary.newsUpdates.length,
+      };
+    })
+  );
+
+  return {
+    checkedAtIst: formatIstTimestamp(now.toISOString()),
+    istDayKey: formatIstDateKey(now),
+    refreshedCount: results.length,
+    flaggedCount: results.filter((r) => r.status === 'closed' || r.status === 'restricted' || r.status === 'warning').length,
+    results,
+  };
 }

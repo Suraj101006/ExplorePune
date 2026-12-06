@@ -405,16 +405,33 @@ export default function PlaceDetailClient({
   const [isRefreshingStatus, setIsRefreshingStatus] = useState(false);
 
   useEffect(() => {
-    if (!liveStatus && (place.slug || place.id)) {
-      const slug = place.slug || place.id;
-      fetch(`/api/v1/destinations/${slug}/status`)
-        .then((res) => res.json())
-        .then((data) => {
-          if (data && !data.error) setLiveStatus(data);
-        })
-        .catch(() => {});
-    }
-  }, [place.slug, place.id, liveStatus]);
+    const slug = place.slug || place.id;
+    if (!slug) return;
+
+    const now = new Date();
+    const todayIst = now.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+    const verifiedAtMs = liveStatus?.lastVerifiedIso ? Date.parse(liveStatus.lastVerifiedIso) : NaN;
+    const verifiedIst = !isNaN(verifiedAtMs)
+      ? new Date(verifiedAtMs).toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' })
+      : '';
+    const isDayRolledOver = Boolean(liveStatus && verifiedIst !== todayIst);
+    const isOlderThan15Min = !liveStatus || isNaN(verifiedAtMs) || now.getTime() - verifiedAtMs > 15 * 60 * 1000;
+
+    if (!isDayRolledOver && !isOlderThan15Min) return;
+
+    let cancelled = false;
+    const query = isDayRolledOver ? '?refresh=true' : '';
+    fetch(`/api/v1/destinations/${slug}/status${query}`, { cache: 'no-store' })
+      .then((res) => res.json())
+      .then((data) => {
+        if (!cancelled && data && !data.error) setLiveStatus(data);
+      })
+      .catch(() => {});
+
+    return () => {
+      cancelled = true;
+    };
+  }, [place.slug, place.id]);
 
   const handleManualRefreshStatus = async () => {
     const slug = place.slug || place.id;

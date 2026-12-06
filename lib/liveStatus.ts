@@ -55,6 +55,9 @@ export interface DestinationAlert {
   authorityType: AuthorityType;
   sourceName: string;
   sourceUrl: string;
+  sourceDomain?: string;
+  isTrustedSource?: boolean;
+  retentionPolicy?: 'today_only' | 'three_days' | 'standing_order';
   verifiedAt: string; // ISO string
   isExpired: boolean;
 }
@@ -571,6 +574,41 @@ export const OFFICIAL_STANDING_REGULATIONS: DestinationAlert[] = [
     isExpired: false,
   },
 ];
+
+/**
+ * Returns the YYYY-MM-DD calendar date string in India Standard Time (Asia/Kolkata).
+ */
+export function formatIstDateKey(date: Date = new Date()): string {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Kolkata',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(date);
+
+  const year = parts.find((p) => p.type === 'year')?.value || '1970';
+  const month = parts.find((p) => p.type === 'month')?.value || '01';
+  const day = parts.find((p) => p.type === 'day')?.value || '01';
+  return `${year}-${month}-${day}`;
+}
+
+/**
+ * Checks whether two Dates fall on the exact same IST calendar day.
+ */
+export function isSameIstDay(target: Date | string, reference: Date = new Date()): boolean {
+  const d = typeof target === 'string' ? new Date(target) : target;
+  if (isNaN(d.getTime()) || isNaN(reference.getTime())) return false;
+  return formatIstDateKey(d) === formatIstDateKey(reference);
+}
+
+/**
+ * Computes the end-of-day (23:59:59.999+05:30) ISO timestamp in IST for a given date.
+ */
+export function getIstEndOfDayIso(target: Date | string): string {
+  const d = typeof target === 'string' ? new Date(target) : target;
+  const dateKey = formatIstDateKey(isNaN(d.getTime()) ? new Date() : d);
+  return new Date(`${dateKey}T23:59:59.999+05:30`).toISOString();
+}
 
 /**
  * Check if an alert is expired based on effectiveUntil timestamp.
