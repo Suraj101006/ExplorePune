@@ -13,6 +13,10 @@ export function useAuth() {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
+    if (!auth) {
+      setReady(true);
+      return;
+    }
     const unsubscribe = onAuthStateChanged(auth, async (firebaseUser) => {
       if (firebaseUser) {
         setUser(firebaseUser);
