@@ -1,0 +1,13 @@
+{
+  "width": 640,
+  "height": 540,
+  "minLng": 73.3,
+  "maxLng": 75.18,
+  "minLat": 17.88,
+  "maxLat": 19.42,
+  "scale": 10,
+  "minElevMeters": 0,
+  "maxElevMeters": 1486.5,
+  "source": "AWS Terrain Tiles (Terrarium z=11 / SRTM & Copernicus DEM)",
+  "generatedAt": "2026-12-14T15:20:39.412Z"
+}

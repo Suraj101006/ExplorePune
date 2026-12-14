@@ -85,7 +85,7 @@ export default function DistrictTourController({
   // If idle: show Launcher Pills (Aerial Tour + 5 Curated Story Trails)
   if (!isTouring) {
     return (
-      <div className={`absolute top-16 right-4 z-20 flex flex-col items-end gap-2 ${className}`}>
+      <div className={`absolute z-20 flex flex-col items-center gap-2 ${className || 'top-16 right-4 items-end'}`}>
         {/* Story Trails Popover Menu */}
         {showStoryMenu && (
           <div className="p-3.5 rounded-3xl bg-black/95 backdrop-blur-2xl border border-emerald-500/40 shadow-2xl text-xs space-y-2 w-80 mb-1 animate-in fade-in slide-in-from-top-2 text-white">

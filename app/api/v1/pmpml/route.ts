@@ -7,6 +7,14 @@ import {
   getPmpmlRouteDetails,
   getPmpmlRouteSchedule,
 } from '@/lib/pmpmlLiveService';
+import {
+  loadPmpmlNetwork,
+  getLiveTrackingStatus,
+  getServiceAlerts,
+  getRouteSequenceDetails,
+  findNearestStopsWithRoutes,
+  planPmpmlJourney,
+} from '@/lib/pmpmlNetwork';
 import { isLimited } from '@/lib/rateLimit';
 
 export const dynamic = 'force-dynamic';
@@ -113,11 +121,101 @@ export async function GET(req: NextRequest) {
         });
       }
 
+      case 'network_meta': {
+        const { network } = loadPmpmlNetwork();
+        return NextResponse.json({
+          success: true,
+          action: 'network_meta',
+          generated_at: network.generated_at,
+          agency: network.agency,
+          feed_info: network.feed_info,
+          counts: {
+            routes: network.routes.length,
+            stops: network.stops.length,
+            depots: network.depots.length,
+          },
+          depots: network.depots,
+          live_tracking: getLiveTrackingStatus(),
+          alerts: getServiceAlerts(),
+        });
+      }
+
+      case 'route_sequence': {
+        const routeId = searchParams.get('routeId') || searchParams.get('route');
+        if (!routeId) {
+          return NextResponse.json(
+            { success: false, error: 'Missing required "routeId" parameter.' },
+            { status: 400 }
+          );
+        }
+        const details = getRouteSequenceDetails(routeId);
+        if (!details) {
+          return NextResponse.json(
+            { success: false, error: `Route "${routeId}" not found in GTFS dataset.` },
+            { status: 404 }
+          );
+        }
+        return NextResponse.json({
+          success: true,
+          action: 'route_sequence',
+          ...details,
+        });
+      }
+
+      case 'nearest_stops': {
+        const lat = parseFloat(searchParams.get('lat') || '');
+        const lon = parseFloat(searchParams.get('lon') || searchParams.get('lng') || '');
+        const radius = Math.min(5, Math.max(0.2, parseFloat(searchParams.get('radius') || '2.0')));
+        const limit = Math.min(20, Math.max(1, parseInt(searchParams.get('limit') || '6', 10)));
+        if (Number.isNaN(lat) || Number.isNaN(lon)) {
+          return NextResponse.json(
+            { success: false, error: 'Valid "lat" and "lon" parameters are required.' },
+            { status: 400 }
+          );
+        }
+        const stops = findNearestStopsWithRoutes(lat, lon, radius, limit);
+        return NextResponse.json({
+          success: true,
+          action: 'nearest_stops',
+          origin: { lat, lon },
+          count: stops.length,
+          stops,
+        });
+      }
+
+      case 'journey': {
+        const fromLat = parseFloat(searchParams.get('fromLat') || '');
+        const fromLon = parseFloat(searchParams.get('fromLon') || '');
+        const toLat = parseFloat(searchParams.get('toLat') || '');
+        const toLon = parseFloat(searchParams.get('toLon') || '');
+        if ([fromLat, fromLon, toLat, toLon].some((n) => Number.isNaN(n))) {
+          return NextResponse.json(
+            { success: false, error: 'Valid fromLat, fromLon, toLat, toLon parameters are required.' },
+            { status: 400 }
+          );
+        }
+        const plan = planPmpmlJourney(fromLat, fromLon, toLat, toLon);
+        return NextResponse.json({
+          success: true,
+          action: 'journey',
+          ...plan,
+        });
+      }
+
+      case 'live_status': {
+        return NextResponse.json({
+          success: true,
+          action: 'live_status',
+          live_tracking: getLiveTrackingStatus(),
+          alerts: getServiceAlerts(),
+        });
+      }
+
       default:
         return NextResponse.json(
           {
             success: false,
-            error: `Unsupported action "${action}". Supported: stops, nearby, routes, route_details, schedule`,
+            error: `Unsupported action "${action}". Supported: stops, nearby, routes, route_details, schedule, network_meta, route_sequence, nearest_stops, journey, live_status`,
           },
           { status: 400 }
         );

@@ -95,4 +95,78 @@ describe('Explore Pune Experience v3 - Advanced Interactive District Atlas', () 
   it('verifies Web Audio soundscape engine initializes in muted/idle state', () => {
     expect(ambientAudio.getIsPlaying()).toBe(false);
   });
+
+  it('provides enriched Taluka showcase details, signature attractions, and 15 single-point centroids', async () => {
+    const { getPuneTalukaCentroidsGeoJson, PUNE_TALUKAS } = await import('@/lib/experience/puneDistrictData');
+    const { getTalukaEnrichedDetails } = await import('@/lib/experience/talukaShowcaseData');
+    const allPlaces = getAllPlaces();
+
+    const centroids = getPuneTalukaCentroidsGeoJson();
+    expect(centroids.features.length).toBe(15);
+
+    for (const t of PUNE_TALUKAS) {
+      const details = getTalukaEnrichedDetails(t.id, allPlaces);
+      expect(details).not.toBeNull();
+      expect(details!.geo.rivers.length).toBeGreaterThan(0);
+      expect(details!.geo.video.titleEn).toBeTruthy();
+    }
+
+    const haveli = getTalukaEnrichedDetails('haveli', allPlaces);
+    expect(haveli?.centreOfAttraction?.slug).toBe('sinhagad-fort');
+  });
+
+  it('builds non-flat, real DEM-displaced 3D terrain meshes for every Taluka', async () => {
+    const fs = await import('fs');
+    const path = await import('path');
+    const {
+      sampleDemElevationMeters,
+      buildTalukaTerrainMesh,
+    } = await import('@/lib/experience/puneTerrainBuilder');
+    const { getPuneTalukasGeoJson } = await import('@/lib/experience/puneDistrictData');
+
+    const meta = JSON.parse(
+      fs.readFileSync(path.join(process.cwd(), 'public/dem/pune_dem_meta.json'), 'utf-8')
+    );
+    const raw = fs.readFileSync(path.join(process.cwd(), 'public/dem/pune_dem_v1.bin'));
+    const dem = {
+      meta,
+      data: new Uint16Array(raw.buffer, raw.byteOffset, raw.byteLength / 2),
+    };
+
+    // Real geography check: Sinhagad (~1100-1350m at ~300m grid) vs Indapur plains (~480-540m)
+    const sinhagadElev = sampleDemElevationMeters(dem, 73.7558, 18.3664);
+    const indapurElev = sampleDemElevationMeters(dem, 75.02, 18.12);
+    expect(sinhagadElev).toBeGreaterThan(950);
+    expect(indapurElev).toBeLessThan(600);
+    expect(sinhagadElev - indapurElev).toBeGreaterThan(400);
+
+    const talukasGeo = getPuneTalukasGeoJson();
+    expect(talukasGeo.features.length).toBeGreaterThanOrEqual(14);
+
+    for (const feat of talukasGeo.features) {
+      const props = feat.properties as { id: string; name: string };
+      const built = buildTalukaTerrainMesh(
+        props.id,
+        props.name,
+        feat.geometry as { type: 'Polygon' | 'MultiPolygon'; coordinates: unknown },
+        dem,
+        120,
+        100
+      );
+      const pos = built.surfaceGeometry.getAttribute('position');
+      expect(pos.count).toBeGreaterThan(30);
+
+      let minY = Infinity;
+      let maxY = -Infinity;
+      for (let i = 0; i < pos.count; i++) {
+        const y = pos.getY(i);
+        if (y < minY) minY = y;
+        if (y > maxY) maxY = y;
+      }
+      // Every single Taluka must have real 3D elevation variation (not flat)
+      expect(maxY - minY).toBeGreaterThan(0.4);
+      expect(built.skirtGeometry.getAttribute('position').count).toBeGreaterThan(20);
+      expect(built.borderPositionsList.length).toBeGreaterThan(0);
+    }
+  });
 });

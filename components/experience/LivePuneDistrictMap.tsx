@@ -1,8 +1,9 @@
 'use client';
 
-import React, { useEffect, useRef, useState, useImperativeHandle, forwardRef, useCallback } from 'react';
+import React, { useEffect, useRef, useState, useImperativeHandle, forwardRef, useCallback, useMemo } from 'react';
 import * as maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
+import Pune3DTerrainModel, { Pune3DTerrainHandle } from './Pune3DTerrainModel';
 
 // Ensure MapLibre Web Worker loads from local public directory with correct module/script MIME
 if (typeof window !== 'undefined') {
@@ -24,6 +25,7 @@ import {
 import {
   getPuneDistrictBoundaryGeoJson,
   getPuneTalukasGeoJson,
+  getPuneTalukaCentroidsGeoJson,
   getPuneRiversGeoJson,
   getPuneHighwaysGeoJson,
   getPuneRailwaysGeoJson,
@@ -97,6 +99,8 @@ interface LivePuneDistrictMapProps {
   searchQuery: string;
   visitedPlaceSlugs?: string[];
   onPlaceSelect: (place: ExperiencePlace) => void;
+  onTalukaSelect?: (talukaId: string) => void;
+  onTalukaHover?: (info: { talukaId: string; x: number; y: number } | null) => void;
   onCursorMove: (lat: number, lng: number) => void;
   onCameraChange: (pitch: number, bearing: number) => void;
   onCameraUpdate?: (state: {
@@ -135,6 +139,22 @@ const FLAGSHIP_SLUGS = [
   'karla-caves',
   'khadakwasla-dam',
 ];
+
+// Standalone 3D Pune District Architectural Model Style (Zero external world map tiles, lag-free)
+const PUNE_3D_MODEL_STYLE: maplibregl.StyleSpecification = {
+  version: 8,
+  glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+  sources: {},
+  layers: [
+    {
+      id: 'studio-background',
+      type: 'background',
+      paint: {
+        'background-color': '#060a14',
+      },
+    },
+  ],
+};
 
 // Real Satellite Hybrid Style
 const SATELLITE_HYBRID_STYLE: maplibregl.StyleSpecification = {
@@ -236,6 +256,8 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
       searchQuery,
       visitedPlaceSlugs = [],
       onPlaceSelect,
+      onTalukaSelect,
+      onTalukaHover,
       onCursorMove,
       onCameraChange,
       onCameraUpdate,
@@ -245,6 +267,41 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
     },
     ref
   ) {
+    const threeTerrainRef = useRef<Pune3DTerrainHandle | null>(null);
+    const isModelMode = currentStyle === 'model';
+
+    const modelFilteredPlaces = useMemo(() => {
+      const allPlaces = getAllPlaces();
+      const q = (searchQuery || '').trim().toLowerCase();
+      return allPlaces.filter((p) => {
+        if (selectedCategory !== 'all') {
+          const resolvedCat = resolvePlaceCategory(p);
+          if (p.category_slug !== selectedCategory && resolvedCat !== selectedCategory) {
+            if (selectedCategory === 'nature' && (resolvedCat === 'lakes' || resolvedCat === 'viewpoints')) {
+              // allow
+            } else {
+              return false;
+            }
+          }
+        }
+        if (selectedTaluka !== 'all') {
+          const taluka = getTalukaOrRegion(p.latitude, p.longitude, p.address);
+          if (taluka.id !== selectedTaluka && !p.address.toLowerCase().includes(selectedTaluka)) {
+            return false;
+          }
+        }
+        if (q) {
+          const matches =
+            p.name.toLowerCase().includes(q) ||
+            (p.name_mr || '').toLowerCase().includes(q) ||
+            p.address.toLowerCase().includes(q) ||
+            p.category.toLowerCase().includes(q);
+          if (!matches) return false;
+        }
+        return true;
+      });
+    }, [selectedCategory, selectedTaluka, searchQuery]);
+
     const wrapperRef = useRef<HTMLDivElement | null>(null);
     const containerRef = useRef<HTMLDivElement | null>(null);
     const mapRef = useRef<maplibregl.Map | null>(null);
@@ -389,7 +446,9 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
         : Math.min(typeof window !== 'undefined' ? window.devicePixelRatio || 1 : 1, 2.0);
 
       const initialStyle =
-        currentStyle === 'satellite'
+        currentStyle === 'model'
+          ? PUNE_3D_MODEL_STYLE
+          : currentStyle === 'satellite'
           ? SATELLITE_HYBRID_STYLE
           : currentStyle === 'topo'
           ? TOPO_TERRAIN_STYLE
@@ -654,7 +713,9 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
       const map = mapRef.current;
       if (!map || !isMapLoaded) return;
 
-      if (currentStyle === 'satellite') {
+      if (currentStyle === 'model') {
+        map.setStyle(PUNE_3D_MODEL_STYLE);
+      } else if (currentStyle === 'satellite') {
         map.setStyle(SATELLITE_HYBRID_STYLE);
       } else if (currentStyle === 'topo') {
         map.setStyle(TOPO_TERRAIN_STYLE);
@@ -823,6 +884,22 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
         });
 
         map.addLayer({
+          id: 'pune-talukas-extrusion',
+          type: 'fill-extrusion',
+          source: 'pune-talukas-source',
+          layout: {
+            visibility: layerState.talukaBoundaries ? 'visible' : 'none',
+          },
+          paint: {
+            'fill-extrusion-color': ['get', 'fillColor'],
+            'fill-extrusion-height': ['get', 'height'],
+            'fill-extrusion-base': 0,
+            'fill-extrusion-vertical-gradient': true,
+            'fill-extrusion-opacity': currentStyle === 'model' ? 0.96 : 0.18,
+          },
+        });
+
+        map.addLayer({
           id: 'pune-talukas-fill',
           type: 'fill',
           source: 'pune-talukas-source',
@@ -830,8 +907,60 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
             visibility: layerState.talukaBoundaries ? 'visible' : 'none',
           },
           paint: {
+            'fill-color': '#10b981',
+            'fill-opacity': 0.04,
+          },
+        });
+
+        map.addLayer({
+          id: 'pune-taluka-hover-fill',
+          type: 'fill',
+          source: 'pune-talukas-source',
+          filter: ['==', 'id', ''],
+          paint: {
             'fill-color': '#f59e0b',
-            'fill-opacity': 0.03,
+            'fill-opacity': 0.16,
+          },
+        });
+
+        // Smooth 3D golden elevation when hovering any Taluka
+        map.addLayer({
+          id: 'pune-taluka-hover-extrusion',
+          type: 'fill-extrusion',
+          source: 'pune-talukas-source',
+          filter: ['==', 'id', ''],
+          paint: {
+            'fill-extrusion-color': '#b45309',
+            'fill-extrusion-height': ['+', ['get', 'height'], 2000],
+            'fill-extrusion-base': 0,
+            'fill-extrusion-vertical-gradient': true,
+            'fill-extrusion-opacity': 0.88,
+            'fill-extrusion-height-transition': { duration: 260, delay: 0 },
+          },
+        });
+
+        map.addLayer({
+          id: 'pune-taluka-hover-glow',
+          type: 'line',
+          source: 'pune-talukas-source',
+          filter: ['==', 'id', ''],
+          paint: {
+            'line-color': '#f59e0b',
+            'line-width': 9,
+            'line-blur': 6,
+            'line-opacity': 0.72,
+          },
+        });
+
+        map.addLayer({
+          id: 'pune-taluka-hover-stroke',
+          type: 'line',
+          source: 'pune-talukas-source',
+          filter: ['==', 'id', ''],
+          paint: {
+            'line-color': '#fde047',
+            'line-width': 2.6,
+            'line-opacity': 0.98,
           },
         });
 
@@ -844,9 +973,37 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
           },
           paint: {
             'line-color': '#f59e0b',
-            'line-width': 1.2,
-            'line-opacity': 0.5,
-            'line-dasharray': [3, 2],
+            'line-width': 1.8,
+            'line-opacity': 0.85,
+          },
+        });
+
+        // Elevated & glowing 3D block for selected Taluka partition
+        map.addLayer({
+          id: 'pune-taluka-highlight-extrusion',
+          type: 'fill-extrusion',
+          source: 'pune-talukas-source',
+          filter: ['==', 'id', ''],
+          paint: {
+            'fill-extrusion-color': '#059669',
+            'fill-extrusion-height': ['+', ['get', 'height'], 3200],
+            'fill-extrusion-base': 0,
+            'fill-extrusion-vertical-gradient': true,
+            'fill-extrusion-opacity': 0.96,
+          },
+        });
+
+        // Outer neon glow halo for selected Taluka partition
+        map.addLayer({
+          id: 'pune-taluka-highlight-glow',
+          type: 'line',
+          source: 'pune-talukas-source',
+          filter: ['==', 'id', ''],
+          paint: {
+            'line-color': '#34d399',
+            'line-width': 14,
+            'line-blur': 8,
+            'line-opacity': 0.85,
           },
         });
 
@@ -857,8 +1014,8 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
           source: 'pune-talukas-source',
           filter: ['==', 'id', ''],
           paint: {
-            'fill-color': '#f59e0b',
-            'fill-opacity': 0.22,
+            'fill-color': '#10b981',
+            'fill-opacity': 0.28,
           },
         });
 
@@ -868,10 +1025,82 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
           source: 'pune-talukas-source',
           filter: ['==', 'id', ''],
           paint: {
-            'line-color': '#f59e0b',
-            'line-width': 3.8,
+            'line-color': '#6ee7b7',
+            'line-width': 3.5,
             'line-opacity': 1,
           },
+        });
+
+        // Single-point Taluka Centroids Source (prevents repeated labels)
+        if (!map.getSource('pune-taluka-centroids-source')) {
+          map.addSource('pune-taluka-centroids-source', {
+            type: 'geojson',
+            data: getPuneTalukaCentroidsGeoJson(),
+          });
+        }
+
+        // Studio directional 3D lighting for realistic side-wall depth
+        try {
+          map.setLight({
+            anchor: 'viewport',
+            color: '#e2e8f0',
+            intensity: 0.55,
+            position: [1.4, 210, 35],
+          });
+        } catch {}
+
+        // GPU-rendered Taluka Partition Labels (1 clean label per Taluka)
+        map.addLayer({
+          id: 'pune-talukas-labels',
+          type: 'symbol',
+          source: 'pune-taluka-centroids-source',
+          layout: {
+            visibility: layerState.talukaBoundaries ? 'visible' : 'none',
+            'text-field': ['get', lang === 'mr' ? 'nameMr' : 'name'],
+            'text-font': ['Noto Sans Regular'],
+            'text-size': 11.5,
+            'text-transform': 'uppercase',
+            'text-letter-spacing': 0.08,
+            'text-allow-overlap': true,
+          },
+          paint: {
+            'text-color': '#fef08a',
+            'text-halo-color': '#020617',
+            'text-halo-width': 2.2,
+            'text-opacity': 0.95,
+          },
+        });
+
+        // Interactive click & golden hover elevation on Taluka partitions
+        const setHoverFilter = (id: string) => {
+          const f: any = ['==', 'id', id];
+          if (map.getLayer('pune-taluka-hover-fill')) map.setFilter('pune-taluka-hover-fill', f);
+          if (map.getLayer('pune-taluka-hover-extrusion')) map.setFilter('pune-taluka-hover-extrusion', f);
+          if (map.getLayer('pune-taluka-hover-glow')) map.setFilter('pune-taluka-hover-glow', f);
+          if (map.getLayer('pune-taluka-hover-stroke')) map.setFilter('pune-taluka-hover-stroke', f);
+        };
+
+        map.on('mousemove', 'pune-talukas-fill', (ev: any) => {
+          map.getCanvas().style.cursor = 'pointer';
+          const hoveredId = ev.features?.[0]?.properties?.id || '';
+          setHoverFilter(hoveredId);
+          if (hoveredId && onTalukaHover && ev.point) {
+            onTalukaHover({ talukaId: hoveredId, x: ev.point.x, y: ev.point.y });
+          }
+        });
+
+        map.on('mouseleave', 'pune-talukas-fill', () => {
+          map.getCanvas().style.cursor = '';
+          setHoverFilter('');
+          onTalukaHover?.(null);
+        });
+
+        map.on('click', 'pune-talukas-fill', (ev: any) => {
+          const clickedId = ev.features?.[0]?.properties?.id;
+          if (clickedId && onTalukaSelect) {
+            ambientAudio.playUiBlip(860, 0.05);
+            onTalukaSelect(clickedId);
+          }
         });
       }
 
@@ -1267,8 +1496,14 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
       if (map.getLayer('pune-taluka-highlight-fill')) {
         map.setFilter('pune-taluka-highlight-fill', filter);
       }
+      if (map.getLayer('pune-taluka-highlight-extrusion')) {
+        map.setFilter('pune-taluka-highlight-extrusion', filter);
+      }
       if (map.getLayer('pune-taluka-highlight-stroke')) {
         map.setFilter('pune-taluka-highlight-stroke', filter);
+      }
+      if (map.getLayer('pune-taluka-highlight-glow')) {
+        map.setFilter('pune-taluka-highlight-glow', filter);
       }
     }, [selectedTaluka, isMapLoaded]);
 
@@ -1347,14 +1582,22 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
         return true;
       });
 
+      const maxDomPins = isFiltered ? 32 : 10;
+      let renderedCount = 0;
+
       filtered.forEach((place) => {
         const isFlagship = FLAGSHIP_SLUGS.includes(place.slug);
 
-        // Level of Detail (LOD): At wide district overview (zoom < 9.8) without active filter/search,
-        // render only the 10 flagship destinations to eliminate clutter and save GPU/DOM memory
-        if (!isFiltered && currentZoom < 9.8 && !isFlagship) {
+        // Lag-Free LOD: At district overview without an active Taluka or search filter,
+        // render only the 10 flagship destinations to guarantee 60fps 3D performance.
+        // Clicking any Taluka partition reveals all locations inside that Taluka cleanly.
+        if (!isFiltered && !isFlagship) {
           return;
         }
+        if (renderedCount >= maxDomPins) {
+          return;
+        }
+        renderedCount++;
 
         const el = document.createElement('div');
         el.className = 'explore-place-marker group relative flex flex-col items-center cursor-pointer select-none';
@@ -1377,7 +1620,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
 
         el.innerHTML = `
           <!-- Interactive Floating Hover Card -->
-          <div class="pointer-events-none absolute bottom-full mb-3 left-1/2 -translate-x-1/2 w-64 p-3 rounded-2xl bg-slate-950/95 backdrop-blur-2xl border shadow-2xl opacity-0 group-hover:opacity-100 group-hover:-translate-y-1 transition-all duration-200 z-50 text-white" style="border-color: ${catCfg.color}88; box-shadow: 0 16px 36px -6px rgba(0,0,0,0.85), 0 0 20px ${catCfg.glowColor};">
+          <div class="pointer-events-none absolute bottom-full mb-3 left-1/2 -translate-x-1/2 w-64 p-3 rounded-2xl bg-slate-950/95 border shadow-2xl opacity-0 group-hover:opacity-100 group-hover:-translate-y-1 transition-all duration-150 z-50 text-white" style="border-color: ${catCfg.color}88;">
             <div class="relative h-24 w-full rounded-xl overflow-hidden bg-zinc-900 mb-2">
               <img src="${safeImgUrl}" alt="${placeName}" class="w-full h-full object-cover" loading="lazy" decoding="async" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
@@ -1399,8 +1642,8 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
             </div>
           </div>
 
-          <!-- Pin Head Badge (Flagships & Selected always visible, others on hover or zoom in) -->
-          <div class="marker-title-badge ${isFlagship || isSelected ? 'flex' : 'hidden group-hover:flex'} items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/90 text-white border text-[10px] font-mono whitespace-nowrap shadow-2xl mb-1 transition-transform group-hover:scale-105" style="border-color: ${catCfg.color}99;">
+          <!-- Pin Head Badge (Selected always visible, flagships when zoomed in, others on hover) -->
+          <div class="marker-title-badge ${isSelected || (isFlagship && currentZoom >= 12.2) ? 'flex' : 'hidden group-hover:flex'} items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/90 text-white border text-[10px] font-mono whitespace-nowrap shadow-2xl mb-1 transition-transform group-hover:scale-105" style="border-color: ${catCfg.color}99;">
             <span class="w-2 h-2 rounded-full" style="background-color: ${catCfg.color};"></span>
             <span class="font-bold text-white text-[10px]">${placeName}</span>
             <span class="text-[9px] text-amber-300 font-bold ml-1">⛰️~${elevation}m</span>
@@ -1500,6 +1743,10 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
     // 9. Imperative Handle Methods
     useImperativeHandle(ref, () => ({
       flyToPlace: (place: ExperiencePlace) => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.flyToPlace(place);
+          return;
+        }
         const map = mapRef.current;
         if (!map) return;
         map.flyTo({
@@ -1513,6 +1760,10 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
       },
 
       flyToCoordinates: (lat: number, lng: number, zoom = 14, pitch = 45, bearing = -15) => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.flyToCoordinates(lat, lng, zoom);
+          return;
+        }
         const map = mapRef.current;
         if (!map) return;
         map.flyTo({
@@ -1526,6 +1777,14 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
       },
 
       flyToTaluka: (talukaId: string) => {
+        if (isModelMode && threeTerrainRef.current) {
+          if (talukaId === 'all') {
+            threeTerrainRef.current.resetDistrictView();
+          } else {
+            threeTerrainRef.current.flyToTaluka(talukaId);
+          }
+          return;
+        }
         const map = mapRef.current;
         if (!map) return;
         if (talukaId === 'all') {
@@ -1543,6 +1802,10 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
       },
 
       resetDistrictView: () => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.resetDistrictView();
+          return;
+        }
         const map = mapRef.current;
         if (!map) return;
         map.fitBounds(PUNE_DISTRICT_BOUNDS, {
@@ -1552,10 +1815,26 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
         });
       },
 
-      zoomIn: () => mapRef.current?.zoomIn(),
-      zoomOut: () => mapRef.current?.zoomOut(),
+      zoomIn: () => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.zoomIn();
+          return;
+        }
+        mapRef.current?.zoomIn();
+      },
+      zoomOut: () => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.zoomOut();
+          return;
+        }
+        mapRef.current?.zoomOut();
+      },
 
       toggleTilt: () => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.toggleTilt();
+          return;
+        }
         const map = mapRef.current;
         if (!map) return;
         const nextTilt = !isTilted;
@@ -1901,30 +2180,50 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
 
       // GTA On-Screen & Keyboard Camera Handlers
       rotateLeft: () => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.rotateLeft();
+          return;
+        }
         const m = mapRef.current;
         if (!m) return;
         m.easeTo({ bearing: m.getBearing() - 25, duration: 250 });
       },
 
       rotateRight: () => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.rotateRight();
+          return;
+        }
         const m = mapRef.current;
         if (!m) return;
         m.easeTo({ bearing: m.getBearing() + 25, duration: 250 });
       },
 
       pitchUp: () => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.pitchUp();
+          return;
+        }
         const m = mapRef.current;
         if (!m) return;
         m.easeTo({ pitch: Math.min(75, m.getPitch() + 15), duration: 250 });
       },
 
       pitchDown: () => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.pitchDown();
+          return;
+        }
         const m = mapRef.current;
         if (!m) return;
         m.easeTo({ pitch: Math.max(0, m.getPitch() - 15), duration: 250 });
       },
 
       resetNorth: () => {
+        if (isModelMode && threeTerrainRef.current) {
+          threeTerrainRef.current.resetNorth();
+          return;
+        }
         const m = mapRef.current;
         if (!m) return;
         m.easeTo({ bearing: 0, duration: 350 });
@@ -2577,8 +2876,32 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
 
     return (
       <div ref={wrapperRef} className="relative w-full h-full min-h-[580px] bg-zinc-950 overflow-hidden select-none">
+        {/* Real 3D Copernicus/SRTM DEM Terrain Model (when 3D MODEL mode is active) */}
+        {isModelMode && (
+          <div className="absolute inset-0 z-10">
+            <Pune3DTerrainModel
+              ref={threeTerrainRef}
+              layerState={layerState}
+              selectedPlace={selectedPlace}
+              selectedTalukaId={selectedTaluka !== 'all' ? selectedTaluka : null}
+              filteredPlaces={modelFilteredPlaces}
+              onSelectPlace={onPlaceSelect}
+              onTalukaSelect={(t) => {
+                if (t) onTalukaSelect?.(t.id);
+              }}
+              onTalukaHover={(t, pos) => {
+                if (t && pos) {
+                  onTalukaHover?.({ talukaId: t.id, x: pos.x, y: pos.y });
+                } else {
+                  onTalukaHover?.(null);
+                }
+              }}
+            />
+          </div>
+        )}
+
         {/* Real Satellite / Topo / Dark Canvas */}
-        <div ref={containerRef} className="w-full h-full" />
+        <div ref={containerRef} className={isModelMode ? 'w-full h-full opacity-0 pointer-events-none' : 'w-full h-full'} />
 
         {/* Time-of-Day Atmospheric Filter */}
         <div className={`absolute inset-0 pointer-events-none z-10 transition-colors duration-1000 ${todOverlayClass}`} />

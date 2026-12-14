@@ -295,9 +295,9 @@ export default function ExperienceTopBar({
           )}
         </div>
 
-        {/* Row 3: Horizontal Scrollable Category Filter Pills */}
+        {/* Row 3: Clean Wrapped Category Filter Pills */}
         <nav
-          className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar select-none"
+          className="flex items-center flex-wrap gap-1.5 pb-1 select-none"
           aria-label="Filter destinations by category"
         >
           {/* All Destinations Pill */}
@@ -323,8 +323,10 @@ export default function ExperienceTopBar({
             </span>
           </button>
 
-          {/* Category-Specific Pills */}
-          {categories.map((cfg) => {
+          {/* Category-Specific Pills (hide empty categories like count === 0) */}
+          {categories
+            .filter((cfg) => (categoryCounts[cfg.key] || 0) > 0)
+            .map((cfg) => {
             const isCatActive = selectedCategory === cfg.key;
             const count = categoryCounts[cfg.key] || 0;
 

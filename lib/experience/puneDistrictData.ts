@@ -4,6 +4,8 @@
  * major highways, and multi-taluka mapping.
  */
 
+import puneTalukasGeo from '@/data/pune_talukas_geo.json';
+
 export interface CoordinateDMS {
   latDMS: string;
   lngDMS: string;
@@ -409,36 +411,39 @@ export function getElevationEstimate(lat: number, lng: number, categorySlug: str
  * Realistic GeoJSON boundary for the entire Pune District (15 Talukas)
  */
 export function getPuneDistrictBoundaryGeoJson(): GeoJSON.FeatureCollection {
+  const realDistrictGeom = (puneTalukasGeo as any)?.district;
+  const fallbackPolygon: GeoJSON.Polygon = {
+    type: 'Polygon',
+    coordinates: [
+      [
+        [73.58, 19.38],
+        [73.82, 19.36],
+        [74.12, 19.18],
+        [74.38, 19.02],
+        [74.62, 18.82],
+        [74.88, 18.55],
+        [75.05, 18.28],
+        [74.92, 18.12],
+        [74.62, 18.06],
+        [74.22, 18.02],
+        [73.88, 18.05],
+        [73.62, 18.10],
+        [73.48, 18.16],
+        [73.34, 18.42],
+        [73.22, 18.72],
+        [73.28, 18.96],
+        [73.42, 19.18],
+        [73.58, 19.38],
+      ],
+    ],
+  };
+
   return {
     type: 'FeatureCollection',
     features: [
       {
         type: 'Feature',
-        geometry: {
-          type: 'Polygon',
-          coordinates: [
-            [
-              [73.58, 19.38],
-              [73.82, 19.36],
-              [74.12, 19.18],
-              [74.38, 19.02],
-              [74.62, 18.82],
-              [74.88, 18.55],
-              [75.05, 18.28],
-              [74.92, 18.12],
-              [74.62, 18.06],
-              [74.22, 18.02],
-              [73.88, 18.05],
-              [73.62, 18.10],
-              [73.48, 18.16],
-              [73.34, 18.42],
-              [73.22, 18.72],
-              [73.28, 18.96],
-              [73.42, 19.18],
-              [73.58, 19.38],
-            ],
-          ],
-        },
+        geometry: realDistrictGeom || fallbackPolygon,
         properties: {
           name: 'Pune District Official Perimeter',
           nameMr: 'पुणे जिल्हा अधिकृत सीमा',
@@ -454,29 +459,143 @@ export function getPuneDistrictBoundaryGeoJson(): GeoJSON.FeatureCollection {
  * GeoJSON FeatureCollection of all 15 Talukas of Pune District
  */
 export function getPuneTalukasGeoJson(): GeoJSON.FeatureCollection {
+  const districtBoundary = getPuneDistrictBoundaryGeoJson();
+  const baseRing = (districtBoundary.features[0]?.geometry as GeoJSON.Polygon)?.coordinates?.[0] || [];
+
+  // Sutherland-Hodgman half-plane clip: keep points closer to seed (ax, ay) than (bx, by)
+  const clipVoronoiCell = (
+    poly: number[][],
+    ax: number,
+    ay: number,
+    bx: number,
+    by: number
+  ): number[][] => {
+    if (poly.length < 3) return [];
+    const mx = (ax + bx) / 2;
+    const my = (ay + by) / 2;
+    const dx = bx - ax;
+    const dy = by - ay;
+    const inside = (p: number[]) => (p[0] - mx) * dx + (p[1] - my) * dy <= 0;
+    const intersect = (p1: number[], p2: number[]): number[] => {
+      const v1 = (p1[0] - mx) * dx + (p1[1] - my) * dy;
+      const v2 = (p2[0] - mx) * dx + (p2[1] - my) * dy;
+      const denom = v1 - v2;
+      const t = Math.abs(denom) < 1e-12 ? 0.5 : v1 / denom;
+      return [p1[0] + t * (p2[0] - p1[0]), p1[1] + t * (p2[1] - p1[1])];
+    };
+
+    const output: number[][] = [];
+    for (let i = 0; i < poly.length; i++) {
+      const curr = poly[i];
+      const prev = poly[(i + poly.length - 1) % poly.length];
+      const currIn = inside(curr);
+      const prevIn = inside(prev);
+      if (currIn) {
+        if (!prevIn) output.push(intersect(prev, curr));
+        output.push(curr);
+      } else if (prevIn) {
+        output.push(intersect(prev, curr));
+      }
+    }
+    return output;
+  };
+
+  const PALETTE = [
+    '#1e3a5f', // Deep sapphire slate
+    '#155e75', // Cyan-teal relief
+    '#1f4e5f', // Sahyadri pine slate
+    '#273b69', // Indigo ridge
+    '#1b4332', // Western Ghat emerald
+    '#2c3e50', // Basalt plateau
+    '#164e63', // Reservoir teal
+    '#293855', // Deccan dusk blue
+  ];
+
+  const openBase = baseRing.slice(0, -1);
+
+  return {
+    type: 'FeatureCollection',
+    features: PUNE_TALUKAS.map((t, idx) => {
+      let cell = openBase.map((pt) => [pt[0], pt[1]]);
+      for (const other of PUNE_TALUKAS) {
+        if (other.id === t.id) continue;
+        cell = clipVoronoiCell(cell, t.centroid[0], t.centroid[1], other.centroid[0], other.centroid[1]);
+      }
+
+      if (cell.length >= 3) {
+        cell.push([...cell[0]]);
+      } else {
+        // Safe fallback box if clipping degenerates
+        cell = [
+          [t.bounds[0][0], t.bounds[0][1]],
+          [t.bounds[1][0], t.bounds[0][1]],
+          [t.bounds[1][0], t.bounds[1][1]],
+          [t.bounds[0][0], t.bounds[1][1]],
+          [t.bounds[0][0], t.bounds[0][1]],
+        ];
+      }
+
+      // Prefer authentic OSM administrative subdistrict polygon; fallback to Voronoi cell
+      const realGeom = (puneTalukasGeo as any)?.talukas?.[t.id];
+      const geometry: GeoJSON.Geometry = realGeom || {
+        type: 'Polygon',
+        coordinates: [cell],
+      };
+
+      // Western Ghat talukas get taller 3D extrusion relief for realistic Sahyadri-to-plateau slope
+      const ghatHeights: Record<string, number> = {
+        velhe: 6200,
+        mulshi: 5800,
+        junnar: 5600,
+        ambegaon: 5200,
+        maval: 5000,
+        bhor: 4900,
+        khed: 4400,
+        haveli: 3800,
+        'pune-city': 4300,
+        pcmc: 4100,
+        purandar: 4200,
+        shirur: 3100,
+        daund: 2700,
+        baramati: 2600,
+        indapur: 2400,
+      };
+      const height = ghatHeights[t.id] ?? 3200;
+
+      return {
+        type: 'Feature',
+        geometry,
+        properties: {
+          id: t.id,
+          name: t.nameEn,
+          nameMr: t.nameMr,
+          centerLng: t.centroid[0],
+          centerLat: t.centroid[1],
+          areaSqKm: t.areaSqKm,
+          height,
+          fillColor: PALETTE[idx % PALETTE.length],
+        },
+      };
+    }),
+  };
+}
+
+/**
+ * Clean single-point centroids for the 15 Talukas (prevents repeated labels on polygons)
+ */
+export function getPuneTalukaCentroidsGeoJson(): GeoJSON.FeatureCollection {
   return {
     type: 'FeatureCollection',
     features: PUNE_TALUKAS.map((t) => ({
       type: 'Feature',
       geometry: {
-        type: 'Polygon',
-        coordinates: [
-          [
-            [t.bounds[0][0], t.bounds[0][1]],
-            [t.bounds[1][0], t.bounds[0][1]],
-            [t.bounds[1][0], t.bounds[1][1]],
-            [t.bounds[0][0], t.bounds[1][1]],
-            [t.bounds[0][0], t.bounds[0][1]],
-          ],
-        ],
+        type: 'Point',
+        coordinates: t.centroid,
       },
       properties: {
         id: t.id,
         name: t.nameEn,
         nameMr: t.nameMr,
-        centerLng: t.centroid[0],
-        centerLat: t.centroid[1],
-        areaSqKm: t.areaSqKm,
       },
     })),
   };
@@ -1211,7 +1330,7 @@ export const DISTRICT_TOUR_STOPS: DistrictTourStop[] = [
 /**
  * Three Realistic Map Styles
  */
-export type MapStyleKey = 'satellite' | 'topo' | 'dark';
+export type MapStyleKey = 'model' | 'satellite' | 'topo' | 'dark';
 
 export interface MapStyleOption {
   key: MapStyleKey;

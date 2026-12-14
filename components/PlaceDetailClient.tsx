@@ -8,6 +8,11 @@ import PlaceActions from '@/components/PlaceActions';
 import Reviews from '@/components/Reviews';
 import dynamic from 'next/dynamic';
 
+const PlacePmpmlTransitCard = dynamic(
+  () => import('@/components/pmpml/PlacePmpmlTransitCard'),
+  { ssr: false }
+);
+
 const PlaceMap = dynamic(() => import('@/components/PlaceMapWrapper'), {
   ssr: false,
   loading: () => (
@@ -2847,6 +2852,13 @@ export default function PlaceDetailClient({
             latitude={place.latitude || 18.5204}
             longitude={place.longitude || 73.8567}
             name={primaryName}
+          />
+          <PlacePmpmlTransitCard
+            slug={place.slug}
+            name={primaryName}
+            latitude={place.latitude || 18.5204}
+            longitude={place.longitude || 73.8567}
+            isMr={isMr}
           />
         </section>
 

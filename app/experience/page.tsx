@@ -1,6 +1,7 @@
 'use client';
+/* eslint-disable @next/next/no-img-element */
 
-import React, { useState, useRef, useCallback, useEffect } from 'react';
+import React, { useState, useRef, useCallback, useEffect, useMemo } from 'react';
 import dynamic from 'next/dynamic';
 import { useLanguage } from '@/lib/LanguageContext';
 import { getAllPlaces, getPlaceBySlug } from '@/lib/experience/selectors';
@@ -84,6 +85,8 @@ import DistrictControlPanel from '@/components/experience/DistrictControlPanel';
 import DistrictLocationDrawer from '@/components/experience/DistrictLocationDrawer';
 import DistrictTourController from '@/components/experience/DistrictTourController';
 import ExperienceTopBar from '@/components/experience/ExperienceTopBar';
+import TalukaInfoPanel from '@/components/experience/TalukaInfoPanel';
+import { getTalukaEnrichedDetails } from '@/lib/experience/talukaShowcaseData';
 import {
   Plus,
   Minus,
@@ -117,7 +120,7 @@ export default function ExperiencePage() {
   // Basemap & Open-World Map Mode states
   const [mapMode, setMapMode] = useState<GameMapMode>('open-world');
   const [cameraMode, setCameraMode] = useState<CameraModeKey>('explorer');
-  const [currentStyle, setCurrentStyle] = useState<MapStyleKey>('satellite');
+  const [currentStyle, setCurrentStyle] = useState<MapStyleKey>('model');
   const [timeOfDay, setTimeOfDay] = useState<TimeOfDayKey>('afternoon');
   const [is3d, setIs3d] = useState<boolean>(true);
   const [mapUiMode, setMapUiMode] = useState<'explorer' | 'radar'>('explorer');
@@ -134,6 +137,7 @@ export default function ExperiencePage() {
   const [selectedPlace, setSelectedPlace] = useState<ExperiencePlace | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [selectedTaluka, setSelectedTaluka] = useState<string>('all');
+  const [hoveredTaluka, setHoveredTaluka] = useState<{ talukaId: string; x: number; y: number } | null>(null);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [debouncedSearchQuery, setDebouncedSearchQuery] = useState<string>('');
 
@@ -207,6 +211,16 @@ export default function ExperiencePage() {
   const [activeStoryTrailId, setActiveStoryTrailId] = useState<string | null>(null);
 
   const allPlaces = getAllPlaces();
+
+  const selectedTalukaDetails = useMemo(
+    () => (selectedTaluka !== 'all' ? getTalukaEnrichedDetails(selectedTaluka, allPlaces) : null),
+    [selectedTaluka, allPlaces]
+  );
+
+  const hoveredTalukaDetails = useMemo(
+    () => (hoveredTaluka ? getTalukaEnrichedDetails(hoveredTaluka.talukaId, allPlaces) : null),
+    [hoveredTaluka, allPlaces]
+  );
 
   // Complete Intro Handler
   const handleIntroComplete = useCallback(() => {
@@ -942,27 +956,11 @@ export default function ExperiencePage() {
       />
 
       {/* ========================================================================= */}
-      {/* EXPERIENCE TOPBAR: SEARCH, AUTOCOMPLETE & CATEGORY FILTER SYSTEM          */}
-      {/* ========================================================================= */}
-      <ExperienceTopBar
-        allPlaces={allPlaces}
-        selectedCategory={selectedCategory}
-        onSelectCategory={setSelectedCategory}
-        searchQuery={searchQuery}
-        onSearchChange={setSearchQuery}
-        onSelectPlace={handleSelectPlace}
-        mapUiMode={mapUiMode}
-        onToggleMapUiMode={() => setMapUiMode(mapUiMode === 'explorer' ? 'radar' : 'explorer')}
-        onOpenSpotlight={() => setIsExploreModalOpen(true)}
-        lang={lang}
-      />
-
-      {/* ========================================================================= */}
-      {/* HERO: FULL-VIEWPORT LIVING PUNE DISTRICT 3D MAP CANVAS                     */}
+      {/* FULL-SCREEN 3D PUNE DISTRICT MODEL MAP (TALUKA PARTITIONS & INTERACTIVE) */}
       {/* ========================================================================= */}
       <div
         className="relative w-full bg-zinc-950 overflow-hidden select-none"
-        style={{ height: 'calc(100vh - 175px)', minHeight: '620px', maxHeight: '1100px' }}
+        style={{ height: 'calc(100vh - 64px)', minHeight: '620px' }}
       >
         {/* Real Satellite / Topo / 3D Open-World MapLibre Canvas */}
         <div className="absolute inset-0 z-0">
@@ -977,6 +975,8 @@ export default function ExperiencePage() {
             searchQuery={debouncedSearchQuery}
             visitedPlaceSlugs={profile.visitedSlugs}
             onPlaceSelect={handleSelectPlace}
+            onTalukaSelect={handleSelectTaluka}
+            onTalukaHover={setHoveredTaluka}
             onCursorMove={handleCursorMove}
             onCameraChange={handleCameraChange}
             onCameraUpdate={handleCameraUpdate}
@@ -985,6 +985,83 @@ export default function ExperiencePage() {
             lang={lang}
           />
         </div>
+
+        {/* Top Title & Active Taluka Breadcrumb */}
+        {!isCinematicActive && selectedTaluka === 'all' && (
+          <div className="absolute top-3.5 left-36 z-20 pointer-events-none hidden lg:flex flex-col px-4 py-2 rounded-2xl bg-black/75 backdrop-blur-md border border-amber-400/30 shadow-xl text-white select-none">
+            <h1 className="text-sm font-extrabold tracking-tight text-amber-300 leading-tight">
+              {isMr ? 'एक्सप्लोर पुणे – असामान्य अनुभवापलीकडे' : 'Explore Pune – Beyond the Ordinary'}
+            </h1>
+            <p className="text-[11px] text-white/75 leading-snug mt-0.5">
+              {isMr
+                ? 'भूमी, तिचा इतिहास आणि दडलेला ठेवा अनुभवा.'
+                : 'Discover the land, its stories and its hidden treasures.'}
+            </p>
+          </div>
+        )}
+
+        {/* Active Taluka Breadcrumb Pill (when a Taluka is selected) */}
+        {!isCinematicActive && selectedTaluka !== 'all' && (
+          <div className="absolute top-3.5 left-36 z-20 pointer-events-auto hidden md:flex items-center gap-2 max-w-[320px] px-3 py-1.5 rounded-full bg-black/85 backdrop-blur-md border border-amber-400/50 shadow-xl text-xs font-mono text-white select-none">
+            <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
+            <span className="text-amber-300 font-bold uppercase tracking-wider truncate">
+              {(() => {
+                const t = PUNE_TALUKAS.find((item) => item.id === selectedTaluka);
+                return t ? (isMr ? t.nameMr : `${t.nameEn} Taluka`) : selectedTaluka;
+              })()}
+            </span>
+            <button
+              type="button"
+              onClick={() => {
+                setSelectedTaluka('all');
+                setSelectedPlace(null);
+                handleResetView();
+              }}
+              className="ml-1 px-2 py-0.5 rounded-full bg-white/15 hover:bg-white/25 text-[10px] font-bold text-white transition-colors flex-shrink-0"
+            >
+              {isMr ? 'पुणे जिल्हा ✕' : 'All Pune ✕'}
+            </button>
+          </div>
+        )}
+
+        {/* Floating Golden Taluka Hover Preview Card */}
+        {hoveredTaluka && hoveredTalukaDetails && selectedTaluka !== hoveredTaluka.talukaId && (
+          <div
+            className="absolute z-30 pointer-events-none hidden sm:flex items-center gap-3 p-2.5 rounded-2xl bg-zinc-950/95 border border-amber-400/60 shadow-[0_12px_32px_rgba(245,158,11,0.28)] text-white w-64"
+            style={{
+              left: `clamp(12px, ${Math.round(hoveredTaluka.x + 18)}px, calc(100% - 270px))`,
+              top: `clamp(72px, ${Math.round(hoveredTaluka.y - 36)}px, calc(100% - 110px))`,
+            }}
+          >
+            <img
+              src={
+                hoveredTalukaDetails.centreOfAttraction?.image_url ||
+                '/images/hero-shaniwar-wada.webp'
+              }
+              alt={hoveredTalukaDetails.taluka.nameEn}
+              className="w-12 h-12 rounded-xl object-cover flex-shrink-0 bg-zinc-800 border border-amber-400/30"
+            />
+            <div className="min-w-0 flex-1">
+              <div className="text-xs font-extrabold text-amber-300 truncate">
+                {isMr
+                  ? hoveredTalukaDetails.taluka.nameMr
+                  : `${hoveredTalukaDetails.taluka.nameEn} Taluka`}
+              </div>
+              <div className="text-[10px] font-mono text-white/70 mt-0.5">
+                {hoveredTalukaDetails.destinations.length}{' '}
+                {isMr ? 'प्रमाणित ठिकाणे' : 'verified destinations'}
+              </div>
+              {hoveredTalukaDetails.centreOfAttraction && (
+                <div className="text-[10.5px] text-white/90 font-semibold truncate mt-0.5">
+                  ★{' '}
+                  {isMr && hoveredTalukaDetails.centreOfAttraction.name_mr
+                    ? hoveredTalukaDetails.centreOfAttraction.name_mr
+                    : hoveredTalukaDetails.centreOfAttraction.name}
+                </div>
+              )}
+            </div>
+          </div>
+        )}
 
         {/* Top GTA Game HUD & Compass Tape (Enabled in Radar HUD mode) */}
         {mapUiMode === 'radar' && (
@@ -1043,6 +1120,18 @@ export default function ExperiencePage() {
             <div className="absolute top-3.5 right-3.5 z-20 flex items-center gap-1.5 p-1 rounded-2xl bg-black/85 backdrop-blur-md border border-white/20 shadow-xl font-mono text-xs select-none">
               <button
                 type="button"
+                onClick={() => setCurrentStyle('model')}
+                className={`px-2.5 py-1 rounded-xl transition-all font-semibold flex items-center gap-1 ${
+                  currentStyle === 'model'
+                    ? 'bg-emerald-500 text-black font-bold shadow-md'
+                    : 'text-white/70 hover:text-white'
+                }`}
+                title="3D Pune Taluka Model Only"
+              >
+                <span>{isMr ? '३डी मॉडेल' : '3D MODEL'}</span>
+              </button>
+              <button
+                type="button"
                 onClick={() => setCurrentStyle('satellite')}
                 className={`px-2.5 py-1 rounded-xl transition-all font-semibold flex items-center gap-1 ${
                   currentStyle === 'satellite'
@@ -1093,8 +1182,8 @@ export default function ExperiencePage() {
               </button>
             </div>
 
-            {/* Bottom-Right Navigation Floating Stack */}
-            <div className="absolute bottom-5 right-4 z-20 flex flex-col items-center gap-2 select-none">
+            {/* Bottom-Right Navigation Floating Stack (positioned above Ask Pune AI FAB) */}
+            <div className="absolute bottom-24 right-4 z-20 flex flex-col items-center gap-2 select-none">
               <div className="flex flex-col items-center rounded-2xl bg-black/85 backdrop-blur-md border border-white/20 shadow-xl overflow-hidden">
                 <button
                   type="button"
@@ -1167,7 +1256,7 @@ export default function ExperiencePage() {
             </div>
 
             {/* Bottom-Left Clean Telemetry Badge */}
-            <div className="absolute bottom-5 left-4 z-20 hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-black/85 backdrop-blur-md border border-white/20 text-white/80 shadow-xl font-mono text-[11px] pointer-events-none select-none">
+            <div className="absolute bottom-5 left-4 z-20 hidden lg:flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-black/85 backdrop-blur-md border border-white/20 text-white/80 shadow-xl font-mono text-[11px] pointer-events-none select-none">
               <span className="text-emerald-400 font-bold">
                 {cameraState.centerLat.toFixed(4)}° N, {cameraState.centerLng.toFixed(4)}° E
               </span>
@@ -1218,23 +1307,37 @@ export default function ExperiencePage() {
           </div>
         )}
 
-        {/* Left Floating Search & 15-Taluka Landmark Directory Panel */}
-        <DistrictControlPanel
-          selectedPlace={selectedPlace}
-          selectedCategory={selectedCategory}
-          selectedTaluka={selectedTaluka}
-          searchQuery={searchQuery}
-          customTrailPlaces={customTrailPlaces}
-          onSearchChange={setSearchQuery}
-          onSelectCategory={setSelectedCategory}
-          onSelectTaluka={handleSelectTaluka}
+        {/* Left Floating Search & 15-Taluka Landmark Directory Panel (hidden when TalukaInfoPanel is open) */}
+        {!selectedTalukaDetails && (
+          <DistrictControlPanel
+            selectedPlace={selectedPlace}
+            selectedCategory={selectedCategory}
+            selectedTaluka={selectedTaluka}
+            searchQuery={searchQuery}
+            customTrailPlaces={customTrailPlaces}
+            onSearchChange={setSearchQuery}
+            onSelectCategory={setSelectedCategory}
+            onSelectTaluka={handleSelectTaluka}
+            onSelectPlace={handleSelectPlace}
+            onAddToCustomTrail={handleAddToCustomTrail}
+            onRemoveFromCustomTrail={handleRemoveFromCustomTrail}
+            onDrawCustomTrail={handleDrawCustomTrail}
+            onClearCustomTrail={handleClearCustomTrail}
+            isCollapsed={isCollapsed}
+            onToggleCollapse={() => setIsCollapsed(!isCollapsed)}
+            lang={lang}
+          />
+        )}
+
+        {/* Premium Taluka Information Panel (Overview, Attractions, Geography, Stories of This Land) */}
+        <TalukaInfoPanel
+          details={selectedTalukaDetails}
+          onClose={() => {
+            setSelectedTaluka('all');
+            setSelectedPlace(null);
+            handleResetView();
+          }}
           onSelectPlace={handleSelectPlace}
-          onAddToCustomTrail={handleAddToCustomTrail}
-          onRemoveFromCustomTrail={handleRemoveFromCustomTrail}
-          onDrawCustomTrail={handleDrawCustomTrail}
-          onClearCustomTrail={handleClearCustomTrail}
-          isCollapsed={isCollapsed}
-          onToggleCollapse={() => setIsCollapsed(!isCollapsed)}
           lang={lang}
         />
 
@@ -1322,7 +1425,7 @@ export default function ExperiencePage() {
           onOrbitStop={handleOrbitStop}
           onInspectStop={() => {}}
           lang={lang}
-          className={isTouring ? 'top-28 md:top-24' : 'top-28 md:top-24'}
+          className="bottom-5 left-1/2 -translate-x-1/2"
         />
 
         {/* Bottom-Right Game Camera Controls & Shortcut Guide (Enabled in Radar HUD mode) */}
@@ -1346,14 +1449,6 @@ export default function ExperiencePage() {
           </div>
         )}
       </div>
-
-      {/* ========================================================================= */}
-      {/* CRAWLABLE DISTRICT CATALOG WITH ALL 106 GPS COORDINATES (SEO / ACCESSIBLE)*/}
-      {/* ========================================================================= */}
-      <DistrictDirectoryTable
-        lang={lang}
-        onFocusPlace={handleFocusPlaceFromDirectory}
-      />
     </main>
   );
 }
