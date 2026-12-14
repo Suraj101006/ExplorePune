@@ -52,5 +52,16 @@
       <video:requires_subscription>no</video:requires_subscription>
       <video:live>no</video:live>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://explorepune-guide.vercel.app/images/pune-map-hero.jpg</video:thumbnail_loc>
+      <video:title>Explore Pune — Official 60s Travel &amp; Heritage Launch Film</video:title>
+      <video:description>Official promotional film showcasing Pune heritage monuments, Sahyadri hill forts, 3D district atlas, and smart public transport on Explore Pune.</video:description>
+      <video:content_loc>https://explorepune-guide.vercel.app/videos/explore-pune-full-film.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-02T17:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
   </url>
 </urlset>

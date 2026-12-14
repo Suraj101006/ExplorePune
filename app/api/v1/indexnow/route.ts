@@ -13,6 +13,9 @@ const KEY_LOCATION = `https://${HOST}/${INDEXNOW_KEY}.txt`;
 const CORE_STATIC_ROUTES = [
   `https://${HOST}/`,
   `https://${HOST}/experience`,
+  `https://${HOST}/experience/sinhagad`,
+  `https://${HOST}/sinhagad`,
+  `https://${HOST}/pmpml`,
   `https://${HOST}/destinations`,
   `https://${HOST}/destinations/forts`,
   `https://${HOST}/destinations/heritage`,
@@ -40,10 +43,12 @@ async function getAllCatalogUrls(): Promise<string[]> {
   const urlSet = new Set<string>(CORE_STATIC_ROUTES);
 
   // Try fetching live published places from Firestore with a 1200ms timeout to prevent stalls
+  let timeoutId: ReturnType<typeof setTimeout> | undefined;
   try {
-    const timeoutPromise = new Promise<never>((_, reject) =>
-      setTimeout(() => reject(new Error('Firestore timeout')), 1200)
-    );
+    const timeoutPromise = new Promise<never>((_, reject) => {
+      timeoutId = setTimeout(() => reject(new Error('Firestore timeout')), 1200);
+    });
+    timeoutPromise.catch(() => {});
     const snap = await Promise.race([
       getDocs(collection(db, 'places')),
       timeoutPromise,
@@ -56,6 +61,8 @@ async function getAllCatalogUrls(): Promise<string[]> {
     });
   } catch (err) {
     // Fallback cleanly to verified structured places
+  } finally {
+    if (timeoutId) clearTimeout(timeoutId);
   }
 
   // Baseline structured catalog
