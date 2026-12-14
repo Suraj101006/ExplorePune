@@ -33,7 +33,7 @@ export const KondhaneshwarModal: React.FC<KondhaneshwarModalProps> = ({
               कौंडिण्येश्वर (कोंढाणेश्वर) मंदिर — Hemadpanthi Architecture
             </h2>
             <p className="text-xs text-stone-400 font-mono">
-              Kaundinyeshwar Temple • Primeval Shiva Sanctum • Historical Origin of "Kondhana" Fort
+              Kaundinyeshwar Temple • Primeval Shiva Sanctum • Historical Origin of &ldquo;Kondhana&rdquo; Fort
             </p>
           </div>
           <button
@@ -139,7 +139,7 @@ export const KondhaneshwarModal: React.FC<KondhaneshwarModalProps> = ({
               <Mountain className="w-4 h-4" /> ETYMOLOGY & ORIGIN
             </div>
             <p className="text-xs text-stone-300 leading-relaxed">
-              Dedicated to Sage Kaundinya and Lord Shiva, this shrine is the origin of the fort's ancient name <strong>Kondhana</strong>. It stood as a sacred pilgrimage center for Sahyadri herdsmen and ascetics for centuries before the hill was ever fortified as a military citadel.
+              Dedicated to Sage Kaundinya and Lord Shiva, this shrine is the origin of the fort&apos;s ancient name <strong>Kondhana</strong>. It stood as a sacred pilgrimage center for Sahyadri herdsmen and ascetics for centuries before the hill was ever fortified as a military citadel.
             </p>
           </div>
         </div>

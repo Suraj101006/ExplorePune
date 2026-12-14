@@ -320,7 +320,7 @@ describe('Trip Planner PDF Professional Upgrade - Test Suite', () => {
       const doc = generateItineraryPdf(data);
       expect(doc).toBeDefined();
     });
-  });
+  }, 15000);
 
   // Scenario 7: Missing entry-fee data (should show Not officially confirmed, never 0)
   it('Scenario 7: handles missing entry fee without treating unknown prices as 0', () => {

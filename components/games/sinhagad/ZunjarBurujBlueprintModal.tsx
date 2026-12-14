@@ -154,7 +154,7 @@ export const ZunjarBurujBlueprintModal: React.FC<ZunjarBurujBlueprintModalProps>
               <Flag className="w-4 h-4" /> MILITARY FUNCTION
             </div>
             <p className="text-xs text-stone-300 leading-relaxed">
-              Meaning "The Stubborn Fighter", Zunjar Buruj was built to completely deny any flanking access from the eastern Purandar ridgeline. With sheer drops on both sides, a single small squad of Maratha musketeers could hold off an entire army battalion.
+              Meaning &ldquo;The Stubborn Fighter&rdquo;, Zunjar Buruj was built to completely deny any flanking access from the eastern Purandar ridgeline. With sheer drops on both sides, a single small squad of Maratha musketeers could hold off an entire army battalion.
             </p>
           </div>
         </div>

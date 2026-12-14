@@ -1,5 +1,71 @@
 [
   {
+    "id": "mail_1797269413672_oq4kv",
+    "timestamp": "2026-12-14T17:30:13.672Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 575866",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 575866\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "575866"
+    }
+  },
+  {
+    "id": "mail_1797269398386_xooxm",
+    "timestamp": "2026-12-14T17:29:58.386Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 777117",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 777117\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "777117"
+    }
+  },
+  {
+    "id": "mail_1797269398303_z1hxu",
+    "timestamp": "2026-12-14T17:29:58.303Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 764996",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 764996\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "764996"
+    }
+  },
+  {
+    "id": "mail_1797269004162_2dn5d",
+    "timestamp": "2026-12-14T17:23:24.162Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 471079",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 471079\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "471079"
+    }
+  },
+  {
+    "id": "mail_1797268991273_zapnn",
+    "timestamp": "2026-12-14T17:23:11.273Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 107918",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 107918\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "107918"
+    }
+  },
+  {
+    "id": "mail_1797268991248_umjxr",
+    "timestamp": "2026-12-14T17:23:11.248Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 868051",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 868051\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "868051"
+    }
+  },
+  {
     "id": "mail_1794998729814_36v9k",
     "timestamp": "2026-11-18T10:45:29.814Z",
     "type": "auth_verification_code",

@@ -103,10 +103,10 @@ export const TanajiSamadhiModal: React.FC<TanajiSamadhiModalProps> = ({
             {/* Inscription Banner */}
             <rect x="360" y="170" width="280" height="55" fill="#1e1b18" stroke="#dc2626" strokeWidth="1.5" />
             <text x="375" y="195" fill="#f87171" fontSize="12" fontWeight="bold">
-              "गड आला पण सिंह गेला!"
+              &ldquo;गड आला पण सिंह गेला!&rdquo;
             </text>
             <text x="375" y="213" fill="#cbd5e1" fontSize="9">
-              "The fort is won, but the Lion is lost!" — Shivaji Maharaj
+              &ldquo;The fort is won, but the Lion is lost!&rdquo; — Shivaji Maharaj
             </text>
 
             {/* Dimension Lines */}
@@ -135,7 +135,7 @@ export const TanajiSamadhiModal: React.FC<TanajiSamadhiModalProps> = ({
               <Camera className="w-4 h-4" /> DRONE FRAME 14 CORRELATION
             </div>
             <ul className="text-xs text-stone-300 space-y-1">
-              <li>• Drone Frame 14 displays "DONAGIRICHA KADA"</li>
+              <li>• Drone Frame 14 displays &ldquo;DONAGIRICHA KADA&rdquo;</li>
               <li>• Semicircular bastion directly over the vertical cliff</li>
               <li>• Flight of narrow stone stairs along the bastion flank</li>
               <li>• Sheer vertical Sahyadri basalt dropping into Donje gorge</li>

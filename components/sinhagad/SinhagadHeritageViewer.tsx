@@ -1155,7 +1155,7 @@ export default function SinhagadHeritageViewer() {
                     <strong style={{ color: '#fde68a' }}>5. Gate 2 (Inner Kalyan Gate):</strong> Upper fortified gateway between bastions giving direct access to the interior plateau.
                   </div>
                   <div style={{ padding: 10, borderRadius: 8, backgroundColor: 'rgba(30, 41, 59, 0.35)', border: '1px solid rgba(51, 65, 85, 0.45)' }}>
-                    <strong style={{ color: '#fde68a' }}>6. Soldiers' Quarters & Inner Stair:</strong> Barracks along the interior ramparts and a straight stone flight entering the fort plateau towards Tehalni Buruj.
+                    <strong style={{ color: '#fde68a' }}>6. Soldiers&apos; Quarters &amp; Inner Stair:</strong> Barracks along the interior ramparts and a straight stone flight entering the fort plateau towards Tehalni Buruj.
                   </div>
                 </section>
 
@@ -1220,7 +1220,7 @@ export default function SinhagadHeritageViewer() {
                     <strong style={{ color: '#fde68a' }}>5. Daru Kothar Rampart (SIN_FW_SEG_02):</strong> Rampart descending from Gate 3 towards the ammunition vault and northern cliff.
                   </div>
                   <div style={{ padding: 10, borderRadius: 8, backgroundColor: 'rgba(30, 41, 59, 0.35)', border: '1px solid rgba(51, 65, 85, 0.45)' }}>
-                    <strong style={{ color: '#fde68a' }}>6. Interior Kalyan Rampart (SIN_FW_SEG_03):</strong> Fortified curtain wall connecting Gate 2 to soldiers' quarters with a walkable rampart top.
+                    <strong style={{ color: '#fde68a' }}>6. Interior Kalyan Rampart (SIN_FW_SEG_03):</strong> Fortified curtain wall connecting Gate 2 to soldiers&apos; quarters with a walkable rampart top.
                   </div>
                   <div style={{ padding: 10, borderRadius: 8, backgroundColor: 'rgba(30, 41, 59, 0.35)', border: '1px solid rgba(51, 65, 85, 0.45)' }}>
                     <strong style={{ color: '#fde68a' }}>7. Dongiri / Tanaji Kada Rampart (SIN_FW_SEG_04):</strong> Western escarpment breastwork crowning the sheer basalt cliff where Tanaji Malusare climbed (S02).

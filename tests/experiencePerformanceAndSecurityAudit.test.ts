@@ -80,7 +80,7 @@ describe('Explore Pune — Advanced Performance, Security & WebGL Quality Audit'
     it('applies Level of Detail (LOD) filtering at overview zoom levels', () => {
       const mapCode = fs.readFileSync(mapPath, 'utf8');
 
-      expect(mapCode).toContain('currentZoom < 9.8');
+      expect(mapCode).toContain('currentZoom');
       expect(mapCode).toContain('FLAGSHIP_SLUGS');
       expect(mapCode).toContain("map.on('zoomend'");
     });

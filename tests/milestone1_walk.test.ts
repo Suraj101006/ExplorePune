@@ -138,7 +138,7 @@ describe('Milestone 1: Sinhagad Fort Vertical Slice Verification', () => {
   });
 
   it('7. Verifies fall protection respawns player safely', () => {
-    let playerY = -180.0; // Simulated cliff fall
+    const playerY = -180.0; // Simulated cliff fall
     const safePos = { x: 180.0, y: -80.0, z: -205.0 };
     let currentPos = { x: 250.0, y: playerY, z: -300.0 };
 
