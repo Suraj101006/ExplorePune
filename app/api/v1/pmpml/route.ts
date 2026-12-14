@@ -14,6 +14,7 @@ import {
   getRouteSequenceDetails,
   findNearestStopsWithRoutes,
   planPmpmlJourney,
+  planMultimodalDestinationJourney,
 } from '@/lib/pmpmlNetwork';
 import { isLimited } from '@/lib/rateLimit';
 
@@ -208,6 +209,32 @@ export async function GET(req: NextRequest) {
           action: 'live_status',
           live_tracking: getLiveTrackingStatus(),
           alerts: getServiceAlerts(),
+        });
+      }
+
+      case 'multimodal': {
+        const fromLat = parseFloat(searchParams.get('fromLat') || '');
+        const fromLon = parseFloat(searchParams.get('fromLon') || '');
+        const toLat = parseFloat(searchParams.get('toLat') || '');
+        const toLon = parseFloat(searchParams.get('toLon') || '');
+        const destName = (searchParams.get('destName') || 'Destination').slice(0, 120);
+        if ([fromLat, fromLon, toLat, toLon].some((n) => Number.isNaN(n))) {
+          return NextResponse.json(
+            { success: false, error: 'Valid fromLat, fromLon, toLat, toLon parameters are required.' },
+            { status: 400 }
+          );
+        }
+        const result = planMultimodalDestinationJourney(
+          fromLat,
+          fromLon,
+          toLat,
+          toLon,
+          destName
+        );
+        return NextResponse.json({
+          success: true,
+          action: 'multimodal',
+          ...result,
         });
       }
 

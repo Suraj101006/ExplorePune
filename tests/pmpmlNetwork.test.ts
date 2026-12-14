@@ -5,6 +5,7 @@ import {
   getRouteSequenceDetails,
   findNearestStopsWithRoutes,
   planPmpmlJourney,
+  planMultimodalDestinationJourney,
 } from '@/lib/pmpmlNetwork';
 
 describe('PMPML Public Transport GTFS Network & Journey Planner', () => {
@@ -48,5 +49,39 @@ describe('PMPML Public Transport GTFS Network & Journey Planner', () => {
     const live = getLiveTrackingStatus();
     expect(live.available).toBe(false);
     expect(live.vehicles).toEqual([]);
+  });
+
+  it('plans multimodal PMPML + Pune Metro + Walk journeys accurately across Pune', () => {
+    // 1. Pune Station -> Shaniwar Wada (Metro + Bus available)
+    const cityPlan = planMultimodalDestinationJourney(
+      18.5284,
+      73.8739,
+      18.5196,
+      73.8553,
+      'Shaniwar Wada'
+    );
+    expect(cityPlan.options.some((o) => o.category === 'pmpml_only')).toBe(true);
+    expect(cityPlan.options.some((o) => o.category === 'metro_only')).toBe(true);
+    expect(cityPlan.live_tracking.available).toBe(false);
+
+    // 2. Short walk: Shaniwar Wada -> Dagdusheth Ganpati
+    const shortPlan = planMultimodalDestinationJourney(
+      18.5196,
+      73.8553,
+      18.5164,
+      73.8560,
+      'Dagdusheth Ganpati'
+    );
+    expect(shortPlan.options.some((o) => o.category === 'walk_only')).toBe(true);
+
+    // 3. Distant hill fort: Pune Station -> Sinhagad Fort (no fake direct Metro/bus invented)
+    const fortPlan = planMultimodalDestinationJourney(
+      18.5284,
+      73.8739,
+      18.3663,
+      73.7558,
+      'Sinhagad Fort'
+    );
+    expect(fortPlan.options.some((o) => o.category === 'metro_only')).toBe(false);
   });
 });

@@ -1,5 +1,16 @@
 [
   {
+    "id": "mail_1797270301366_pqjo9",
+    "timestamp": "2026-12-14T17:45:01.366Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 448929",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 448929\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "448929"
+    }
+  },
+  {
     "id": "mail_1797269871346_y0fe5",
     "timestamp": "2026-12-14T17:37:51.346Z",
     "type": "auth_verification_code",
