@@ -446,7 +446,8 @@ export default function DistrictLocationDrawer({
         {/* Explore Destination Detail Page */}
         <Link
           href={`/places/${place.slug}`}
-          className="flex items-center justify-center gap-2 py-3 rounded-2xl bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-[var(--primary-foreground)] text-xs font-bold shadow-md transition-all active:scale-[0.99]"
+          style={{ backgroundColor: '#059669', color: '#ffffff' }}
+          className="flex items-center justify-center gap-2 py-3 rounded-2xl hover:brightness-110 text-xs font-bold shadow-md transition-all active:scale-[0.99]"
         >
           <span>{isMr ? 'संपूर्ण पर्यटन मार्गदर्शक वाचा (VIEW FULL GUIDE)' : 'VIEW COMPLETE DESTINATION GUIDE'}</span>
           <svg className="w-4 h-4 fill-none" viewBox="0 0 24 24" stroke="currentColor">

@@ -317,6 +317,15 @@ export function getTalukaOrRegion(
 ): { id: string; nameEn: string; nameMr: string } {
   const addr = address.toLowerCase();
 
+  // 0. Regional Excursions outside Pune District (e.g. Mahad, Raigad)
+  if (addr.includes('raigad') || addr.includes('mahad') || lng < 73.32) {
+    return {
+      id: 'regional-raigad',
+      nameEn: 'Raigad District (Regional Excursion)',
+      nameMr: 'रायगड जिल्हा (प्रादेशिक सहल)',
+    };
+  }
+
   // 1. Junnar
   if (lat > 19.12 || addr.includes('junnar') || addr.includes('shivneri') || addr.includes('lenyadri') || addr.includes('ozar') || addr.includes('naneghat')) {
     return { id: 'junnar', nameEn: 'Junnar Taluka', nameMr: 'जुन्नर तालुका' };

@@ -1425,7 +1425,11 @@ export default function ExperiencePage() {
           onOrbitStop={handleOrbitStop}
           onInspectStop={() => {}}
           lang={lang}
-          className="bottom-5 left-1/2 -translate-x-1/2"
+          className={
+            selectedTalukaDetails
+              ? 'bottom-5 left-1/2 -translate-x-1/2 hidden lg:flex'
+              : 'bottom-5 left-1/2 -translate-x-1/2'
+          }
         />
 
         {/* Bottom-Right Game Camera Controls & Shortcut Guide (Enabled in Radar HUD mode) */}
