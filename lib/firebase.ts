@@ -15,9 +15,7 @@ const firebaseConfig = {
 
 const hasFirebaseConfig = Boolean(firebaseConfig.apiKey && firebaseConfig.projectId);
 
-if (!hasFirebaseConfig && typeof window === 'undefined') {
-  console.warn('[firebase] NEXT_PUBLIC_FIREBASE_API_KEY / PROJECT_ID not set; skipping eager Firebase client init during build.');
-}
+// Avoid noisy stderr warnings across 146+ static page workers during Next.js production builds
 
 // Singleton Firebase App (build-safe when env vars are not yet injected)
 export const app: FirebaseApp = hasFirebaseConfig

@@ -27,7 +27,11 @@ const OTP_SECRET =
     ? crypto.createHash('sha256').update(process.env.FIREBASE_PRIVATE_KEY).digest('hex')
     : EPHEMERAL_DEV_SECRET);
 
-if (!process.env.OTP_SECRET && process.env.NODE_ENV === 'production') {
+if (
+  !process.env.OTP_SECRET &&
+  process.env.NODE_ENV === 'production' &&
+  process.env.NEXT_PHASE !== 'phase-production-build'
+) {
   console.warn('[authOtpService] OTP_SECRET env var is not set; configure OTP_SECRET in production environment variables.');
 }
 
