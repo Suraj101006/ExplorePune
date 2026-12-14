@@ -84,6 +84,7 @@ import DistrictRegionBar from '@/components/experience/DistrictRegionBar';
 import DistrictControlPanel from '@/components/experience/DistrictControlPanel';
 import DistrictLocationDrawer from '@/components/experience/DistrictLocationDrawer';
 import DistrictTourController from '@/components/experience/DistrictTourController';
+import ExperienceEditorialSections from '@/components/experience/ExperienceEditorialSections';
 import ExperienceTopBar from '@/components/experience/ExperienceTopBar';
 import TalukaInfoPanel from '@/components/experience/TalukaInfoPanel';
 import { getTalukaEnrichedDetails } from '@/lib/experience/talukaShowcaseData';
@@ -956,9 +957,69 @@ export default function ExperiencePage() {
       />
 
       {/* ========================================================================= */}
-      {/* FULL-SCREEN 3D PUNE DISTRICT MODEL MAP (TALUKA PARTITIONS & INTERACTIVE) */}
+      {/* A. CINEMATIC HERO INTRO                                                   */}
+      {/* ========================================================================= */}
+      <section
+        aria-label="Discover Pune Beyond the Map"
+        style={{
+          background: 'linear-gradient(135deg, #060a14 0%, #0b1620 60%, #091318 100%)',
+          borderBottom: '1px solid rgba(251, 191, 36, 0.16)',
+          padding: '28px 20px',
+          color: '#f8fafc',
+        }}
+      >
+        <div
+          style={{
+            maxWidth: 1240,
+            margin: '0 auto',
+            display: 'flex',
+            flexWrap: 'wrap',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: 18,
+          }}
+        >
+          <div style={{ maxWidth: 680 }}>
+            <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#fbbf24', marginBottom: 6 }}>
+              {isMr ? 'पुणे जिल्हा त्रिमितीय भूगोल व वारसा' : '3D Pune District Geographical Atlas'}
+            </div>
+            <h1 style={{ margin: 0, fontSize: 'clamp(26px, 3.6vw, 40px)', fontWeight: 900, letterSpacing: '-0.025em', lineHeight: 1.12, color: '#ffffff' }}>
+              {isMr ? 'नकाशापलीकडचे पुणे अनुभवा' : 'Discover Pune Beyond the Map'}
+            </h1>
+            <p style={{ margin: '10px 0 0', fontSize: 14, color: '#cbd5e1', lineHeight: 1.55 }}>
+              {isMr
+                ? 'वास्तविक भौगोलिक प्रवासाद्वारे पुणे जिल्ह्याचे निसर्गसौंदर्य, इतिहास, गड-किल्ले आणि लपलेली पर्यटनस्थळे अनुभवा.'
+                : 'Explore the landscapes, history, forts and hidden destinations of Pune district through an immersive geographical journey.'}
+            </p>
+          </div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10 }}>
+            <button
+              type="button"
+              onClick={() => {
+                document.getElementById('pune-3d-map')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+              style={{
+                background: '#d97706',
+                color: '#060a14',
+                fontWeight: 800,
+                fontSize: 13,
+                padding: '11px 18px',
+                borderRadius: 12,
+                border: 'none',
+                cursor: 'pointer',
+              }}
+            >
+              {isMr ? '३डी नकाशा पहा ↓' : 'Explore Pune Map ↓'}
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================================= */}
+      {/* B. FULL-SCREEN 3D PUNE DISTRICT MODEL MAP (TALUKA PARTITIONS & DEM)       */}
       {/* ========================================================================= */}
       <div
+        id="pune-3d-map"
         className="relative w-full bg-zinc-950 overflow-hidden select-none"
         style={{ height: 'calc(100vh - 64px)', minHeight: '620px' }}
       >
@@ -1453,6 +1514,9 @@ export default function ExperiencePage() {
           </div>
         )}
       </div>
+
+      {/* C–F. Heritage, Natural Landscapes, Historical Storytelling & Explore More */}
+      <ExperienceEditorialSections allPlaces={allPlaces} lang={lang} />
     </main>
   );
 }

@@ -99,8 +99,10 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
 
     const [loading, setLoading] = useState(true);
     const [loadError, setLoadError] = useState<string | null>(null);
+    const [webglUnsupported, setWebglUnsupported] = useState(false);
     const [talukaList, setTalukaList] = useState<Array<{ id: string; name: string }>>([]);
     const [demReady, setDemReady] = useState(false);
+    const prefersReducedMotionRef = useRef(false);
 
     // Mutable Three.js refs
     const sceneRef = useRef<THREE.Scene | null>(null);
@@ -141,6 +143,13 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
 
     const animateCameraTo = useCallback(
       (pos: THREE.Vector3, look: THREE.Vector3, onDone?: () => void) => {
+        if (prefersReducedMotionRef.current && cameraRef.current && controlsRef.current) {
+          cameraRef.current.position.copy(pos);
+          controlsRef.current.target.copy(look);
+          controlsRef.current.update();
+          onDone?.();
+          return;
+        }
         camAnimRef.current = {
           active: true,
           targetPos: pos.clone(),
@@ -338,6 +347,28 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
 
       let disposed = false;
       let animFrameId = 0;
+
+      if (typeof window !== 'undefined' && window.matchMedia) {
+        prefersReducedMotionRef.current = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      }
+
+      // Check WebGL availability gracefully before creating renderer
+      try {
+        const testCanvas = document.createElement('canvas');
+        const gl =
+          testCanvas.getContext('webgl2') ||
+          testCanvas.getContext('webgl') ||
+          testCanvas.getContext('experimental-webgl');
+        if (!gl) {
+          setWebglUnsupported(true);
+          setLoading(false);
+          return;
+        }
+      } catch {
+        setWebglUnsupported(true);
+        setLoading(false);
+        return;
+      }
 
       const width = host.clientWidth || 1024;
       const height = host.clientHeight || 640;
@@ -778,7 +809,30 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
 
     return (
       <div ref={containerRef} className="relative h-full w-full overflow-hidden bg-[#060a14] select-none">
-        <div ref={canvasHostRef} className="h-full w-full" />
+        <div ref={canvasHostRef} className="h-full w-full" style={{ touchAction: 'none' }} />
+
+        {webglUnsupported && (
+          <div className="absolute inset-0 z-30 flex flex-col items-center justify-center bg-[#060a14] p-6 text-center text-white overflow-y-auto">
+            <h3 className="text-base font-bold text-amber-300 mb-1">
+              Pune District Interactive Atlas (Static Fallback)
+            </h3>
+            <p className="text-xs text-white/70 max-w-md mb-4">
+              WebGL 3D acceleration is unavailable on this device. Select any Pune District Taluka below to explore its destinations:
+            </p>
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 max-w-xl w-full">
+              {PUNE_TALUKAS.map((t) => (
+                <button
+                  key={t.id}
+                  type="button"
+                  onClick={() => onTalukaSelectRef.current?.(t)}
+                  className="rounded-xl border border-amber-400/30 bg-slate-900/90 px-3 py-2 text-xs font-semibold text-amber-100 hover:bg-amber-500/20"
+                >
+                  {t.nameEn}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* Projected Taluka Name Labels */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden">

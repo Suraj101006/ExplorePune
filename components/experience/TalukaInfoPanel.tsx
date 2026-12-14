@@ -296,6 +296,31 @@ export default function TalukaInfoPanel({
             <div className="p-3 text-[11.5px] text-white/70 leading-relaxed">
               {isMr ? geo.video.descriptionMr : geo.video.descriptionEn}
             </div>
+            {mostVisited.length > 0 && (
+              <div className="px-3 pb-3">
+                <div className="text-[10px] font-mono uppercase tracking-wider text-amber-300/80 mb-1.5">
+                  {isMr ? 'निवडक छायाचित्रे' : 'Curated Taluka Gallery'}
+                </div>
+                <div className="grid grid-cols-3 gap-1.5">
+                  {mostVisited.slice(0, 3).map((p) => (
+                    <button
+                      key={p.slug}
+                      type="button"
+                      onClick={() => onSelectPlace(p)}
+                      className="group relative aspect-[4/3] overflow-hidden rounded-lg border border-white/10"
+                      title={p.name}
+                    >
+                      <img
+                        src={p.image_url || '/images/hero-shaniwar-wada.webp'}
+                        alt={p.name}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform group-hover:scale-105"
+                      />
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         </section>
       </div>
