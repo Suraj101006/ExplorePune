@@ -383,6 +383,15 @@ export default function LoginPage() {
       return;
     }
 
+    if (!auth) {
+      setErr(
+        isMr
+          ? 'फायरबेस ऑथेंटिकेशन कॉन्फिगर केलेले नाही. कृपया नंतर प्रयत्न करा.'
+          : 'Authentication service is not configured yet (missing Firebase Web SDK keys).'
+      );
+      return;
+    }
+
     setBusy(true);
     try {
       try {
@@ -550,6 +559,14 @@ export default function LoginPage() {
       } catch {}
 
       // Step B: Email verified! Create the authenticated Firebase user
+      if (!auth) {
+        setErr(
+          isMr
+            ? 'फायरबेस ऑथेंटिकेशन कॉन्फिगर केलेले नाही.'
+            : 'Authentication service is not configured yet (missing Firebase Web SDK keys).'
+        );
+        return;
+      }
       try {
         await setPersistence(auth, rememberMe ? browserLocalPersistence : browserSessionPersistence);
         const { user } = await createUserWithEmailAndPassword(auth, email.trim(), pw);
@@ -610,6 +627,15 @@ export default function LoginPage() {
     }
 
     const fullPhoneNumber = `${countryCode}${cleanPhone}`;
+
+    if (!auth) {
+      setErr(
+        isMr
+          ? 'मोबाईल OTP लॉगिन सेवा सध्या कॉन्फिगर केलेली नाही (Firebase Web SDK की उपलब्ध नाहीत).'
+          : 'Phone OTP authentication is not configured in this environment (missing Firebase Web SDK keys).'
+      );
+      return;
+    }
 
     setBusy(true);
     try {
@@ -718,6 +744,14 @@ export default function LoginPage() {
   // =========================================================================
   async function googleSignIn() {
     clearNotices();
+    if (!auth) {
+      setErr(
+        isMr
+          ? 'Google लॉगिन सेवा सध्या कॉन्फिगर केलेली नाही.'
+          : 'Google sign-in is not configured in this environment (missing Firebase Web SDK keys).'
+      );
+      return;
+    }
     setGoogleBusy(true);
     try {
       try {
@@ -759,6 +793,15 @@ export default function LoginPage() {
         isMr
           ? 'कृपया तुमचा नोंदणीकृत ईमेल पत्ता प्रविष्ट करा.'
           : 'Please enter a valid registered email address.'
+      );
+      return;
+    }
+
+    if (!auth) {
+      setErr(
+        isMr
+          ? 'पासवर्ड रीसेट सेवा सध्या कॉन्फिगर केलेली नाही.'
+          : 'Password reset is unavailable (missing Firebase Web SDK keys).'
       );
       return;
     }
