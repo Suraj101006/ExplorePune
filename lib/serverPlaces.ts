@@ -29,11 +29,14 @@ export async function getCachedPlacesData() {
     ? ALL_STRUCTURED_PLACES.map((p) => ({ ...p, status: 'published' }))
     : [];
 
+  let timeoutId: ReturnType<typeof setTimeout> | undefined;
   try {
     // Query both collections in parallel with a fast 1500ms safety timeout to prevent cold-start stalls
-    const timeoutPromise = new Promise<never>((_, reject) =>
-      setTimeout(() => reject(new Error('Firestore fetch timeout')), 1500)
-    );
+    const timeoutPromise = new Promise<never>((_, reject) => {
+      timeoutId = setTimeout(() => reject(new Error('Firestore fetch timeout')), 1500);
+    });
+    // Prevent unhandled rejection if Firestore throws synchronously before Promise.race settles
+    timeoutPromise.catch(() => {});
 
     const [catsSnap, placesSnap] = await Promise.race([
       Promise.all([
@@ -62,6 +65,8 @@ export async function getCachedPlacesData() {
     }
   } catch (err) {
     // Clean, instant fallback to verified structured dataset
+  } finally {
+    if (timeoutId) clearTimeout(timeoutId);
   }
 
   cachedPlaces = allPlaces;

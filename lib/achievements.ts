@@ -805,16 +805,17 @@ export function buildEvaluationContext(
       memoriesWithPhotosCount += 1;
     }
 
-    // Weekend evaluation
+    // Weekend evaluation (timezone-independent Saturday-key pairing)
     if (v.visited_at) {
       const d = new Date(v.visited_at);
       if (!isNaN(d.getTime())) {
-        const day = d.getDay(); // 0 is Sunday, 6 is Saturday
-        if (day === 0 || day === 6) {
-          // Compute a unique key for this weekend (e.g. Year-WeekNumber)
-          const startOfYear = new Date(d.getFullYear(), 0, 1);
-          const weekNo = Math.ceil(((d.getTime() - startOfYear.getTime()) / 86400000 + startOfYear.getDay() + 1) / 7);
-          weekendKeys.add(`${d.getFullYear()}-W${weekNo}`);
+        const utcDay = d.getUTCDay(); // 0 is Sunday, 6 is Saturday
+        if (utcDay === 0 || utcDay === 6) {
+          // Map both Saturday and Sunday of the same weekend to that Saturday's YYYY-MM-DD
+          const saturdayMs = d.getTime() - (utcDay === 0 ? 86400000 : 0);
+          const sat = new Date(saturdayMs);
+          const satKey = `${sat.getUTCFullYear()}-${String(sat.getUTCMonth() + 1).padStart(2, '0')}-${String(sat.getUTCDate()).padStart(2, '0')}`;
+          weekendKeys.add(satKey);
         }
       }
     }
