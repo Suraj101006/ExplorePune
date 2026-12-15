@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Explore Pune',
+  title: 'Terms of Service',
   description:
     'Terms of service, community discussion guidelines, travel safety disclaimers, and user obligations for Explore Pune.',
   alternates: {

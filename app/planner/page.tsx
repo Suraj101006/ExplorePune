@@ -37,7 +37,7 @@ import { X as LucideX, Plus as LucidePlus } from 'lucide-react';
 // Automatically respects prefers-reduced-motion
 // =========================================================================
 function useCountUp(endVal: number, durationMs = 750, active = true): number {
-  const [val, setVal] = useState(0);
+  const [val, setVal] = useState(active ? endVal : 0);
 
   useEffect(() => {
     if (!active || endVal === 0) {
@@ -489,8 +489,17 @@ export default function PlannerPage() {
 
   // Active Plan Statistics Calculation (Distance, Duration, Cost)
   const totalStopsInPlan = activePlan?.stops?.length || 0;
-  const rawDuration = activePlan?.totalDurationMinutes || duration;
-  const rawCost = activePlan?.knownCost || 0;
+  const summedStopsDuration = activePlan?.stops?.length
+    ? activePlan.stops.reduce(
+        (sum: number, s: any) => sum + (Number(s.travelMinutes) || 0) + (Number(s.visitMinutes) || 0),
+        0
+      )
+    : 0;
+  const rawDuration = summedStopsDuration > 0 ? summedStopsDuration : activePlan?.totalDurationMinutes || duration;
+
+  const rawCost = activePlan?.stops?.length
+    ? activePlan.stops.reduce((sum: number, s: any) => sum + (Number(s.entryCost) || 0), 0)
+    : activePlan?.knownCost || 0;
 
   // Approximate total distance in km using stop coordinates
   const calculatedTotalKm = useMemo(() => {
@@ -623,11 +632,15 @@ export default function PlannerPage() {
     setTimeout(() => {
       const remainingStops = activePlan.stops.filter((s: any) => s.placeId !== placeId);
       const rescheduled = recalculateScheduleTimes(remainingStops);
+      const summedDuration = rescheduled.reduce(
+        (sum: number, s: any) => sum + (Number(s.travelMinutes) || 0) + (Number(s.visitMinutes) || 0),
+        0
+      );
       const updatedPlan = {
         ...activePlan,
         stops: rescheduled,
-        totalDurationMinutes: Math.max(30, (activePlan.totalDurationMinutes || 180) - 45),
-        knownCost: remainingStops.reduce((sum: number, s: any) => sum + (s.entryCost || 0), 0),
+        totalDurationMinutes: summedDuration,
+        knownCost: rescheduled.reduce((sum: number, s: any) => sum + (Number(s.entryCost) || 0), 0),
       };
 
       if (result?.plans && result.plans.length > 0) {
@@ -689,11 +702,15 @@ export default function PlannerPage() {
 
     const newStops = [...(activePlan.stops || []), newStop];
     const rescheduled = recalculateScheduleTimes(newStops);
+    const summedDuration = rescheduled.reduce(
+      (sum: number, s: any) => sum + (Number(s.travelMinutes) || 0) + (Number(s.visitMinutes) || 0),
+      0
+    );
     const updatedPlan = {
       ...activePlan,
       stops: rescheduled,
-      totalDurationMinutes: (activePlan.totalDurationMinutes || 180) + 65,
-      knownCost: (activePlan.knownCost || 0) + (place.entry_fee || 0),
+      totalDurationMinutes: summedDuration,
+      knownCost: rescheduled.reduce((sum: number, s: any) => sum + (Number(s.entryCost) || 0), 0),
     };
 
     if (result?.plans && result.plans.length > 0) {

@@ -395,6 +395,35 @@ export function evaluateNewsArticle(
     return { accepted: false, reason: 'rumor_or_clickbait' };
   }
 
+  // 2b. Non-Tourism Civic/Crime/Court/Medical/Political Exclusion Filter
+  const nonTourismExclusions = [
+    'medical college',
+    'ed probe',
+    'enforcement directorate',
+    'high court',
+    'supreme court',
+    'bail plea',
+    'murder',
+    'robbery',
+    'bribe',
+    'scam',
+    'neet',
+    'jee',
+    'upsc',
+    'mpsc',
+    'exam result',
+    'stock market',
+    'ipl',
+    'election',
+    'bjp',
+    'congress',
+    'shiv sena',
+  ];
+  const combinedTextLower = combinedText.toLowerCase();
+  if (nonTourismExclusions.some((term) => combinedTextLower.includes(term))) {
+    return { accepted: false, reason: 'not_tourism_relevant' };
+  }
+
   // 3. Exact Destination Relevance
   if (!isItemRelevantToDestination(combinedText, profile)) {
     return { accepted: false, reason: 'not_relevant' };

@@ -101,8 +101,13 @@ export default function AppFooter() {
           }}
         >
           <div style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--muted)' }}>
-            {isMr ? 'अधिकृत पर्यटन व वारसा दुवे' : 'Official Heritage & Tourism Portals'}
+            {isMr ? 'शासकीय पर्यटन व वाहतूक दुवे (बाह्य)' : 'External Government & Transit Portals'}
           </div>
+          <p style={{ margin: 0, fontSize: 11.5, color: 'var(--muted)' }}>
+            {isMr
+              ? 'स्वतंत्र मार्गदर्शक — ASI, MTDC, PMC किंवा PMPML शी संलग्न नाही.'
+              : 'Independent guide — not affiliated with ASI, MTDC, PMC, or PMPML.'}
+          </p>
           <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap', fontSize: 12.5 }}>
             <a
               href="https://maharashtratourism.gov.in/"
@@ -245,7 +250,7 @@ export default function AppFooter() {
         >
           <div>
             <strong style={{ color: 'var(--ink-secondary)', fontWeight: 600 }}>
-              @ 2026 right reserved to ExplorePune team
+              © 2026 Explore Pune. All rights reserved.
             </strong>{' '}
             • Suraj Dhok, Sahil Jadhav & Ishan Kakade
           </div>

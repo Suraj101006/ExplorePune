@@ -147,7 +147,7 @@ export default function EmergencyHelplineModal() {
         title={isMr ? 'पुणे आपत्कालीन व प्रवासी हेल्पलाइन' : 'Pune Tourist & Emergency Helplines'}
       >
         <span>🚨</span>
-        <span className="hide-on-compact-desktop">{isMr ? 'मदत व हेल्पलाइन' : 'Helplines'}</span>
+        <span className="hide-on-compact-desktop">{isMr ? 'हेल्पलाइन · ११२' : 'Helplines · 112'}</span>
       </button>
 
       {/* Modal Backdrop */}

@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://explorepune-guide.vercel.app';
 
 export const metadata: Metadata = {
-  title: '3D Pune District Experience & Interactive Taluka Atlas | Explore Pune',
+  title: '3D Pune District Experience & Interactive Taluka Atlas',
   description:
     'Explore Pune district in interactive 3D Copernicus/SRTM DEM terrain. Discover all 15 talukas, Sahyadri forts, rivers, heritage monuments, and 106 verified destinations.',
   alternates: {

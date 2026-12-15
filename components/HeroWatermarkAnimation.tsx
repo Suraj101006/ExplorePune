@@ -36,7 +36,7 @@ export default function HeroWatermarkAnimation() {
         </div>
 
         <div className="hero-pune-cultural-sub">
-          {isMr ? 'आमचं पुणे, आमचा वारसा' : 'Official Pune Heritage & Field Archive'}
+          {isMr ? 'आमचं पुणे, आमचा वारसा' : 'Independent Pune Heritage & Field Guide'}
         </div>
       </div>
     </div>

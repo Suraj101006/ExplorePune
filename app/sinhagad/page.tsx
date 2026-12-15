@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import SinhagadHeritageViewer from '@/components/sinhagad/SinhagadHeritageViewer';
 
 export const metadata: Metadata = {
-  title: 'Sinhagad Fort 3D Digital Reconstruction | Pune Darwaza & Terrain | Explore Pune',
+  title: 'Sinhagad Fort 3D Digital Reconstruction — Pune Darwaza & Terrain',
   description:
     'Experience an independent, geographically accurate 3D heritage reconstruction of Sinhagad Fort (Kondhana). Explore Pune Darwaza and Sahyadri terrain in first person.',
   keywords: [

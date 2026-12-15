@@ -112,7 +112,7 @@ export default function AboutPage() {
               color: '#ffffff',
             }}
           >
-            {isMr ? 'पुणे पर्यटन व सांस्कृतिक वारसा' : 'Official Heritage Portal'}
+            {isMr ? 'पुणे पर्यटन व सांस्कृतिक वारसा' : 'Independent Heritage Guide'}
           </div>
         </div>
         <h1 style={{ fontSize: 'clamp(28px, 4vw, 42px)', margin: '0 0 12px', color: '#ffffff', fontWeight: 800 }}>
@@ -449,66 +449,55 @@ export default function AboutPage() {
           <h3 style={{ fontSize: 18, color: 'var(--ink)', fontWeight: 800, marginTop: 0, marginBottom: 10 }}>
             📬 {isMr ? 'आमच्याशी संपर्क साधा (Direct Contact Emails)' : 'Contact the Explore Pune Team'}
           </h3>
-          <p style={{ fontSize: 14, margin: '0 0 16px', lineHeight: 1.6 }}>
+          <p style={{ margin: '0 0 16px', fontSize: 14.5, lineHeight: 1.6, color: 'var(--ink-secondary)' }}>
             {isMr
-              ? 'आपल्याकडे नवीन ठिकाणाची माहिती, वेळेत दुरुस्ती, सहकार्य अथवा तांत्रिक मदतीसाठी आमच्याशी खालील ईमेल पत्त्यांवर थेट संपर्क साधा:'
-              : 'For suggestions, historical corrections, partnership proposals, or technical inquiries, reach out directly to our founders:'}
+              ? 'सुधारणा, ऐतिहासिक नोंदी दुरुस्ती, तांत्रिक सहाय्य किंवा सूचनांसाठी आमच्या अधिकृत प्रकल्प संपर्क पत्त्यावर संपर्क साधा:'
+              : 'For historical corrections, venue hour updates, accessibility feedback, or partnership inquiries, contact the Explore Pune editorial desk:'}
           </p>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 16 }}>
-            <div style={{ background: 'var(--card)', border: '1px solid var(--border)', borderRadius: 12, padding: 16, display: 'flex', gap: 14, alignItems: 'center' }}>
-              <img
-                src="/images/team/suraj-dhok.jpg"
-                alt="Suraj Dhok"
-                style={{ width: 64, height: 64, borderRadius: '50%', objectFit: 'cover', objectPosition: '50% 8%', border: '2.5px solid #a7f3d0', boxShadow: '0 3px 8px rgba(4, 120, 87, 0.18)', imageRendering: '-webkit-optimize-contrast', flexShrink: 0 }}
-              />
-              <div>
-                <strong style={{ display: 'block', fontSize: 15.5, color: '#047857' }}>Suraj Dhok</strong>
-                <span style={{ fontSize: 12.5, color: 'var(--muted)' }}>Technical Architecture & Systems</span>
+          <div
+            style={{
+              background: 'var(--card)',
+              border: '1px solid var(--border)',
+              borderRadius: 12,
+              padding: 20,
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              flexWrap: 'wrap',
+              gap: 16,
+            }}
+          >
+            <div>
+              <strong style={{ display: 'block', fontSize: 16, color: 'var(--primary)' }}>
+                {isMr ? 'एक्सप्लोर पुणे संपादकीय व तांत्रिक संघ' : 'Explore Pune Editorial & Support Desk'}
+              </strong>
+              <span style={{ fontSize: 13, color: 'var(--muted)' }}>
+                Suraj Dhok • Sahil Jadhav • Ishan Kakade
+              </span>
+              <div style={{ marginTop: 6 }}>
                 <a
-                  href="mailto:surajdhok1010@gmail.com"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 6, marginTop: 4, fontSize: 13.5, color: '#047857', fontWeight: 800, textDecoration: 'underline' }}
+                  href="mailto:explorepune232@gmail.com"
+                  style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 14, color: 'var(--primary)', fontWeight: 800, textDecoration: 'underline' }}
                 >
-                  ✉️ surajdhok1010@gmail.com
+                  ✉️ explorepune232@gmail.com
                 </a>
               </div>
             </div>
-
-            <div style={{ background: 'var(--card)', border: '1px solid var(--border)', borderRadius: 12, padding: 16, display: 'flex', gap: 14, alignItems: 'center' }}>
-              <img
-                src="/images/team/sahil-jadhav.jpg"
-                alt="Sahil Jadhav"
-                style={{ width: 64, height: 64, borderRadius: '50%', objectFit: 'cover', objectPosition: '50% 12%', border: '2.5px solid #bfdbfe', boxShadow: '0 3px 8px rgba(29, 78, 216, 0.18)', imageRendering: '-webkit-optimize-contrast', flexShrink: 0 }}
-              />
-              <div>
-                <strong style={{ display: 'block', fontSize: 15.5, color: '#1d4ed8' }}>Sahil Jadhav</strong>
-                <span style={{ fontSize: 12.5, color: 'var(--muted)' }}>Product & Community Outreach</span>
-                <a
-                  href="mailto:sj176644@gmail.com"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 6, marginTop: 4, fontSize: 13.5, color: '#1d4ed8', fontWeight: 800, textDecoration: 'underline' }}
-                >
-                  ✉️ sj176644@gmail.com
-                </a>
-              </div>
-            </div>
-
-            <div style={{ background: 'var(--card)', border: '1px solid var(--border)', borderRadius: 12, padding: 16, display: 'flex', gap: 14, alignItems: 'center' }}>
-              <img
-                src="/images/team/ishan-kakade.jpg"
-                alt="Ishan Kakade"
-                style={{ width: 64, height: 64, borderRadius: '50%', objectFit: 'cover', objectPosition: '50% 10%', border: '2.5px solid #fde68a', boxShadow: '0 3px 8px rgba(180, 83, 9, 0.18)', imageRendering: '-webkit-optimize-contrast', flexShrink: 0 }}
-              />
-              <div>
-                <strong style={{ display: 'block', fontSize: 15.5, color: '#b45309' }}>Ishan Kakade</strong>
-                <span style={{ fontSize: 12.5, color: 'var(--muted)' }}>Quality Assurance (QA) Testing & Documentation</span>
-                <a
-                  href="mailto:1ishankakade@gmail.com"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 6, marginTop: 4, fontSize: 13.5, color: '#b45309', fontWeight: 800, textDecoration: 'underline' }}
-                >
-                  ✉️ 1ishankakade@gmail.com
-                </a>
-              </div>
-            </div>
+            <Link
+              href="/#feedback"
+              style={{
+                padding: '9px 16px',
+                borderRadius: 8,
+                background: 'var(--primary)',
+                color: '#ffffff',
+                fontWeight: 700,
+                fontSize: 13,
+                textDecoration: 'none',
+              }}
+            >
+              {isMr ? 'चूक किंवा सुधारणा कळवा ↗' : 'Report an Error / Send Feedback ↗'}
+            </Link>
           </div>
         </section>
       </article>

@@ -97,7 +97,7 @@ export default function AppHeader() {
 
               {/* Dark / Light Theme Toggle Key & Button */}
               <div className="nav-util-item">
-                <ThemeToggle />
+                <ThemeToggle showShortcutBadge={false} />
               </div>
 
               {/* User Sign-In / Account & Logout */}

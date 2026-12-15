@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'My Account & Preferences | Explore Pune',
+  title: 'My Account & Preferences',
   description: 'Manage your profile, saved itineraries, and travel preferences.',
   robots: {
     index: false,

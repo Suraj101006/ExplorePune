@@ -1085,7 +1085,7 @@ export default function LoginPage() {
               <div className="auth-showcase-pill">
                 <Compass size={14} />
                 <span>
-                  {isMr ? 'अधिकृत पुणे वारसा सदस्यत्व' : 'Official Pune Heritage Pass'}
+                  {isMr ? 'एक्सप्लोर पुणे वारसा सदस्यत्व' : 'Explore Pune Explorer Pass'}
                 </span>
               </div>
 

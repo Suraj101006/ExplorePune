@@ -76,6 +76,13 @@ const HISTORICAL_TIMELINE = [
   },
 ];
 
+function truncateAtWord(text: string, maxLen = 125): string {
+  if (!text || text.length <= maxLen) return text;
+  const sliced = text.slice(0, maxLen);
+  const lastSpace = sliced.lastIndexOf(' ');
+  return `${(lastSpace > 60 ? sliced.slice(0, lastSpace) : sliced).trim()}…`;
+}
+
 export default function ExperienceEditorialSections({
   allPlaces,
   lang,
@@ -161,7 +168,7 @@ export default function ExperienceEditorialSections({
                     {isMr && place.name_mr ? place.name_mr : place.name}
                   </h3>
                   <p style={{ margin: 0, fontSize: 13, color: '#94a3b8', lineHeight: 1.5, flex: 1 }}>
-                    {(isMr && place.description_mr ? place.description_mr : place.description).slice(0, 125)}...
+                    {truncateAtWord(isMr && place.description_mr ? place.description_mr : place.description, 125)}
                   </p>
                   <Link
                     href={`/places/${place.slug}`}
@@ -227,7 +234,7 @@ export default function ExperienceEditorialSections({
                     {isMr && place.name_mr ? place.name_mr : place.name}
                   </h3>
                   <p style={{ margin: 0, fontSize: 13, color: '#94a3b8', lineHeight: 1.5, flex: 1 }}>
-                    {(isMr && place.description_mr ? place.description_mr : place.description).slice(0, 125)}...
+                    {truncateAtWord(isMr && place.description_mr ? place.description_mr : place.description, 125)}
                   </p>
                   <Link
                     href={`/places/${place.slug}`}

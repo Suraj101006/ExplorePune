@@ -3,7 +3,7 @@ import { getAllPlaces } from '@/lib/experience/selectors';
 import PmpmlTransportHub from '@/components/pmpml/PmpmlTransportHub';
 
 export const metadata: Metadata = {
-  title: 'PMPML Bus Routes, Stops & Journey Planner | Explore Pune',
+  title: 'PMPML Bus Routes, Stops & Journey Planner',
   description:
     'Search 315 verified PMPML bus routes, 6,745 bus stops with GPS coordinates, route-wise stop sequences, depots, and tourist bus connections across Pune.',
   alternates: {

@@ -54,7 +54,17 @@ const PlaceMap = dynamic(() => import('@/components/PlaceMapWrapper'), {
         <strong style={{ display: 'block', color: 'var(--ink)', fontSize: 14, marginBottom: 2 }}>
           Interactive Map &amp; GPS Coordinates
         </strong>
-        <span style={{ fontSize: 12, color: 'var(--muted)' }}>Loading high-precision OpenStreetMap layer…</span>
+        <span style={{ fontSize: 12, color: 'var(--muted)', display: 'block', marginBottom: 6 }}>
+          Loading high-precision OpenStreetMap layer…
+        </span>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Pune+Maharashtra"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{ fontSize: 12, color: 'var(--primary)', fontWeight: 700, textDecoration: 'underline' }}
+        >
+          Open in Google Maps ↗
+        </a>
       </div>
     </div>
   ),
@@ -101,7 +111,15 @@ const TransitRouteMap = dynamic(() => import('@/components/TransitRouteMap'), {
         <strong style={{ display: 'block', color: 'var(--ink)', fontSize: 14, marginBottom: 2 }}>
           Public Transit Geometry
         </strong>
-        <span style={{ fontSize: 12, color: 'var(--muted)' }}>Calculating PMPML &amp; Metro corridor…</span>
+        <span style={{ fontSize: 12, color: 'var(--muted)', display: 'block', marginBottom: 6 }}>
+          Calculating PMPML &amp; Metro corridor…
+        </span>
+        <Link
+          href="/pmpml"
+          style={{ fontSize: 12, color: 'var(--primary)', fontWeight: 700, textDecoration: 'underline' }}
+        >
+          Browse PMPML Directory ↗
+        </Link>
       </div>
     </div>
   ),
@@ -881,41 +899,85 @@ export default function PlaceDetailClient({
           )}
 
           {/* Free Live Operating Status & Directional Compass Banner */}
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              gap: 12,
-              flexWrap: 'wrap',
-              margin: '14px 0 16px',
-              padding: '10px 14px',
-              borderRadius: 'var(--radius-sm)',
-              background: opStatus.isOpen ? '#f0fdf4' : '#fef2f2',
-              border: `1px solid ${opStatus.isOpen ? '#bbf7d0' : '#fecaca'}`,
-            }}
-          >
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-              <span className={`status-badge ${opStatus.badgeClass}`}>
-                <span style={{ fontSize: 9 }}>{opStatus.isOpen ? '🟢' : '🔴'}</span>
-                <span>{isMr ? opStatus.statusTextMr : opStatus.statusTextEn}</span>
-              </span>
-              <span style={{ fontSize: '13px', color: 'var(--ink-secondary)', fontWeight: 500 }}>
-                {isMr ? opStatus.detailMr : opStatus.detailEn}
-              </span>
-            </div>
+          {(() => {
+            const isLiveClosed = liveStatus?.status === 'closed';
+            const isLiveRestricted = liveStatus?.status === 'restricted';
+            const effectiveOpen = isLiveClosed ? false : opStatus.isOpen;
+            const bannerBg = isLiveClosed
+              ? '#fef2f2'
+              : isLiveRestricted
+              ? '#fffbeb'
+              : effectiveOpen
+              ? '#f0fdf4'
+              : '#fef2f2';
+            const bannerBorder = isLiveClosed
+              ? '#fecaca'
+              : isLiveRestricted
+              ? '#fde68a'
+              : effectiveOpen
+              ? '#bbf7d0'
+              : '#fecaca';
+            const badgeText = isLiveClosed
+              ? isMr
+                ? 'आज बंद (अधिकृत सूचना)'
+                : 'Closed Today (Advisory)'
+              : isLiveRestricted
+              ? isMr
+                ? 'मर्यादित प्रवेश (नियमावली लागू)'
+                : 'Restricted / Conditional Entry'
+              : isMr
+              ? opStatus.statusTextMr
+              : opStatus.statusTextEn;
+            const detailText = isLiveClosed
+              ? isMr
+                ? liveStatus?.headlineMr || opStatus.detailMr
+                : liveStatus?.headlineEn || opStatus.detailEn
+              : isLiveRestricted
+              ? isMr
+                ? `${opStatus.detailMr} • रात्री किंवा वन विभागाच्या निर्बंधांदरम्यान प्रवेश बंद`
+                : `${opStatus.detailEn} • Standing restrictions apply outside permitted hours`
+              : isMr
+              ? opStatus.detailMr
+              : opStatus.detailEn;
 
-            {/* Travel Compass Micro-Interaction (Requirement 10) */}
-            <div style={{ flexShrink: 0 }}>
-              <TravelCompass
-                latitude={place.latitude}
-                longitude={place.longitude}
-                targetName={primaryName}
-                isMarathi={isMr}
-                size={34}
-              />
-            </div>
-          </div>
+            return (
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: 12,
+                  flexWrap: 'wrap',
+                  margin: '14px 0 16px',
+                  padding: '10px 14px',
+                  borderRadius: 'var(--radius-sm)',
+                  background: bannerBg,
+                  border: `1px solid ${bannerBorder}`,
+                }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+                  <span className={`status-badge ${isLiveClosed ? 'closed' : isLiveRestricted ? 'restricted' : opStatus.badgeClass}`}>
+                    <span style={{ fontSize: 9 }}>{isLiveClosed ? '🔴' : isLiveRestricted ? '🟠' : effectiveOpen ? '🟢' : '🔴'}</span>
+                    <span>{badgeText}</span>
+                  </span>
+                  <span style={{ fontSize: '13px', color: 'var(--ink-secondary)', fontWeight: 500 }}>
+                    {detailText}
+                  </span>
+                </div>
+
+                {/* Travel Compass Micro-Interaction (Requirement 10) */}
+                <div style={{ flexShrink: 0 }}>
+                  <TravelCompass
+                    latitude={place.latitude}
+                    longitude={place.longitude}
+                    targetName={primaryName}
+                    isMarathi={isMr}
+                    size={34}
+                  />
+                </div>
+              </div>
+            );
+          })()}
 
           {/* Quick Traveler Utilities Action Bar */}
           <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginBottom: 16 }}>
@@ -1233,8 +1295,8 @@ export default function PlaceDetailClient({
                     </strong>
                     <div style={{ fontSize: 12, color: 'var(--muted)' }}>
                       {isMr
-                        ? 'शासकीय व अधिकृत संस्थांद्वारे प्रमाणित तथ्ये'
-                        : 'Source-backed data curated from authoritative heritage records'}
+                        ? `सार्वजनिक नोंदी व संदर्भानुसार तपासलेले • शेवटची तपासणी: ${place.verification?.lastChecked || '२८ ऑक्टोबर २०२६'}`
+                        : `Source-backed independent guide (not affiliated with ASI/MTDC/PMC/PMPML) • Last checked: ${place.verification?.lastChecked || '28 October 2026'}`}
                     </div>
                   </div>
                 </div>

@@ -214,18 +214,48 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
               position: 'absolute',
               inset: 0,
               display: 'flex',
+              flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
-              gap: 8,
+              gap: 10,
               color: 'var(--muted)',
               fontSize: 12.5,
               fontWeight: 600,
               background: 'var(--surface-secondary)',
               zIndex: 1,
-              pointerEvents: 'none',
+              padding: 16,
+              textAlign: 'center',
             }}
           >
             <span>{mapEngine === 'osm' ? '🗺️ Loading OpenStreetMap…' : '🗺️ Loading Google Maps…'}</span>
+            <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: 'center' }}>
+              <a
+                href={gmapsSearchUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  fontSize: 12,
+                  color: 'var(--primary)',
+                  fontWeight: 700,
+                  textDecoration: 'underline',
+                }}
+              >
+                Open in Google Maps ↗
+              </a>
+              <a
+                href={osmFullUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  fontSize: 12,
+                  color: 'var(--ink-secondary)',
+                  fontWeight: 600,
+                  textDecoration: 'underline',
+                }}
+              >
+                Open in OpenStreetMap ↗
+              </a>
+            </div>
           </div>
 
           {/* Map Embed Iframe */}

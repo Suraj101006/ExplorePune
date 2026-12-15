@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Sign In | Explore Pune',
+  title: 'Sign In',
   description: 'Sign in to access your personal Pune journeys, saved places, travel badges, and community stories.',
   robots: {
     index: false,

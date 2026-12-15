@@ -64,7 +64,7 @@ export default async function Image() {
               fontWeight: 600,
             }}
           >
-            Official Heritage & Travel Portal
+            Independent Heritage &amp; Travel Guide
           </span>
         </div>
 
