@@ -6,8 +6,8 @@ export const dynamic = 'force-dynamic';
 import { collection, getDocs, query, where, limit } from 'firebase/firestore';
 import { isLimited } from '@/lib/rateLimit';
 import { getPublicTransitRoute, calculateDistanceKm } from '@/lib/publicTransit';
-import { generateGeminiReply } from '@/lib/gemini';
-import { resolveLocalKnowledge } from '@/lib/chatKnowledgeEngine';
+import { generateGeminiReply, isGeminiConfigured } from '@/lib/gemini';
+import { resolveLocalKnowledge, ALL_STRUCTURED_PLACES } from '@/lib/chatKnowledgeEngine';
 import { logSecurityEvent } from '@/lib/securityLogger';
 
 const PROMPT_INJECTION_PATTERNS = [
@@ -35,6 +35,7 @@ const Schema = z.object({
   lang: z.enum(['en', 'mr']).default('en').optional(),
   userLocation: z.object({ lat: z.number(), lng: z.number() }).optional(),
   apiKey: z.string().max(200).optional(),
+  currentPath: z.string().max(200).optional(),
 });
 
 function scrubSensitiveOutput(text: string): string {
@@ -68,7 +69,7 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const { message, userLocation, history, apiKey: bodyApiKey } = parsed.data;
+    const { message, userLocation, history, apiKey: bodyApiKey, currentPath } = parsed.data;
     const clientKey = req.headers.get('x-gemini-key') || bodyApiKey;
 
     if (isPromptInjectionAttempt(message)) {
@@ -88,16 +89,20 @@ export async function POST(req: NextRequest) {
     const requestedLang = parsed.data.lang || (isDevanagari ? 'mr' : 'en');
     const isMr = requestedLang === 'mr' || isDevanagari;
 
-    // Fetch published places from Firestore
-    let allPlaces: any[] = [];
+    // Seed with verified 106-place catalog and enrich from Firestore when available
+    let allPlaces: any[] = Array.isArray(ALL_STRUCTURED_PLACES)
+      ? ALL_STRUCTURED_PLACES.map((p) => ({ ...p, status: 'published' }))
+      : [];
     try {
       const snap = await getDocs(
         query(collection(db, 'places'), where('status', '==', 'published'), limit(150))
       );
-      allPlaces = snap.docs.map((d) => ({ id: d.id, ...(d.data() as any) }));
+      const liveDocs = snap.docs.map((d) => ({ id: d.id, ...(d.data() as any) }));
+      if (liveDocs.length >= allPlaces.length) {
+        allPlaces = liveDocs;
+      }
     } catch {
-      // Local fallback if firestore fails
-      allPlaces = [];
+      // Keep verified 106-place baseline
     }
 
     const lowerMsg = message.toLowerCase().trim();
@@ -157,13 +162,13 @@ export async function POST(req: NextRequest) {
       });
     }
 
-    // Check Local Knowledge Engine first to reduce unnecessary external API calls (Requirement 4)
+    // Check Local Knowledge Engine first ONLY when Gemini is not configured (fast deterministic fallback)
     const localResult = resolveLocalKnowledge(message, {
       userLocation,
       lang: isMr ? 'mr' : 'en',
     });
 
-    if (localResult.handled) {
+    if (!isGeminiConfigured(clientKey) && localResult.handled) {
       return NextResponse.json({
         reply: scrubSensitiveOutput(localResult.reply),
         places: localResult.places,
@@ -183,6 +188,7 @@ export async function POST(req: NextRequest) {
       allPlaces,
       userLocation,
       clientApiKey: clientKey,
+      currentPath,
     });
 
     // Check if the query is asking about public transit to attach a structured transit card

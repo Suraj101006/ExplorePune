@@ -3,7 +3,7 @@
 
 import { useState, useRef, useEffect, useCallback } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
+import { useRouter, usePathname } from 'next/navigation';
 import {
   Navigation,
   Bus,
@@ -144,6 +144,7 @@ function renderMarkdownContent(text: string) {
 
 export default function ChatWidget() {
   const router = useRouter();
+  const pathname = usePathname() || '/';
   const { lang, isMr, t } = useLanguage();
 
   const [open, setOpen] = useState(false);
@@ -426,7 +427,13 @@ export default function ChatWidget() {
       activeItinerary,
     });
 
-    if (localAnswer.handled) {
+    const shouldUseLocalOnly =
+      localAnswer.handled &&
+      (Boolean(localAnswer.updatedItinerary) ||
+        Boolean(localAnswer.planPayload) ||
+        (typeof navigator !== 'undefined' && !navigator.onLine));
+
+    if (shouldUseLocalOnly) {
       if (localAnswer.updatedItinerary) {
         setActiveItinerary(localAnswer.updatedItinerary);
       }
@@ -470,7 +477,7 @@ export default function ChatWidget() {
     // ------------------------------------------------------------------------
     // STAGE B: Check In-Memory Query Cache (Requirement 19)
     // ------------------------------------------------------------------------
-    const cacheKey = `${lang}_${message.toLowerCase()}`;
+    const cacheKey = `${lang}_${pathname}_${message.toLowerCase()}`;
     const cachedData = queryCache.get(cacheKey);
 
     if (cachedData) {
@@ -530,6 +537,7 @@ export default function ChatWidget() {
           history: historyPayload,
           lang,
           userLocation: activeLoc || undefined,
+          currentPath: pathname,
         }),
       });
 

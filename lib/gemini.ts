@@ -8,6 +8,8 @@
 import { app } from './firebase';
 import { getPublicTransitRoute, calculateDistanceKm } from './publicTransit';
 import { searchPmpmlTimetable, getLandmarkTimetables } from './pmpmlGtfs';
+import { planMultimodalDestinationJourney } from './pmpmlNetwork';
+import { getDestinationLiveStatus } from './liveStatusService';
 
 export interface ChatHistoryTurn {
   role: 'user' | 'model';
@@ -21,6 +23,7 @@ export interface GeminiChatOptions {
   allPlaces?: any[];
   userLocation?: { lat: number; lng: number };
   clientApiKey?: string;
+  currentPath?: string;
 }
 
 export interface GeminiChatResult {
@@ -164,9 +167,10 @@ async function tryRestGeminiApi(
   history: ChatHistoryTurn[],
   targetLang: string,
   placesContext: any[],
-  userLocation?: { lat: number; lng: number }
+  userLocation?: { lat: number; lng: number },
+  extraContext?: string
 ): Promise<{ text: string; model: string } | null> {
-  const userPrompt = `${message}\n\n[Context: Language: ${targetLang}${userLocation ? ` | Coordinates: ${userLocation.lat}, ${userLocation.lng}` : ''}]\n[Website Places Database: ${JSON.stringify(placesContext.slice(0, 30))}]${getTimetableSnippet(message)}`;
+  const userPrompt = `${message}\n\n[Context: Language: ${targetLang}${userLocation ? ` | User Coordinates: ${userLocation.lat.toFixed(4)}, ${userLocation.lng.toFixed(4)}` : ''}]\n[Website Places Database: ${JSON.stringify(placesContext.slice(0, 25))}]${getTimetableSnippet(message)}${extraContext || ''}`;
 
   const formattedContents: Array<{ role: 'user' | 'model'; parts: Array<{ text: string }> }> = [];
 
@@ -185,11 +189,9 @@ async function tryRestGeminiApi(
   });
 
   const candidateModels = [
-    'gemini-3.8-flash',
-    'gemini-3.5-flash-lite',
-    'gemini-3.5-flash',
-    'gemini-3-flash-preview',
     'gemini-2.5-flash',
+    'gemini-2.0-flash',
+    'gemini-2.5-flash-lite',
     'gemini-1.5-flash',
   ];
 
@@ -445,35 +447,146 @@ export async function generateGeminiReply({
   allPlaces = [],
   userLocation,
   clientApiKey,
+  currentPath,
 }: GeminiChatOptions): Promise<GeminiChatResult> {
   const isDevanagari = /[\u0900-\u097F]/.test(message);
   const isMr = lang === 'mr' || isDevanagari;
   const targetLang = isMr ? 'Marathi (मराठी)' : 'English';
 
+  const activeSlugMatch = currentPath?.match(/^\/places\/([a-z0-9-]+)/i);
+  const activeSlug = activeSlugMatch?.[1]?.toLowerCase() || null;
+
   // Prepare condensed grounded places catalog for RAG
   const queryWords = message.toLowerCase().split(/\s+/).filter((w) => w.length > 2);
   const relevantPlaces = [...allPlaces].sort((a, b) => {
+    if (activeSlug) {
+      if (a.slug === activeSlug && b.slug !== activeSlug) return -1;
+      if (b.slug === activeSlug && a.slug !== activeSlug) return 1;
+    }
     const aMatch = queryWords.some(
-      (w) => a.name?.toLowerCase().includes(w) || a.name_mr?.toLowerCase().includes(w)
+      (w) =>
+        a.name?.toLowerCase().includes(w) ||
+        a.name_mr?.toLowerCase().includes(w) ||
+        a.category_slug?.toLowerCase().includes(w)
     );
     const bMatch = queryWords.some(
-      (w) => b.name?.toLowerCase().includes(w) || b.name_mr?.toLowerCase().includes(w)
+      (w) =>
+        b.name?.toLowerCase().includes(w) ||
+        b.name_mr?.toLowerCase().includes(w) ||
+        b.category_slug?.toLowerCase().includes(w)
     );
     if (aMatch && !bMatch) return -1;
     if (!aMatch && bMatch) return 1;
     return (b.popularity_score || 0) - (a.popularity_score || 0);
   });
 
-  const placesContext = relevantPlaces.slice(0, 35).map((p) => ({
+  const placesContext = relevantPlaces.slice(0, 25).map((p) => ({
     name: p.name,
     name_mr: p.name_mr,
     category: p.category_slug || p.category,
     slug: p.slug,
-    hours: p.place_hours?.[0] ? `${p.place_hours[0].opens_at} - ${p.place_hours[0].closes_at}` : 'Regular',
-    price: p.place_prices?.[0]?.is_free ? 'Free' : `₹${p.place_prices?.[0]?.amount || 25}`,
+    hours:
+      p.opening_hours ||
+      (p.place_hours?.[0] ? `${p.place_hours[0].opens_at} - ${p.place_hours[0].closes_at}` : 'Regular'),
+    price:
+      p.entry_fee !== undefined
+        ? p.entry_fee === 0
+          ? 'Free'
+          : `₹${p.entry_fee}`
+        : p.place_prices?.[0]?.is_free
+        ? 'Free'
+        : `₹${p.place_prices?.[0]?.amount || 25}`,
+    bestTime: p.best_time,
+    address: p.address,
   }));
 
-  // 1. Try Firebase AI Logic (Free tier Gemini Developer API in Firebase)
+  // Build live status + multimodal transit ground-truth context for the top matched place
+  let extraContext = currentPath ? `\n[Current Page Viewed by Visitor: ${currentPath}]` : '';
+  const topPlace = relevantPlaces[0];
+  if (topPlace && (activeSlug === topPlace.slug || queryWords.some((w) => topPlace.name?.toLowerCase().includes(w)))) {
+    try {
+      const liveStatus = await getDestinationLiveStatus(topPlace.slug);
+      if (liveStatus) {
+        extraContext += `\n[Live Destination Status for ${topPlace.name}: ${liveStatus.status} — ${liveStatus.headlineEn}]`;
+      }
+    } catch {}
+    if (userLocation && typeof topPlace.latitude === 'number' && typeof topPlace.longitude === 'number') {
+      try {
+        const mm = planMultimodalDestinationJourney(
+          userLocation.lat,
+          userLocation.lng,
+          topPlace.latitude,
+          topPlace.longitude,
+          topPlace.name
+        );
+        if (mm.options.length > 0) {
+          extraContext += `\n[Verified GTFS PMPML & Metro Options from User Location to ${topPlace.name}: ${JSON.stringify(
+            mm.options.slice(0, 3).map((o) => ({
+              label: o.label,
+              minutes: o.total_minutes,
+              walkKm: o.total_walk_km,
+              fareNote: o.fare_note,
+              steps: o.legs.map((l) => `${l.title}: ${l.subtitle}`),
+            }))
+          )}]`;
+        }
+      } catch {}
+    }
+  }
+
+  // 1. Try Direct Google Gemini API FIRST (fast Gemini 2.5 Flash via GEMINI_API_KEY)
+  const apiKey =
+    clientApiKey ||
+    process.env.GEMINI_API_KEY ||
+    process.env.GOOGLE_API_KEY ||
+    process.env.GOOGLE_GEMINI_API_KEY;
+
+  if (apiKey) {
+    const restRes = await tryRestGeminiApi(
+      apiKey,
+      message,
+      history,
+      targetLang,
+      placesContext,
+      userLocation,
+      extraContext
+    );
+    if (restRes && restRes.text) {
+      const lower = restRes.text.toLowerCase();
+      const matchedPlaces = allPlaces.filter((p) => {
+        const name = (p.name || '').toLowerCase();
+        const slug = (p.slug || '').toLowerCase();
+        return (name.length > 3 && lower.includes(name)) || (slug.length > 3 && lower.includes(slug));
+      }).slice(0, 3);
+
+      const firstPlace = matchedPlaces[0];
+      const dynamicSuggestions = firstPlace
+        ? isMr
+          ? [
+              `${firstPlace.name_mr || firstPlace.name} ला कसे जावे?`,
+              `${firstPlace.name_mr || firstPlace.name} जवळील ठिकाणे`,
+              '१ दिवसाची सहल आखा',
+            ]
+          : [
+              `How to reach ${firstPlace.name}?`,
+              `Places near ${firstPlace.name}`,
+              'Plan a 1-day Pune itinerary',
+            ]
+        : isMr
+        ? ['पुणे मेट्रो तिकीट कसे काढावे?', '१ दिवसाची सहल आखा', 'माझ्याजवळील ठिकाणे']
+        : ['How to book Pune Metro ticket', 'Plan 1-day itinerary', 'Places near me'];
+
+      return {
+        reply: restRes.text,
+        places: matchedPlaces.length > 0 ? matchedPlaces : undefined,
+        isGemini: true,
+        model: restRes.model,
+        suggestions: dynamicSuggestions,
+      };
+    }
+  }
+
+  // 2. Fallback: Try Firebase AI Logic if direct key is absent or failed
   const firebaseRes = await tryFirebaseAi(message, history, targetLang, placesContext, userLocation);
   if (firebaseRes && firebaseRes.text) {
     const lower = firebaseRes.text.toLowerCase();
@@ -492,42 +605,6 @@ export async function generateGeminiReply({
         ? ['पुणे मेट्रो तिकीट कसे काढावे?', '१ दिवसाची सहल आखा', 'माझ्याजवळील ठिकाणे']
         : ['How to book Pune Metro ticket', 'Plan 1-day itinerary', 'Places near me'],
     };
-  }
-
-  // 2. Try Direct Google Gemini API (if API Key is configured in env or client)
-  const apiKey =
-    clientApiKey ||
-    process.env.GEMINI_API_KEY ||
-    process.env.GOOGLE_API_KEY ||
-    process.env.GOOGLE_GEMINI_API_KEY;
-
-  if (apiKey) {
-    const restRes = await tryRestGeminiApi(
-      apiKey,
-      message,
-      history,
-      targetLang,
-      placesContext,
-      userLocation
-    );
-    if (restRes && restRes.text) {
-      const lower = restRes.text.toLowerCase();
-      const matchedPlaces = allPlaces.filter((p) => {
-        const name = (p.name || '').toLowerCase();
-        const slug = (p.slug || '').toLowerCase();
-        return (name.length > 3 && lower.includes(name)) || (slug.length > 3 && lower.includes(slug));
-      }).slice(0, 3);
-
-      return {
-        reply: restRes.text,
-        places: matchedPlaces.length > 0 ? matchedPlaces : undefined,
-        isGemini: true,
-        model: restRes.model,
-        suggestions: isMr
-          ? ['पुणे मेट्रो तिकीट कसे काढावे?', '१ दिवसाची सहल आखा', 'माझ्याजवळील ठिकाणे']
-          : ['How to book Pune Metro ticket', 'Plan 1-day itinerary', 'Places near me'],
-      };
-    }
   }
 
   // 3. Dynamic Interactive Website Knowledge Synthesizer
