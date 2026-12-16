@@ -3235,7 +3235,7 @@ html.dark .hero h1 span.gradient,
   color: #ffffff;
   padding: 2px 8px;
   border-radius: 999px;
-  fontSize: 10px;
+  font-size: 10px;
   font-weight: 700;
   cursor: pointer;
   display: inline-flex;
@@ -3359,6 +3359,44 @@ html.dark .hero h1 span.gradient,
   border: 1px solid #e2e8f0;
   border-bottom-left-radius: 4px;
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  white-space: normal;
+  max-width: 94%;
+}
+
+.chat-markdown p {
+  margin: 0 0 8px 0;
+}
+
+.chat-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.chat-markdown ul,
+.chat-markdown ol {
+  margin: 6px 0 8px 0;
+  padding-left: 18px;
+}
+
+.chat-markdown li {
+  margin-bottom: 4px;
+}
+
+.chat-markdown li:last-child {
+  margin-bottom: 0;
+}
+
+.chat-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0;
+  font-size: 12.5px;
+}
+
+.chat-markdown th,
+.chat-markdown td {
+  border: 1px solid #cbd5e1;
+  padding: 5px 8px;
+  text-align: left;
 }
 
 .chat-quick-starters {
@@ -8387,6 +8425,18 @@ html.dark .chat-edit-box,
   gap: 8px;
   width: 100%;
   max-width: 520px;
+}
+
+.chat-quick-starters .chat-starter-btn {
+  white-space: normal;
+  text-align: left;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  line-height: 1.35;
+  font-size: 12px;
 }
 
 .chat-starter-btn {

@@ -985,9 +985,9 @@ export default function ChatWidget() {
                     gap: 6,
                   }}
                 >
-                  <span>{isMr ? 'Explore Pune AI' : 'Explore Pune Assistant'}</span>
+                  <span>{isMr ? 'पुणे दर्शन मित्र' : 'Explore Pune Mitra'}</span>
                   <span className="chat-gemini-shimmer">
-                    ⚡ Smart Concierge
+                    ✨ AI Guide
                   </span>
                 </div>
 
