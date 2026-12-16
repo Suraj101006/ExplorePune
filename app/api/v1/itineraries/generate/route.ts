@@ -94,8 +94,8 @@ function hydratePlan(plan: PlannerResult, inp: any, coords: Map<string, { lat: n
       }
     }
 
-    const arrivalMin = currentClock + stop.travelMinutes;
-    const departureMin = arrivalMin + stop.visitMinutes;
+    const arrivalMin = stop.startMinuteOfDay ?? currentClock + stop.travelMinutes;
+    const departureMin = stop.endMinuteOfDay ?? arrivalMin + stop.visitMinutes;
     (stop as any).arrivalTime = formatMinutesToTime(arrivalMin);
     (stop as any).departureTime = formatMinutesToTime(departureMin);
 
@@ -140,17 +140,51 @@ export async function POST(req: NextRequest) {
     }
 
     const coords = new Map<string, { lat: number; lng: number }>([['START', inp.start]]);
-    const rows = (data as any[]).filter((p) => {
-      if (p.zone === 'day_trip' && inp.availableMinutes < 360) return false;
+    let rows = (data as any[]).filter((p) => {
+      if (p.zone === 'day_trip' && inp.availableMinutes < 300) return false;
       const cat = Array.isArray(p.place_categories) ? p.place_categories[0]?.slug : p.place_categories?.slug || p.category_slug;
       return inp.interests.length === 0 || inp.interests.includes(cat);
     });
 
+    // If strict day_trip filter leaves fewer than 3 candidates (e.g. "forts" with 3h), include nearby day_trip forts cleanly
+    if (rows.length < 3) {
+      const relaxed = (data as any[]).filter((p) => {
+        const cat = Array.isArray(p.place_categories) ? p.place_categories[0]?.slug : p.place_categories?.slug || p.category_slug;
+        return inp.interests.length === 0 || inp.interests.includes(cat);
+      });
+      if (relaxed.length > rows.length) {
+        rows = relaxed;
+      }
+    }
+
+    const parseTimeToMinutes = (t?: string | null): number | undefined => {
+      if (!t || typeof t !== 'string') return undefined;
+      const m = t.match(/(\d{1,2}):(\d{2})/);
+      if (!m) return undefined;
+      return Number(m[1]) * 60 + Number(m[2]);
+    };
+
     const candidates: (RouteCandidate & { category_slug?: string })[] = rows.map((p) => {
       coords.set(p.id, { lat: p.latitude, lng: p.longitude });
       const price = p.place_prices?.[0];
-      const verified = p.data_tier === 'verified';
+      const verified = p.data_tier === 'verified' || p.verification?.status === 'verified';
       const cat = Array.isArray(p.place_categories) ? p.place_categories[0]?.slug : p.place_categories?.slug || p.category_slug;
+
+      let entryCost: number | null = null;
+      if (price) {
+        entryCost = price.is_free ? 0 : Number(price.amount);
+      } else if (p.fee_status === 'free') {
+        entryCost = 0;
+      } else if (typeof p.entry_fee === 'number') {
+        entryCost = p.entry_fee;
+      }
+
+      const firstOpenHour = Array.isArray(p.place_hours)
+        ? p.place_hours.find((h: any) => !h.is_closed && h.opens_at && h.closes_at)
+        : undefined;
+      const opensMinuteOfDay = parseTimeToMinutes(firstOpenHour?.opens_at);
+      const closesMinuteOfDay = parseTimeToMinutes(firstOpenHour?.closes_at);
+
       return {
         id: p.id,
         name: p.name,
@@ -159,9 +193,11 @@ export async function POST(req: NextRequest) {
         category_slug: cat,
         score: (p.popularity_score || 50) + (verified ? 20 : 0),
         visitDurationMinutes: p.recommended_duration_minutes || 45,
-        entryCost: price ? (price.is_free ? 0 : Number(price.amount)) : null,
-        isHoursVerified: verified,
-        tier: p.data_tier,
+        entryCost,
+        opensMinuteOfDay,
+        closesMinuteOfDay,
+        isHoursVerified: Boolean(verified),
+        tier: p.data_tier || 'listed',
       };
     });
 
