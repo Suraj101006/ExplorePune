@@ -28,7 +28,7 @@ import {
 import { detectBrowserGps } from '@/lib/userLocation';
 import TravelCompass from '@/components/TravelCompass';
 import { openDirectionsModal } from '@/lib/navigationService';
-import JourneyMapAnimation from '@/components/JourneyMapAnimation';
+import PlannerRouteImage from '@/components/planner/PlannerRouteImage';
 import { calculateDistanceKm } from '@/lib/publicTransit';
 import { X as LucideX, Plus as LucidePlus } from 'lucide-react';
 
@@ -2455,7 +2455,7 @@ export default function PlannerPage() {
                     className="btn outline"
                     style={{ padding: '8px 14px', fontSize: 13, borderColor: '#10b981', color: '#065f46' }}
                   >
-                    🗺️ {showRouteMap ? (isMr ? 'नकाशा लपवा' : 'Hide Map') : (isMr ? 'नकाशा पहा' : 'View Route Map')}
+                    🖼️ {showRouteMap ? (isMr ? 'मार्ग चित्र लपवा' : 'Hide Route Image') : (isMr ? 'मार्ग चित्र पहा' : 'View Route Image')}
                   </button>
                 </div>
               </div>
@@ -2584,8 +2584,8 @@ export default function PlannerPage() {
                 </div>
               </div>
 
-              {/* 13. EMBEDDED INTERACTIVE ROUTE MAP (Requirement 13) */}
-              {showRouteMap && activePlanJourney && (
+              {/* 13. CONNECTED ROUTE IMAGE DIAGRAM */}
+              {showRouteMap && activePlan?.stops && activePlan.stops.length > 0 && (
                 <div
                   style={{
                     background: 'var(--card)',
@@ -2597,16 +2597,33 @@ export default function PlannerPage() {
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                      <span style={{ fontSize: 20 }}>🗺️</span>
+                      <span style={{ fontSize: 20 }}>🖼️</span>
                       <strong style={{ fontSize: 14, color: 'var(--ink)' }}>
-                        {isMr ? 'सहल मार्ग नकाशा (Interactive Route Line & Stops)' : 'Interactive Route Map & Verified Corridor'}
+                        {isMr ? 'निवडलेल्या ठिकाणांचा जोडलेला मार्ग (Route Image)' : 'Connected Route Image & Stops'}
                       </strong>
                     </div>
                     <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600 }}>
                       {mode === 'public_transit' ? '🚇 Metro & PMPML' : mode}
                     </span>
                   </div>
-                  <JourneyMapAnimation journey={activePlanJourney} isMr={isMr} />
+                  <PlannerRouteImage
+                    startLabel={
+                      start === 'my-live-gps'
+                        ? isMr
+                          ? 'माझे GPS स्थान'
+                          : 'My Live GPS'
+                        : isMr && STARTS[start]?.mr
+                          ? STARTS[start].mr
+                          : start
+                    }
+                    startCoords={activeStartCoords}
+                    stops={activePlan.stops}
+                    planTitle={isMr && activePlan.titleMr ? activePlan.titleMr : activePlan.titleEn || 'Planned Pune Route'}
+                    mode={mode}
+                    totalKm={calculatedTotalKm}
+                    totalDurationMinutes={duration}
+                    isMr={isMr}
+                  />
                 </div>
               )}
 
