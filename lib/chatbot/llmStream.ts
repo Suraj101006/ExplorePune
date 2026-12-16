@@ -46,18 +46,21 @@ export interface StreamChatResult {
 interface GeminiPart {
   text?: string;
   thought?: boolean;
+  thoughtSignature?: string;
   functionCall?: {
+    id?: string;
     name: string;
     args?: Record<string, unknown>;
   };
   functionResponse?: {
+    id?: string;
     name: string;
     response: { content: unknown };
   };
 }
 
 interface GeminiContent {
-  role: 'user' | 'model' | 'function';
+  role: 'user' | 'model';
   parts: GeminiPart[];
 }
 
@@ -77,9 +80,9 @@ function resolveApiKey(clientApiKey?: string): string | undefined {
 }
 
 function getModelCascade(): string[] {
-  const primary = (process.env.LLM_MODEL || 'gemini-2.5-flash').trim();
-  const fallback = (process.env.LLM_FALLBACK_MODEL || 'gemini-2.0-flash').trim();
-  const list = [primary, fallback, 'gemini-2.5-flash-lite'];
+  const primary = (process.env.LLM_MODEL || 'gemini-3.5-flash-lite').trim();
+  const fallback = (process.env.LLM_FALLBACK_MODEL || 'gemini-3.5-flash').trim();
+  const list = [primary, fallback, 'gemini-flash-latest'];
   return Array.from(new Set(list.filter(Boolean)));
 }
 
@@ -508,7 +511,7 @@ function parseUiMarkers(rawText: string): ParsedUiMarkers {
 
 interface SseStreamOutcome {
   text: string;
-  functionCalls: Array<{ name: string; args: Record<string, unknown> }>;
+  functionCalls: Array<{ id?: string; name: string; args: Record<string, unknown>; rawPart: GeminiPart }>;
   emittedAnyToken: boolean;
 }
 
@@ -531,8 +534,8 @@ async function callGeminiSseStream(
       contents,
       tools: [{ functionDeclarations: GEMINI_FUNCTION_DECLARATIONS }],
       generationConfig: {
-        temperature: 0.4,
-        maxOutputTokens: 900,
+        temperature: 0.45,
+        maxOutputTokens: 2048,
       },
     }),
   });
@@ -552,7 +555,7 @@ async function callGeminiSseStream(
   let buffer = '';
   let fullText = '';
   let emittedAnyToken = false;
-  const functionCalls: Array<{ name: string; args: Record<string, unknown> }> = [];
+  const functionCalls: Array<{ id?: string; name: string; args: Record<string, unknown>; rawPart: GeminiPart }> = [];
 
   while (true) {
     const { value, done } = await reader.read();
@@ -585,10 +588,12 @@ async function callGeminiSseStream(
         }
         if (part.functionCall && typeof part.functionCall.name === 'string') {
           functionCalls.push({
+            id: part.functionCall.id,
             name: part.functionCall.name,
             args: (part.functionCall.args && typeof part.functionCall.args === 'object'
               ? part.functionCall.args
               : {}) as Record<string, unknown>,
+            rawPart: part,
           });
         }
       }
@@ -674,9 +679,7 @@ export async function streamGroundedChat(opts: StreamChatOptions): Promise<Strea
 
         contents.push({
           role: 'model',
-          parts: outcome.functionCalls.map((fc) => ({
-            functionCall: { name: fc.name, args: fc.args },
-          })),
+          parts: outcome.functionCalls.map((fc) => fc.rawPart),
         });
 
         const responseParts: GeminiPart[] = [];
@@ -688,6 +691,7 @@ export async function streamGroundedChat(opts: StreamChatOptions): Promise<Strea
           collectedPlaces.push(...exec.places);
           responseParts.push({
             functionResponse: {
+              ...(fc.id ? { id: fc.id } : {}),
               name: fc.name,
               response: { content: exec.result },
             },
@@ -695,7 +699,7 @@ export async function streamGroundedChat(opts: StreamChatOptions): Promise<Strea
         }
 
         contents.push({
-          role: 'function',
+          role: 'user',
           parts: responseParts,
         });
       }
@@ -744,7 +748,7 @@ export async function streamGroundedChat(opts: StreamChatOptions): Promise<Strea
       if (!streamedToClient) continue;
     } catch (err: any) {
       const status = err?.status;
-      const isRetryable = status === 429 || (typeof status === 'number' && status >= 500);
+      const isRetryable = status === 429 || status === 404 || (typeof status === 'number' && status >= 500);
       if (!streamedToClient && (isRetryable || !status)) {
         continue;
       }
