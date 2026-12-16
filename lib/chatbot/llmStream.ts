@@ -467,6 +467,45 @@ async function runDeterministicFallback(opts: StreamChatOptions): Promise<Stream
   };
 }
 
+interface ParsedUiMarkers {
+  cleanText: string;
+  placeSlugs: string[];
+  chips: string[];
+}
+
+function parseUiMarkers(rawText: string): ParsedUiMarkers {
+  const placeSlugs: string[] = [];
+  const chips: string[] = [];
+
+  // Extract [[place:slug]] (max 3 unique)
+  const placeMatches = rawText.matchAll(/\[\[place:([a-z0-9-]+)\]\]/gi);
+  for (const m of placeMatches) {
+    const slug = m[1]?.trim().toLowerCase();
+    if (slug && !placeSlugs.includes(slug) && placeSlugs.length < 3) {
+      placeSlugs.push(slug);
+    }
+  }
+
+  // Extract <chips>a|b|c</chips> (max 3)
+  const chipsMatch = rawText.match(/<chips>([\s\S]*?)<\/chips>/i);
+  if (chipsMatch?.[1]) {
+    for (const part of chipsMatch[1].split('|')) {
+      const c = part.trim();
+      if (c && chips.length < 3) {
+        chips.push(c);
+      }
+    }
+  }
+
+  const cleanText = rawText
+    .replace(/\[\[place:[a-z0-9-]+\]\]/gi, '')
+    .replace(/<chips>[\s\S]*?<\/chips>/gi, '')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+
+  return { cleanText, placeSlugs, chips };
+}
+
 interface SseStreamOutcome {
   text: string;
   functionCalls: Array<{ name: string; args: Record<string, unknown> }>;
@@ -662,12 +701,40 @@ export async function streamGroundedChat(opts: StreamChatOptions): Promise<Strea
       }
 
       if (finalReply.trim().length > 0) {
+        const parsed = parseUiMarkers(scrubSensitiveOutput(finalReply.trim()));
+        for (const slug of parsed.placeSlugs) {
+          if (!collectedPlaces.some((p) => p.slug === slug)) {
+            const details = await getPlaceDetailsBySlug(slug);
+            if (details) {
+              collectedPlaces.push({
+                id: details.id,
+                slug: details.slug,
+                name: details.name,
+                name_mr: details.name_mr,
+                category: details.category,
+                category_slug: details.category_slug,
+                address: details.address,
+                latitude: details.latitude,
+                longitude: details.longitude,
+                entry_fee: details.entry_fee,
+                fee_status: details.fee_status,
+                best_time: details.best_time,
+                recommended_duration_minutes: details.recommended_duration_minutes,
+                image_url: details.image_url,
+                score: 1,
+                matchedBy: 'exact',
+              });
+            }
+          }
+        }
         const uniquePlaces = deduplicatePlaces(collectedPlaces);
-        const cleanReply = scrubSensitiveOutput(finalReply.trim());
         return {
-          reply: cleanReply,
+          reply: parsed.cleanText,
           places: uniquePlaces,
-          followups: generateFollowUpChips(message, cleanReply, uniquePlaces, lang),
+          followups:
+            parsed.chips.length > 0
+              ? parsed.chips
+              : generateFollowUpChips(message, parsed.cleanText, uniquePlaces, lang),
           model,
           emergency,
         };

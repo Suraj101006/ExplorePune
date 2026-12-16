@@ -11,8 +11,14 @@ interface ChatMarkdownProps {
 export default function ChatMarkdown({ content }: ChatMarkdownProps) {
   if (!content) return null;
 
+  // Strip hidden UI markers ([[place:slug]], <chips>...</chips>, and partial trailing markers while streaming)
+  const stripped = content
+    .replace(/\[\[place:[a-z0-9-]*\]\]?/gi, '')
+    .replace(/<chips>[\s\S]*?(<\/chips>|$)/gi, '')
+    .trim();
+
   // Auto-link bare /places/<slug> paths that aren't already inside markdown link syntax
-  const normalized = content.replace(
+  const normalized = stripped.replace(
     /(^|[\s(])(\/places\/[a-z0-9-]+)(?=$|[\s.,!?:;)])/gi,
     (_match, prefix, slugPath) => {
       const label = slugPath.replace('/places/', '').replace(/-/g, ' ');
