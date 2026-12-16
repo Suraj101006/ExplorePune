@@ -1,22 +1,63 @@
 import { jsPDF } from 'jspdf';
+import QRCode from 'qrcode';
 import type { ItineraryPdfData, ItineraryPdfStop, PdfGenerationOptions } from './generateItineraryPdf';
-import { ALL_STRUCTURED_PLACES } from './chatKnowledgeEngine';
+import { ALL_STRUCTURED_PLACES, StructuredPlace } from './chatKnowledgeEngine';
+import { LANDMARK_SPECIFIC_FOOD, getPlaceVisitorGuidelines } from './visitorGuidelines';
+import { calculateDistanceKm } from './publicTransit';
 
 export type PdfLanguage = 'en' | 'mr';
 
 interface EnrichedStop extends ItineraryPdfStop {
+  place?: StructuredPlace;
+  categoryLabel: string;
   hoursText: string;
+  closureText: string;
   feeText: string;
+  bestTimeText: string;
   transitText: string;
-  tipText: string;
+  storyText: string;
+  foodItems: string[];
+  visitorTips: string[];
   gpsText: string;
+  distanceFromPrevKm: number | null;
 }
 
 const PLACE_BY_SLUG = new Map(ALL_STRUCTURED_PLACES.map((p) => [p.slug, p]));
 
+const PALETTE = {
+  navy: '#0F172A',
+  navyMid: '#1E293B',
+  ivory: '#FAF8F4',
+  card: '#FFFFFF',
+  cardSoft: '#F4F1EA',
+  teal: '#0F766E',
+  tealLight: '#CCFBF1',
+  orange: '#EA580C',
+  orangeLight: '#FFEDD5',
+  gold: '#D97706',
+  goldLight: '#FEF3C7',
+  ink: '#1E293B',
+  muted: '#475569',
+  subtle: '#94A3B8',
+  border: '#E2DDD3',
+};
+
+const CATEGORY_LABELS: Record<string, { en: string; mr: string }> = {
+  forts: { en: 'Hill Fort & Heritage', mr: 'ऐतिहासिक किल्ला' },
+  heritage: { en: 'Royal Heritage', mr: 'ऐतिहासिक वारसा' },
+  temples: { en: 'Sacred Shrine', mr: 'पवित्र देवस्थान' },
+  museums: { en: 'Museum & Art', mr: 'संग्रहालय व कला' },
+  nature: { en: 'Nature & Scenic', mr: 'निसर्गरम्य स्थळ' },
+  parks: { en: 'Garden & Park', mr: 'उद्यान व बाग' },
+  food: { en: 'Culinary Spot', mr: 'खाद्यसंस्कृती' },
+  markets: { en: 'Local Market', mr: 'स्थानिक बाजारपेठ' },
+  city_culture: { en: 'City Culture', mr: 'शहरी संस्कृती' },
+};
+
 function formatDuration(mins: number, isMr: boolean): string {
-  const h = Math.floor(mins / 60);
-  const m = mins % 60;
+  const safe = Math.max(0, Math.round(mins || 0));
+  const h = Math.floor(safe / 60);
+  const m = safe % 60;
   if (isMr) {
     if (h > 0 && m > 0) return `${h} तास ${m} मि.`;
     if (h > 0) return `${h} तास`;
@@ -28,11 +69,11 @@ function formatDuration(mins: number, isMr: boolean): string {
 }
 
 function formatModeLabel(mode: string, isMr: boolean): string {
-  const m = mode.toLowerCase();
+  const m = (mode || '').toLowerCase();
   if (isMr) {
-    if (m.includes('public') || m.includes('transit')) return 'पुणे मेट्रो / PMPML बस';
+    if (m.includes('public') || m.includes('transit')) return 'पुणे मेट्रो व PMPML बस';
     if (m.includes('walk')) return 'पायी प्रवास';
-    if (m.includes('cycl')) return 'सायकल';
+    if (m.includes('cycl')) return 'सायकल सफर';
     return 'खाजगी वाहन / कॅब';
   }
   if (m.includes('public') || m.includes('transit')) return 'Pune Metro & PMPML';
@@ -43,38 +84,59 @@ function formatModeLabel(mode: string, isMr: boolean): string {
 
 function enrichStops(data: ItineraryPdfData, lang: PdfLanguage): EnrichedStop[] {
   const isMr = lang === 'mr';
+  let prevLat: number | undefined;
+  let prevLng: number | undefined;
+
   return data.stops.map((s, idx) => {
     const place = s.placeSlug ? PLACE_BY_SLUG.get(s.placeSlug) : undefined;
+    const catSlug = (s.category || place?.category_slug || place?.category || 'heritage').toLowerCase();
+    const categoryLabel =
+      CATEGORY_LABELS[catSlug]?.[isMr ? 'mr' : 'en'] ||
+      (isMr ? 'पुणे आकर्षण' : 'Pune Destination');
+
     const displayName = isMr
       ? s.nameMr || place?.name_mr || s.name
       : s.name || place?.name || `Stop ${idx + 1}`;
 
-    const hoursFromPlaceHours = Array.isArray(place?.place_hours) && place.place_hours.length > 0
-      ? place.place_hours
-          .map((h) => (h.is_closed ? `${h.days || 'Closed'}: Closed` : h.opens_at && h.closes_at ? `${h.opens_at} - ${h.closes_at}` : ''))
-          .filter(Boolean)
-          .join('; ')
-      : '';
+    const hoursFromPlaceHours =
+      Array.isArray(place?.place_hours) && place.place_hours.length > 0
+        ? place.place_hours
+            .map((h) =>
+              h.is_closed
+                ? `${h.days || 'Closed'}: Closed`
+                : h.opens_at && h.closes_at
+                  ? `${h.opens_at} - ${h.closes_at}`
+                  : ''
+            )
+            .filter(Boolean)
+            .join('; ')
+        : '';
+
     const hoursRaw = isMr
       ? (place as any)?.opening_hours_mr || (place as any)?.opening_hours || hoursFromPlaceHours
       : (place as any)?.opening_hours || hoursFromPlaceHours;
-    const hoursText = hoursRaw
-      ? hoursRaw
-      : isMr
-        ? 'अधिकृत संकेतस्थळावर वेळ तपासा'
-        : 'Check official hours before visiting';
+    const hoursText =
+      hoursRaw || (isMr ? 'अधिकृत वेळा तपासा' : 'Verify official hours');
+
+    const closureText = isMr
+      ? (place as any)?.weekly_closure_mr || (place as any)?.weekly_closure || ''
+      : (place as any)?.weekly_closure || '';
 
     const feeVal = s.entryCost ?? place?.entry_fee ?? null;
     const feeText =
       feeVal === 0 || place?.fee_status === 'free'
         ? isMr
-          ? 'मोफत (Free)'
+          ? 'मोफत प्रवेश'
           : 'Free Entry'
         : feeVal !== null && feeVal !== undefined
           ? `₹${feeVal}`
           : isMr
-            ? 'अधिकृत दर तपासा'
+            ? 'काउंटरवर तपासा'
             : 'Verify at counter';
+
+    const bestTimeText = isMr
+      ? place?.best_time_mr || place?.best_time || 'सकाळ किंवा संध्याकाळ'
+      : place?.best_time || 'Morning or late afternoon';
 
     const transitParts: string[] = [];
     if (s.nearestMetro) transitParts.push(s.nearestMetro);
@@ -82,28 +144,70 @@ function enrichStops(data: ItineraryPdfData, lang: PdfLanguage): EnrichedStop[] 
     if (transitParts.length === 0 && s.transitSummary) transitParts.push(s.transitSummary);
     const transitText =
       transitParts.join(' • ') ||
-      (isMr ? 'जवळचे PMPML किंवा मेट्रो स्थानक वापरा' : 'Use nearest PMPML stop or Pune Metro');
+      (isMr ? 'जवळचे PMPML किंवा मेट्रो स्थानक' : 'Nearest PMPML stop or Pune Metro');
 
-    const rawDesc = isMr ? place?.description_mr || place?.description || '' : place?.description || '';
-    const tipText =
-      rawDesc.length > 150 ? `${rawDesc.slice(0, 150).replace(/\s+\S*$/, '')}…` : rawDesc;
+    const rawDesc = isMr
+      ? place?.description_mr || place?.description || ''
+      : place?.description || '';
+    const storyText =
+      rawDesc.length > 270
+        ? `${rawDesc.slice(0, 270).replace(/\s+\S*$/, '')}…`
+        : rawDesc ||
+          (isMr
+            ? `${displayName} हे पुण्यातील एक उल्लेखनीय पर्यटन स्थळ आहे.`
+            : `${displayName} is a notable destination in Pune.`);
+
+    // Famous food near destination (from verified dataset)
+    const slugFood = s.placeSlug ? LANDMARK_SPECIFIC_FOOD[s.placeSlug] : undefined;
+    const guidelines = getPlaceVisitorGuidelines({
+      id: s.placeId || s.placeSlug || s.name,
+      slug: s.placeSlug || '',
+      name: s.name,
+      name_mr: s.nameMr || place?.name_mr,
+      category: catSlug,
+      category_slug: catSlug,
+      best_time: place?.best_time,
+      best_time_mr: place?.best_time_mr,
+    });
+
+    const foodItems = slugFood
+      ? (isMr ? slugFood.mr : slugFood.en).slice(0, 3)
+      : (isMr ? guidelines.nearbyCulinaryMr : guidelines.nearbyCulinaryEn).slice(0, 2);
+
+    const visitorTips = (isMr ? guidelines.proTipsMr : guidelines.proTipsEn).slice(0, 2);
 
     const lat = s.latitude ?? place?.latitude;
     const lng = s.longitude ?? place?.longitude;
     const gpsText =
       typeof lat === 'number' && typeof lng === 'number'
-        ? `${lat.toFixed(4)}, ${lng.toFixed(4)}`
+        ? `${lat.toFixed(4)}°N, ${lng.toFixed(4)}°E`
         : 'Pune, MH';
+
+    let distanceFromPrevKm: number | null = null;
+    if (typeof lat === 'number' && typeof lng === 'number' && typeof prevLat === 'number' && typeof prevLng === 'number') {
+      distanceFromPrevKm = Math.round(calculateDistanceKm(prevLat, prevLng, lat, lng) * 1.3 * 10) / 10;
+    }
+    if (typeof lat === 'number' && typeof lng === 'number') {
+      prevLat = lat;
+      prevLng = lng;
+    }
 
     return {
       ...s,
       index: idx + 1,
+      place,
+      categoryLabel,
       name: displayName,
       hoursText,
+      closureText,
       feeText,
+      bestTimeText,
       transitText,
-      tipText,
+      storyText,
+      foodItems,
+      visitorTips,
       gpsText,
+      distanceFromPrevKm,
     };
   });
 }
@@ -118,507 +222,1331 @@ function getSlugImage(stop: ItineraryPdfStop, imageMap?: Record<string, string>)
   return null;
 }
 
-/**
- * English Clean Vector A4 PDF Builder (jsPDF)
- */
-function buildEnglishVectorPdf(
-  data: ItineraryPdfData,
-  stops: EnrichedStop[],
-  options?: PdfGenerationOptions
-): jsPDF {
-  const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
-  const W = 210;
-  const H = 297;
-  const M = 14;
-  const CW = W - M * 2;
-
-  const drawHeader = (pageNum: number, totalPages: number) => {
-    doc.setFillColor(4, 120, 87); // #047857
-    doc.rect(0, 0, W, 16, 'F');
-    doc.setTextColor(255, 255, 255);
-    doc.setFont('helvetica', 'bold');
-    doc.setFontSize(10.5);
-    doc.text('EXPLORE PUNE  |  TRIP ITINERARY (ENGLISH)', M, 10.5);
-    doc.setFont('helvetica', 'normal');
-    doc.setFontSize(8.5);
-    doc.text(`Page ${pageNum} of ${totalPages}`, W - M, 10.5, { align: 'right' });
-  };
-
-  const drawFooter = () => {
-    doc.setDrawColor(226, 232, 240);
-    doc.line(M, H - 14, W - M, H - 14);
-    doc.setTextColor(100, 116, 139);
-    doc.setFont('helvetica', 'normal');
-    doc.setFontSize(8);
-    doc.text(
-      'Emergency Helplines: 112 (Police) • 108 (Ambulance) • 1926 (Forest)  |  explorepune-guide.vercel.app',
-      M,
-      H - 8.5
-    );
-  };
-
-  const stopPages = Math.ceil(stops.length / 3);
-  const totalPages = 1 + Math.max(0, stopPages);
-
-  // PAGE 1: Summary & Schedule Table
-  drawHeader(1, totalPages);
-
-  let y = 26;
-  doc.setTextColor(15, 23, 42);
-  doc.setFont('helvetica', 'bold');
-  doc.setFontSize(19);
-  const titleLines = doc.splitTextToSize(data.planTitle || 'Explore Pune Trip Plan', CW);
-  doc.text(titleLines, M, y);
-  y += titleLines.length * 7.5 + 2;
-
-  doc.setTextColor(71, 85, 105);
-  doc.setFont('helvetica', 'normal');
-  doc.setFontSize(10);
-  const subLines = doc.splitTextToSize(
-    `${data.planTheme || 'Curated Pune Heritage & Transit Route'}${data.userName ? `  •  Prepared for ${data.userName}` : ''}`,
-    CW
-  );
-  doc.text(subLines, M, y);
-  y += subLines.length * 5 + 6;
-
-  // 4-Box Summary Strip
-  const boxW = (CW - 9) / 4;
-  const boxes = [
-    { label: 'START', val: `${data.startTime} • ${data.startLocationName}` },
-    { label: 'DURATION', val: formatDuration(data.totalDurationMinutes, false) },
-    { label: 'TRANSIT & DIST', val: `${formatModeLabel(data.travelMode, false)}${data.totalDistanceKm ? ` (${data.totalDistanceKm} km)` : ''}` },
-    { label: 'EST. ENTRY COST', val: `Rs. ${data.estimatedCost || 0} (${stops.length} stops)` },
-  ];
-
-  boxes.forEach((b, i) => {
-    const bx = M + i * (boxW + 3);
-    doc.setFillColor(248, 250, 252);
-    doc.setDrawColor(203, 213, 225);
-    doc.roundedRect(bx, y, boxW, 20, 2.5, 2.5, 'FD');
-    doc.setTextColor(4, 120, 87);
-    doc.setFont('helvetica', 'bold');
-    doc.setFontSize(7.5);
-    doc.text(b.label, bx + 3, y + 6);
-    doc.setTextColor(15, 23, 42);
-    doc.setFont('helvetica', 'bold');
-    doc.setFontSize(8.5);
-    const vLines = doc.splitTextToSize(b.val, boxW - 6).slice(0, 2);
-    doc.text(vLines, bx + 3, y + 12);
-  });
-
-  y += 28;
-  doc.setTextColor(15, 23, 42);
-  doc.setFont('helvetica', 'bold');
-  doc.setFontSize(12);
-  doc.text('Day Schedule Overview', M, y);
-  y += 5;
-
-  // Clean Table Header
-  doc.setFillColor(241, 245, 249);
-  doc.rect(M, y, CW, 8, 'F');
-  doc.setFontSize(8.5);
-  doc.setTextColor(51, 65, 85);
-  doc.text('#', M + 3, y + 5.5);
-  doc.text('Time', M + 12, y + 5.5);
-  doc.text('Destination', M + 46, y + 5.5);
-  doc.text('Visit', M + 132, y + 5.5);
-  doc.text('Entry', M + 156, y + 5.5);
-  y += 9;
-
-  stops.forEach((s, idx) => {
-    if (y > H - 28) return;
-    if (idx % 2 === 1) {
-      doc.setFillColor(248, 250, 252);
-      doc.rect(M, y - 1, CW, 10, 'F');
-    }
-    doc.setFont('helvetica', 'bold');
-    doc.setFontSize(9);
-    doc.setTextColor(4, 120, 87);
-    doc.text(String(s.index), M + 3, y + 5);
-
-    doc.setFont('helvetica', 'normal');
-    doc.setTextColor(51, 65, 85);
-    doc.setFontSize(8.5);
-    const timeStr = s.arrivalTime && s.departureTime ? `${s.arrivalTime} - ${s.departureTime}` : s.arrivalTime || `${s.visitMinutes}m`;
-    doc.text(timeStr.slice(0, 19), M + 12, y + 5);
-
-    doc.setFont('helvetica', 'bold');
-    doc.setTextColor(15, 23, 42);
-    doc.text(doc.splitTextToSize(s.name, 82)[0] || s.name, M + 46, y + 5);
-
-    doc.setFont('helvetica', 'normal');
-    doc.setTextColor(71, 85, 105);
-    doc.text(`${s.visitMinutes} min`, M + 132, y + 5);
-    doc.text(s.feeText.replace('₹', 'Rs. ').slice(0, 14), M + 156, y + 5);
-    y += 10;
-  });
-
-  if (data.warnings && data.warnings.length > 0 && y < H - 36) {
-    y += 6;
-    doc.setFillColor(255, 251, 235);
-    doc.setDrawColor(253, 230, 138);
-    doc.roundedRect(M, y, CW, 18, 2, 2, 'FD');
-    doc.setTextColor(146, 64, 14);
-    doc.setFont('helvetica', 'bold');
-    doc.setFontSize(8.5);
-    doc.text('TRAVEL NOTE:', M + 4, y + 6);
-    doc.setFont('helvetica', 'normal');
-    const noteLines = doc.splitTextToSize(data.warnings[0], CW - 8).slice(0, 2);
-    doc.text(noteLines, M + 4, y + 11);
+function getHeroImage(stops: EnrichedStop[], imageMap?: Record<string, string>): string | null {
+  if (!imageMap) return null;
+  if (imageMap['/images/pune-map-hero.jpg']) return imageMap['/images/pune-map-hero.jpg'];
+  for (const s of stops) {
+    const img = getSlugImage(s, imageMap);
+    if (img) return img;
   }
-
-  drawFooter();
-
-  // PAGES 2+: 3 Clean Practical Stop Cards per Page
-  for (let p = 0; p < stopPages; p++) {
-    doc.addPage();
-    drawHeader(2 + p, totalPages);
-    let cy = 24;
-    const chunk = stops.slice(p * 3, p * 3 + 3);
-
-    for (const s of chunk) {
-      const cardH = 80;
-      doc.setFillColor(255, 255, 255);
-      doc.setDrawColor(203, 213, 225);
-      doc.roundedRect(M, cy, CW, cardH, 3, 3, 'FD');
-
-      const imgData = getSlugImage(s, options?.imageMap);
-      const textX = imgData ? M + 52 : M + 6;
-      const textW = imgData ? CW - 58 : CW - 12;
-
-      if (imgData) {
-        try {
-          doc.addImage(imgData, 'JPEG', M + 4, cy + 5, 44, 34);
-        } catch {
-          // Ignore invalid image
-        }
-      }
-
-      doc.setTextColor(4, 120, 87);
-      doc.setFont('helvetica', 'bold');
-      doc.setFontSize(8.5);
-      doc.text(
-        `STOP #${s.index}${s.arrivalTime ? `  •  ${s.arrivalTime}` : ''}  •  ${s.visitMinutes} MIN`,
-        textX,
-        cy + 9
-      );
-
-      doc.setTextColor(15, 23, 42);
-      doc.setFont('helvetica', 'bold');
-      doc.setFontSize(13);
-      doc.text(doc.splitTextToSize(s.name, textW)[0] || s.name, textX, cy + 16);
-
-      doc.setTextColor(71, 85, 105);
-      doc.setFont('helvetica', 'normal');
-      doc.setFontSize(8.5);
-      if (s.tipText) {
-        const descLines = doc.splitTextToSize(s.tipText, textW).slice(0, 3);
-        doc.text(descLines, textX, cy + 23);
-      }
-
-      // 4-Line Clean Metadata Grid at Bottom of Card
-      const metaY = cy + 44;
-      doc.setDrawColor(241, 245, 249);
-      doc.line(M + 4, metaY - 3, W - M - 4, metaY - 3);
-
-      doc.setFontSize(8.5);
-      doc.setFont('helvetica', 'bold');
-      doc.setTextColor(15, 23, 42);
-      doc.text('Hours:', M + 5, metaY + 3);
-      doc.setFont('helvetica', 'normal');
-      doc.text(doc.splitTextToSize(s.hoursText, 78)[0], M + 20, metaY + 3);
-
-      doc.setFont('helvetica', 'bold');
-      doc.text('Entry Fee:', M + 104, metaY + 3);
-      doc.setFont('helvetica', 'normal');
-      doc.text(s.feeText.replace('₹', 'Rs. '), M + 123, metaY + 3);
-
-      doc.setFont('helvetica', 'bold');
-      doc.text('Transit:', M + 5, metaY + 11);
-      doc.setFont('helvetica', 'normal');
-      doc.text(doc.splitTextToSize(s.transitText, CW - 26)[0], M + 20, metaY + 11);
-
-      doc.setFont('helvetica', 'bold');
-      doc.text('GPS:', M + 5, metaY + 19);
-      doc.setFont('helvetica', 'normal');
-      doc.text(s.gpsText, M + 20, metaY + 19);
-
-      cy += cardH + 6;
-    }
-
-    drawFooter();
-  }
-
-  return doc;
+  return null;
 }
 
-/**
- * Draws wrapped text on Canvas 2D and returns total height consumed.
- */
-function drawCanvasWrapped(
+function buildCultureHighlights(stops: EnrichedStop[], isMr: boolean): Array<{ title: string; body: string }> {
+  const cats = new Set(stops.map((s) => (s.category || s.place?.category_slug || '').toLowerCase()));
+  const items: Array<{ title: string; body: string }> = [];
+
+  if (cats.has('forts') || cats.has('heritage')) {
+    items.push(
+      isMr
+        ? {
+            title: 'मराठा शौर्य व पेशवेकालीन वारसा',
+            body: 'सह्याद्रीच्या कड्यांवर उभे असलेले किल्ले आणि जुन्या पुण्यातील वाडे छत्रपती शिवाजी महाराज व पेशव्यांच्या वैभवशाली इतिहासाची साक्ष देतात.',
+          }
+        : {
+            title: 'Maratha Valor & Peshwa Heritage',
+            body: 'From rugged Sahyadri hill forts to Peshwa-era wadas in Kasba and Shaniwar Peth, Pune preserves centuries of Maratha statecraft and stone-and-timber architecture.',
+          }
+    );
+  }
+
+  if (cats.has('temples')) {
+    items.push(
+      isMr
+        ? {
+            title: 'गणेशोत्सव आणि भक्तिपरंपरा',
+            body: 'पुणे हे सार्वजनिक गणेशोत्सवाचे जन्मस्थान आहे. मानाचे गणपती आणि प्राचीन लेणी मंदिरे शहराच्या आध्यात्मिक जीवनाचा केंद्रबिंदू आहेत.',
+          }
+        : {
+            title: 'Devotion, Warkari & Ganeshotsav Traditions',
+            body: 'Pune’s spiritual calendar blends centuries-old rock-cut caves, Warkari heritage, and the grand Ganeshotsav festival celebrated across the historic peths.',
+          }
+    );
+  }
+
+  items.push(
+    isMr
+      ? {
+          title: 'पुणेरी खाद्यसंस्कृती व बाजारपेठा',
+          body: 'लक्ष्मी रोड, तुळशीबाग आणि जुन्या पेठांमधील झणझणीत मिसळ पाव, थंडगार मस्तानी, बाकरवडी आणि आंब्याची बर्फी पुणेरी ओळखीचा अविभाज्य भाग आहेत.',
+        }
+      : {
+          title: 'Puneri Culinary Soul & Historic Peths',
+          body: 'Around Laxmi Road, Tulshibaug, and Narayan Peth, century-old eateries serve authentic Puneri Misal Pav, Mango Mastani, crispy Bhakarwadi, and classic Maharashtrian thalis.',
+        }
+  );
+
+  items.push(
+    isMr
+      ? {
+          title: 'स्थानिक प्रवास टिप्स',
+          body: 'गड-किल्ल्यांवर सकाळी लवकर जाणे उत्तम; जुन्या शहरातील वाडे व मंदिरांसाठी पुणे मेट्रो किंवा PMPML बस वापरल्यास वाहतूक कोंडी टाळता येते.',
+        }
+      : {
+          title: 'Smart Explorer Etiquette',
+          body: 'Start fort visits early for cooler Sahyadri breezes, carry water and valid photo ID where required, and pair Pune Metro with PMPML buses inside the old city peths.',
+        }
+  );
+
+  return items.slice(0, 4);
+}
+
+async function generateQrDataUrl(url: string): Promise<string | null> {
+  try {
+    return await QRCode.toDataURL(url, {
+      width: 240,
+      margin: 1,
+      color: { dark: '#0F172A', light: '#FAF8F4' },
+    });
+  } catch {
+    return null;
+  }
+}
+
+// ============================================================================
+// BROWSER HIGH-DPI TRAVEL-MAGAZINE CANVAS RENDERER (BOTH ENGLISH & MARATHI)
+// ============================================================================
+const PW = 1240; // A4 @ 150 DPI
+const PH = 1754;
+const M = 68;
+const CW = PW - M * 2;
+const FONT_STACK =
+  '"Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", "Inter", system-ui, -apple-system, sans-serif';
+
+function roundedRectPath(
+  ctx: CanvasRenderingContext2D,
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  r: number
+) {
+  const rad = Math.min(r, w / 2, h / 2);
+  ctx.beginPath();
+  ctx.moveTo(x + rad, y);
+  ctx.arcTo(x + w, y, x + w, y + h, rad);
+  ctx.arcTo(x + w, y + h, x, y + h, rad);
+  ctx.arcTo(x, y + h, x, y, rad);
+  ctx.arcTo(x, y, x + w, y, rad);
+  ctx.closePath();
+}
+
+function drawWrapped(
   ctx: CanvasRenderingContext2D,
   text: string,
   x: number,
   y: number,
   maxWidth: number,
   lineHeight: number,
-  maxLines = 3
+  maxLines = 4
 ): number {
-  const words = text.split(/\s+/).filter(Boolean);
-  const lines: string[] = [];
-  let curr = '';
-  for (const w of words) {
-    const test = curr ? `${curr} ${w}` : w;
-    if (ctx.measureText(test).width <= maxWidth) {
-      curr = test;
+  const words = (text || '').split(/\s+/).filter(Boolean);
+  if (words.length === 0) return 0;
+  let line = '';
+  let linesDrawn = 0;
+
+  for (let i = 0; i < words.length; i++) {
+    const testLine = line ? `${line} ${words[i]}` : words[i];
+    if (ctx.measureText(testLine).width > maxWidth && line) {
+      if (linesDrawn >= maxLines - 1) {
+        let clipped = line;
+        while (clipped.length > 3 && ctx.measureText(`${clipped}…`).width > maxWidth) {
+          clipped = clipped.slice(0, -1);
+        }
+        ctx.fillText(`${clipped}…`, x, y + linesDrawn * lineHeight);
+        return (linesDrawn + 1) * lineHeight;
+      }
+      ctx.fillText(line, x, y + linesDrawn * lineHeight);
+      linesDrawn++;
+      line = words[i];
     } else {
-      if (curr) lines.push(curr);
-      curr = w;
-      if (lines.length >= maxLines) break;
+      line = testLine;
     }
   }
-  if (curr && lines.length < maxLines) lines.push(curr);
-  lines.forEach((l, i) => ctx.fillText(l, x, y + i * lineHeight));
-  return Math.max(1, lines.length) * lineHeight;
+  if (line) {
+    ctx.fillText(line, x, y + linesDrawn * lineHeight);
+    linesDrawn++;
+  }
+  return linesDrawn * lineHeight;
 }
 
-async function loadCanvasImg(src: string | null): Promise<HTMLImageElement | null> {
-  if (!src || typeof window === 'undefined' || typeof Image === 'undefined') return null;
+function loadImg(src?: string | null): Promise<HTMLImageElement | null> {
+  if (!src) return Promise.resolve(null);
   return new Promise((resolve) => {
     const img = new Image();
-    img.onload = () => resolve(img);
-    img.onerror = () => resolve(null);
+    img.crossOrigin = 'anonymous';
+    const timer = setTimeout(() => resolve(null), 2000);
+    img.onload = () => {
+      clearTimeout(timer);
+      resolve(img);
+    };
+    img.onerror = () => {
+      clearTimeout(timer);
+      resolve(null);
+    };
     img.src = src;
   });
 }
 
-/**
- * Marathi (Devanagari) Clean A4 PDF Builder using Canvas 2D shaping -> jsPDF
- * Ensures 100% accurate Marathi Devanagari rendering without broken glyphs or transliteration.
- */
-async function buildMarathiCanvasPdf(
+function drawCoverImage(
+  ctx: CanvasRenderingContext2D,
+  img: HTMLImageElement,
+  x: number,
+  y: number,
+  w: number,
+  h: number
+) {
+  const scale = Math.max(w / img.width, h / img.height);
+  const sw = w / scale;
+  const sh = h / scale;
+  const sx = (img.width - sw) / 2;
+  const sy = (img.height - sh) / 2;
+  ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+}
+
+function drawFallbackBackdrop(
+  ctx: CanvasRenderingContext2D,
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  accentColor: string
+) {
+  const g = ctx.createLinearGradient(x, y, x + w, y + h);
+  g.addColorStop(0, PALETTE.navy);
+  g.addColorStop(0.55, PALETTE.teal);
+  g.addColorStop(1, accentColor);
+  ctx.fillStyle = g;
+  ctx.fillRect(x, y, w, h);
+
+  // Subtle decorative mountain silhouette
+  ctx.fillStyle = 'rgba(255,255,255,0.08)';
+  ctx.beginPath();
+  ctx.moveTo(x, y + h);
+  ctx.lineTo(x + w * 0.25, y + h * 0.48);
+  ctx.lineTo(x + w * 0.52, y + h * 0.72);
+  ctx.lineTo(x + w * 0.78, y + h * 0.36);
+  ctx.lineTo(x + w, y + h * 0.65);
+  ctx.lineTo(x + w, y + h);
+  ctx.closePath();
+  ctx.fill();
+}
+
+function drawMagazineHeaderFooter(
+  ctx: CanvasRenderingContext2D,
+  sectionLabel: string,
+  pageNum: number,
+  totalPages: number,
+  isMr: boolean
+) {
+  ctx.fillStyle = PALETTE.ivory;
+  ctx.fillRect(0, 0, PW, PH);
+
+  // Top editorial bar
+  ctx.fillStyle = PALETTE.navy;
+  ctx.fillRect(0, 0, PW, 88);
+  ctx.fillStyle = PALETTE.orange;
+  ctx.fillRect(0, 88, PW, 5);
+
+  ctx.fillStyle = PALETTE.goldLight;
+  ctx.font = `700 18px ${FONT_STACK}`;
+  ctx.fillText('EXPLORE PUNE  •  TRAVEL EDITION', M, 38);
+
+  ctx.fillStyle = '#FFFFFF';
+  ctx.font = `800 24px ${FONT_STACK}`;
+  ctx.fillText(sectionLabel, M, 68);
+
+  ctx.textAlign = 'right';
+  ctx.fillStyle = '#CBD5E1';
+  ctx.font = `600 20px ${FONT_STACK}`;
+  ctx.fillText(
+    isMr ? `पान ${pageNum} / ${totalPages}` : `Page ${pageNum} of ${totalPages}`,
+    PW - M,
+    56
+  );
+  ctx.textAlign = 'left';
+
+  // Footer
+  ctx.strokeStyle = PALETTE.border;
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(M, PH - 78);
+  ctx.lineTo(PW - M, PH - 78);
+  ctx.stroke();
+
+  ctx.fillStyle = PALETTE.muted;
+  ctx.font = `600 18px ${FONT_STACK}`;
+  ctx.fillText(
+    isMr
+      ? 'मदत: ११२ (पोलीस) • १०८ (रुग्णवाहिका) • १९२६ (वन विभाग)  |  explorepune-guide.vercel.app'
+      : 'Helplines: 112 (Police) • 108 (Ambulance) • 1926 (Forest)  |  explorepune-guide.vercel.app',
+    M,
+    PH - 40
+  );
+}
+
+async function buildMagazineCanvasPdf(
   data: ItineraryPdfData,
   stops: EnrichedStop[],
+  lang: PdfLanguage,
   options?: PdfGenerationOptions
 ): Promise<jsPDF> {
-  if (typeof document === 'undefined') {
-    // Node/SSR test fallback
-    return buildEnglishVectorPdf(data, stops, options);
-  }
+  const isMr = lang === 'mr';
+  const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4', compress: true });
 
-  const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
-  const PW = 1240;
-  const PH = 1754;
-  const M = 76;
-  const CW = PW - M * 2;
-  const FONT_MR = '"Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", "Segoe UI", sans-serif';
+  const stopPages = Math.ceil(stops.length / 2);
+  // Cover (1) + Overview/Map/Timeline (1) + Stop Spreads + Culture/Budget (1) + Closing (1)
+  const totalPages = 4 + Math.max(0, stopPages);
 
-  const stopPages = Math.ceil(stops.length / 3);
-  const totalPages = 1 + Math.max(0, stopPages);
+  // Preload images & QR code
+  const heroSrc = getHeroImage(stops, options?.imageMap);
+  const [heroImg, logoImg, qrDataUrl] = await Promise.all([
+    loadImg(heroSrc),
+    loadImg('/assets/explore-pune-logo.png'),
+    generateQrDataUrl('https://explorepune-guide.vercel.app/planner'),
+  ]);
+  const qrImg = await loadImg(qrDataUrl);
 
-  const createPageCanvas = (pageNum: number) => {
+  const stopImgs = new Map<number, HTMLImageElement | null>();
+  await Promise.all(
+    stops.map(async (s) => {
+      const b64 = getSlugImage(s, options?.imageMap);
+      stopImgs.set(s.index, await loadImg(b64));
+    })
+  );
+
+  const makePage = () => {
     const canvas = document.createElement('canvas');
     canvas.width = PW;
     canvas.height = PH;
     const ctx = canvas.getContext('2d')!;
-    ctx.fillStyle = '#FFFFFF';
-    ctx.fillRect(0, 0, PW, PH);
-
-    // Header
-    ctx.fillStyle = '#047857';
-    ctx.fillRect(0, 0, PW, 92);
-    ctx.fillStyle = '#FFFFFF';
-    ctx.font = `700 26px ${FONT_MR}`;
-    ctx.fillText('एक्सप्लोर पुणे (Explore Pune)  |  प्रवास आराखडा (मराठी)', M, 56);
-    ctx.font = `500 22px ${FONT_MR}`;
-    ctx.textAlign = 'right';
-    ctx.fillText(`पान ${pageNum} / ${totalPages}`, PW - M, 56);
-    ctx.textAlign = 'left';
-
-    // Footer
-    ctx.strokeStyle = '#E2E8F0';
-    ctx.lineWidth = 2;
-    ctx.beginPath();
-    ctx.moveTo(M, PH - 78);
-    ctx.lineTo(PW - M, PH - 78);
-    ctx.stroke();
-    ctx.fillStyle = '#64748B';
-    ctx.font = `500 20px ${FONT_MR}`;
-    ctx.fillText(
-      'आपत्कालीन मदत: ११२ (पोलीस) • १०८ (रुग्णवाहिका) • १९२६ (वन विभाग)  |  explorepune-guide.vercel.app',
-      M,
-      PH - 40
-    );
-
     return { canvas, ctx };
   };
 
-  // PAGE 1: Marathi Summary & Schedule
-  const p1 = createPageCanvas(1);
-  let y = 152;
-  p1.ctx.fillStyle = '#0F172A';
-  p1.ctx.font = `800 44px ${FONT_MR}`;
-  const titleText = data.planTitleMr || data.planTitle || 'पुणे प्रवास आराखडा';
-  y += drawCanvasWrapped(p1.ctx, titleText, M, y, CW, 56, 2);
-
-  p1.ctx.fillStyle = '#475569';
-  p1.ctx.font = `500 25px ${FONT_MR}`;
-  const subText = `${data.planThemeMr || data.planTheme || 'पुणे ऐतिहासिक व सांस्कृतिक सहल'}${data.userName ? `  •  प्रवासी: ${data.userName}` : ''}`;
-  y += drawCanvasWrapped(p1.ctx, subText, M, y + 8, CW, 34, 2) + 26;
-
-  // 4 Summary Boxes
-  const boxW = (CW - 48) / 4;
-  const boxes = [
-    { label: 'सुरुवात', val: `${data.startTime} • ${data.startLocationName}` },
-    { label: 'एकूण वेळ', val: formatDuration(data.totalDurationMinutes, true) },
-    { label: 'प्रवास माध्यम', val: formatModeLabel(data.travelMode, true) },
-    { label: 'अंदाजे प्रवेश खर्च', val: `₹${data.estimatedCost || 0} (${stops.length} ठिकाणे)` },
-  ];
-  boxes.forEach((b, i) => {
-    const bx = M + i * (boxW + 16);
-    p1.ctx.fillStyle = '#F8FAFC';
-    p1.ctx.strokeStyle = '#CBD5E1';
-    p1.ctx.lineWidth = 2;
-    p1.ctx.fillRect(bx, y, boxW, 124);
-    p1.ctx.strokeRect(bx, y, boxW, 124);
-
-    p1.ctx.fillStyle = '#047857';
-    p1.ctx.font = `700 20px ${FONT_MR}`;
-    p1.ctx.fillText(b.label, bx + 16, y + 36);
-
-    p1.ctx.fillStyle = '#0F172A';
-    p1.ctx.font = `700 22px ${FONT_MR}`;
-    drawCanvasWrapped(p1.ctx, b.val, bx + 16, y + 72, boxW - 32, 28, 2);
-  });
-
-  y += 168;
-  p1.ctx.fillStyle = '#0F172A';
-  p1.ctx.font = `800 32px ${FONT_MR}`;
-  p1.ctx.fillText('दिवसाचे वेळापत्रक', M, y);
-  y += 22;
-
-  // Table Header
-  p1.ctx.fillStyle = '#F1F5F9';
-  p1.ctx.fillRect(M, y, CW, 50);
-  p1.ctx.fillStyle = '#334155';
-  p1.ctx.font = `700 22px ${FONT_MR}`;
-  p1.ctx.fillText('क्र.', M + 14, y + 32);
-  p1.ctx.fillText('वेळ', M + 74, y + 32);
-  p1.ctx.fillText('ठिकाण', M + 280, y + 32);
-  p1.ctx.fillText('कालावधी', M + 790, y + 32);
-  p1.ctx.fillText('प्रवेश शुल्क', M + 935, y + 32);
-  y += 56;
-
-  stops.forEach((s, idx) => {
-    if (y > PH - 140) return;
-    if (idx % 2 === 1) {
-      p1.ctx.fillStyle = '#F8FAFC';
-      p1.ctx.fillRect(M, y, CW, 58);
+  // =========================================================================
+  // PAGE 1: CINEMATIC TRAVEL MAGAZINE COVER
+  // =========================================================================
+  {
+    const { canvas, ctx } = makePage();
+    if (heroImg) {
+      drawCoverImage(ctx, heroImg, 0, 0, PW, PH * 0.72);
+    } else {
+      drawFallbackBackdrop(ctx, 0, 0, PW, PH * 0.72, PALETTE.orange);
     }
-    p1.ctx.fillStyle = '#047857';
-    p1.ctx.font = `800 22px ${FONT_MR}`;
-    p1.ctx.fillText(String(s.index), M + 16, y + 37);
 
-    p1.ctx.fillStyle = '#334155';
-    p1.ctx.font = `500 21px ${FONT_MR}`;
-    const timeStr = s.arrivalTime && s.departureTime ? `${s.arrivalTime} - ${s.departureTime}` : s.arrivalTime || `${s.visitMinutes} मि.`;
-    p1.ctx.fillText(timeStr, M + 74, y + 37);
+    // Layered magazine scrim
+    const scrim = ctx.createLinearGradient(0, 0, 0, PH);
+    scrim.addColorStop(0, 'rgba(15, 23, 42, 0.72)');
+    scrim.addColorStop(0.38, 'rgba(15, 23, 42, 0.28)');
+    scrim.addColorStop(0.65, 'rgba(15, 23, 42, 0.94)');
+    scrim.addColorStop(1, '#0B1324');
+    ctx.fillStyle = scrim;
+    ctx.fillRect(0, 0, PW, PH);
 
-    p1.ctx.fillStyle = '#0F172A';
-    p1.ctx.font = `700 22px ${FONT_MR}`;
-    drawCanvasWrapped(p1.ctx, s.name, M + 280, y + 37, 490, 28, 1);
+    // Top branding pill & logo
+    if (logoImg) {
+      ctx.save();
+      roundedRectPath(ctx, M, 58, 72, 72, 16);
+      ctx.clip();
+      ctx.drawImage(logoImg, M, 58, 72, 72);
+      ctx.restore();
+    }
 
-    p1.ctx.fillStyle = '#475569';
-    p1.ctx.font = `500 21px ${FONT_MR}`;
-    p1.ctx.fillText(`${s.visitMinutes} मि.`, M + 790, y + 37);
-    p1.ctx.fillText(s.feeText, M + 935, y + 37);
-    y += 58;
-  });
+    const brandX = logoImg ? M + 92 : M;
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = `800 30px ${FONT_STACK}`;
+    ctx.fillText('EXPLORE PUNE', brandX, 92);
+    ctx.fillStyle = PALETTE.goldLight;
+    ctx.font = `600 19px ${FONT_STACK}`;
+    ctx.fillText(
+      isMr ? 'पुणे जिल्हा पर्यटन मार्गदर्शिका' : 'CURATED TRAVEL MAGAZINE EDITION',
+      brandX,
+      122
+    );
 
-  doc.addImage(p1.canvas.toDataURL('image/jpeg', 0.92), 'JPEG', 0, 0, 210, 297);
+    // Sunset orange & gold editorial accent rule
+    ctx.fillStyle = PALETTE.orange;
+    ctx.fillRect(M, 890, 120, 8);
+    ctx.fillStyle = PALETTE.gold;
+    ctx.fillRect(M + 132, 890, 44, 8);
 
-  // PAGES 2+: 3 Clean Marathi Cards per Page
-  for (let p = 0; p < stopPages; p++) {
-    doc.addPage();
-    const pg = createPageCanvas(2 + p);
-    const ctx = pg.ctx;
-    let cy = 132;
-    const chunk = stops.slice(p * 3, p * 3 + 3);
+    ctx.fillStyle = PALETTE.goldLight;
+    ctx.font = `800 24px ${FONT_STACK}`;
+    ctx.fillText(isMr ? 'माझी पुणे सफर' : 'MY PUNE JOURNEY', M, 946);
 
-    for (const s of chunk) {
-      const cardH = 472;
-      ctx.fillStyle = '#FFFFFF';
-      ctx.strokeStyle = '#CBD5E1';
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = `800 64px ${FONT_STACK}`;
+    const coverTitle = isMr
+      ? data.planTitleMr || data.planTitle || 'पुणे सहल आराखडा'
+      : data.planTitle || 'Explore Pune Journey';
+    const titleH = drawWrapped(ctx, coverTitle, M, 1022, CW, 78, 2);
+
+    ctx.fillStyle = '#CBD5E1';
+    ctx.font = `500 28px ${FONT_STACK}`;
+    const subTag = isMr ? 'शोधा. अनुभवा. जगा.' : 'Discover. Explore. Experience.';
+    ctx.fillText(subTag, M, 1030 + titleH + 14);
+
+    // Magazine stats strip on cover
+    const stripY = 1235;
+    const cards = [
+      {
+        label: isMr ? 'निवडलेली ठिकाणे' : 'DESTINATIONS',
+        val: `${stops.length} ${isMr ? 'स्थळे' : 'Stops'}`,
+        accent: PALETTE.orange,
+      },
+      {
+        label: isMr ? 'एकूण कालावधी' : 'DURATION',
+        val: formatDuration(data.totalDurationMinutes, isMr),
+        accent: PALETTE.teal,
+      },
+      {
+        label: isMr ? 'प्रवास अंतर' : 'ROUTE DISTANCE',
+        val: data.totalDistanceKm ? `${data.totalDistanceKm} km` : formatModeLabel(data.travelMode, isMr),
+        accent: PALETTE.gold,
+      },
+      {
+        label: isMr ? 'प्रवासी व दिनांक' : 'TRAVELER & DATE',
+        val: `${data.userName || (isMr ? 'पुणे पर्यटक' : 'Explorer')} • ${data.startDate || 'Pune'}`,
+        accent: '#38BDF8',
+      },
+    ];
+    const cw = (CW - 48) / 2;
+    cards.forEach((c, idx) => {
+      const col = idx % 2;
+      const row = Math.floor(idx / 2);
+      const bx = M + col * (cw + 48);
+      const by = stripY + row * 124;
+
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.08)';
+      roundedRectPath(ctx, bx, by, cw, 104, 18);
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.16)';
       ctx.lineWidth = 2;
-      ctx.fillRect(M, cy, CW, cardH);
-      ctx.strokeRect(M, cy, CW, cardH);
-
-      const imgUrl = getSlugImage(s, options?.imageMap) || s.image_url || null;
-      const imgEl = await loadCanvasImg(imgUrl);
-      const textX = imgEl ? M + 300 : M + 32;
-      const textW = imgEl ? CW - 332 : CW - 64;
-
-      if (imgEl) {
-        ctx.drawImage(imgEl, M + 24, cy + 28, 250, 190);
-      }
-
-      ctx.fillStyle = '#047857';
-      ctx.font = `700 22px ${FONT_MR}`;
-      ctx.fillText(
-        `ठिकाण #${s.index}${s.arrivalTime ? `  •  ${s.arrivalTime}` : ''}  •  ${s.visitMinutes} मिनिटे`,
-        textX,
-        cy + 52
-      );
-
-      ctx.fillStyle = '#0F172A';
-      ctx.font = `800 32px ${FONT_MR}`;
-      drawCanvasWrapped(ctx, s.name, textX, cy + 96, textW, 40, 1);
-
-      ctx.fillStyle = '#475569';
-      ctx.font = `500 22px ${FONT_MR}`;
-      if (s.tipText) {
-        drawCanvasWrapped(ctx, s.tipText, textX, cy + 142, textW, 30, 3);
-      }
-
-      const metaY = cy + 258;
-      ctx.strokeStyle = '#F1F5F9';
-      ctx.beginPath();
-      ctx.moveTo(M + 24, metaY - 18);
-      ctx.lineTo(PW - M - 24, metaY - 18);
       ctx.stroke();
 
-      ctx.font = `700 22px ${FONT_MR}`;
-      ctx.fillStyle = '#0F172A';
-      ctx.fillText('वेळ:', M + 28, metaY + 18);
-      ctx.font = `500 22px ${FONT_MR}`;
-      drawCanvasWrapped(ctx, s.hoursText, M + 130, metaY + 18, 430, 28, 1);
+      ctx.fillStyle = c.accent;
+      ctx.fillRect(bx + 20, by + 22, 6, 60);
 
-      ctx.font = `700 22px ${FONT_MR}`;
-      ctx.fillText('प्रवेश शुल्क:', M + 600, metaY + 18);
-      ctx.font = `500 22px ${FONT_MR}`;
-      ctx.fillText(s.feeText, M + 735, metaY + 18);
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = `700 17px ${FONT_STACK}`;
+      ctx.fillText(c.label, bx + 40, by + 40);
 
-      ctx.font = `700 22px ${FONT_MR}`;
-      ctx.fillText('प्रवास मार्ग:', M + 28, metaY + 72);
-      ctx.font = `500 22px ${FONT_MR}`;
-      drawCanvasWrapped(ctx, s.transitText, M + 160, metaY + 72, CW - 190, 28, 2);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `800 26px ${FONT_STACK}`;
+      drawWrapped(ctx, c.val, bx + 40, by + 78, cw - 56, 30, 1);
+    });
 
-      ctx.font = `700 22px ${FONT_MR}`;
-      ctx.fillText('GPS स्थान:', M + 28, metaY + 146);
-      ctx.font = `500 22px ${FONT_MR}`;
-      ctx.fillText(s.gpsText, M + 160, metaY + 146);
+    // Stylized route preview strip at bottom of cover
+    const routeY = 1535;
+    ctx.fillStyle = 'rgba(15, 118, 110, 0.25)';
+    roundedRectPath(ctx, M, routeY, CW, 128, 20);
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(45, 212, 191, 0.35)';
+    ctx.stroke();
 
-      cy += cardH + 34;
+    ctx.fillStyle = '#5EEAD4';
+    ctx.font = `700 18px ${FONT_STACK}`;
+    ctx.fillText(
+      isMr ? 'सहल क्रमवारी' : 'ROUTE SEQUENCE PREVIEW',
+      M + 26,
+      routeY + 36
+    );
+
+    const previewStops = stops.slice(0, 5);
+    const stepW = (CW - 52) / Math.max(1, previewStops.length);
+    previewStops.forEach((s, idx) => {
+      const px = M + 26 + idx * stepW;
+      if (idx < previewStops.length - 1) {
+        ctx.strokeStyle = 'rgba(251, 191, 36, 0.65)';
+        ctx.lineWidth = 3;
+        ctx.setLineDash([6, 5]);
+        ctx.beginPath();
+        ctx.moveTo(px + 30, routeY + 72);
+        ctx.lineTo(px + stepW - 8, routeY + 72);
+        ctx.stroke();
+        ctx.setLineDash([]);
+      }
+      ctx.beginPath();
+      ctx.arc(px + 16, routeY + 72, 15, 0, Math.PI * 2);
+      ctx.fillStyle = PALETTE.orange;
+      ctx.fill();
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `800 16px ${FONT_STACK}`;
+      ctx.fillText(String(s.index), px + 11, routeY + 78);
+
+      ctx.fillStyle = '#E2E8F0';
+      ctx.font = `600 16px ${FONT_STACK}`;
+      drawWrapped(ctx, s.name, px, routeY + 108, stepW - 14, 20, 1);
+    });
+
+    doc.addImage(canvas.toDataURL('image/jpeg', 0.9), 'JPEG', 0, 0, 210, 297);
+  }
+
+  // =========================================================================
+  // PAGE 2: TRIP OVERVIEW, COORDINATE ROUTE MAP & VERTICAL TIMELINE
+  // =========================================================================
+  {
+    const { canvas, ctx } = makePage();
+    drawMagazineHeaderFooter(
+      ctx,
+      isMr ? 'सहल आढावा, मार्ग नकाशा व वेळापत्रक' : 'TRIP OVERVIEW, ROUTE MAP & TIMELINE',
+      2,
+      totalPages,
+      isMr
+    );
+
+    let y = 132;
+    const endLabel =
+      data.endLocationName ||
+      stops[stops.length - 1]?.name ||
+      data.startLocationName;
+
+    // Overview 4-card strip
+    const sumCards = [
+      { label: isMr ? 'सुरुवात ते शेवट' : 'START → END', val: `${data.startLocationName} → ${endLabel}` },
+      { label: isMr ? 'प्रवास माध्यम' : 'TRAVEL MODE', val: formatModeLabel(data.travelMode, isMr) },
+      {
+        label: isMr ? 'सत्यापित प्रवेश शुल्क' : 'VERIFIED ENTRY FEES',
+        val: `₹${data.estimatedCost || 0} (${stops.length} ${isMr ? 'स्थळे' : 'stops'})`,
+      },
+      {
+        label: isMr ? 'आवड व प्राधान्ये' : 'PREFERENCES',
+        val: (data.preferences && data.preferences.length > 0 ? data.preferences.slice(0, 2).join(', ') : formatDuration(data.totalDurationMinutes, isMr)),
+      },
+    ];
+    const sw = (CW - 36) / 2;
+    sumCards.forEach((sc, idx) => {
+      const col = idx % 2;
+      const row = Math.floor(idx / 2);
+      const bx = M + col * (sw + 36);
+      const by = y + row * 94;
+      ctx.fillStyle = PALETTE.card;
+      roundedRectPath(ctx, bx, by, sw, 80, 14);
+      ctx.fill();
+      ctx.strokeStyle = PALETTE.border;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.fillStyle = PALETTE.teal;
+      ctx.font = `700 16px ${FONT_STACK}`;
+      ctx.fillText(sc.label, bx + 18, by + 28);
+      ctx.fillStyle = PALETTE.ink;
+      ctx.font = `700 20px ${FONT_STACK}`;
+      drawWrapped(ctx, sc.val, bx + 18, by + 58, sw - 36, 24, 1);
+    });
+
+    y += 206;
+
+    // Coordinate Route Map Card
+    const mapH = 470;
+    ctx.fillStyle = PALETTE.card;
+    roundedRectPath(ctx, M, y, CW, mapH, 18);
+    ctx.fill();
+    ctx.strokeStyle = PALETTE.border;
+    ctx.stroke();
+
+    ctx.fillStyle = PALETTE.navy;
+    ctx.font = `800 22px ${FONT_STACK}`;
+    ctx.fillText(
+      isMr ? 'भौगोलिक सहल मार्ग नकाशा (अंतर व क्रम)' : 'COORDINATE ROUTE VISUALIZATION',
+      M + 24,
+      y + 38
+    );
+    ctx.fillStyle = PALETTE.muted;
+    ctx.font = `600 16px ${FONT_STACK}`;
+    ctx.fillText(
+      isMr
+        ? 'टीप: सत्यापित निर्देशांकांवर आधारित अंदाजित रस्ते अंतर (१.३x)'
+        : `Schematic coordinate map • Road-adjusted estimates (1.3x) • Total: ${data.totalDistanceKm || 0} km`,
+      M + 24,
+      y + 64
+    );
+
+    // Plot coordinates
+    const mapX = M + 28;
+    const mapY = y + 82;
+    const mapW = CW - 56;
+    const mapPlotH = mapH - 108;
+
+    ctx.fillStyle = '#F1F5F9';
+    roundedRectPath(ctx, mapX, mapY, mapW, mapPlotH, 14);
+    ctx.fill();
+
+    // Grid lines inside map
+    ctx.strokeStyle = 'rgba(148, 163, 184, 0.25)';
+    ctx.lineWidth = 1;
+    for (let gx = mapX + 50; gx < mapX + mapW; gx += 60) {
+      ctx.beginPath();
+      ctx.moveTo(gx, mapY);
+      ctx.lineTo(gx, mapY + mapPlotH);
+      ctx.stroke();
+    }
+    for (let gy = mapY + 50; gy < mapY + mapPlotH; gy += 60) {
+      ctx.beginPath();
+      ctx.moveTo(mapX, gy);
+      ctx.lineTo(mapX + mapW, gy);
+      ctx.stroke();
     }
 
-    doc.addImage(pg.canvas.toDataURL('image/jpeg', 0.92), 'JPEG', 0, 0, 210, 297);
+    const validCoords = stops
+      .map((s) => ({
+        stop: s,
+        lat: s.latitude ?? s.place?.latitude,
+        lng: s.longitude ?? s.place?.longitude,
+      }))
+      .filter((c): c is { stop: EnrichedStop; lat: number; lng: number } => typeof c.lat === 'number' && typeof c.lng === 'number');
+
+    if (validCoords.length > 0) {
+      const minLat = Math.min(...validCoords.map((c) => c.lat));
+      const maxLat = Math.max(...validCoords.map((c) => c.lat));
+      const minLng = Math.min(...validCoords.map((c) => c.lng));
+      const maxLng = Math.max(...validCoords.map((c) => c.lng));
+      const pad = 72;
+      const pts = validCoords.map((c, idx) => {
+        const px =
+          maxLng - minLng > 0.0005
+            ? mapX + pad + ((c.lng - minLng) / (maxLng - minLng)) * (mapW - pad * 2)
+            : mapX + pad + (idx / Math.max(1, validCoords.length - 1)) * (mapW - pad * 2);
+        const py =
+          maxLat - minLat > 0.0005
+            ? mapY + pad + (1 - (c.lat - minLat) / (maxLat - minLat)) * (mapPlotH - pad * 2)
+            : mapY + mapPlotH / 2 + (idx % 2 === 0 ? -35 : 35);
+        return { ...c, x: px, y: py };
+      });
+
+      // Anti-overlap pass
+      for (let it = 0; it < 20; it++) {
+        for (let i = 0; i < pts.length; i++) {
+          for (let j = i + 1; j < pts.length; j++) {
+            const dx = pts[j].x - pts[i].x;
+            const dy = pts[j].y - pts[i].y;
+            const d = Math.hypot(dx, dy) || 1;
+            if (d < 120) {
+              const push = (120 - d) * 0.35;
+              pts[i].x = Math.max(mapX + 60, Math.min(mapX + mapW - 60, pts[i].x - (dx / d) * push));
+              pts[i].y = Math.max(mapY + 46, Math.min(mapY + mapPlotH - 46, pts[i].y - (dy / d) * push));
+              pts[j].x = Math.max(mapX + 60, Math.min(mapX + mapW - 60, pts[j].x + (dx / d) * push));
+              pts[j].y = Math.max(mapY + 46, Math.min(mapY + mapPlotH - 46, pts[j].y + (dy / d) * push));
+            }
+          }
+        }
+      }
+
+      // Draw connecting route lines
+      for (let i = 0; i < pts.length - 1; i++) {
+        const a = pts[i];
+        const b = pts[i + 1];
+        ctx.strokeStyle = PALETTE.teal;
+        ctx.lineWidth = 4;
+        ctx.setLineDash([8, 6]);
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.lineTo(b.x, b.y);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        const distKm = b.stop.distanceFromPrevKm;
+        if (distKm !== null) {
+          const mx = (a.x + b.x) / 2;
+          const my = (a.y + b.y) / 2;
+          const tag = `${distKm} km`;
+          ctx.font = `700 14px ${FONT_STACK}`;
+          const tw = ctx.measureText(tag).width + 16;
+          ctx.fillStyle = '#FFFFFF';
+          roundedRectPath(ctx, mx - tw / 2, my - 13, tw, 24, 12);
+          ctx.fill();
+          ctx.strokeStyle = PALETTE.teal;
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+          ctx.fillStyle = PALETTE.teal;
+          ctx.fillText(tag, mx - tw / 2 + 8, my + 4);
+        }
+      }
+
+      // Draw numbered markers
+      for (const pt of pts) {
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, 18, 0, Math.PI * 2);
+        ctx.fillStyle = PALETTE.orange;
+        ctx.fill();
+        ctx.strokeStyle = '#FFFFFF';
+        ctx.lineWidth = 3;
+        ctx.stroke();
+
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = `800 16px ${FONT_STACK}`;
+        const label = String(pt.stop.index);
+        ctx.fillText(label, pt.x - ctx.measureText(label).width / 2, pt.y + 6);
+
+        ctx.fillStyle = PALETTE.navy;
+        ctx.font = `700 15px ${FONT_STACK}`;
+        drawWrapped(ctx, pt.stop.name, pt.x - 62, pt.y + 34, 130, 18, 1);
+      }
+
+      // Compass N indicator
+      ctx.fillStyle = PALETTE.navy;
+      ctx.font = `800 16px ${FONT_STACK}`;
+      ctx.fillText('N ↑', mapX + mapW - 46, mapY + 28);
+    }
+
+    y += mapH + 26;
+
+    // Vertical Itinerary Timeline
+    ctx.fillStyle = PALETTE.navy;
+    ctx.font = `800 24px ${FONT_STACK}`;
+    ctx.fillText(isMr ? 'वेळेनुसार सहल वेळापत्रक' : 'DAY-WISE ITINERARY TIMELINE', M, y + 20);
+    y += 40;
+
+    const timelineStops = stops.slice(0, 7);
+    const rowH = Math.min(108, Math.floor((PH - 110 - y) / Math.max(1, timelineStops.length)));
+    timelineStops.forEach((s, idx) => {
+      const ry = y + idx * rowH;
+      if (idx < timelineStops.length - 1) {
+        ctx.strokeStyle = PALETTE.teal;
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(M + 22, ry + 32);
+        ctx.lineTo(M + 22, ry + rowH + 14);
+        ctx.stroke();
+      }
+
+      ctx.beginPath();
+      ctx.arc(M + 22, ry + 26, 18, 0, Math.PI * 2);
+      ctx.fillStyle = idx === 0 ? PALETTE.orange : PALETTE.teal;
+      ctx.fill();
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `800 17px ${FONT_STACK}`;
+      ctx.fillText(String(s.index), M + 17, ry + 32);
+
+      ctx.fillStyle = PALETTE.card;
+      roundedRectPath(ctx, M + 56, ry + 4, CW - 56, rowH - 12, 14);
+      ctx.fill();
+      ctx.strokeStyle = PALETTE.border;
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      const timeStr =
+        s.arrivalTime && s.departureTime
+          ? `${s.arrivalTime} – ${s.departureTime}`
+          : `${s.visitMinutes}m`;
+      ctx.fillStyle = PALETTE.orange;
+      ctx.font = `700 17px ${FONT_STACK}`;
+      ctx.fillText(timeStr, M + 74, ry + 30);
+
+      ctx.fillStyle = PALETTE.navy;
+      ctx.font = `800 21px ${FONT_STACK}`;
+      drawWrapped(ctx, s.name, M + 280, ry + 30, CW - 430, 24, 1);
+
+      ctx.fillStyle = PALETTE.muted;
+      ctx.font = `600 16px ${FONT_STACK}`;
+      drawWrapped(
+        ctx,
+        `${s.categoryLabel}  •  ${s.feeText}  •  ${s.transitText}`,
+        M + 74,
+        ry + 58,
+        CW - 120,
+        20,
+        1
+      );
+    });
+
+    doc.addPage();
+    doc.addImage(canvas.toDataURL('image/jpeg', 0.9), 'JPEG', 0, 0, 210, 297);
+  }
+
+  // =========================================================================
+  // PAGES 3..N: DESTINATION MAGAZINE PROFILES (2 PER PAGE, ALTERNATING LAYOUT)
+  // =========================================================================
+  for (let pIdx = 0; pIdx < stopPages; pIdx++) {
+    const pageStops = stops.slice(pIdx * 2, pIdx * 2 + 2);
+    const { canvas, ctx } = makePage();
+    drawMagazineHeaderFooter(
+      ctx,
+      isMr ? 'निवडलेल्या ठिकाणांची सविस्तर माहिती व खाद्यसंस्कृती' : 'DESTINATION PROFILES & LOCAL FOOD',
+      3 + pIdx,
+      totalPages,
+      isMr
+    );
+
+    let cy = 122;
+    const cardH = 740;
+
+    pageStops.forEach((s, localIdx) => {
+      ctx.fillStyle = PALETTE.card;
+      roundedRectPath(ctx, M, cy, CW, cardH, 22);
+      ctx.fill();
+      ctx.strokeStyle = PALETTE.border;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      const img = stopImgs.get(s.index);
+      const isHeroTop = (pIdx + localIdx) % 2 === 0;
+
+      let contentX = M + 28;
+      let contentY = cy + 28;
+      let contentW = CW - 56;
+
+      if (isHeroTop) {
+        // Layout A: Wide cinematic photo banner on top
+        const bannerH = 230;
+        ctx.save();
+        roundedRectPath(ctx, M + 20, cy + 20, CW - 40, bannerH, 16);
+        ctx.clip();
+        if (img) {
+          drawCoverImage(ctx, img, M + 20, cy + 20, CW - 40, bannerH);
+        } else {
+          drawFallbackBackdrop(ctx, M + 20, cy + 20, CW - 40, bannerH, PALETTE.gold);
+        }
+        ctx.restore();
+
+        // Stop badge overlay
+        ctx.fillStyle = PALETTE.orange;
+        roundedRectPath(ctx, M + 36, cy + 36, 148, 36, 18);
+        ctx.fill();
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = `800 17px ${FONT_STACK}`;
+        ctx.fillText(isMr ? `थांबा क्र. ${s.index}` : `STOP #${s.index}`, M + 54, cy + 60);
+
+        contentY = cy + bannerH + 46;
+      } else {
+        // Layout B: Split left photo + right editorial column
+        const photoW = 360;
+        const photoH = 310;
+        ctx.save();
+        roundedRectPath(ctx, M + 20, cy + 24, photoW, photoH, 16);
+        ctx.clip();
+        if (img) {
+          drawCoverImage(ctx, img, M + 20, cy + 24, photoW, photoH);
+        } else {
+          drawFallbackBackdrop(ctx, M + 20, cy + 24, photoW, photoH, PALETTE.teal);
+        }
+        ctx.restore();
+
+        ctx.fillStyle = PALETTE.teal;
+        roundedRectPath(ctx, M + 34, cy + 38, 140, 34, 17);
+        ctx.fill();
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = `800 16px ${FONT_STACK}`;
+        ctx.fillText(isMr ? `थांबा क्र. ${s.index}` : `STOP #${s.index}`, M + 50, cy + 61);
+
+        contentX = M + photoW + 44;
+        contentY = cy + 44;
+        contentW = CW - photoW - 72;
+      }
+
+      // Category & Timing Pill
+      ctx.fillStyle = PALETTE.tealLight;
+      roundedRectPath(ctx, contentX, contentY - 22, 230, 30, 15);
+      ctx.fill();
+      ctx.fillStyle = PALETTE.teal;
+      ctx.font = `700 15px ${FONT_STACK}`;
+      drawWrapped(ctx, s.categoryLabel, contentX + 12, contentY - 2, 206, 18, 1);
+
+      if (s.arrivalTime && s.departureTime) {
+        ctx.fillStyle = PALETTE.orange;
+        ctx.font = `700 17px ${FONT_STACK}`;
+        ctx.fillText(`${s.arrivalTime} – ${s.departureTime}`, contentX + 244, contentY - 2);
+      }
+
+      // Title
+      ctx.fillStyle = PALETTE.navy;
+      ctx.font = `800 30px ${FONT_STACK}`;
+      const tH = drawWrapped(ctx, s.name, contentX, contentY + 38, contentW, 36, 2);
+
+      // Story / History
+      ctx.fillStyle = PALETTE.muted;
+      ctx.font = `500 19px ${FONT_STACK}`;
+      const storyY = contentY + 46 + tH;
+      drawWrapped(ctx, s.storyText, contentX, storyY, contentW, 26, isHeroTop ? 3 : 5);
+
+      // Full-width lower metadata + Famous Food + Tips band
+      const lowerY = isHeroTop ? cy + 460 : cy + 362;
+      ctx.fillStyle = PALETTE.cardSoft;
+      roundedRectPath(ctx, M + 20, lowerY, CW - 40, 108, 14);
+      ctx.fill();
+
+      const metaCols = [
+        { k: isMr ? 'वेळ' : 'HOURS', v: s.hoursText },
+        { k: isMr ? 'प्रवेश शुल्क' : 'ENTRY FEE', v: s.feeText },
+        { k: isMr ? 'उत्तम वेळ' : 'BEST TIME', v: s.bestTimeText },
+        {
+          k: isMr ? 'अंतर / प्रवास' : 'TRANSIT',
+          v: s.distanceFromPrevKm !== null ? `${s.distanceFromPrevKm} km • ${s.transitText}` : s.transitText,
+        },
+      ];
+      const mw = (CW - 80) / 2;
+      metaCols.forEach((mc, mIdx) => {
+        const col = mIdx % 2;
+        const row = Math.floor(mIdx / 2);
+        const mx = M + 38 + col * (mw + 16);
+        const my = lowerY + 28 + row * 46;
+        ctx.fillStyle = PALETTE.teal;
+        ctx.font = `800 15px ${FONT_STACK}`;
+        ctx.fillText(`${mc.k}:`, mx, my);
+        ctx.fillStyle = PALETTE.ink;
+        ctx.font = `600 16px ${FONT_STACK}`;
+        drawWrapped(ctx, mc.v, mx + 98, my, mw - 104, 20, 1);
+      });
+
+      // Famous Food & Visitor Tips strip
+      const foodY = lowerY + 128;
+      ctx.fillStyle = PALETTE.orangeLight;
+      roundedRectPath(ctx, M + 20, foodY, CW - 40, cy + cardH - foodY - 20, 14);
+      ctx.fill();
+
+      ctx.fillStyle = PALETTE.orange;
+      ctx.font = `800 17px ${FONT_STACK}`;
+      ctx.fillText(
+        isMr ? 'जवळचे प्रसिद्ध खाद्यपदार्थ आणि टिप्स' : 'FAMOUS NEARBY FOOD & VISITOR TIPS',
+        M + 38,
+        foodY + 28
+      );
+
+      ctx.fillStyle = PALETTE.ink;
+      ctx.font = `500 17px ${FONT_STACK}`;
+      let fy = foodY + 56;
+      for (const food of s.foodItems.slice(0, 2)) {
+        fy += drawWrapped(ctx, `• ${food}`, M + 38, fy, CW - 80, 23, 2) + 4;
+      }
+      if (s.visitorTips[0] && fy < cy + cardH - 36) {
+        ctx.fillStyle = PALETTE.muted;
+        drawWrapped(ctx, `★ ${s.visitorTips[0]}`, M + 38, fy + 2, CW - 80, 22, 1);
+      }
+
+      cy += cardH + 34;
+    });
+
+    doc.addPage();
+    doc.addImage(canvas.toDataURL('image/jpeg', 0.9), 'JPEG', 0, 0, 210, 297);
+  }
+
+  // =========================================================================
+  // CULTURE, LOCAL EXPERIENCES & BUDGET BREAKDOWN PAGE
+  // =========================================================================
+  {
+    const { canvas, ctx } = makePage();
+    drawMagazineHeaderFooter(
+      ctx,
+      isMr ? 'पुणेरी संस्कृती, खर्च अंदाज व उपयुक्त माहिती' : 'CULTURE, LOCAL EXPERIENCES & BUDGET',
+      totalPages - 1,
+      totalPages,
+      isMr
+    );
+
+    let y = 132;
+    ctx.fillStyle = PALETTE.navy;
+    ctx.font = `800 28px ${FONT_STACK}`;
+    ctx.fillText(
+      isMr ? 'पुण्याची ओळख आणि सांस्कृतिक अनुभव' : 'PUNE HERITAGE & CULTURAL STORYTELLING',
+      M,
+      y + 20
+    );
+    y += 46;
+
+    const cultureItems = buildCultureHighlights(stops, isMr);
+    const cw = (CW - 32) / 2;
+    cultureItems.forEach((item, idx) => {
+      const col = idx % 2;
+      const row = Math.floor(idx / 2);
+      const bx = M + col * (cw + 32);
+      const by = y + row * 214;
+
+      ctx.fillStyle = PALETTE.card;
+      roundedRectPath(ctx, bx, by, cw, 192, 18);
+      ctx.fill();
+      ctx.strokeStyle = PALETTE.border;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.fillStyle = idx % 2 === 0 ? PALETTE.orange : PALETTE.teal;
+      ctx.fillRect(bx + 22, by + 24, 52, 6);
+
+      ctx.fillStyle = PALETTE.navy;
+      ctx.font = `800 21px ${FONT_STACK}`;
+      drawWrapped(ctx, item.title, bx + 22, by + 60, cw - 44, 26, 2);
+
+      ctx.fillStyle = PALETTE.muted;
+      ctx.font = `500 18px ${FONT_STACK}`;
+      drawWrapped(ctx, item.body, bx + 22, by + 106, cw - 44, 25, 3);
+    });
+
+    y += 456;
+
+    // Budget Breakdown Card
+    ctx.fillStyle = PALETTE.card;
+    roundedRectPath(ctx, M, y, CW, 420, 20);
+    ctx.fill();
+    ctx.strokeStyle = PALETTE.border;
+    ctx.stroke();
+
+    ctx.fillStyle = PALETTE.navy;
+    ctx.font = `800 26px ${FONT_STACK}`;
+    ctx.fillText(
+      isMr ? 'सहल खर्च आणि वाहतूक नियोजन' : 'BUDGET BREAKDOWN & PRACTICAL TRANSIT',
+      M + 28,
+      y + 44
+    );
+    ctx.fillStyle = PALETTE.muted;
+    ctx.font = `600 17px ${FONT_STACK}`;
+    ctx.fillText(
+      isMr
+        ? 'सत्यापित प्रवेश शुल्क आणि अंदाजित दैनंदिन खर्च स्पष्टपणे वेगळे दर्शवले आहेत.'
+        : 'Verified entry fees are separated from estimated local transport & food guidance.',
+      M + 28,
+      y + 74
+    );
+
+    const verifiedFees = data.estimatedCost || 0;
+    const estTransit = data.travelMode === 'walking' ? 0 : data.travelMode === 'public_transit' ? 70 : 350;
+    const estFood = stops.length * 180;
+    const estTotal = verifiedFees + estTransit + estFood;
+
+    const budgetRows = [
+      {
+        label: isMr ? 'प्रवेश शुल्क (सत्यापित)' : 'Entry Fees (Verified from dataset)',
+        val: `₹${verifiedFees}`,
+        tag: isMr ? 'सत्यापित' : 'Verified',
+      },
+      {
+        label: isMr ? 'स्थानिक प्रवास (अंदाजे)' : 'Local Transit / PMPML Pass / Metro (Estimated)',
+        val: `~₹${estTransit}`,
+        tag: isMr ? 'अंदाजित' : 'Estimated',
+      },
+      {
+        label: isMr ? 'खाद्यपदार्थ व नाश्ता (अंदाजे)' : 'Local Puneri Food & Refreshments (Estimated)',
+        val: `~₹${estFood}`,
+        tag: isMr ? 'अंदाजित' : 'Estimated',
+      },
+      {
+        label: isMr ? 'एकूण अंदाजित सहल खर्च (प्रति व्यक्ती)' : 'Total Estimated Trip Cost (Per Person)',
+        val: `~₹${estTotal}`,
+        tag: isMr ? 'एकूण' : 'Summary',
+      },
+    ];
+
+    let by = y + 114;
+    budgetRows.forEach((br, idx) => {
+      ctx.fillStyle = idx === 3 ? PALETTE.goldLight : PALETTE.cardSoft;
+      roundedRectPath(ctx, M + 28, by, CW - 56, 62, 12);
+      ctx.fill();
+
+      ctx.fillStyle = PALETTE.ink;
+      ctx.font = idx === 3 ? `800 20px ${FONT_STACK}` : `600 19px ${FONT_STACK}`;
+      ctx.fillText(br.label, M + 46, by + 38);
+
+      ctx.textAlign = 'right';
+      ctx.fillStyle = idx === 0 ? PALETTE.teal : PALETTE.orange;
+      ctx.font = `800 22px ${FONT_STACK}`;
+      ctx.fillText(br.val, PW - M - 46, by + 38);
+      ctx.textAlign = 'left';
+
+      by += 72;
+    });
+
+    y += 450;
+
+    // Practical Transit & Official Portals Box
+    ctx.fillStyle = PALETTE.navy;
+    roundedRectPath(ctx, M, y, CW, 240, 20);
+    ctx.fill();
+
+    ctx.fillStyle = PALETTE.goldLight;
+    ctx.font = `800 22px ${FONT_STACK}`;
+    ctx.fillText(
+      isMr ? 'उपयुक्त वाहतूक व अधिकृत पोर्टल' : 'ESSENTIAL TRANSIT & OFFICIAL PORTALS',
+      M + 28,
+      y + 46
+    );
+    ctx.fillStyle = '#E2E8F0';
+    ctx.font = `500 18px ${FONT_STACK}`;
+    const practicalLines = isMr
+      ? [
+          '• पुणे मेट्रो (अ‍ॅक्वा व पर्पल लाईन): ऐतिहासिक पेठांमध्ये जाण्यासाठी जलद व सोयीस्कर.',
+          '• आपली PMPML अ‍ॅप आणि वेबसाइट (pmpml.org): अधिकृत बस पास व मार्ग माहितीसाठी.',
+          '• पुणे पर्यटन माहिती आणि वेळा सणासुदीच्या दिवशी बदलू शकतात; प्रवासापूर्वी तपासा.',
+        ]
+      : [
+          '• Pune Metro (Purple & Aqua Lines): Fast access to Shivajinagar, Kasba Peth, and Deccan.',
+          '• Official Apli PMPML App & pmpml.org: Official bus schedules and ₹70 daily PMC+PCMC pass.',
+          '• Heritage & fort timings may vary on public holidays or monsoon alerts — verify before departure.',
+        ];
+    let py = y + 88;
+    for (const line of practicalLines) {
+      py += drawWrapped(ctx, line, M + 28, py, CW - 56, 26, 2) + 12;
+    }
+
+    doc.addPage();
+    doc.addImage(canvas.toDataURL('image/jpeg', 0.9), 'JPEG', 0, 0, 210, 297);
+  }
+
+  // =========================================================================
+  // FINAL CLOSING PAGE (SUMMARY + QR CODE + CLOSING MESSAGE)
+  // =========================================================================
+  {
+    const { canvas, ctx } = makePage();
+    if (heroImg) {
+      drawCoverImage(ctx, heroImg, 0, 0, PW, PH);
+    } else {
+      drawFallbackBackdrop(ctx, 0, 0, PW, PH, PALETTE.teal);
+    }
+
+    const scrim = ctx.createLinearGradient(0, 0, 0, PH);
+    scrim.addColorStop(0, 'rgba(15, 23, 42, 0.86)');
+    scrim.addColorStop(0.5, 'rgba(15, 23, 42, 0.90)');
+    scrim.addColorStop(1, 'rgba(11, 19, 36, 0.98)');
+    ctx.fillStyle = scrim;
+    ctx.fillRect(0, 0, PW, PH);
+
+    ctx.fillStyle = PALETTE.goldLight;
+    ctx.font = `800 22px ${FONT_STACK}`;
+    ctx.fillText(isMr ? 'तुमच्या पुणे सफरीचा सारांश' : 'YOUR PUNE JOURNEY SUMMARY', M, 180);
+
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = `800 54px ${FONT_STACK}`;
+    drawWrapped(
+      ctx,
+      isMr ? 'प्रत्येक प्रवासाची एक गोष्ट असते.\nपुणे तुमचे बनवा.' : 'Every journey has a story. Make Pune yours.',
+      M,
+      275,
+      CW,
+      68,
+      3
+    );
+
+    ctx.fillStyle = PALETTE.orange;
+    ctx.fillRect(M, 450, 140, 8);
+
+    // 3 Final Stat Cards
+    const finalStats = [
+      { k: isMr ? 'निवडलेली स्थळे' : 'DESTINATIONS EXPLORED', v: `${stops.length}` },
+      {
+        k: isMr ? 'एकूण अंतर' : 'TOTAL DISTANCE',
+        v: data.totalDistanceKm ? `${data.totalDistanceKm} km` : '—',
+      },
+      {
+        k: isMr ? 'सहल कालावधी' : 'TRIP DURATION',
+        v: formatDuration(data.totalDurationMinutes, isMr),
+      },
+    ];
+    const fw = (CW - 48) / 3;
+    finalStats.forEach((fs, idx) => {
+      const fx = M + idx * (fw + 24);
+      const fy = 530;
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.08)';
+      roundedRectPath(ctx, fx, fy, fw, 170, 20);
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.18)';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.fillStyle = PALETTE.goldLight;
+      ctx.font = `700 17px ${FONT_STACK}`;
+      ctx.fillText(fs.k, fx + 24, fy + 48);
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `800 44px ${FONT_STACK}`;
+      ctx.fillText(fs.v, fx + 24, fy + 120);
+    });
+
+    // QR Code Card
+    const qrCardY = 820;
+    ctx.fillStyle = PALETTE.ivory;
+    roundedRectPath(ctx, M, qrCardY, CW, 300, 24);
+    ctx.fill();
+
+    if (qrImg) {
+      ctx.drawImage(qrImg, M + 36, qrCardY + 35, 230, 230);
+    }
+
+    ctx.fillStyle = PALETTE.navy;
+    ctx.font = `800 30px ${FONT_STACK}`;
+    ctx.fillText(
+      isMr ? 'पुन्हा सहल नियोजन करा किंवा शेअर करा' : 'PLAN, CUSTOMIZE OR SHARE ONLINE',
+      M + 300,
+      qrCardY + 92
+    );
+    ctx.fillStyle = PALETTE.muted;
+    ctx.font = `500 22px ${FONT_STACK}`;
+    drawWrapped(
+      ctx,
+      isMr
+        ? 'थेट मार्ग बदलण्यासाठी, नवीन स्थळे जोडण्यासाठी किंवा मित्रांसोबत शेअर करण्यासाठी QR कोड स्कॅन करा.'
+        : 'Scan this QR code to open the Explore Pune Trip Planner, customize stops, or share your itinerary.',
+      M + 300,
+      qrCardY + 144,
+      CW - 336,
+      32,
+      3
+    );
+    ctx.fillStyle = PALETTE.teal;
+    ctx.font = `800 22px ${FONT_STACK}`;
+    ctx.fillText('https://explorepune-guide.vercel.app/planner', M + 300, qrCardY + 258);
+
+    // Bottom Brand Signature
+    ctx.fillStyle = '#94A3B8';
+    ctx.font = `600 20px ${FONT_STACK}`;
+    ctx.fillText(
+      isMr
+        ? 'एक्सप्लोर पुणे (Explore Pune)  •  पुणे जिल्हा पर्यटन उपक्रम'
+        : 'EXPLORE PUNE  •  Discover. Explore. Experience.',
+      M,
+      PH - 84
+    );
+
+    doc.addPage();
+    doc.addImage(canvas.toDataURL('image/jpeg', 0.9), 'JPEG', 0, 0, 210, 297);
+  }
+
+  return doc;
+}
+
+// ============================================================================
+// NODE / HEADLESS VECTOR MAGAZINE FALLBACK (FOR VITEST & SERVER RENDERING)
+// ============================================================================
+async function buildVectorMagazinePdf(
+  data: ItineraryPdfData,
+  stops: EnrichedStop[],
+  lang: PdfLanguage
+): Promise<jsPDF> {
+  const isMr = lang === 'mr';
+  const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
+  const W = 210;
+  const H = 297;
+  const M = 14;
+  const CW = W - M * 2;
+  const qrDataUrl = await generateQrDataUrl('https://explorepune-guide.vercel.app/planner');
+
+  const stopPages = Math.ceil(stops.length / 2);
+  const totalPages = 4 + Math.max(0, stopPages);
+
+  const drawHdrFtr = (section: string, pageNum: number) => {
+    doc.setFillColor(250, 248, 244);
+    doc.rect(0, 0, W, H, 'F');
+    doc.setFillColor(15, 23, 42);
+    doc.rect(0, 0, W, 16, 'F');
+    doc.setFillColor(234, 88, 12);
+    doc.rect(0, 16, W, 1.2, 'F');
+    doc.setTextColor(255, 255, 255);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(9.5);
+    doc.text(`EXPLORE PUNE  |  ${section}`, M, 10.5);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(8.5);
+    doc.text(`Page ${pageNum} of ${totalPages}`, W - M, 10.5, { align: 'right' });
+
+    doc.setDrawColor(226, 221, 211);
+    doc.line(M, H - 14, W - M, H - 14);
+    doc.setTextColor(71, 85, 105);
+    doc.setFontSize(8);
+    doc.text('Helplines: 112 (Police) • 108 (Ambulance) • 1926 (Forest)  |  explorepune-guide.vercel.app', M, H - 8.5);
+  };
+
+  // Page 1: Cover
+  doc.setFillColor(15, 23, 42);
+  doc.rect(0, 0, W, H, 'F');
+  doc.setFillColor(234, 88, 12);
+  doc.rect(M, 130, 24, 2, 'F');
+  doc.setTextColor(254, 243, 199);
+  doc.setFont('helvetica', 'bold');
+  doc.setFontSize(12);
+  doc.text('EXPLORE PUNE  •  MY PUNE JOURNEY', M, 142);
+  doc.setTextColor(255, 255, 255);
+  doc.setFontSize(22);
+  const cTitle = isMr ? data.planTitleMr || data.planTitle : data.planTitle || 'My Pune Journey';
+  doc.text(doc.splitTextToSize(cTitle, CW), M, 156);
+  doc.setFont('helvetica', 'normal');
+  doc.setFontSize(11);
+  doc.setTextColor(203, 213, 225);
+  doc.text('Discover. Explore. Experience.', M, 174);
+  doc.text(`${stops.length} Stops  •  ${formatDuration(data.totalDurationMinutes, false)}  •  ${data.totalDistanceKm || 0} km`, M, 186);
+
+  // Page 2: Overview + Timeline
+  doc.addPage();
+  drawHdrFtr('TRIP OVERVIEW & ROUTE TIMELINE', 2);
+  let y = 28;
+  doc.setTextColor(15, 23, 42);
+  doc.setFont('helvetica', 'bold');
+  doc.setFontSize(13);
+  doc.text(`Start: ${data.startLocationName}  |  Mode: ${formatModeLabel(data.travelMode, false)}`, M, y);
+  y += 10;
+  stops.slice(0, 10).forEach((s) => {
+    doc.setFillColor(255, 255, 255);
+    doc.roundedRect(M, y, CW, 16, 2, 2, 'F');
+    doc.setTextColor(234, 88, 12);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(9.5);
+    doc.text(`${s.index}. ${s.arrivalTime || ''} ${s.name}`, M + 4, y + 7);
+    doc.setTextColor(71, 85, 105);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(8.5);
+    doc.text(`${s.categoryLabel} • ${s.feeText} • ${s.transitText}`, M + 4, y + 13);
+    y += 19;
+  });
+
+  // Pages 3..N: Destination Profiles
+  for (let pIdx = 0; pIdx < stopPages; pIdx++) {
+    doc.addPage();
+    drawHdrFtr('DESTINATION PROFILES & LOCAL FOOD', 3 + pIdx);
+    let cy = 28;
+    for (const s of stops.slice(pIdx * 2, pIdx * 2 + 2)) {
+      doc.setFillColor(255, 255, 255);
+      doc.roundedRect(M, cy, CW, 114, 3, 3, 'F');
+      doc.setTextColor(15, 118, 110);
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(12);
+      doc.text(`STOP #${s.index}: ${s.name}`, M + 5, cy + 10);
+      doc.setTextColor(30, 41, 59);
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(9);
+      doc.text(doc.splitTextToSize(s.storyText, CW - 10).slice(0, 4), M + 5, cy + 18);
+      doc.setFont('helvetica', 'bold');
+      doc.text(`Hours: ${s.hoursText} | Fee: ${s.feeText}`, M + 5, cy + 50);
+      doc.text('Famous Nearby Food:', M + 5, cy + 62);
+      doc.setFont('helvetica', 'normal');
+      const foodTxt = s.foodItems.slice(0, 2).join(' • ') || 'Authentic Puneri snacks nearby';
+      doc.text(doc.splitTextToSize(foodTxt, CW - 10).slice(0, 3), M + 5, cy + 69);
+      cy += 122;
+    }
+  }
+
+  // Culture & Budget Page
+  doc.addPage();
+  drawHdrFtr('CULTURE, EXPERIENCES & BUDGET', totalPages - 1);
+  let cuy = 30;
+  for (const item of buildCultureHighlights(stops, false)) {
+    doc.setTextColor(15, 23, 42);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(11);
+    doc.text(item.title, M, cuy);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(9);
+    doc.text(doc.splitTextToSize(item.body, CW), M, cuy + 6);
+    cuy += 24;
+  }
+  doc.setFont('helvetica', 'bold');
+  doc.setFontSize(11);
+  doc.text(`Verified Entry Fees: Rs. ${data.estimatedCost || 0}`, M, cuy + 8);
+
+  // Closing Page
+  doc.addPage();
+  doc.setFillColor(15, 23, 42);
+  doc.rect(0, 0, W, H, 'F');
+  doc.setTextColor(255, 255, 255);
+  doc.setFont('helvetica', 'bold');
+  doc.setFontSize(20);
+  doc.text('Every journey has a story. Make Pune yours.', M, 70);
+  doc.setFontSize(11);
+  doc.setTextColor(203, 213, 225);
+  doc.text(`${stops.length} Destinations  •  ${data.totalDistanceKm || 0} km  •  https://explorepune-guide.vercel.app/planner`, M, 86);
+  if (qrDataUrl) {
+    doc.addImage(qrDataUrl, 'PNG', M, 105, 42, 42);
   }
 
   return doc;
 }
 
 /**
- * Generates a clean, uncluttered A4 PDF in either English ('en') or Marathi ('mr').
+ * Generates a Travel-Magazine A4 PDF in English ('en') or Marathi ('mr').
  */
 export async function generateCleanItineraryPdf(
   data: ItineraryPdfData,
@@ -626,10 +1554,10 @@ export async function generateCleanItineraryPdf(
   options?: PdfGenerationOptions
 ): Promise<jsPDF> {
   const stops = enrichStops(data, lang);
-  if (lang === 'mr') {
-    return buildMarathiCanvasPdf(data, stops, options);
+  if (typeof document !== 'undefined') {
+    return buildMagazineCanvasPdf(data, stops, lang, options);
   }
-  return buildEnglishVectorPdf(data, stops, options);
+  return buildVectorMagazinePdf(data, stops, lang);
 }
 
 /**

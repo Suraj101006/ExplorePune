@@ -940,7 +940,7 @@ export default function PlannerPage() {
       if (heroB64) imageMap['/images/pune-map-hero.jpg'] = heroB64;
 
       await Promise.all(
-        (planToExport.stops || []).slice(0, 8).map(async (s: any) => {
+        (planToExport.stops || []).map(async (s: any) => {
           const imgUrl = s.image_url || (s.placeSlug ? `/images/places/${s.placeSlug}.jpg` : null);
           if (imgUrl) {
             const b64 = await loadBase64(imgUrl);

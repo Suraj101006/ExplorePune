@@ -85,7 +85,26 @@
     "opening_hours": "06:00 AM - 06:00 PM (Night entry prohibited by Forest Dept)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:०० (वन विभागाकडून रात्री प्रवेशास बंदी)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-16",
+    "needs_verification": true,
+    "field_sources": {
+      "name": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/sinhagad/",
+        "source_date": "2025-03-27"
+      },
+      "description": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/sinhagad/",
+        "source_date": "2025-03-27"
+      },
+      "best_time": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/sinhagad/",
+        "source_date": "2025-03-27"
+      }
+    }
   },
   {
     "id": "rajgad-fort",
@@ -101,7 +120,7 @@
       }
     ],
     "image_url": "/images/places/rajgad-fort.jpg",
-    "description": "The royal capital of the Maratha Empire under Chhatrapati Shivaji Maharaj for over 26 years. Known as the 'King of Forts', Rajgad rises 1,375 meters above sea level and features the formidable Balekilla, Padmavati Machi, Suvela Machi, and Sanjivani Machi with impregnable double-fortified bastions representing the pinnacle of Maratha military architecture.",
+    "description": "The royal capital of the Maratha Empire under Chhatrapati Shivaji Maharaj for over 26 years. Known as the 'King of Forts', Rajgad rises 1,376 meters above sea level and features the formidable Balekilla, Padmavati Machi, Suvela Machi, and Sanjivani Machi with impregnable double-fortified bastions representing the pinnacle of Maratha military architecture.",
     "description_mr": "छत्रपती शिवाजी महाराजांच्या हिंदवी स्वराज्याची सलग २६ वर्षांपेक्षा अधिक काळ राजधानी राहिलेला अद्वितीय किल्ला. \"किल्ल्यांचा राजा आणि राजांचा किल्ला\" अशी राजगडची ख्याती आहे. पद्मावती, सुवेळा आणि संजीवनी माचीसह बालेकिल्ल्याची अभेद्य तटबंदी सह्याद्रीच्या दुर्गवैभवाचे सर्वोच्च प्रतीक मानली जाते.",
     "address": "Gunjavane Village, Velhe Taluka, Pune District, Maharashtra 412213",
     "address_mr": "गुंजवणे गाव, वेल्हे तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१३",
@@ -161,7 +180,31 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-16",
+    "needs_verification": true,
+    "field_sources": {
+      "name": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/rajgad/",
+        "source_date": "2025-03-27"
+      },
+      "description": {
+        "status": "updated",
+        "source_url": "https://maharashtratourism.gov.in/fort/rajgad/",
+        "source_date": "2025-03-27"
+      },
+      "best_time": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/rajgad/",
+        "source_date": "2025-03-27"
+      },
+      "heritage_authority": {
+        "status": "confirmed",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2144154&reg=48&lang=2",
+        "source_date": "2025-07-11"
+      }
+    }
   },
   {
     "id": "torna-fort",
@@ -237,7 +280,31 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-16",
+    "needs_verification": true,
+    "field_sources": {
+      "name": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/torna/",
+        "source_date": "2025-03-27"
+      },
+      "description": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/torna/",
+        "source_date": "2025-03-27"
+      },
+      "address": {
+        "status": "partial_unconfirmed_pin",
+        "source_url": "https://www.mahaarchaeology.in/en/schemes",
+        "source_date": "2026-12-16"
+      },
+      "fee_details.parking": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/torna/",
+        "source_date": "2025-03-27"
+      }
+    }
   },
   {
     "id": "shivneri-fort",
@@ -257,7 +324,7 @@
     "description_mr": "हिंदवी स्वराज्याचे संस्थापक छत्रपती शिवाजी महाराज यांचे परमपवित्र जन्मस्थान (१९ फेब्रुवारी १६३०). जुन्नरजवळील या त्रिकोणी डोंगरी किल्ल्याला सात अभेद्य दरवाजे, शिवकुंज स्मारक, बदामी तलाव आणि ज्यांच्या नावावरून महाराजांचे नाव ठेवले गेले त्या शिवाई देवीचे पुरातन मंदिर आहे.",
     "address": "Junnar, Pune District, Maharashtra 410502",
     "address_mr": "जुन्नर, पुणे जिल्हा, महाराष्ट्र ४१०५०२",
-    "best_time": "August to March (Shiv Jayanti & winter heritage tours)",
+    "best_time": "October to February (Winter); also February 19 (Shivaji Jayanti) and June to September (Monsoon)",
     "best_time_mr": "ऑगस्ट ते मार्च (शिवजयंती व हिवाळी ऐतिहासिक सहली)",
     "latitude": 19.1983,
     "longitude": 73.8617,
@@ -267,22 +334,22 @@
     "recommended_duration_minutes": 180,
     "place_prices": [
       {
-        "is_free": false,
-        "amount": 25,
+        "is_free": true,
+        "amount": 0,
         "currency": "INR"
       }
     ],
-    "entry_fee": 25,
-    "fee_status": "paid",
+    "entry_fee": 0,
+    "fee_status": "free",
     "fee_details": {
-      "adult": 25,
+      "adult": 0,
       "child": 0,
-      "foreigner": 300,
-      "camera": 25,
+      "foreigner": 0,
+      "camera": 0,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "ASI protected monument. ₹25 for Indian citizens, ₹300 for foreigners, Children under 15 free.",
-      "notes_mr": "एएसआय संरक्षित राष्ट्रीय स्मारक. भारतीय नागरिक ₹२५, परदेशी पर्यटक ₹३००, १५ वर्षांखालील मुलांना मोफत.",
-      "admission": 25,
+      "notes": "ASI centrally protected monument (not listed on ASI's 143 Ticketed Monuments list; no ASI entry ticket). Local parking charges may apply.",
+      "notes_mr": "एएसआय संरक्षित राष्ट्रीय स्मारक (एएसआयच्या तिकीटधारक स्मारकांच्या यादीत नाही; एएसआय प्रवेश शुल्क नाही).",
+      "admission": 0,
       "vehicle_toll": "Standard public parking rates apply"
     },
     "verification": {
@@ -313,7 +380,31 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-16",
+    "needs_verification": true,
+    "field_sources": {
+      "name": {
+        "status": "confirmed",
+        "source_url": "https://pune.gov.in/en/tourist-place/shivneri/",
+        "source_date": "2026-12-16"
+      },
+      "description": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/shivneri/",
+        "source_date": "2025-03-27"
+      },
+      "best_time": {
+        "status": "updated",
+        "source_url": "https://maharashtratourism.gov.in/fort/shivneri/",
+        "source_date": "2025-03-27"
+      },
+      "entry_fee": {
+        "status": "updated",
+        "source_url": "https://asi.nic.in/pages/m_category/isTicketed/monument/HQ",
+        "source_date": "2026-12-16"
+      }
+    }
   },
   {
     "id": "lohagad-fort",
@@ -333,7 +424,7 @@
     "description_mr": "लोणावळ्याजवळ समुद्रसपाटीपासून १,०३३ मीटर उंचीवर वसलेला अत्यंत मजबूत \"लोहदुर्ग\". छत्रपती शिवाजी महाराजांनी सुरतेची लूट सुरक्षित ठेवण्यासाठी या गडाचा वापर केला होता. दीड किमी लांब पसरलेली विंचूकाटा माची, गणेश दरवाजा आणि पवना धरणाचा विहंगम नजराणा हे येथील मुख्य आकर्षण आहे.",
     "address": "Lohagad Ghat, Malavali, Pune District, Maharashtra 410405",
     "address_mr": "लोहगड घाट, मळवली, पुणे जिल्हा, महाराष्ट्र ४१०४०५",
-    "best_time": "June to February (Monsoon waterfalls & misty cliff walks)",
+    "best_time": "October to March (pleasant); June to September (monsoon greenery & waterfalls)",
     "best_time_mr": "जून ते फेब्रुवारी (पावसाळ्यातील धबधबे आणि धुक्यातील ट्रेक)",
     "latitude": 18.7083,
     "longitude": 73.4792,
@@ -389,7 +480,31 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-16",
+    "needs_verification": true,
+    "field_sources": {
+      "name": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/lohagad/",
+        "source_date": "2025-03-27"
+      },
+      "description": {
+        "status": "confirmed",
+        "source_url": "https://maharashtratourism.gov.in/fort/lohagad/",
+        "source_date": "2025-03-27"
+      },
+      "best_time": {
+        "status": "updated",
+        "source_url": "https://maharashtratourism.gov.in/fort/lohagad/",
+        "source_date": "2025-03-27"
+      },
+      "contact": {
+        "status": "confirmed_authority",
+        "source_url": "https://indiacinehub.gov.in/location/lohagad-fort",
+        "source_date": "2026-12-15"
+      }
+    }
   },
   {
     "id": "malhargad-fort",
@@ -459,7 +574,31 @@
     "opening_hours": "06:00 AM - 06:30 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_pages_checked": [
+        {
+          "url": "https://www.mahaarchaeology.in/en/monuments",
+          "status": 200,
+          "http_date": "2026-12-16",
+          "note": "Directorate of Archaeology & Museums portal accessible; Pune Division monument list is dynamically loaded and not directly addressable in static HTML."
+        },
+        {
+          "url": "https://maharashtratourism.gov.in/fort/malhargad/",
+          "status": 404,
+          "http_date": "2026-12-16",
+          "note": "No dedicated MTDC fort page found."
+        },
+        {
+          "url": "https://gazetteers.maharashtra.gov.in/english/gazetteer/Poona/PART%20VI/Chap%20%2820%29/Malhargad.html",
+          "status": 404,
+          "http_date": "2026-12-16",
+          "note": "Legacy Poona Gazetteer URL returned 404."
+        }
+      ]
+    }
   },
   {
     "id": "tikona-fort",
@@ -529,7 +668,31 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_pages_checked": [
+        {
+          "url": "https://www.mahaarchaeology.in/en/monuments",
+          "status": 200,
+          "http_date": "2026-12-16",
+          "note": "Directorate of Archaeology & Museums portal accessible; Pune Division monument list not directly addressable in static HTML."
+        },
+        {
+          "url": "https://maharashtratourism.gov.in/fort/tikona/",
+          "status": 404,
+          "http_date": "2026-12-16",
+          "note": "No dedicated MTDC fort page found."
+        },
+        {
+          "url": "https://pune.gov.in/en/tourism/tourist-places/",
+          "status": 200,
+          "http_date": "2026-12-16",
+          "note": "Tikona Fort is not listed in the Pune District official tourist-places directory."
+        }
+      ]
+    }
   },
   {
     "id": "visapur-fort",
@@ -605,7 +768,45 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description": "https://pune.gov.in/en/tourist-place/lonavala-khandala/ (HTTP 200, 2026-12-16); https://maharashtratourism.gov.in/fort/lohagad/ (HTTP 200, modified 2025-03-27)",
+      "protected_status": "https://asi.nic.in/pdf/CPM_List.pdf (HTTP 200, Last-Modified 2026-08-19)",
+      "official_pages_checked": [
+        {
+          "url": "https://pune.gov.in/en/tourist-place/lonavala-khandala/",
+          "status": 200,
+          "http_date": "2026-12-16",
+          "note": "Explicitly mentions Visapur Fort alongside Lohagad Fort and rail access via Lonavala/Pune local trains; no fee or timing stated."
+        },
+        {
+          "url": "https://maharashtratourism.gov.in/fort/lohagad/",
+          "status": 200,
+          "source_date": "2025-03-27",
+          "note": "Explicitly mentions nearby Visapur Fort at a higher elevation than Lohagad and Malavli Railway Station access; no fee or timing stated."
+        },
+        {
+          "url": "https://maharashtratourism.gov.in/nature/lonavala/",
+          "status": 200,
+          "source_date": "2026-05-12",
+          "note": "Lists Visapur Fort among historical sites near Lonavala; no fee or timing stated."
+        },
+        {
+          "url": "https://maharashtratourism.gov.in/fort/visapur/",
+          "status": 404,
+          "http_date": "2026-12-16",
+          "note": "No dedicated MTDC fort page found."
+        },
+        {
+          "url": "https://asi.nic.in/ticketed-monuments/",
+          "status": 200,
+          "http_date": "2026-12-16",
+          "note": "Visapur Fort is not listed on the ASI ticketed-monuments page."
+        }
+      ]
+    }
   },
   {
     "id": "purandar-fort",
@@ -681,7 +882,21 @@
     "opening_hours": "09:00 AM - 05:00 PM (Military post curfew)",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ५:०० (लष्करी तपासणी नाका)",
     "weekly_closure": "Open all 7 days (Government photo ID required at army gate)",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (लष्कराच्या प्रवेशद्वारावर ओळखपत्र अनिवार्य)"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (लष्कराच्या प्रवेशद्वारावर ओळखपत्र अनिवार्य)",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description": "https://maharashtratourism.gov.in/fort/purandar/ (HTTP 200, modified 2025-03-27)",
+      "best_time": "https://maharashtratourism.gov.in/fort/purandar/ (HTTP 200, modified 2025-03-27)",
+      "official_pages_checked": [
+        {
+          "url": "https://maharashtratourism.gov.in/fort/purandar/",
+          "status": 200,
+          "source_date": "2025-03-27",
+          "note": "Dedicated MTDC page states elevation 1,374 m, Upper Fort (Purandar) & Lower Fort (Vajragad), Dilli Darwaza, Kedareshwar Temple, Murarbaji Deshpande statue, Narayanpur base village, and winter/monsoon visiting seasons. Does not state entry fee, army checkpoint hours, or photo ID requirement."
+        }
+      ]
+    }
   },
   {
     "id": "rajmachi-fort",
@@ -751,7 +966,40 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description": "https://maharashtratourism.gov.in/adventure-tourism/ (HTTP 200, modified 2025-10-01); https://maharashtratourism.gov.in/nature/lonavala/ (HTTP 200, modified 2026-05-12)",
+      "best_time": "https://maharashtratourism.gov.in/adventure-tourism/ (HTTP 200, modified 2025-10-01)",
+      "protected_status": "https://asi.nic.in/pdf/CPM_List.pdf (HTTP 200, Last-Modified 2026-08-19)",
+      "official_pages_checked": [
+        {
+          "url": "https://maharashtratourism.gov.in/adventure-tourism/",
+          "status": 200,
+          "source_date": "2025-10-01",
+          "note": "Describes Rajmachi Fort (Shrivardhan and Manaranjan twin peaks), overnight trek with camping options, and Best Time: Monsoon (July-September) and October-March. Does not state entry fee or gate timings."
+        },
+        {
+          "url": "https://maharashtratourism.gov.in/nature/lonavala/",
+          "status": 200,
+          "source_date": "2026-05-12",
+          "note": "Lists Rajmachi Fort among historical sites near Lonavala."
+        },
+        {
+          "url": "https://maharashtratourism.gov.in/fort/rajmachi/",
+          "status": 404,
+          "http_date": "2026-12-16",
+          "note": "No dedicated MTDC fort page found."
+        },
+        {
+          "url": "https://asi.nic.in/ticketed-monuments/",
+          "status": 200,
+          "http_date": "2026-12-16",
+          "note": "Rajmachi Fort is not listed on the ASI ticketed-monuments page."
+        }
+      ]
+    }
   },
   {
     "id": "korigad-fort",
@@ -821,7 +1069,12 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "general": "No dedicated official page with entry_fee, opening_hours, or weekly_closure found on pune.gov.in, maharashtratourism.gov.in (redirected to MH-Leaflet-Ashta-Vinayak-Slides.pdf), cultural.maharashtra.gov.in, or archaeology.maharashtra.gov.in"
+    }
   },
   {
     "id": "rohida-fort",
@@ -897,7 +1150,12 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "general": "No dedicated official page with entry_fee, opening_hours, or weekly_closure found on pune.gov.in, maharashtratourism.gov.in, cultural.maharashtra.gov.in, or archaeology.maharashtra.gov.in; gazetteers.maharashtra.gov.in link returned HTTP 404"
+    }
   },
   {
     "id": "shaniwar-wada",
@@ -928,21 +1186,21 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 25,
+        "amount": 20,
         "currency": "INR"
       }
     ],
-    "entry_fee": 25,
+    "entry_fee": 20,
     "fee_status": "paid",
     "fee_details": {
-      "adult": 25,
+      "adult": 20,
       "child": 0,
-      "foreigner": 300,
+      "foreigner": 250,
       "camera": 25,
       "parking": "Pay & Park at Shaniwar Wada Ground (PMC)",
-      "notes": "ASI ticketed national monument. ₹25 for Indians, ₹300 for foreigners. Light & Sound show separate ticket.",
+      "notes": "ASI ticketed national monument. ₹20 for Indians/SAARC/BIMSTEC (e-ticket), ₹250 for foreigners. Light & Sound show separate ticket.",
       "notes_mr": "एएसआय राष्ट्रीय संरक्षित स्मारक. भारतीय नागरिक ₹२५, परदेशी पर्यटक ₹३००. १५ वर्षांखालील मुलांना मोफत प्रवेश.",
-      "admission": 25,
+      "admission": 20,
       "vehicle_toll": "Standard public parking rates apply"
     },
     "verification": {
@@ -976,10 +1234,22 @@
         }
       ]
     },
-    "opening_hours": "09:30 AM - 05:30 PM (Daily)",
+    "opening_hours": "09:00 AM - 06:00 PM (Daily)",
     "opening_hours_mr": "सकाळी ९:३० ते संध्याकाळी ५:३० (दररोज)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "entry_fee": "https://eticket.webfront.in/asi/api/v7/monuments/SWP",
+      "place_prices": "https://eticket.webfront.in/asi/api/v7/monuments/SWP",
+      "fee_details.adult": "https://eticket.webfront.in/asi/api/v7/monuments/SWP",
+      "fee_details.foreigner": "https://eticket.webfront.in/asi/api/v7/monuments/SWP",
+      "fee_details.admission": "https://eticket.webfront.in/asi/api/v7/monuments/SWP",
+      "opening_hours": "https://eticket.webfront.in/asi/api/v7/monuments/SWP",
+      "weekly_closure": "https://eticket.webfront.in/asi/api/v7/monuments/SWP",
+      "description": "https://pune.gov.in/en/tourist-place/shaniwarwada/"
+    }
   },
   {
     "id": "aga-khan-palace",
@@ -1010,21 +1280,21 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 25,
+        "amount": 20,
         "currency": "INR"
       }
     ],
-    "entry_fee": 25,
+    "entry_fee": 20,
     "fee_status": "paid",
     "fee_details": {
-      "adult": 25,
+      "adult": 20,
       "child": 0,
-      "foreigner": 300,
+      "foreigner": 250,
       "camera": 25,
       "parking": "Dedicated visitor parking inside premises",
       "notes": "ASI national memorial monument. Samadhis of Kasturba Gandhi and Mahadev Desai.",
       "notes_mr": "एएसआय राष्ट्रीय स्मारक. कस्तुरबा गांधी व महादेव देसाई यांची समाधी स्थळे.",
-      "admission": 25,
+      "admission": 20,
       "vehicle_toll": "Standard public parking rates apply"
     },
     "verification": {
@@ -1055,7 +1325,17 @@
     "opening_hours": "09:00 AM - 05:30 PM (Daily)",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ५:३० (दररोज)",
     "weekly_closure": "Open all 7 days (Closed on national holidays: 2 Oct, 15 Aug, 26 Jan)",
-    "weekly_closure_mr": "दररोज सुरू (राष्ट्रीय सुट्टीच्या दिवशी बंद)"
+    "weekly_closure_mr": "दररोज सुरू (राष्ट्रीय सुट्टीच्या दिवशी बंद)",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "entry_fee": "https://eticket.webfront.in/asi/api/v7/monuments/AKP",
+      "place_prices": "https://eticket.webfront.in/asi/api/v7/monuments/AKP",
+      "fee_details.adult": "https://eticket.webfront.in/asi/api/v7/monuments/AKP",
+      "fee_details.foreigner": "https://eticket.webfront.in/asi/api/v7/monuments/AKP",
+      "fee_details.admission": "https://eticket.webfront.in/asi/api/v7/monuments/AKP",
+      "monument_listing": "https://asi.nic.in/pages/monument-open-for-night-viewing/isMustSeeMonuments/monument/HQ"
+    }
   },
   {
     "id": "lal-mahal",
@@ -1131,7 +1411,13 @@
     "opening_hours": "09:00 AM - 01:00 PM & 04:00 PM - 08:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते दु. १:०० आणि दु. ४:०० ते रात्री ८:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description": "https://pune.gov.in/en/tourist-place/lal-mahal/",
+      "general": "pune.gov.in page confirms location and history but does not list fees or timings; pmc.gov.in/en/garden-list/rajmata-jijau-garden-0 is client-rendered without static fee/timing data"
+    }
   },
   {
     "id": "vishrambaug-wada",
@@ -1207,7 +1493,13 @@
     "opening_hours": "10:00 AM - 05:00 PM",
     "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ५:००",
     "weekly_closure": "Open all 7 days (PMC offices closed Sunday, exhibition open)",
-    "weekly_closure_mr": "प्रदर्शन कक्ष नियमित वेळेत सुरू"
+    "weekly_closure_mr": "प्रदर्शन कक्ष नियमित वेळेत सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "name": "https://webadmin.pmc.gov.in/en/jsonapi/node/explore_pune_city",
+      "description": "https://indiacinehub.gov.in/location/vishrambag-wada"
+    }
   },
   {
     "id": "kesari-wada",
@@ -1280,10 +1572,18 @@
         }
       ]
     },
-    "opening_hours": "10:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ६:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "opening_hours": "10:00 AM - 01:00 PM, 03:00 PM - 06:00 PM",
+    "opening_hours_mr": "सकाळी १०:०० ते दुपारी १:००, दुपारी ३:०० ते संध्याकाळी ६:००",
+    "weekly_closure": "Open all 7 days (Closed on Public Holidays)",
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (सार्वजनिक सुट्ट्यांच्या दिवशी बंद)",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "entry_fee": "https://www.mtdc.co.in/museums/tilak-museum/",
+      "fee_status": "https://www.mtdc.co.in/museums/tilak-museum/",
+      "opening_hours": "https://www.mtdc.co.in/museums/tilak-museum/",
+      "weekly_closure": "https://www.mtdc.co.in/museums/tilak-museum/"
+    }
   },
   {
     "id": "national-war-memorial",
@@ -1347,7 +1647,13 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "name": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1693331&reg=48&lang=2",
+      "address": "https://lokbhavan.maharashtra.gov.in/en/gallery/15-08-2022-governor-visited-the-national-war-memorial-at-ghorpadi-in-pune/"
+    }
   },
   {
     "id": "shinde-chhatri",
@@ -1411,7 +1717,12 @@
     "opening_hours": "06:00 AM - 08:30 PM (Daily; Aarti at 07:00 AM & 07:00 PM)",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ८:३० (दररोज; आरती सकाळी ७:०० व संध्याकाळी ७:००)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "name": "https://www.pmc.gov.in/en/b/grade-lists"
+    }
   },
   {
     "id": "fergusson-college-heritage",
@@ -1475,7 +1786,13 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "name": "https://fergusson.edu/",
+      "description": "https://fergusson.edu/about-us-history"
+    }
   },
   {
     "id": "pune-university-heritage-building",
@@ -1539,7 +1856,13 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "heritage_walk_notice": "http://sppudocs.unipune.ac.in/sites/news_events/Lists/News%20and%20Announcements/DispForm.aspx?ID=10349",
+      "official_portal": "https://www.unipune.ac.in/"
+    }
   },
   {
     "id": "bund-garden",
@@ -1604,10 +1927,17 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "06:00 AM - 11:00 AM, 04:00 PM - 09:00 PM",
+    "opening_hours_mr": "सकाळी ६:०० ते ११:००, संध्याकाळी ४:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://www.pmc.gov.in/en/b/all-garden-list (API: https://webadmin.pmc.gov.in/api/basic-page/all-garden-list?lang=en)",
+      "entry_fee": "https://www.pmc.gov.in/en/b/all-garden-list",
+      "weekly_closure": "https://www.pmc.gov.in/en/b/all-garden-list"
+    }
   },
   {
     "id": "osho-teerth-park",
@@ -1675,7 +2005,12 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "pmc_garden_list_checked": "https://www.pmc.gov.in/en/b/all-garden-list"
+    }
   },
   {
     "id": "karla-caves",
@@ -1706,21 +2041,21 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 25,
+        "amount": 20,
         "currency": "INR"
       }
     ],
-    "entry_fee": 25,
+    "entry_fee": 20,
     "fee_status": "paid",
     "fee_details": {
-      "adult": 25,
-      "child": 25,
+      "adult": 20,
+      "child": 0,
       "foreigner": 250,
       "camera": 25,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Standard admission fee ₹25.",
-      "notes_mr": "अधिकृत तिकीट दर ₹25.",
-      "admission": 25,
+      "notes": "ASI online e-ticket fee ₹20 (Indian/SAARC/BIMSTEC) and ₹250 (Foreigner); children up to 15 years free.",
+      "notes_mr": "अधिकृत ASI ई-तिकीट दर ₹20 (भारतीय/सार्क/बिमस्टेक) आणि ₹250 (परदेशी); १५ वर्षांखालील मुलांसाठी मोफत.",
+      "admission": 20,
       "vehicle_toll": "Standard public parking rates apply"
     },
     "verification": {
@@ -1736,10 +2071,19 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "06:00 AM - 06:00 PM",
+    "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://eticket.webfront.in/asi/api/v7/monuments/CTK & https://asi.nic.in/HQ/faq/",
+      "entry_fee": "https://eticket.webfront.in/asi/api/v7/monuments/CTK",
+      "fee_details.child": "https://asi.nic.in/HQ/faq/",
+      "fee_details.camera": "https://asi.nic.in/HQ/faq/",
+      "weekly_closure": "https://eticket.webfront.in/asi/api/v7/monuments/CTK"
+    }
   },
   {
     "id": "bhaja-caves",
@@ -1770,21 +2114,21 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 25,
+        "amount": 20,
         "currency": "INR"
       }
     ],
-    "entry_fee": 25,
+    "entry_fee": 20,
     "fee_status": "paid",
     "fee_details": {
-      "adult": 25,
-      "child": 25,
+      "adult": 20,
+      "child": 0,
       "foreigner": 250,
       "camera": 25,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Standard admission fee ₹25.",
-      "notes_mr": "अधिकृत तिकीट दर ₹25.",
-      "admission": 25,
+      "notes": "ASI online e-ticket fee ₹20 (Indian/SAARC/BIMSTEC) and ₹250 (Foreigner); children up to 15 years free.",
+      "notes_mr": "अधिकृत ASI ई-तिकीट दर ₹20 (भारतीय/सार्क/बिमस्टेक) आणि ₹250 (परदेशी); १५ वर्षांखालील मुलांसाठी मोफत.",
+      "admission": 20,
       "vehicle_toll": "Standard public parking rates apply"
     },
     "verification": {
@@ -1800,10 +2144,20 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "06:00 AM - 06:00 PM",
+    "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://eticket.webfront.in/asi/api/v7/monuments/CTB & https://asi.nic.in/HQ/faq/",
+      "entry_fee": "https://eticket.webfront.in/asi/api/v7/monuments/CTB",
+      "fee_details.child": "https://asi.nic.in/HQ/faq/",
+      "fee_details.camera": "https://asi.nic.in/HQ/faq/",
+      "weekly_closure": "https://eticket.webfront.in/asi/api/v7/monuments/CTB",
+      "description": "https://maharashtratourism.gov.in/cave/bhaja/"
+    }
   },
   {
     "id": "bedse-caves",
@@ -1867,7 +2221,14 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "heritage_status": "https://asi.nic.in/pdf/CPM_List.pdf",
+      "overview": "https://maharashtratourism.gov.in/adventure-tourism/",
+      "tourism_listing": "https://www.incredibleindia.gov.in/en/maharashtra/pune/bedsa-caves"
+    }
   },
   {
     "id": "shreemant-dagdusheth-halwai-ganpati",
@@ -1940,10 +2301,17 @@
         }
       ]
     },
-    "opening_hours": "06:00 AM - 10:30 PM (Daily)",
-    "opening_hours_mr": "सकाळी ६:०० ते रात्री १०:३० (दररोज)",
-    "weekly_closure": "Open all 7 days (Aarti timings: 07:30 AM, 12:00 PM, 07:30 PM, 10:30 PM)",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (आरती: सकाळी ७:३०, दु. १२:००, सायं. ७:३०, रात्री १०:३०)"
+    "opening_hours": "05:30 AM - 11:00 PM (Daily)",
+    "opening_hours_mr": "सकाळी ५:३० ते रात्री ११:०० (दररोज)",
+    "weekly_closure": "Open all 7 days (Aarti timings: 07:30 AM Suprabhatam, 01:30 PM Naivedyam, 03:00 PM Madhyana, 08:00 PM Mahamangal, 10:30 PM Shejarti)",
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (आरती: सकाळी ७:३० सुप्रभातम, दु. १:३० नैवेद्य, दु. ३:०० मध्यान्ह, रात्री ८:०० महामंगल, रात्री १०:३० शेजारती)",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://www.dagdushethganpati.com/temple-schedule",
+      "weekly_closure": "https://www.dagdushethganpati.com/temple-schedule",
+      "address": "https://www.dagdushethganpati.com/contact"
+    }
   },
   {
     "id": "kasba-ganpati",
@@ -2019,7 +2387,15 @@
     "opening_hours": "06:00 AM - 10:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री १०:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "history": "https://kasbaganpati.org/about-us/",
+      "contact_address": "https://kasbaganpati.org/contact-us/",
+      "district_listing": "https://pune.gov.in/en/tourism/religious-places/",
+      "tourism_listing": "https://maharashtratourism.gov.in/districts/pune/"
+    }
   },
   {
     "id": "pataleshwar-cave-temple",
@@ -2101,7 +2477,14 @@
     "opening_hours": "08:00 AM - 05:30 PM",
     "opening_hours_mr": "सकाळी ८:०० ते संध्याकाळी ५:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "heritage_status": "https://asi.nic.in/pdf/CPM_List.pdf",
+      "tourism_listing": "https://maharashtratourism.gov.in/districts/pune/",
+      "district_listing": "https://pune.gov.in/en/tourism/religious-places/"
+    }
   },
   {
     "id": "chaturshringi-temple",
@@ -2171,7 +2554,14 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days (Grand Navratri fair annually)",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (नवरात्रौत्सव हा मुख्य सोहळा)"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (नवरात्रौत्सव हा मुख्य सोहळा)",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "daily_aarti_schedule": "https://chattushringidevasthanpune.org/",
+      "trust_portal_2026": "https://www.chattushrungidevi.org/about",
+      "district_listing": "https://pune.gov.in/en/tourism/religious-places/"
+    }
   },
   {
     "id": "baps-swaminarayan-mandir",
@@ -2241,7 +2631,14 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_portal_attempt": "https://www.baps.org/Global-Network/India/Pune.aspx (HTTP 403 Cloudflare challenge)",
+      "visitor_info_attempt": "https://www.baps.org/Global-Network/India/Pune/Visitor-Info.aspx (HTTP 403 Cloudflare challenge)",
+      "district_portal_checked": "https://pune.gov.in/en/tourist-places/ (HTTP 200; place not listed)"
+    }
   },
   {
     "id": "parvati-hill",
@@ -2321,7 +2718,13 @@
     "opening_hours": "05:00 AM - 08:00 PM",
     "opening_hours_mr": "सकाळी ५:०० ते रात्री ८:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "district_portal_checked": "https://pune.gov.in/en/tourist-places/ (HTTP 200; place not listed)",
+      "municipal_portal_checked": "https://www.pmc.gov.in/en (HTTP 200; client-rendered SPA shell only)"
+    }
   },
   {
     "id": "tulshibaug-temple",
@@ -2391,7 +2794,13 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "district_portal_checked": "https://pune.gov.in/en/tourist-places/ (HTTP 200; place not listed)",
+      "municipal_portal_checked": "https://www.pmc.gov.in/en/b/grade-lists (HTTP 200; client-rendered SPA shell only)"
+    }
   },
   {
     "id": "alandi-dnyaneshwar-mandir",
@@ -2461,7 +2870,13 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description_and_festivals": "https://maharashtratourism.gov.in/temple/dehu-alandi/ (HTTP 200; confirms Sant Dnyaneshwar Samadhi Mandir, Indrayani River Ghats, Ashadhi & Kartik Ekadashi)",
+      "trust_portal_attempt": "https://alandimauli.com/ (HTTP 200; client-rendered shell only, no static schedule text)"
+    }
   },
   {
     "id": "dehu-tukaram-mandir",
@@ -2531,7 +2946,15 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://gathamandir.org/ (HTTP 200; explicitly states 'गाथा मंदिर वेळ - सकाळी ६ ते रात्री ९ | आरती वेळ: सकाळी ७ वा. , संद्याकाळी ७ वा.')",
+      "opening_hours_mr": "https://gathamandir.org/ (HTTP 200; confirms सकाळी ६ ते रात्री ९)",
+      "main_sansthan_reference": "https://santtukarammaharajsansthandehu.com/ (HTTP 200; main Samadhi temple hours 'सकाळी ५ ते रात्री १०', Haveli Taluka Pune 412109)",
+      "description_and_festivals": "https://maharashtratourism.gov.in/temple/dehu-alandi/ (HTTP 200; confirms Gatha Mandir with 4,000+ Abhangas, Samadhi Mandir, Indrayani Ghats)"
+    }
   },
   {
     "id": "jejuri-khandoba-temple",
@@ -2601,7 +3024,15 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "entry_fee": "https://www.khandoba.com/front/on_darshan/home (free general entry unstated; optional online darshan pass Rs. 100/200)",
+      "opening_hours": "https://www.khandoba.com/front/on_darshan/home (COVID-era online pass window 07:00 AM - 12:00 PM, 01:00 PM - 07:00 PM; general hours unstated)",
+      "address": "https://www.khandoba.com/front/Contact_us/contact",
+      "description": "https://maharashtratourism.gov.in/temple/jejuri/"
+    }
   },
   {
     "id": "morgaon-mayureshwar-ganpati",
@@ -2668,10 +3099,17 @@
         }
       ]
     },
-    "opening_hours": "06:00 AM - 09:00 PM",
-    "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
+    "opening_hours": "05:00 AM - 10:30 PM",
+    "opening_hours_mr": "सकाळी ५:०० ते रात्री १०:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://morgaon.chinchwaddeosthan.org/morgaon/?lang=en",
+      "opening_hours_mr": "https://morgaon.chinchwaddeosthan.org/morgaon/?lang=en",
+      "address": "https://morgaon.chinchwaddeosthan.org/morgaon/?lang=en"
+    }
   },
   {
     "id": "ranjangaon-mahaganpati",
@@ -2738,10 +3176,18 @@
         }
       ]
     },
-    "opening_hours": "06:00 AM - 09:00 PM",
-    "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
+    "opening_hours": "05:00 AM - 10:00 PM",
+    "opening_hours_mr": "सकाळी ५:०० ते रात्री १०:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://mahaganpatidevasthan.com/program.php",
+      "opening_hours_mr": "https://mahaganpatidevasthan.com/program.php",
+      "address": "https://mahaganpatidevasthan.com/contact.php",
+      "description": "https://mahaganpatidevasthan.com/about_temple.php"
+    }
   },
   {
     "id": "theur-chintamani-ganpati",
@@ -2808,10 +3254,17 @@
         }
       ]
     },
-    "opening_hours": "06:00 AM - 09:00 PM",
-    "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
+    "opening_hours": "05:00 AM - 10:30 PM",
+    "opening_hours_mr": "सकाळी ५:०० ते रात्री १०:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://theur.chinchwaddeosthan.org/theur/?lang=en",
+      "opening_hours_mr": "https://theur.chinchwaddeosthan.org/theur/?lang=en",
+      "address": "https://theur.chinchwaddeosthan.org/theur/?lang=en"
+    }
   },
   {
     "id": "iskcon-nvcc-kondhwa",
@@ -2878,10 +3331,17 @@
         }
       ]
     },
-    "opening_hours": "06:00 AM - 09:00 PM",
-    "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
+    "opening_hours": "04:30 AM - 01:10 PM, 04:30 PM - 08:45 PM",
+    "opening_hours_mr": "सकाळी ४:३० ते दुपारी १:१०, सायंकाळी ४:३० ते रात्री ८:४५",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://www.iskconpune.com/deities-timing/",
+      "opening_hours_mr": "https://www.iskconpune.com/deities-timing/",
+      "address": "https://www.iskconpune.com/deities-timing/"
+    }
   },
   {
     "id": "bhimashankar-temple",
@@ -2952,10 +3412,17 @@
         }
       ]
     },
-    "opening_hours": "06:00 AM - 09:00 PM",
+    "opening_hours": "05:00 AM - 09:30 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://shreebhimashankar.com/en/temple-schedule/",
+      "renovation_notice_1": "https://shreebhimashankar.com/en/",
+      "renovation_notice_2": "https://bhimashankar.in/"
+    }
   },
   {
     "id": "raja-dinkar-kelkar-museum",
@@ -2986,21 +3453,21 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 100,
+        "amount": 140,
         "currency": "INR"
       }
     ],
-    "entry_fee": 100,
+    "entry_fee": 140,
     "fee_status": "paid",
     "fee_details": {
-      "adult": 100,
-      "child": 100,
-      "foreigner": 300,
+      "adult": 140,
+      "child": 50,
+      "foreigner": 500,
       "camera": 100,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Trust museum: ₹100 for Indian Adults, ₹30 for Children (under 12), ₹300 for Foreigners. Camera fee ₹100.",
-      "notes_mr": "ट्रस्ट संग्रहालय: भारतीय प्रौढ ₹१००, मुले ₹३०, परदेशी नागरिक ₹३००. कॅमेरा शुल्क ₹१००.",
-      "admission": 100,
+      "notes": "Trust museum: ₹140 for Indian Adults (above 12), ₹50 for Children (below 12), ₹500 for Foreigners (Adult), ₹100 for Foreigners (Children). Free for Blind & Differently Abled. Mobile photography ₹100, Still photography ₹200, Videography ₹500.",
+      "notes_mr": "ट्रस्ट संग्रहालय: भारतीय प्रौढ (१२ वर्षांवरील) ₹१४०, मुले (१२ वर्षांखालील) ₹५०, परदेशी प्रौढ ₹५००, परदेशी मुले ₹१००. अंध व दिव्यांगांसाठी मोफत. मोबाईल फोटोग्राफी ₹१००, कॅमेरा ₹२००, व्हिडिओग्राफी ₹५००.",
+      "admission": 140,
       "vehicle_toll": "Standard public parking rates apply"
     },
     "verification": {
@@ -3030,8 +3497,17 @@
     },
     "opening_hours": "10:00 AM - 05:30 PM (Daily)",
     "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ५:३० (दररोज)",
-    "weekly_closure": "Open all 7 days (Ticket counter closes at 05:00 PM)",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (तिकीट खिडकी संध्याकाळी ५:०० वाजता बंद होते)"
+    "weekly_closure": "Open all 7 days (Closed on 26th Jan, 15th Aug, and Anant Chaturdashi & next day)",
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (तिकीट खिडकी संध्याकाळी ५:०० वाजता बंद होते)",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://rajakelkarmuseum.org/plan-a-visit-2",
+      "entry_fee": "https://rajakelkarmuseum.org/plan-a-visit-2",
+      "fee_details": "https://rajakelkarmuseum.org/museum-tickets-2",
+      "weekly_closure": "https://rajakelkarmuseum.org/plan-a-visit-2",
+      "address": "https://rajakelkarmuseum.org/"
+    }
   },
   {
     "id": "tribal-museum",
@@ -3062,21 +3538,21 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 20,
+        "amount": 30,
         "currency": "INR"
       }
     ],
-    "entry_fee": 20,
+    "entry_fee": 30,
     "fee_status": "paid",
     "fee_details": {
-      "adult": 20,
-      "child": 0,
-      "foreigner": 100,
+      "adult": 30,
+      "child": 10,
+      "foreigner": 300,
       "camera": 50,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Tribal Research & Training Institute (TRTI) Govt museum: ₹20 for adults, ₹10 for kids.",
-      "notes_mr": "आदिवासी संशोधन व प्रशिक्षण संस्था (टीआरटीआय) शासकीय संग्रहालय: प्रौढ ₹२०, मुले ₹१०.",
-      "admission": 20,
+      "notes": "Tribal Research & Training Institute (TRTI) Govt museum: ₹30 Indian adults (>12 yrs), ₹20 senior citizens (>65 yrs), ₹10 children (6-12 yrs; free <6 yrs), ₹300 foreign adults (>15 yrs), ₹200 foreign children (6-15 yrs), ₹100 foreign students (<=25 yrs), ₹50 Indian family (4 persons).",
+      "notes_mr": "आदिवासी संशोधन व प्रशिक्षण संस्था (टीआरटीआय) शासकीय संग्रहालय: भारतीय प्रौढ (१२ वर्षांवरील) ₹३०, ज्येष्ठ नागरिक (६५ वर्षांवरील) ₹२०, मुले (६-१२ वर्षे) ₹१० (६ वर्षांखालील मोफत), परदेशी प्रौढ ₹३००, परदेशी मुले ₹२००.",
+      "admission": 30,
       "vehicle_toll": "Standard public parking rates apply"
     },
     "verification": {
@@ -3101,7 +3577,15 @@
     "opening_hours": "10:30 AM - 05:30 PM",
     "opening_hours_mr": "सकाळी १०:३० ते संध्याकाळी ५:३०",
     "weekly_closure": "Closed on Sundays and 2nd/4th Saturdays",
-    "weekly_closure_mr": "रविवारी आणि दुसऱ्या व चौथ्या शनिवारी बंद"
+    "weekly_closure_mr": "रविवारी आणि दुसऱ्या व चौथ्या शनिवारी बंद",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "entry_fee": "https://trti.maharashtra.gov.in/page/about-museum",
+      "fee_details": "https://trti.maharashtra.gov.in/page/about-museum",
+      "opening_hours": "https://trti.maharashtra.gov.in/page/about-museum",
+      "address": "https://trti.maharashtra.gov.in/page/about-museum"
+    }
   },
   {
     "id": "joshi-miniature-railway",
@@ -3162,10 +3646,18 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
+    "opening_hours": "Mon-Wed & Fri: 09:00 AM - 05:00 PM; Thu: 09:00 AM - 01:00 PM; Sat: 09:00 AM - 04:00 PM & 05:00 PM - 08:00 PM; Sun: 05:00 PM - 08:00 PM (Lunch break 01:00 PM - 01:30 PM)",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "entry_fee": "https://minirailways.com/pune-museum/",
+      "opening_hours": "https://minirailways.com/pune-museum/",
+      "weekly_closure": "https://minirailways.com/pune-museum/",
+      "address": "https://minirailways.com/contact/"
+    }
   },
   {
     "id": "mahatma-phule-museum",
@@ -3229,7 +3721,10 @@
     "opening_hours": "09:00 AM - 05:30 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ५:३०",
     "weekly_closure": "Wednesdays & Public Holidays",
-    "weekly_closure_mr": "बुधवार आणि शासकीय सुट्ट्या"
+    "weekly_closure_mr": "बुधवार आणि शासकीय सुट्ट्या",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {}
   },
   {
     "id": "iucaa-science-park",
@@ -3290,10 +3785,18 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "opening_hours": "Tue & Thu (groups): 10:00 AM - 05:00 PM; Fri (sky sessions): 06:00 PM - 08:00 PM; Sat (campus visit): 11:00 AM - 12:30 PM (Prior appointment required)",
+    "opening_hours_mr": "मंगळ व गुरु (गट): सकाळी १०:०० ते संध्याकाळी ५:००; शुक्र (आकाश दर्शन): संध्या. ६:०० ते ८:००; शनि (कॅम्पस भेट): सकाळी ११:०० ते १२:३० (पूर्वनोंदणी आवश्यक)",
+    "weekly_closure": "Closed on Sundays & Government Holidays (Mon & Wed restricted entry)",
+    "weekly_closure_mr": "रविवार व शासकीय सुट्ट्या बंद (सोम व बुध मर्यादित प्रवेश)",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://scipop.iucaa.in/visitor-info/",
+      "weekly_closure": "https://scipop.iucaa.in/visitor-info/",
+      "entry_fee": "https://scipop.iucaa.in/visitor-info/",
+      "address": "https://scipop.iucaa.in/visitor-info/"
+    }
   },
   {
     "id": "okayama-friendship-garden",
@@ -3332,12 +3835,12 @@
     "fee_status": "paid",
     "fee_details": {
       "adult": 10,
-      "child": 10,
-      "foreigner": 100,
+      "child": 5,
+      "foreigner": 50,
       "camera": 50,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Standard admission fee ₹10.",
-      "notes_mr": "अधिकृत तिकीट दर ₹10.",
+      "notes": "PMC: Adults ₹10, Children ₹5, Foreign nationals ₹50, Monthly pass ₹100.",
+      "notes_mr": "पुणे मनपा दर: प्रौढ ₹१०, मुले ₹५, परदेशी नागरिक ₹५०, मासिक पास ₹१००.",
       "admission": 10,
       "vehicle_toll": "Standard public parking rates apply"
     },
@@ -3354,10 +3857,19 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "06:00 AM - 11:00 AM, 04:00 PM - 09:00 PM",
+    "opening_hours_mr": "सकाळी ६:०० ते ११:००, संध्याकाळी ४:०० ते ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://www.pmc.gov.in/en/garden-list/pune-okayama-japanese-style-friendship-garden",
+      "weekly_closure": "https://www.pmc.gov.in/en/garden-list/pune-okayama-japanese-style-friendship-garden",
+      "entry_fee": "https://www.pmc.gov.in/en/garden-list/pune-okayama-japanese-style-friendship-garden",
+      "fee_details.child": "https://www.pmc.gov.in/en/garden-list/pune-okayama-japanese-style-friendship-garden",
+      "fee_details.foreigner": "https://www.pmc.gov.in/en/garden-list/pune-okayama-japanese-style-friendship-garden"
+    }
   },
   {
     "id": "sarasbaug",
@@ -3422,10 +3934,16 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "06:00 AM - 11:00 AM, 04:00 PM - 09:00 PM",
+    "opening_hours_mr": "सकाळी ६:०० ते ११:००, संध्याकाळी ४:०० ते ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://www.pmc.gov.in/en/garden-list/saras-baug",
+      "entry_fee": "https://www.pmc.gov.in/en/garden-list/saras-baug"
+    }
   },
   {
     "id": "empress-botanical-garden",
@@ -3486,10 +4004,16 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "09:00 AM - 05:30 PM",
+    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ५:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://empressgarden.org/contact-us/",
+      "address": "https://empressgarden.org/contact-us/"
+    }
   },
   {
     "id": "rajiv-gandhi-zoological-park",
@@ -3520,21 +4044,21 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 40,
+        "amount": 60,
         "currency": "INR"
       }
     ],
-    "entry_fee": 40,
+    "entry_fee": 60,
     "fee_status": "paid",
     "fee_details": {
-      "adult": 40,
-      "child": 40,
-      "foreigner": 100,
+      "adult": 60,
+      "child": 20,
+      "foreigner": 150,
       "camera": 50,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "PMC Katraj Zoo: ₹40 adults, ₹25 children (under 12), Battery vehicle extra.",
-      "notes_mr": "कात्रज प्राणीसंग्रहालय: प्रौढ ₹४०, मुले ₹२५, बॅटरी कार स्वतंत्र शुल्क.",
-      "admission": 40,
+      "notes": "PMC Katraj Zoo: Adults (>4ft 4in) ₹60, Children (<4ft 4in) ₹20, Foreigners ₹150, Still camera ₹50, Video camera ₹200, Battery vehicle: Adult ₹50 / Child ₹30.",
+      "notes_mr": "कात्रज प्राणीसंग्रहालय: प्रौढ (४ फूट ४ इंचापेक्षा जास्त) ₹६०, मुले (४ फूट ४ इंचापेक्षा कमी) ₹२०, परदेशी नागरिक ₹१५०, स्टिल कॅमेरा ₹५०, व्हिडिओ कॅमेरा ₹२००, बॅटरी कार: प्रौढ ₹५० / मुले ₹३०.",
+      "admission": 60,
       "vehicle_toll": "Standard public parking rates apply"
     },
     "verification": {
@@ -3556,10 +4080,21 @@
         }
       ]
     },
-    "opening_hours": "09:30 AM - 05:00 PM",
-    "opening_hours_mr": "सकाळी ९:३० ते संध्याकाळी ५:००",
+    "opening_hours": "09:30 AM - 05:00 PM (Jun 16 - Mar 31); 09:30 AM - 05:30 PM (Apr 1 - Jun 15)",
+    "opening_hours_mr": "सकाळी ९:३० ते संध्याकाळी ५:०० (१६ जून - ३१ मार्च); सकाळी ९:३० ते ५:३० (१ एप्रिल - १५ जून)",
     "weekly_closure": "Closed on Wednesdays",
-    "weekly_closure_mr": "दर बुधवारी बंद"
+    "weekly_closure_mr": "दर बुधवारी बंद",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "entry_fee": "https://punezoo.in/visitors/",
+      "fee_details.adult": "https://punezoo.in/visitors/",
+      "fee_details.child": "https://punezoo.in/visitors/",
+      "fee_details.foreigner": "https://punezoo.in/visitors/",
+      "fee_details.camera": "https://punezoo.in/visitors/",
+      "opening_hours": "https://punezoo.in/visitors/",
+      "weekly_closure": "https://punezoo.in/visitors/"
+    }
   },
   {
     "id": "sambhaji-park",
@@ -3602,8 +4137,8 @@
       "foreigner": 0,
       "camera": 0,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
+      "notes": "Garden entry is free. Aquarium entry: ₹20 for adults, ₹10 for children.",
+      "notes_mr": "उद्यानात प्रवेश विनामूल्य आहे. मत्स्यालय प्रवेश शुल्क: प्रौढ ₹२०, लहान मुले ₹१०.",
       "admission": 0,
       "vehicle_toll": "Standard public parking rates apply"
     },
@@ -3620,10 +4155,18 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "opening_hours": "06:00 AM - 11:00 AM & 04:00 PM - 09:00 PM (Aquarium: 08:00 AM - 11:00 AM & 04:00 PM - 09:00 PM)",
+    "opening_hours_mr": "सकाळी ६:०० ते ११:०० व सायंकाळी ४:०० ते ९:०० (मत्स्यालय: सकाळी ८:०० ते ११:०० व सायंकाळी ४:०० ते ९:००)",
+    "weekly_closure": "Open all 7 days (Aquarium closed on Wednesdays)",
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (मत्स्यालय बुधवारी बंद)",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://www.pmc.gov.in/en/garden-list/chhatrapati-sambhaji-park",
+      "opening_hours_mr": "https://www.pmc.gov.in/mr/garden-list/chhatrapati-sambhaji-park",
+      "weekly_closure": "https://www.pmc.gov.in/en/garden-list/chhatrapati-sambhaji-park",
+      "fee_details": "https://www.pmc.gov.in/mr/garden-list/chhatrapati-sambhaji-park"
+    }
   },
   {
     "id": "gram-sanskruti-udyan",
@@ -3662,12 +4205,12 @@
     "fee_status": "paid",
     "fee_details": {
       "adult": 50,
-      "child": 50,
+      "child": 30,
       "foreigner": 500,
       "camera": 50,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Standard admission fee ₹50.",
-      "notes_mr": "अधिकृत तिकीट दर ₹50.",
+      "notes": "Adult ₹50, Child ₹30 (PMC official rate).",
+      "notes_mr": "प्रौढ ₹५०, लहान मुले ₹३० (महानगरपालिका अधिकृत दर).",
       "admission": 50,
       "vehicle_toll": "Standard public parking rates apply"
     },
@@ -3684,10 +4227,17 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "10:00 AM - 08:00 PM",
+    "opening_hours_mr": "सकाळी १०:०० ते सायंकाळी ८:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://www.pmc.gov.in/en/garden-list/late-sanjay-mahadeo-nimhan-gram-sanskruti-garden",
+      "opening_hours_mr": "https://www.pmc.gov.in/mr/garden-list/late-sanjay-mahadeo-nimhan-gram-sanskruti-garden",
+      "fee_details.child": "https://www.pmc.gov.in/en/garden-list/late-sanjay-mahadeo-nimhan-gram-sanskruti-garden"
+    }
   },
   {
     "id": "khadakwasla-dam",
@@ -3751,7 +4301,13 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "overview": "https://pune.gov.in/en/tourist-place/khadakwasala-dam/",
+      "tourism_overview": "https://maharashtratourism.gov.in/districts/pune/"
+    }
   },
   {
     "id": "pashan-lake",
@@ -3815,7 +4371,10 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {}
   },
   {
     "id": "vetal-tekdi",
@@ -3885,7 +4444,12 @@
     "opening_hours": "05:30 AM - 08:30 PM (Daylight walking)",
     "opening_hours_mr": "सकाळी ५:३० ते रात्री ८:३० (दिवसा फिरणे सुरक्षित)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "forest_office": "https://mahaforest.gov.in/index.php/fieldoffice/Contactus//index/RlAwMW8rOWFWdjVRWmc9PQ%3D%3D/RlBzaHZ1dENTZnhTWlZRPQ%3D%3D/"
+    }
   },
   {
     "id": "mulshi-dam",
@@ -3949,7 +4513,10 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {}
   },
   {
     "id": "panshet-dam",
@@ -4013,7 +4580,13 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description_context": "https://maharashtratourism.gov.in/nature/panshet-dam/",
+      "best_time_context": "https://maharashtratourism.gov.in/nature/panshet-dam/"
+    }
   },
   {
     "id": "pawna-lake",
@@ -4077,7 +4650,12 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description_context": "https://maharashtratourism.gov.in/nature/lonavala/"
+    }
   },
   {
     "id": "tiger-point-lonavala",
@@ -4141,7 +4719,13 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description_context": "https://maharashtratourism.gov.in/nature/lonavala/",
+      "infrastructure_context": "https://www.pmrda.gov.in/en/lonavala-skywalk/"
+    }
   },
   {
     "id": "bushi-dam",
@@ -4205,7 +4789,12 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description_context": "https://maharashtratourism.gov.in/nature/lonavala/"
+    }
   },
   {
     "id": "tamhini-ghat",
@@ -4275,7 +4864,17 @@
     "opening_hours": "06:00 AM - 06:00 PM (Daylight transit recommended; night driving restricted in heavy monsoon)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:०० (दिवसा प्रवास सुरक्षित; मुसळधार पावसात रात्री प्रवास टाळावा)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_pages_checked": [
+        "https://mahaforest.gov.in/writereaddata/managementpdf/1792046046_MANAGEMENT_FILE.pdf",
+        "https://mahaforest.gov.in/writereaddata/report_file/AAR2024-25.pdf",
+        "https://pune.gov.in/en/tourist-places/",
+        "https://pune.gov.in/en/tourist-place-category/natural-scenic-beauty/"
+      ]
+    }
   },
   {
     "id": "taljai-hills",
@@ -4340,10 +4939,17 @@
         }
       ]
     },
-    "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
-    "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
+    "opening_hours": "06:00 AM - 11:00 AM, 04:00 PM - 09:00 PM (PMC Late S.D. Shinde Garden, Taljai Hill)",
+    "opening_hours_mr": "सकाळी ६:०० ते ११:००, संध्याकाळी ४:०० ते रात्री ९:०० (पुणे मनपा कै. एस. डी. शिंदे उद्यान, तळजाई टेकडी)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://www.pmc.gov.in/en/b/all-garden-list (backed by https://webadmin.pmc.gov.in/api/basic-page/all-garden-list?lang=en — Sr. No. 128: Late S.D. Shinde Garden, S.No. 67 to 72, Taljai Hill, Pune; Timings: 6:00 AM to 11:00 AM, 4:00 PM to 9:00 PM; Weekly Off: No; Entry Fee: Free)",
+      "entry_fee": "https://www.pmc.gov.in/en/b/all-garden-list (Entry Fee: Free)",
+      "weekly_closure": "https://www.pmc.gov.in/en/b/all-garden-list (Weekly Off: No)"
+    }
   },
   {
     "id": "arai-tekdi",
@@ -4407,7 +5013,17 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_pages_checked": [
+        "https://www.pmc.gov.in/en/b/all-garden-list",
+        "https://www.pmc.gov.in/en/b/pune-attractions",
+        "https://pune.gov.in/en/tourist-places/",
+        "https://pune.gov.in/en/tourist-place-category/natural-scenic-beauty/"
+      ]
+    }
   },
   {
     "id": "lavasa-lakeside",
@@ -4471,7 +5087,16 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_pages_checked": [
+        "http://www.lavasa.com/play/visitor-info.aspx",
+        "http://www.lavasa.com/play/getting-there.aspx",
+        "https://pune.gov.in/en/tourist-places/"
+      ]
+    }
   },
   {
     "id": "mahatma-phule-wada",
@@ -4539,7 +5164,18 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "heritage_status_and_address": "https://www.pmc.gov.in/en/b/grade-lists (backed by https://webadmin.pmc.gov.in/api/basic-page/grade-lists?lang=en — Grade I Heritage List Sr. No. 41: Mahatma Phule Wada, Ganj Peth, Pune - 411042) & https://www.pmc.gov.in/en/b/pune-attractions (State Protected Heritage Sites: Mahatma Phule Wada)",
+      "official_pages_checked": [
+        "https://www.pmc.gov.in/en/b/grade-lists",
+        "https://www.pmc.gov.in/en/b/pune-attractions",
+        "https://mahaarchaeology.in/",
+        "https://pune.gov.in/en/tourist-places/"
+      ]
+    }
   },
   {
     "id": "bhide-wada",
@@ -4556,7 +5192,7 @@
     ],
     "image_url": "/images/places/bhide-wada.jpg",
     "description": "Located in Budhwar Peth directly opposite Dagdusheth Halwai Ganpati, Bhide Wada is the momentous national monument where Krantijyoti Savitribai Phule, Fatima Sheikh, and Mahatma Jyotirao Phule started India's very first indigenous girls' school on 1 January 1848 in Tatyasaheb Bhide's wada. Declared a National Memorial, it stands as the eternal symbol of female emancipation, knowledge, and educational revolution in modern Indian history.",
-    "description_mr": "पुण्यातील बुधवार पेठेत श्रीमंत दगडूशेठ हलवाई गणपती मंदिरासमोर असलेली ही वास्तू भारतीय स्त्री-शिक्षणाची पंढरी मानली जाते. १ जानेवारी १८४८ रोजी क्रांतिज्योती सावित्रीबाई फुले, फातिमा शेख आणि महात्मा जोतीराव फुले यांनी तात्यासाहेब भिडे यांच्या याच वाड्यात भारतातील मुलींची पहिली शाळा सुरू केली. महाराष्ट्र शासनाने या वास्तूची पुनर्रचना करून भव्य राष्ट्रीय स्मारक म्हणून विकसित केले आहे.",
+    "description_mr": "पुण्यातील बुधवार पेठेत श्रीमंत दगडूशेठ हलवाई गणपती मंदिरासमोर असलेली ही वास्तू भारतीय स्त्री-शिक्षणाची पंढरी मानली जाते. १ जानेवारी १८४८ रोजी क्रांतिज्योती सावित्रीबाई फुले, फातिमा शेख आणि महात्मा जोतीराव फुले यांनी तात्यासाहेब भिडे यांच्या याच वाड्यात भारतातील मुलींची पहिली शाळा सुरू केली. पुणे महानगरपालिका व महाराष्ट्र शासनामार्फत या वास्तूची पुनर्रचना करून भव्य राष्ट्रीय स्मारक उभारण्याचे काम सुरू आहे.",
     "address": "Budhwar Peth, Opposite Dagdusheth Ganpati, Pune, Maharashtra 411002",
     "address_mr": "बुधवार पेठ, दगडूशेठ गणपती मंदिरासमोर, पुणे, महाराष्ट्र ४११००२",
     "best_time": "All year round (Morning 9:00 AM - 6:00 PM)",
@@ -4603,7 +5239,13 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "project_status": "https://webadmin.pmc.gov.in/api/project-initiative-detail-page/proposed-memorial-building-krantijyoti-savitribai-phules-first-girls-school-india-bhide-wada?lang=en",
+      "heritage_grade": "https://www.pmc.gov.in/en/b/grade-lists"
+    }
   },
   {
     "id": "omkareshwar-temple",
@@ -4625,8 +5267,8 @@
     "image_url": "/images/places/omkareshwar-temple.jpg",
     "description": "One of Pune's most magnificent 18th-century stone temple complexes, situated on the banks of the Mutha River in Shaniwar Peth. Built between 1736 and 1738 CE by Shivaram Bhat Chitre (spiritual advisor to Peshwa Bajirao I) funded by Chimaji Appa following his conquest of Vasai fort. The massive stone embankment withstood the catastrophic 1961 Panshet dam flood. Features an intricate Nagara-style stone shikhara, massive stone deepmalas, and the samadhi memorial of Chimaji Appa.",
     "description_mr": "शनिवार पेठेत मुठा नदीच्या काठावर वसलेले १८व्या शतकातील भव्य व प्रसिद्ध पेशवेकालीन शिवमंदिर. थोरले बाजीराव पेशवे यांचे अध्यात्मिक गुरू शिवराम भट चित्रे यांनी चिमाजी आप्पा यांच्या वसई मोहिमेच्या विजयानंतर १७३६ ते १७३८ दरम्यान हे मंदिर बांधले. १९६१ च्या पानशेत पुराच्या प्रलयाला तोंड देणारी भक्कम दगडी तटबंदी, भव्य दीपमाळा, नक्षीदार नागर शिखर आणि चिमाजी आप्पा व त्यांच्या पत्नी अन्नपूर्णाबाई यांची समाधी या मंदिराचे ऐतिहासिक वैभव आहे.",
-    "address": "Shaniwar Peth, Near Balgandharva Bridge, Pune, Maharashtra 411030",
-    "address_mr": "शनिवार पेठ, बालगंधर्व पुलाजवळ, पुणे, महाराष्ट्र ४११०३०",
+    "address": "233, Shaniwar Peth, Near Balgandharva Bridge, Pune, Maharashtra 411030",
+    "address_mr": "२३३, शनिवार पेठ, बालगंधर्व पुलाजवळ, पुणे, महाराष्ट्र ४११०३०",
     "best_time": "Year round (Special festivities during Mahashivratri & Shravan)",
     "best_time_mr": "वर्षभर (विशेषतः महाशिवरात्र व श्रावण सोमवार)",
     "latitude": 18.5198,
@@ -4674,10 +5316,17 @@
         }
       ]
     },
-    "opening_hours": "06:00 AM - 09:00 PM",
-    "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
+    "opening_hours": "06:00 AM - 01:00 PM, 04:00 PM - 10:00 PM",
+    "opening_hours_mr": "सकाळी ६:०० ते दुपारी १:००, संध्याकाळी ४:०० ते रात्री १०:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "address": "https://shreeomkareshwarpune.org/contact-us/",
+      "opening_hours": "https://shreeomkareshwarpune.org/contact-us/",
+      "heritage_grade": "https://www.pmc.gov.in/en/b/grade-lists"
+    }
   },
   {
     "id": "trishund-ganpati-temple",
@@ -4751,7 +5400,13 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "heritage_grade": "https://www.pmc.gov.in/en/b/grade-lists",
+      "listing": "https://www.pmc.gov.in/en/b/pune-attractions"
+    }
   },
   {
     "id": "balgandharva-ranga-mandir",
@@ -4767,14 +5422,14 @@
       }
     ],
     "image_url": "/images/places/balgandharva-ranga-mandir.jpg",
-    "description": "Inaugurated in 1968 by Maharashtra's cultural icon P. L. Deshpande, Balgandharva Ranga Mandir on JM Road is Pune's theatrical temple named after legendary singer-actor Narayan Shripad Rajhans (Bal Gandharva). Situated beside the Sambhaji Park riverfront, this auditorium has hosted legendary Marathi musical dramas (Sangeet Natak), avant-garde theatre, literature conventions, and classical music concerts. Includes an art gallery celebrating Marathi art and literature.",
+    "description": "Inaugurated on 26 June 1968 by Hon. Yashwantrao Chavan under the chairmanship of Acharya Atre, Balgandharva Ranga Mandir on JM Road is Pune's theatrical temple named after legendary singer-actor Narayan Shripad Rajhans (Bal Gandharva). Situated beside the Sambhaji Park riverfront, this auditorium has hosted legendary Marathi musical dramas (Sangeet Natak), avant-garde theatre, literature conventions, and classical music concerts. Includes an art gallery celebrating Marathi art and literature.",
     "description_mr": "पु. ल. देशपांडे यांच्या संकल्पनेतून १९६८ मध्ये जेएम रस्त्यावर मुठा नदीकाठी उभारण्यात आलेले महाराष्ट्राच्या नाट्य व संगीत संस्कृतीचे हृदयस्थान. संगीत रंगभूमीचे अनभिषिक्त सम्राट नारायण श्रीपाद राजहंस (बालगंधर्व) यांच्या स्मरणार्थ हे नाट्यगृह बांधण्यात आले. संगीत नाटके, प्रायोगिक नाटके आणि साहित्य संमेलनांचा समृद्ध वारसा येथे जपला जातो. आवारात कला दालन आणि छत्रपती संभाजी उद्यान लगत आहे.",
     "address": "Jangali Maharaj Road, Shivajinagar, Pune, Maharashtra 411005",
     "address_mr": "जंगली महाराज रस्ता, शिवाजीनगर, पुणे, महाराष्ट्र ४११००५",
     "best_time": "Evening 4:00 PM - 9:30 PM (Cultural drama shows & art exhibitions)",
     "best_time_mr": "संध्याकाळी ४ ते रात्री ९:३० (नाट्यप्रयोग व सांस्कृतिक प्रदर्शन)",
-    "latitude": 18.5255,
-    "longitude": 73.8477,
+    "latitude": 18.522594,
+    "longitude": 73.848694,
     "data_tier": "verified",
     "status": "published",
     "popularity_score": 94,
@@ -4812,10 +5467,18 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "09:00 AM - 11:00 AM, 12:30 PM - 03:30 PM, 05:00 PM - 08:00 PM, 09:30 PM - 12:30 AM (Show slots; Booking office: 10:30 AM - 05:30 PM)",
+    "opening_hours_mr": "सकाळी ९:०० ते ११:००, दुपारी १२:३० ते ३:३०, संध्याकाळी ५:०० ते रात्री ८:००, रात्री ९:३० ते १२:३० (प्रयोग सत्रे; बुकिंग कार्यालय: सकाळी १०:३० ते संध्याकाळी ५:३०)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description": "https://webadmin.pmc.gov.in/api/theaters-detail-page/bal-gandharva-ranga-mandir?lang=en",
+      "latitude": "https://webadmin.pmc.gov.in/api/theaters-detail-page/bal-gandharva-ranga-mandir?lang=en",
+      "longitude": "https://webadmin.pmc.gov.in/api/theaters-detail-page/bal-gandharva-ranga-mandir?lang=en",
+      "opening_hours": "https://webadmin.pmc.gov.in/api/theaters-detail-page/bal-gandharva-ranga-mandir?lang=en"
+    }
   },
   {
     "id": "bhor-rajwada-palace",
@@ -4879,7 +5542,13 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "taluka_reference": "https://pune.gov.in/en/document/bhor/",
+      "zp_reference": "https://www.punezp.gov.in/bhor/"
+    }
   },
   {
     "id": "lenyadri-caves-ganpati",
@@ -4953,7 +5622,13 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description": "https://maharashtratourism.gov.in/ashtavinayak/lenyadri/",
+      "address": "https://shreelenyadriganpati.com/en/%e0%a4%b8%e0%a4%82%e0%a4%aa%e0%a4%95/"
+    }
   },
   {
     "id": "mahad-varadvinayak-temple",
@@ -5023,7 +5698,14 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description": "https://raigad.gov.in/en/tourist-place/religious-places-in-raigad/",
+      "address": "https://raigad.gov.in/en/tourist-place/religious-places-in-raigad/",
+      "trust_site": "https://shrivaradvinayak.in/"
+    }
   },
   {
     "id": "ohel-david-synagogue",
@@ -5087,7 +5769,13 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description": "https://kenesetheliyahoo.com/ohel-david-synagogue-150-years/",
+      "trust_site": "https://kenesetheliyahoo.com/"
+    }
   },
   {
     "id": "st-marys-church",
@@ -5151,7 +5839,12 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "incredibleindia": "https://www.incredibleindia.gov.in/en/maharashtra/pune/st-marys-church"
+    }
   },
   {
     "id": "darshan-museum",
@@ -5171,8 +5864,8 @@
     "description_mr": "थोर तत्त्वज्ञ व आध्यात्मिक गुरु साधू टी. एल. वासवानी यांच्या जीवनकार्याला समर्पित अत्याधुनिक आंतरराष्ट्रीय संग्रहालय. ३डी हॉलोग्राफिक प्रोजेक्शन, ॲनिमेट्रॉनिक्स आणि ऑडिओ-व्हिज्युअल तंत्रज्ञानाचा वापर करून साकारलेली ही ९० मिनिटांची मनमोहक सफर आहे. येथे सर्व पर्यटकांसाठी विनामूल्य (मोफत) प्रवेश दिला जातो.",
     "address": "10, Sadhu Vaswani Path, Camp, Pune, Maharashtra 411001",
     "address_mr": "१०, साधू वासवानी पथ, कॅम्प, पुणे, महाराष्ट्र ४११००१",
-    "best_time": "11:00 AM - 6:00 PM (Prior token slot recommended, closed Thursdays)",
-    "best_time_mr": "सकाळी ११ ते संध्याकाळी ६ (गुरुवारी बंद, टोकन आवश्यक)",
+    "best_time": "10:00 AM - 5:00 PM (Hourly shows, closed Thursdays)",
+    "best_time_mr": "सकाळी १० ते संध्याकाळी ५ (तासाभराने शो, गुरुवारी बंद)",
     "latitude": 18.5244,
     "longitude": 73.8761,
     "data_tier": "verified",
@@ -5212,10 +5905,19 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "opening_hours": "10:00 AM - 05:00 PM",
+    "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ५:००",
+    "weekly_closure": "Closed on Thursdays",
+    "weekly_closure_mr": "गुरुवारी बंद",
+    "last_checked": "2026-12-17",
+    "needs_verification": false,
+    "field_sources": {
+      "address": "https://www.sadhuvaswani.org/darshan-museum",
+      "opening_hours": "https://www.sadhuvaswani.org/darshan-museum",
+      "weekly_closure": "https://www.sadhuvaswani.org/darshan-museum",
+      "entry_fee": "https://www.sadhuvaswani.org/darshan-museum",
+      "recommended_duration_minutes": "https://www.sadhuvaswani.org/darshan-museum"
+    }
   },
   {
     "id": "gokhale-institute-heritage",
@@ -5283,7 +5985,16 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "name": "https://gipe.ac.in/about-us",
+      "description": "https://gipe.ac.in/about-us",
+      "address": "https://gipe.ac.in/contact-us | https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf",
+      "heritage_grade": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf",
+      "library_daily_access_fee": "https://gipe.ac.in/library"
+    }
   },
   {
     "id": "someshwar-temple-pashan",
@@ -5353,7 +6064,13 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "name": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf",
+      "address": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf"
+    }
   },
   {
     "id": "tambat-ali-craft-quarter",
@@ -5417,7 +6134,12 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "address": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf"
+    }
   },
   {
     "id": "jangli-maharaj-temple",
@@ -5487,7 +6209,13 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "name": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf",
+      "address": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf"
+    }
   },
   {
     "id": "khunya-murlidhar-temple",
@@ -5561,7 +6289,13 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "name": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf",
+      "address": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf"
+    }
   },
   {
     "id": "chavand-fort",
@@ -5636,7 +6370,17 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_portals_checked": [
+        "https://pune.gov.in/en/tourist-places/",
+        "https://maharashtratourism.gov.in/districts/pune/",
+        "https://cultural.maharashtra.gov.in/",
+        "https://gazetteers.maharashtra.gov.in/"
+      ]
+    }
   },
   {
     "id": "hadsar-fort",
@@ -5711,7 +6455,17 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_portals_checked": [
+        "https://pune.gov.in/en/tourist-places/",
+        "https://maharashtratourism.gov.in/districts/pune/",
+        "https://cultural.maharashtra.gov.in/",
+        "https://gazetteers.maharashtra.gov.in/"
+      ]
+    }
   },
   {
     "id": "jivdhan-fort",
@@ -5786,7 +6540,18 @@
     "opening_hours": "06:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_portals_checked": [
+        "https://pune.gov.in/en/tourist-places/",
+        "https://maharashtratourism.gov.in/districts/pune/",
+        "https://cultural.maharashtra.gov.in/",
+        "https://gazetteers.maharashtra.gov.in/",
+        "https://junnarforest.in/ (HTTP 500 error)"
+      ]
+    }
   },
   {
     "id": "naneghat-pass-caves",
@@ -5849,7 +6614,17 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "forest_jurisdiction": "https://mahaforest.gov.in/index.php/fieldoffice/Home/index/RlAwMW8rTmFWdjVRWmc9PQ%253D%253D/RlBzcXZ1dFBTZnhTWlZZPQ%253D%253D/en",
+      "asi_cpm_list": "https://asi.nic.in/pdf/CPM_List.pdf",
+      "official_portals_checked": [
+        "https://pune.gov.in/en/tourist-places/",
+        "https://junnarforest.in/ (HTTP 500 error)"
+      ]
+    }
   },
   {
     "id": "tulja-caves-junnar",
@@ -5912,7 +6687,17 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "asi_portal": "https://asi.nic.in/",
+      "asi_cpm_list": "https://asi.nic.in/pdf/CPM_List.pdf",
+      "official_portals_checked": [
+        "https://pune.gov.in/en/tourist-places/",
+        "https://maharashtratourism.gov.in/districts/pune/"
+      ]
+    }
   },
   {
     "id": "manmodi-caves-junnar",
@@ -5975,7 +6760,14 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_listings": "https://asi.nic.in/pdf/CPM_List.pdf",
+      "eticketing_checked": "https://eticket.webfront.in/asi/quick/",
+      "district_portal_checked": "https://pune.gov.in/en/tourist-places/"
+    }
   },
   {
     "id": "nana-wada",
@@ -5993,7 +6785,7 @@
     "image_url": "/images/places/nana-wada.jpg",
     "description": "Grand 1780 CE Peshwa-era mansion constructed by chief minister Nana Phadnavis in Budhwar Peth. Showcases classic Maratha timber architecture with Cyprus-shaped Suru pillars, carved brackets, and an authentic PMC heritage museum dedicated to Indian freedom fighters.",
     "description_mr": "१७८० मध्ये पेशव्यांचे मुत्सद्दी नाना फडणवीस यांनी बुधवार पेठेत बांधलेला ऐतिहासिक वाडा. सुरुच्या आकाराचे लाकडी खांब, नक्षीदार महिरपी आणि स्वातंत्र्यसैनिकांना समर्पित मनपाचे हेरिटेज संग्रहालय येथे आहे.",
-    "address": "Budhwar Peth, Near Vasant Talkies, Pune, Maharashtra 411002",
+    "address": "597, Budhwar Peth, near Vasant Theatre, Shivaji Road, Pune - 411002",
     "address_mr": "बुधवार पेठ, वसंत टॉकीज जवळ, पुणे, महाराष्ट्र ४११००२",
     "best_time": "All Year (10:00 AM - 5:30 PM, Closed Mondays)",
     "best_time_mr": "वर्षभर (सकाळी १०:०० ते ५:३०, सोमवारी बंद)",
@@ -6038,7 +6830,14 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "address": "https://www.pmc.gov.in/en/b/grade-lists (API: https://webadmin.pmc.gov.in/api/basic-page/grade-lists?lang=en)",
+      "museum_and_conservation": "https://www.pmc.gov.in/en/b/preservation-conservation-and-ongoing-projects",
+      "cultural_department_status": "https://www.pmc.gov.in/en/d/cultural"
+    }
   },
   {
     "id": "bhandarkar-oriental-research-institute",
@@ -6056,7 +6855,7 @@
     "image_url": "/images/places/bhandarkar-oriental-research-institute.jpg",
     "description": "Established in 1917 on Law College Road in honor of Ramakrishna Gopal Bhandarkar. Globally celebrated institute housing over 28,000 priceless Sanskrit and Prakrit manuscripts, rare Persian texts, and the definitive 13,000-page critical edition of the Mahabharata.",
     "description_mr": "१९१७ मध्ये विख्यात प्राच्यविद्या संशोधक डॉ. रा. गो. भांडारकर यांच्या सन्मानार्थ स्थापन झालेली संस्था. येथे २८,००० हून अधिक प्राचीन संस्कृत, प्राकृत व फारसी हस्तलिखिते आणि महाभारताची अधिकृत चिकित्सक आवृत्ती जतन केलेली आहे.",
-    "address": "Law College Road, Deccan Gymkhana, Pune, Maharashtra 411004",
+    "address": "812, Shivajinagar, Law College Road, Pune - 411004",
     "address_mr": "लॉ कॉलेज रस्ता, डेक्कन जिमखाना, पुणे, महाराष्ट्र ४११००४",
     "best_time": "10:00 AM - 5:30 PM (Mon-Sat, Closed 2nd & 4th Sat and Sun)",
     "best_time_mr": "सकाळी १०:०० ते ५:३० (दुसरा व चौथा शनिवार आणि रविवारी बंद)",
@@ -6098,10 +6897,18 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
+    "opening_hours": "09:30 AM - 05:30 PM (Mon-Fri), 09:30 AM - 01:00 PM (Sat)",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure": "Sunday (Saturday half-day: 9:30 AM - 1:00 PM)",
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "address": "https://bori.ac.in/contact/ & https://www.pmc.gov.in/en/b/grade-lists",
+      "opening_hours": "https://bori.ac.in/contact/",
+      "weekly_closure": "https://bori.ac.in/contact/",
+      "library_membership": "https://bori.ac.in/department/library/"
+    }
   },
   {
     "id": "sangam-ghat-sangameshwar-temple",
@@ -6119,7 +6926,7 @@
     "image_url": "/images/places/sangam-ghat-sangameshwar-temple.jpg",
     "description": "Sacred confluence (Sangam) of Pune's Mula and Mutha rivers near Shivajinagar. Features stone-paved Peshwa ghats and the 18th-century Sangameshwar and Trimbakeshwar Shiva temples built in classic Hemadpanthi basalt stone style.",
     "description_mr": "मुळा व मुठा नद्यांचा पवित्र संगम (शिवाजीनगर जवळ). पेशवेकालीन दगडी घाट आणि १८ व्या शतकातील संगमेश्वर व त्र्यंबकेश्वर यांची हेमाडपंथी धाटणीची ऐतिहासिक शिवमंदिरे येथे स्थित आहेत.",
-    "address": "Near Sangam Bridge, Narveer Tanaji Wadi, Shivajinagar, Pune, Maharashtra 411005",
+    "address": "Near Sangam Bridge, approaching from RTO end, RB Motilal Road, Pune - 411001",
     "address_mr": "संगम पुलाजवळ, नरवीर तानाजी वाडी, शिवाजीनगर, पुणे, महाराष्ट्र ४११००५",
     "best_time": "6:00 AM - 10:00 AM & 5:00 PM - 8:00 PM",
     "best_time_mr": "सकाळी ६:०० ते १०:०० आणि संध्याकाळी ५:०० ते ८:००",
@@ -6164,7 +6971,12 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "address": "https://www.pmc.gov.in/en/b/grade-lists (API: https://webadmin.pmc.gov.in/api/basic-page/grade-lists?lang=en)"
+    }
   },
   {
     "id": "bharat-itihas-sanshodhak-mandal",
@@ -6227,7 +7039,13 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_archives": "https://bismarchives.in/",
+      "heritage_listing": "https://www.pmc.gov.in/en/b/grade-lists"
+    }
   },
   {
     "id": "ojas-ganpati-ozar",
@@ -6296,7 +7114,15 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "address": "https://shreevighnaharganpatiozar.com/contact/ & https://donation.shreevighnaharganpatiozar.com/",
+      "description": "https://shreevighnaharganpatiozar.com/about/ & https://maharashtratourism.gov.in/ashtavinayak/ozar/",
+      "opening_hours": "Unconfirmed on opened official pages (https://shreevighnaharganpatiozar.com/arati/ mentions 7:00 PM Dhoop Aarti only)",
+      "entry_fee": "Unconfirmed on opened official pages"
+    }
   },
   {
     "id": "siddhatek-siddhivinayak-ganpati",
@@ -6314,8 +7140,8 @@
     "image_url": "/images/places/siddhatek-siddhivinayak-ganpati.jpg",
     "description": "Second temple in the Ashtavinayak sequence, perched atop a hillock on the northern bank of the Bhima River in Pune District border. Renowned for its unique right-facing trunk (Siddhi Vinayaka) and black stone sanctum renovated by Queen Ahilyabai Holkar.",
     "description_mr": "भीमा नदीच्या काठी वसलेले अष्टविनायकातील दुसरे पवित्र स्थान (सिद्धटेक). उजव्या सोंडेचा सिद्धिविनायक आणि पुण्यश्लोक अहिल्याबाई होळकर यांनी बांधलेले काळ्या पाषाणातील सभामंडप हे याचे ऐतिहासिक महत्त्व आहे.",
-    "address": "Siddhatek, Karjat/Daund Border, Pune District, Maharashtra 414403",
-    "address_mr": "सिद्धटेक, दौंड-कर्जत सीमा, पुणे जिल्हा, महाराष्ट्र ४१४४०३",
+    "address": "Siddhatek (Deulwadi), P.O. Jalalpur, Karjat Taluka, Ahmednagar (Ahilyanagar) District, Maharashtra 414403",
+    "address_mr": "सिद्धटेक (देऊळवाडी), पो. जलालपूर, कर्जत तालुका, अहिल्यानगर (अहमदनगर) जिल्हा, महाराष्ट्र ४१४४०३",
     "best_time": "All Year (Bhadrapada Ganeshotsav & Maghi Chaturthi)",
     "best_time_mr": "वर्षभर (भाद्रपद गणेशोत्सव व माघी गणेश जयंती)",
     "latitude": 18.3972,
@@ -6362,10 +7188,18 @@
         }
       ]
     },
-    "opening_hours": "06:00 AM - 09:00 PM",
-    "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
+    "opening_hours": "05:00 AM - 09:30 PM",
+    "opening_hours_mr": "सकाळी ५:०० ते रात्री ९:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://siddhatek.chinchwaddeosthan.org/siddhatek/?lang=en",
+      "address": "https://siddhatek.chinchwaddeosthan.org/siddhatek/?lang=en & https://maharashtratourism.gov.in/ashtavinayak/siddhatek/",
+      "description": "https://siddhatek.chinchwaddeosthan.org/siddhatek/?lang=en & https://maharashtratourism.gov.in/ashtavinayak/siddhatek/",
+      "entry_fee": "Unconfirmed on opened official pages"
+    }
   },
   {
     "id": "banneshwar-temple-nasrapur",
@@ -6434,7 +7268,14 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "forest_management": "https://mahaforest.gov.in/writereaddata/managementpdf/1792044887_MANAGEMENT_FILE.pdf",
+      "opening_hours": "Unconfirmed on opened official pages",
+      "entry_fee": "Unconfirmed on opened official pages"
+    }
   },
   {
     "id": "katraj-jain-temple-agam-mandir",
@@ -6503,7 +7344,13 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "Unconfirmed on official pages (no official trust or government page found)",
+      "entry_fee": "Unconfirmed on official pages"
+    }
   },
   {
     "id": "sangvi-sangameshwar-temple",
@@ -6572,7 +7419,13 @@
     "opening_hours": "06:00 AM - 09:00 PM",
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "Unconfirmed on official pages (no official trust, pcmcindia.gov.in, or pune.gov.in page found)",
+      "entry_fee": "Unconfirmed on official pages"
+    }
   },
   {
     "id": "blades-of-glory-cricket-museum",
@@ -6588,12 +7441,12 @@
       }
     ],
     "image_url": "/images/places/blades-of-glory-cricket-museum.jpg",
-    "description": "World's largest cricket memorabilia museum, recognized by the World Records Academy. Established by former player Rohan Pate in Sahakar Nagar, displaying over 50,000 authenticated cricket treasures, signed bats of all Triple Centurions, World Cup jerseys, and Sir Donald Bradman gear.",
-    "description_mr": "वर्ल्ड रेकॉर्ड्स अकादमीने मान्यता दिलेले जगातील सर्वात मोठे क्रिकेट संग्रहालय. रोहन पाते यांनी सहकार नगरमध्ये उभारलेले हे संग्रहालय ५०,००० हून अधिक अस्सल स्वाक्षरी केलेली बॅट्स, वर्ल्ड कप जर्सी आणि डॉन ब्रॅडमन यांच्या ऐतिहासिक वस्तूंचे प्रदर्शन करते.",
-    "address": "Govind Gaurav Apartment, Swanand Society, Sahakar Nagar 2, Pune, Maharashtra 411009",
+    "description": "World's largest cricket memorabilia museum, recognized by the World Records Academy. Established by former player Rohan Pate in Sahakar Nagar, displaying over 75,000 pieces of cricket memorabilia and artifacts dating back to the early 1900s, including signed bats of all Triple Centurions, World Cup jerseys, and Sachin Tendulkar & Virat Kohli zones.",
+    "description_mr": "वर्ल्ड रेकॉर्ड्स अकादमीने मान्यता दिलेले जगातील सर्वात मोठे क्रिकेट संग्रहालय. रोहन पाते यांनी सहकार नगरमध्ये उभारलेले हे संग्रहालय ७५,००० हून अधिक अस्सल क्रिकेट स्मृतिचिन्हे आणि ऐतिहासिक वस्तूंचे प्रदर्शन करते, ज्यात वर्ल्ड कप जर्सी, स्वाक्षरी केलेल्या बॅट्स आणि सचिन तेंडुलकर व विराट कोहली विभागांचा समावेश आहे.",
+    "address": "3rd Floor, Govind Gaurav Apartment \"C\", Swanand Society Lane 1, Sahakar Nagar 2, Tulshibagwale Colony, Parvati Paytha, Pune, Maharashtra 411009",
     "address_mr": "गोविंद गौरव अपार्टमेंट, सहकार नगर २, पद्मावती जवळ, पुणे, महाराष्ट्र ४११००९",
-    "best_time": "10:30 AM - 7:00 PM (Open 7 Days a week)",
-    "best_time_mr": "सकाळी १०:३० ते संध्याकाळी ७:०० (आठवड्याचे सर्व दिवस)",
+    "best_time": "10:00 AM - 7:00 PM (Open 7 Days a week)",
+    "best_time_mr": "सकाळी १०:०० ते संध्याकाळी ७:०० (आठवड्याचे सर्व दिवस)",
     "latitude": 18.4878,
     "longitude": 73.8542,
     "data_tier": "verified",
@@ -6603,20 +7456,20 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 150,
+        "amount": 200,
         "currency": "INR"
       }
     ],
-    "entry_fee": 150,
+    "entry_fee": 200,
     "fee_status": "paid",
     "fee_details": {
-      "admission": 150,
-      "adult": 150,
-      "child": 150,
+      "admission": 200,
+      "adult": 200,
+      "child": 200,
       "foreigner": 1500,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Standard admission fee ₹150.",
-      "notes_mr": "अधिकृत तिकीट दर ₹150.",
+      "notes": "Entry ticket price ₹200 per person + GST (cash and UPI only at counter). Free entry for children under 2 years.",
+      "notes_mr": "प्रवेश तिकीट दर ₹२०० प्रति व्यक्ती + GST (काउंटरवर फक्त रोख आणि UPI स्वीकारले जातात). २ वर्षांखालील मुलांसाठी मोफत प्रवेश.",
       "vehicle_toll": "Standard public parking rates apply"
     },
     "verification": {
@@ -6632,10 +7485,19 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "10:00 AM - 07:00 PM",
+    "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ७:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://www.bladesofglorymuseum.com/plan-your-visit",
+      "weekly_closure": "https://www.bladesofglorymuseum.com/plan-your-visit",
+      "entry_fee": "https://www.bladesofglorymuseum.com/plan-your-visit",
+      "address": "https://www.bladesofglorymuseum.com/plan-your-visit",
+      "description": "https://www.bladesofglorymuseum.com/faq"
+    }
   },
   {
     "id": "vikram-pendse-cycles-museum",
@@ -6698,7 +7560,12 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_website_check": "http://www.vikrampendsecycles.in/ (redirected to unrelated domain omkarpasscode.ind.in on 2026-12-17; no active official site found)"
+    }
   },
   {
     "id": "pune-rail-museum",
@@ -6761,7 +7628,13 @@
     "opening_hours": "09:00 AM - 06:00 PM",
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "official_railway_check": "No page found on cr.indianrailways.gov.in or indianrailways.gov.in for Pune Railway Heritage Museum & Art Gallery (2026-12-17).",
+      "news_context": "https://www.punekarnews.in/pune-railway-station-celebrates-170-years-of-heritage-with-photo-gallery-inauguration/"
+    }
   },
   {
     "id": "kune-falls-viewpoint",
@@ -6824,7 +7697,12 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "maharashtra_tourism_lonavala": "https://maharashtratourism.gov.in/nature/lonavala/"
+    }
   },
   {
     "id": "varasgaon-dam",
@@ -6887,7 +7765,13 @@
     "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "pune_gov_in": "https://pune.gov.in/en/tourist-place/khadakwasala-dam/",
+      "maharashtra_tourism": "https://maharashtratourism.gov.in/nature/panshet-dam/"
+    }
   },
   {
     "id": "fc-road-culinary-trail",
@@ -6950,7 +7834,13 @@
     "opening_hours": "10:00 AM - 10:30 PM",
     "opening_hours_mr": "सकाळी १०:०० ते रात्री १०:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description": "https://goodluckcafe.co.in/about-us/ (1935 Irani cafe on FC Road, Deccan Gymkhana) & http://www.vaishalihotel.in/contact-us.html (1218/1, Shivajinagar, FC Road, Pune 411004)",
+      "address": "https://goodluckcafe.co.in/about-us/ & http://www.vaishalihotel.in/contact-us.html"
+    }
   },
   {
     "id": "chitale-bandhu-bakarwadi",
@@ -6968,8 +7858,8 @@
     "image_url": "/images/places/chitale-bandhu-mithaiwale.jpg",
     "description": "Established in 1950 by Bhaskar Rao Chitale, Chitale Bandhu Mithaiwale is Pune’s most legendary confectionery and snack institution. World-renowned for its spiral-rolled crispy Puneri Bakarwadi, melt-in-mouth Amba Barfi (Mango Fudge), Gulab Jamun, and seasonal Shrikhand.",
     "description_mr": "१९५० मध्ये स्थापन झालेली पुण्याची अग्रगण्य मिठाई आणि स्नॅक्सची जगप्रसिद्ध संस्था. येथील कुरकुरीत पुणेरी बाकरवडी, अस्सल आंबा बर्फी, गुलाबजाम आणि श्रीखंड जगभरातील खवय्यांमध्ये प्रचंड लोकप्रिय आहे.",
-    "address": "776, Bajirao Road, Sadashiv Peth, Pune, Maharashtra 411030",
-    "address_mr": "७७६, बाजीराव रस्ता, सदाशिव पेठ, पुणे, महाराष्ट्र ४११०३०",
+    "address": "777, Sevasadan Building, Bajirao Road, Sadashiv Peth, Pune, Maharashtra 411030",
+    "address_mr": "७७७, सेवासदन बिल्डिंग, बाजीराव रस्ता, सदाशिव पेठ, पुणे, महाराष्ट्र ४११०३०",
     "best_time": "All year round (Morning 9 AM to 1 PM, Evening 4 PM to 8:30 PM)",
     "best_time_mr": "वर्षभर (सकाळी ९ ते दुपारी १, संध्याकाळी ४ ते रात्री ८:३०)",
     "latitude": 18.5147,
@@ -7013,7 +7903,13 @@
     "opening_hours": "10:00 AM - 10:30 PM",
     "opening_hours_mr": "सकाळी १०:०० ते रात्री १०:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "address": "https://www.chitalebandhu.in/pages/stores & https://www.chitalebandhu.in/pages/contact-us",
+      "address_mr": "https://www.chitalebandhu.in/pages/stores"
+    }
   },
   {
     "id": "bedekar-tea-stall-misal",
@@ -7029,8 +7925,8 @@
       }
     ],
     "image_url": "/images/places/bedekar-misal.jpg",
-    "description": "Founded in 1946 in the historic heart of Narayan Peth, Bedekar Misal is the birthplace of the signature sweetish-spicy Puneri Misal. Served traditionally with sliced soft white bread instead of ladi pav, topped with crunchy poha chivda, shev, and a separate piping hot kat (tarri gravy).",
-    "description_mr": "१९४६ पासून नारायण पेठेत अविरत सुरू असलेले पुणेरी मिसळीचे आद्यपीठ. पावाऐवजी ब्रेडच्या स्लाइससोबत दिली जाणारी खमंग पोहे चिवडा, शेव आणि गरमागरम कट असलेली अस्सल पुणेरी चवीची मिसळ.",
+    "description": "Founded in 1948 in the historic heart of Narayan Peth, Bedekar Misal is the birthplace of the signature sweetish-spicy Puneri Misal. Served traditionally with sliced soft white bread instead of ladi pav, topped with crunchy poha chivda, shev, and a separate piping hot kat (tarri gravy).",
+    "description_mr": "१९४८ पासून नारायण पेठेत अविरत सुरू असलेले पुणेरी मिसळीचे आद्यपीठ. पावाऐवजी ब्रेडच्या स्लाइससोबत दिली जाणारी खमंग पोहे चिवडा, शेव आणि गरमागरम कट असलेली अस्सल पुणेरी चवीची मिसळ.",
     "address": "418, Narayan Peth, Munjabacha Bol, Pune, Maharashtra 411030",
     "address_mr": "४१८, नारायण पेठ, मुंजाबाचा बोल, पुणे, महाराष्ट्र ४११०३०",
     "best_time": "Tuesday to Sunday (7:30 AM to 7:00 PM; Closed on Mondays)",
@@ -7076,7 +7972,13 @@
     "opening_hours": "10:00 AM - 10:30 PM",
     "opening_hours_mr": "सकाळी १०:०० ते रात्री १०:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "description": "https://www.bedekarmisal.com/about.html",
+      "description_mr": "https://www.bedekarmisal.com/about.html"
+    }
   },
   {
     "id": "kayani-bakery-camp",
@@ -7136,10 +8038,20 @@
         }
       ]
     },
-    "opening_hours": "10:00 AM - 10:30 PM",
-    "opening_hours_mr": "सकाळी १०:०० ते रात्री १०:३०",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "opening_hours": "7:30 AM - 1:00 PM, 3:30 PM - 7:00 PM",
+    "opening_hours_mr": "सकाळी ७:३० ते दुपारी १:००, दुपारी ३:३० ते संध्याकाळी ७:००",
+    "weekly_closure": "Sunday",
+    "weekly_closure_mr": "रविवारी बंद",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "opening_hours": "https://www.kayanibakerypune.com/contact",
+      "opening_hours_mr": "https://www.kayanibakerypune.com/contact",
+      "weekly_closure": "https://www.kayanibakerypune.com/contact",
+      "weekly_closure_mr": "https://www.kayanibakerypune.com/contact",
+      "address": "https://www.kayanibakerypune.com/ (6, Elphinstone Road / East Street, Pune Camp 411001)",
+      "description": "https://www.kayanibakerypune.com/about-us (established August 1955)"
+    }
   },
   {
     "id": "katakirr-misal-karve-nagar",
@@ -7202,13 +8114,16 @@
     "opening_hours": "10:00 AM - 10:30 PM",
     "opening_hours_mr": "सकाळी १०:०० ते रात्री १०:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {}
   },
   {
     "id": "sujata-mastani-sadashiv-peth",
     "slug": "sujata-mastani-sadashiv-peth",
-    "name": "Sujata Mastani (Sadashiv Peth - Original 1968 Branch)",
-    "name_mr": "सुजाता मस्तानी (सदाशिव पेठ - मूळ शाखा १९६८)",
+    "name": "Sujata Mastani (Sadashiv Peth - Original 1967 Branch)",
+    "name_mr": "सुजाता मस्तानी (सदाशिव पेठ - मूळ शाखा १९६७)",
     "category_slug": "food",
     "category": "food",
     "place_categories": [
@@ -7218,10 +8133,10 @@
       }
     ],
     "image_url": "/images/places/sujata-mastani-heritage.jpg",
-    "description": "The birthplace of Pune’s signature dessert drink \"Mastani\" — a luscious, dense milkshake concoction crowned with a rich scoop of homemade ice cream and garnished with slivered dry fruits. Created in 1968 by late Sharadrao Kondhalkar, named after the legendary warrior queen Mastani.",
-    "description_mr": "पुण्याची स्वतःची अनोखी गोड ओळख असलेल्या \"मस्तानी\" या पेयाची मूळ जन्मभूमी. १९६८ मध्ये कै. शरदराव कोंढळकर यांनी सुरू केलेले हे घट्ट मिल्कशेक आईस्क्रीम स्कूप आणि सुक्या मेव्याने सजवून दिले जाते.",
-    "address": "1260, Sadashiv Peth, Chimanya Ganpati Chowk, Pune, Maharashtra 411030",
-    "address_mr": "१२६०, सदाशिव पेठ, चिमण्या गणपती चौक, पुणे, महाराष्ट्र ४११०३०",
+    "description": "The birthplace of Pune’s signature dessert drink \"Mastani\" — a luscious, dense milkshake concoction crowned with a rich scoop of homemade ice cream and garnished with slivered dry fruits. Created in 1967 by late Sharadrao Kondhalkar, named after the legendary warrior queen Mastani.",
+    "description_mr": "पुण्याची स्वतःची अनोखी गोड ओळख असलेल्या \"मस्तानी\" या पेयाची मूळ जन्मभूमी. १९६७ मध्ये कै. शरदराव कोंढळकर यांनी सुरू केलेले हे घट्ट मिल्कशेक आईस्क्रीम स्कूप आणि सुक्या मेव्याने सजवून दिले जाते.",
+    "address": "1258/59, Sadashiv Peth, Near Nimbalkar Talim Chowk, Pune, Maharashtra 411030",
+    "address_mr": "१२५८/५९, सदाशिव पेठ, निंबाळकर तालीम चौकाजवळ, पुणे, महाराष्ट्र ४११०३०",
     "best_time": "All year round (11:00 AM to 11:30 PM)",
     "best_time_mr": "वर्षभर (सकाळी ११:०० ते रात्री ११:३०)",
     "latitude": 18.5134,
@@ -7265,6 +8180,16 @@
     "opening_hours": "10:00 AM - 10:30 PM",
     "opening_hours_mr": "सकाळी १०:०० ते रात्री १०:३०",
     "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू"
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-17",
+    "needs_verification": true,
+    "field_sources": {
+      "name": "https://sujatamastani.com/about/",
+      "name_mr": "https://sujatamastani.com/about/",
+      "description": "https://sujatamastani.com/about/",
+      "description_mr": "https://sujatamastani.com/about/",
+      "address": "https://sujatamastani.com/contact/",
+      "address_mr": "https://sujatamastani.com/contact/"
+    }
   }
 ]

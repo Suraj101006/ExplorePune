@@ -17,11 +17,8 @@ import {
   ThumbsUp,
   ThumbsDown,
   PanelLeft,
-  Mic,
-  MicOff,
   ArrowDown,
   Send,
-  Volume2,
   AlertCircle,
 } from 'lucide-react';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -43,8 +40,6 @@ import {
   deleteRemoteSession,
 } from '@/components/chat/chatStorage';
 import type { ChatMessage, ChatSession } from '@/components/chat/types';
-
-type SpeechLang = 'en-IN' | 'mr-IN' | 'hi-IN';
 
 export default function ChatWidget() {
   const router = useRouter();
@@ -71,7 +66,6 @@ export default function ChatWidget() {
 
   // Interaction & UI helpers
   const [copiedId, setCopiedId] = useState<string | null>(null);
-  const [speakingId, setSpeakingId] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<Record<string, 'up' | 'down'>>({});
   const [isNearBottom, setIsNearBottom] = useState(true);
   const [showScrollBottom, setShowScrollBottom] = useState(false);
@@ -81,12 +75,6 @@ export default function ChatWidget() {
   // Edit last user message state
   const [editingMsgId, setEditingMsgId] = useState<string | null>(null);
   const [editingText, setEditingText] = useState('');
-
-  // Voice input (Web Speech API)
-  const [speechSupported, setSpeechSupported] = useState(false);
-  const [listening, setListening] = useState(false);
-  const [speechLang, setSpeechLang] = useState<SpeechLang>(isMr ? 'mr-IN' : 'en-IN');
-  const recognitionRef = useRef<any>(null);
 
   const endRef = useRef<HTMLDivElement>(null);
   const chatLogRef = useRef<HTMLDivElement>(null);
@@ -100,17 +88,6 @@ export default function ChatWidget() {
     if (!slug) return null;
     return ALL_STRUCTURED_PLACES.find((p) => p.slug === slug) || null;
   }, [pathname]);
-
-  // Detect Web Speech API support
-  useEffect(() => {
-    if (typeof window === 'undefined') return;
-    const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
-    setSpeechSupported(Boolean(SR));
-  }, []);
-
-  useEffect(() => {
-    setSpeechLang(isMr ? 'mr-IN' : 'en-IN');
-  }, [isMr]);
 
   // Load sessions for current user or guest
   useEffect(() => {
@@ -289,59 +266,6 @@ export default function ChatWidget() {
       setShowScrollBottom(true);
     }
   }, [messages, isNearBottom, open]);
-
-  // Speech synthesis audio listener
-  function handleSpeak(id: string, text: string) {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-    if (speakingId === id) {
-      window.speechSynthesis.cancel();
-      setSpeakingId(null);
-      return;
-    }
-    window.speechSynthesis.cancel();
-    setSpeakingId(id);
-    const cleanText = text
-      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-      .replace(/[*_#`]/g, '')
-      .replace(/[\n\r]+/g, ' ')
-      .trim();
-    const utterance = new SpeechSynthesisUtterance(cleanText);
-    utterance.lang = isMr ? 'mr-IN' : 'en-IN';
-    utterance.rate = isMr ? 0.92 : 0.96;
-    utterance.onend = () => setSpeakingId(null);
-    utterance.onerror = () => setSpeakingId(null);
-    window.speechSynthesis.speak(utterance);
-  }
-
-  // Web Speech API voice input
-  function toggleVoiceInput() {
-    if (!speechSupported) return;
-    if (listening && recognitionRef.current) {
-      recognitionRef.current.stop();
-      setListening(false);
-      return;
-    }
-    const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
-    if (!SR) return;
-    const recognition = new SR();
-    recognition.lang = speechLang;
-    recognition.interimResults = true;
-    recognition.maxAlternatives = 1;
-
-    recognition.onresult = (event: any) => {
-      let transcript = '';
-      for (let i = event.resultIndex; i < event.results.length; i++) {
-        transcript += event.results[i][0].transcript;
-      }
-      setInput(transcript);
-    };
-    recognition.onerror = () => setListening(false);
-    recognition.onend = () => setListening(false);
-
-    recognitionRef.current = recognition;
-    setListening(true);
-    recognition.start();
-  }
 
   function stopStreaming() {
     if (abortControllerRef.current) {
@@ -1398,23 +1322,9 @@ export default function ChatWidget() {
                         </div>
                       )}
 
-                      {/* Message Actions (Listen, Copy, Regenerate, Feedback) */}
+                      {/* Message Actions (Copy, Regenerate, Feedback) */}
                       {m.role === 'bot' && !m.isError && !m.isStreaming && m.text && (
                         <div className="msg-actions">
-                          <button
-                            type="button"
-                            className="msg-action-btn"
-                            onClick={() => handleSpeak(m.id, m.text)}
-                            title={isMr ? (speakingId === m.id ? 'आवाज थांबवा' : 'ऐका') : (speakingId === m.id ? 'Stop audio' : 'Listen aloud')}
-                            style={{
-                              color: speakingId === m.id ? '#c2410c' : 'var(--muted)',
-                              fontWeight: speakingId === m.id ? 700 : 400,
-                            }}
-                          >
-                            <Volume2 size={12} />
-                            <span>{speakingId === m.id ? (isMr ? 'थांबवा' : 'Stop') : (isMr ? 'ऐका' : 'Listen')}</span>
-                          </button>
-
                           <button
                             type="button"
                             className="msg-action-btn"
@@ -1528,38 +1438,6 @@ export default function ChatWidget() {
                 >
                   📍
                 </button>
-
-                {speechSupported && (
-                  <div className="chat-voice-wrap">
-                    <button
-                      type="button"
-                      onClick={toggleVoiceInput}
-                      className={`chat-voice-btn ${listening ? 'listening' : ''}`}
-                      title={
-                        listening
-                          ? isMr
-                            ? 'ऐकणे थांबवा'
-                            : 'Stop listening'
-                          : isMr
-                          ? `आवाजाने विचारा (${speechLang})`
-                          : `Voice input (${speechLang})`
-                      }
-                      aria-label={isMr ? 'आवाज इनपुट' : 'Voice input'}
-                    >
-                      {listening ? <MicOff size={15} /> : <Mic size={15} />}
-                    </button>
-                    <select
-                      value={speechLang}
-                      onChange={(e) => setSpeechLang(e.target.value as SpeechLang)}
-                      className="chat-voice-lang"
-                      aria-label="Voice language"
-                    >
-                      <option value="en-IN">EN</option>
-                      <option value="mr-IN">MR</option>
-                      <option value="hi-IN">HI</option>
-                    </select>
-                  </div>
-                )}
 
                 <textarea
                   ref={inputRef}
