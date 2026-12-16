@@ -22,7 +22,6 @@ import {
   ArrowDown,
   Send,
   Volume2,
-  Sparkles,
   AlertCircle,
 } from 'lucide-react';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -461,7 +460,7 @@ export default function ChatWidget() {
         const reader = res.body.getReader();
         const decoder = new TextDecoder();
         let buffer = '';
-        let currentEvent = 'message';
+        const currentEvent = 'message';
         let accumulatedText = '';
         let nextRollingSummary = rollingSummary || '';
 
