@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { useLanguage } from '@/lib/LanguageContext';
 import { useAuth } from '@/lib/useAuth';
 import { downloadItineraryPdf } from '@/lib/generateItineraryPdf';
+import { downloadCleanItineraryPdf, type PdfLanguage } from '@/lib/generateCleanItineraryPdf';
 import { speakPlaceName } from '@/lib/speech';
 import {
   getActiveTrip,
@@ -861,31 +862,33 @@ export default function PlannerPage() {
     setTimeout(() => setSpeakingText(null), 2500);
   };
 
-  // Download PDF
-  const handleDownloadPdf = async () => {
+  // Download Clean Bilingual PDF (Separate English & Marathi)
+  const handleDownloadPdf = async (targetLang?: PdfLanguage) => {
+    const pdfLang: PdfLanguage = targetLang || (isMr ? 'mr' : 'en');
+    const isPdfMr = pdfLang === 'mr';
     const planToExport = isGuidedMode && activeGuidedTrip ? activeGuidedTrip : activePlan;
     if (!planToExport) return;
     setDownloadingPdf(true);
     setPdfSuccess('');
 
     try {
-      const planTitle = isMr
+      const planTitle = isPdfMr
         ? planToExport.titleMr || planToExport.titleEn || 'पुणे सहल आराखडा'
         : planToExport.titleEn || 'Explore Pune Itinerary';
-      const planTheme = isMr
+      const planTheme = isPdfMr
         ? planToExport.themeMr || planToExport.themeEn || ''
         : planToExport.themeEn || '';
 
       const startLabel =
         start === 'my-live-gps'
-          ? isMr ? 'माझे थेट GPS स्थान' : 'My Live GPS'
-          : STARTS[start] && isMr ? STARTS[start].mr : start;
+          ? isPdfMr ? 'माझे थेट GPS स्थान' : 'My Live GPS'
+          : STARTS[start] && isPdfMr ? STARTS[start].mr : start;
 
       const profileName =
         itineraryUserName.trim() ||
         user?.displayName ||
         (user?.email ? user.email.split('@')[0] : '') ||
-        (isMr ? 'पुणे पर्यटक' : 'Pune Explorer');
+        (isPdfMr ? 'पुणे पर्यटक' : 'Pune Explorer');
 
       // Pre-fetch base64 images for high-res embedding
       const imageMap: Record<string, string> = {};
@@ -918,7 +921,7 @@ export default function PlannerPage() {
         })
       );
 
-      downloadItineraryPdf({
+      await downloadCleanItineraryPdf({
         userName: profileName,
         userEmail: user?.email || undefined,
         planTitle,
@@ -937,12 +940,12 @@ export default function PlannerPage() {
         startDate: new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }),
         preferences: preferences.length > 0 ? preferences : [mode, planToExport.themeEn || 'Heritage'].filter(Boolean),
         categories: interests.length > 0 ? interests : ['heritage', 'forts'],
-        isMr,
+        isMr: isPdfMr,
         stops: (planToExport.stops || []).map((s: any, idx: number) => ({
           index: idx + 1,
           placeId: s.placeId,
           placeSlug: s.placeSlug,
-          name: isMr ? s.placeName_mr || s.placeName : s.placeName,
+          name: isPdfMr ? s.placeName_mr || s.placeName : s.placeName,
           nameMr: s.placeName_mr,
           category: s.category_slug || s.category,
           image_url: s.image_url,
@@ -953,20 +956,24 @@ export default function PlannerPage() {
           visitMinutes: s.visitMinutes,
           travelMinutes: s.travelMinutes,
           entryCost: s.entryCost,
-          transitSummary: isMr ? s.transitDetails?.summaryMr || s.transitDetails?.summaryEn : s.transitDetails?.summaryEn,
-          transitStepByStep: isMr ? s.transitDetails?.stepByStepMr || s.transitDetails?.stepByStepEn : s.transitDetails?.stepByStepEn,
-          nearestMetro: isMr
+          transitSummary: isPdfMr ? s.transitDetails?.summaryMr || s.transitDetails?.summaryEn : s.transitDetails?.summaryEn,
+          transitStepByStep: isPdfMr ? s.transitDetails?.stepByStepMr || s.transitDetails?.stepByStepEn : s.transitDetails?.stepByStepEn,
+          nearestMetro: isPdfMr
             ? s.transitDetails?.nearestMetro?.stationNameMr || s.transitDetails?.nearestMetro?.stationNameEn
             : s.transitDetails?.nearestMetro?.stationNameEn,
-          nearestBus: isMr
+          nearestBus: isPdfMr
             ? s.transitDetails?.nearestBus?.stopNameMr || s.transitDetails?.nearestBus?.stopNameEn
             : s.transitDetails?.nearestBus?.stopNameEn,
-          ticketInfo: isMr ? s.transitDetails?.ticketInfoMr || s.transitDetails?.ticketInfoEn : s.transitDetails?.ticketInfoEn,
+          ticketInfo: isPdfMr ? s.transitDetails?.ticketInfoMr || s.transitDetails?.ticketInfoEn : s.transitDetails?.ticketInfoEn,
         })),
         warnings: (planToExport as any).warnings || [],
-      }, undefined, { imageMap });
+      }, pdfLang, { imageMap });
 
-      setPdfSuccess(isMr ? '✓ PDF यशस्वीरीत्या डाऊनलोड झाली!' : '✓ PDF downloaded successfully!');
+      setPdfSuccess(
+        isPdfMr
+          ? '✓ मराठी PDF यशस्वीरीत्या डाऊनलोड झाली!'
+          : '✓ English PDF downloaded successfully!'
+      );
       setTimeout(() => setPdfSuccess(''), 5000);
     } catch (err) {
       console.error('Error generating PDF:', err);
@@ -1268,12 +1275,21 @@ export default function PlannerPage() {
               </Link>
               <button
                 type="button"
-                onClick={handleDownloadPdf}
+                onClick={() => handleDownloadPdf('en')}
                 disabled={downloadingPdf}
                 className="btn outline"
-                style={{ padding: '6px 14px', fontSize: 12.5 }}
+                style={{ padding: '6px 12px', fontSize: 12 }}
               >
-                <span>{downloadingPdf ? '⏳' : '📥'}</span> {isMr ? 'PDF डाऊनलोड' : 'Export PDF'}
+                <span>{downloadingPdf ? '⏳' : '📥'}</span> English PDF
+              </button>
+              <button
+                type="button"
+                onClick={() => handleDownloadPdf('mr')}
+                disabled={downloadingPdf}
+                className="btn outline"
+                style={{ padding: '6px 12px', fontSize: 12 }}
+              >
+                <span>{downloadingPdf ? '⏳' : '📥'}</span> मराठी PDF
               </button>
               <button
                 type="button"
@@ -1739,11 +1755,19 @@ export default function PlannerPage() {
                 </Link>
                 <button
                   type="button"
-                  onClick={handleDownloadPdf}
+                  onClick={() => handleDownloadPdf('en')}
                   className="btn outline"
                   style={{ borderColor: '#d97706', color: '#92400e', fontWeight: 700 }}
                 >
-                  📥 {isMr ? 'सहल सारांश PDF डाऊनलोड' : 'Download Summary PDF'}
+                  📥 English Summary PDF
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleDownloadPdf('mr')}
+                  className="btn outline"
+                  style={{ borderColor: '#047857', color: '#065f46', fontWeight: 700 }}
+                >
+                  📥 मराठी सारांश PDF
                 </button>
               </div>
             </div>
@@ -2562,13 +2586,13 @@ export default function PlannerPage() {
               <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', margin: '4px 0', alignItems: 'center' }}>
                 <button
                   type="button"
-                  onClick={handleDownloadPdf}
+                  onClick={() => handleDownloadPdf('en')}
                   disabled={downloadingPdf}
                   className="btn"
                   style={{
-                    background: '#c2410c',
+                    background: '#047857',
                     color: '#ffffff',
-                    padding: '8px 18px',
+                    padding: '8px 16px',
                     fontSize: '13px',
                     fontWeight: 700,
                     display: 'inline-flex',
@@ -2578,7 +2602,28 @@ export default function PlannerPage() {
                   }}
                 >
                   <span>{downloadingPdf ? '⏳' : '📥'}</span>
-                  <span>{downloadingPdf ? (isMr ? 'PDF तयार करत आहे…' : 'Generating PDF…') : (isMr ? 'सहल PDF डाऊनलोड करा' : 'Download Itinerary PDF')}</span>
+                  <span>{downloadingPdf ? 'Generating…' : 'English PDF'}</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => handleDownloadPdf('mr')}
+                  disabled={downloadingPdf}
+                  className="btn"
+                  style={{
+                    background: '#c2410c',
+                    color: '#ffffff',
+                    padding: '8px 16px',
+                    fontSize: '13px',
+                    fontWeight: 700,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: 6,
+                    cursor: 'pointer',
+                  }}
+                >
+                  <span>{downloadingPdf ? '⏳' : '📥'}</span>
+                  <span>{downloadingPdf ? 'तयार करत आहे…' : 'मराठी PDF (Marathi)'}</span>
                 </button>
 
                 <button
@@ -3038,22 +3083,40 @@ export default function PlannerPage() {
                   </div>
                 </div>
 
-                <button
-                  type="button"
-                  onClick={handleDownloadPdf}
-                  disabled={downloadingPdf}
-                  className="btn"
-                  style={{
-                    fontSize: 12.5,
-                    padding: '8px 16px',
-                    background: '#c2410c',
-                    color: '#fff',
-                    fontWeight: 700,
-                  }}
-                >
-                  <span>{downloadingPdf ? '⏳' : '📥'}</span>{' '}
-                  <span>{isMr ? 'हा प्लॅन PDF मध्ये सेव्ह करा' : 'Save This Plan as PDF'}</span>
-                </button>
+                <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                  <button
+                    type="button"
+                    onClick={() => handleDownloadPdf('en')}
+                    disabled={downloadingPdf}
+                    className="btn"
+                    style={{
+                      fontSize: 12.5,
+                      padding: '8px 14px',
+                      background: '#047857',
+                      color: '#fff',
+                      fontWeight: 700,
+                    }}
+                  >
+                    <span>{downloadingPdf ? '⏳' : '📥'}</span>{' '}
+                    <span>English PDF</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleDownloadPdf('mr')}
+                    disabled={downloadingPdf}
+                    className="btn"
+                    style={{
+                      fontSize: 12.5,
+                      padding: '8px 14px',
+                      background: '#c2410c',
+                      color: '#fff',
+                      fontWeight: 700,
+                    }}
+                  >
+                    <span>{downloadingPdf ? '⏳' : '📥'}</span>{' '}
+                    <span>मराठी PDF</span>
+                  </button>
+                </div>
               </div>
             </div>
           )}
