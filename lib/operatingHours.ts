@@ -222,3 +222,90 @@ export function getOperatingStatus(place: any): OperatingStatus {
     };
   }
 }
+
+/**
+ * Parse human-readable opening hours (e.g. "06:00 AM - 06:00 PM" or
+ * "09:00 AM - 01:00 PM & 04:00 PM - 08:00 PM") into minutes of day (0-1440).
+ */
+export function parseOpeningHoursRange(openingHours?: string | null): {
+  opensMinuteOfDay?: number;
+  closesMinuteOfDay?: number;
+} {
+  if (!openingHours || typeof openingHours !== 'string') return {};
+  const lower = openingHours.toLowerCase();
+  if (lower.includes('24 hours') || lower.includes('24x7')) {
+    return { opensMinuteOfDay: 0, closesMinuteOfDay: 1440 };
+  }
+
+  const matches = [...openingHours.matchAll(/(\d{1,2}):(\d{2})\s*(AM|PM)/gi)];
+  if (matches.length >= 2) {
+    const toMinutes = (m: RegExpMatchArray): number => {
+      let hour = Number(m[1]);
+      const minute = Number(m[2]);
+      const meridiem = m[3].toUpperCase();
+      if (meridiem === 'AM' && hour === 12) hour = 0;
+      else if (meridiem === 'PM' && hour < 12) hour += 12;
+      return hour * 60 + minute;
+    };
+    return {
+      opensMinuteOfDay: toMinutes(matches[0]),
+      closesMinuteOfDay: toMinutes(matches[matches.length - 1]),
+    };
+  }
+
+  return {};
+}
+
+/**
+ * Check whether a place is closed on a given date in IST (Asia/Kolkata)
+ * based on its `weekly_closure` field.
+ */
+export function isPlaceClosedOnIstDate(
+  weeklyClosure?: string | null,
+  date: Date = new Date()
+): { isClosed: boolean; reason?: string } {
+  if (!weeklyClosure || typeof weeklyClosure !== 'string') {
+    return { isClosed: false };
+  }
+
+  const utcMillis = date.getTime() + date.getTimezoneOffset() * 60000;
+  const istDate = new Date(utcMillis + 5.5 * 3600000);
+  const day = istDate.getDay(); // 0=Sun .. 6=Sat
+  const month = istDate.getMonth(); // 0=Jan .. 11=Dec
+  const dayOfMonth = istDate.getDate();
+  const nthWeekdayOfMonth = Math.ceil(dayOfMonth / 7);
+  const wc = weeklyClosure.toLowerCase();
+
+  // National holiday closures explicitly noted in dataset
+  if (
+    (wc.includes('2 oct') && month === 9 && dayOfMonth === 2) ||
+    (wc.includes('15 aug') && month === 7 && dayOfMonth === 15) ||
+    (wc.includes('26 jan') && month === 0 && dayOfMonth === 26)
+  ) {
+    return { isClosed: true, reason: weeklyClosure };
+  }
+
+  if (wc.startsWith('open all 7 days')) {
+    return { isClosed: false };
+  }
+
+  if ((wc.includes('wednesday') || wc.includes('wednesdays')) && day === 3) {
+    return { isClosed: true, reason: weeklyClosure };
+  }
+  if ((wc.includes('sunday') || wc.includes('sundays')) && day === 0) {
+    return { isClosed: true, reason: weeklyClosure };
+  }
+  if (wc.includes('2nd/4th saturdays')) {
+    if (day === 6 && (nthWeekdayOfMonth === 2 || nthWeekdayOfMonth === 4)) {
+      return { isClosed: true, reason: weeklyClosure };
+    }
+    return { isClosed: false };
+  }
+
+  const dayNames = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
+  if (wc.includes('closed') && wc.includes(dayNames[day])) {
+    return { isClosed: true, reason: weeklyClosure };
+  }
+
+  return { isClosed: false };
+}

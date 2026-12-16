@@ -502,22 +502,32 @@ export default function PlannerPage() {
     ? activePlan.stops.reduce((sum: number, s: any) => sum + (Number(s.entryCost) || 0), 0)
     : activePlan?.knownCost || 0;
 
-  // Approximate total distance in km using stop coordinates
+  const activeStartCoords = useMemo(() => {
+    if (start === 'my-live-gps' && userCoords) {
+      return { lat: userCoords.lat, lng: userCoords.lng };
+    }
+    const startObj = STARTS[start] || STARTS['Central Pune (Shaniwar Wada)'];
+    return { lat: startObj.coords[0], lng: startObj.coords[1] };
+  }, [start, userCoords]);
+
+  // Total road-adjusted distance in km from start point through all stops
   const calculatedTotalKm = useMemo(() => {
-    if (!activePlan?.stops || activePlan.stops.length < 2) return (totalStopsInPlan * 3.8);
+    const stops = activePlan?.stops;
+    if (!stops || stops.length === 0) return 0;
     let totalKm = 0;
-    const stops = activePlan.stops;
-    for (let i = 0; i < stops.length - 1; i++) {
-      const p1 = stops[i];
-      const p2 = stops[i + 1];
-      if (p1.latitude && p1.longitude && p2.latitude && p2.longitude) {
-        totalKm += calculateDistanceKm(p1.latitude, p1.longitude, p2.latitude, p2.longitude) * 1.25;
+    let prevLat = activeStartCoords.lat;
+    let prevLng = activeStartCoords.lng;
+    for (const stop of stops) {
+      if (stop.latitude && stop.longitude) {
+        totalKm += calculateDistanceKm(prevLat, prevLng, stop.latitude, stop.longitude) * 1.3;
+        prevLat = stop.latitude;
+        prevLng = stop.longitude;
       } else {
         totalKm += 3.5;
       }
     }
     return Math.round(totalKm * 10) / 10;
-  }, [activePlan?.stops, totalStopsInPlan]);
+  }, [activePlan?.stops, activeStartCoords]);
 
   // Smooth Count-Up Hooks for Summary Statistics (Requirement 9)
   const animatedDuration = useCountUp(rawDuration, 750, Boolean(result));
@@ -576,14 +586,23 @@ export default function PlannerPage() {
     };
   }, [activePlan, selectedPlanIndex, start, time, mode, calculatedTotalKm]);
 
-  // Recalculate schedule times along stops
+  // Recalculate travel minutes and schedule times along stops from start point
   const recalculateScheduleTimes = (stops: any[]) => {
     const [h, m] = time.split(':').map(Number);
     let currentClock = (h || 9) * 60 + (m || 30);
     const bufferPerStop = mode === 'driving' || mode === 'public_transit' ? 10 : 5;
+    const speedKmh = mode === 'walking' ? 4.5 : mode === 'cycling' ? 15 : mode === 'driving' ? 28 : 19;
+    let prevLat = activeStartCoords.lat;
+    let prevLng = activeStartCoords.lng;
 
     return stops.map((stop) => {
-      const travelM = stop.travelMinutes || 15;
+      let travelM = stop.travelMinutes || 15;
+      if (stop.latitude && stop.longitude) {
+        const roadKm = calculateDistanceKm(prevLat, prevLng, stop.latitude, stop.longitude) * 1.3;
+        travelM = Math.max(2, Math.ceil((roadKm / speedKmh) * 60));
+        prevLat = stop.latitude;
+        prevLng = stop.longitude;
+      }
       const visitM = stop.visitMinutes || 45;
       const arrivalMin = currentClock + travelM;
       const departureMin = arrivalMin + visitM;
@@ -591,6 +610,7 @@ export default function PlannerPage() {
 
       return {
         ...stop,
+        travelMinutes: travelM,
         arrivalTime: formatMinutesToClock(arrivalMin),
         departureTime: formatMinutesToClock(departureMin),
       };
@@ -610,7 +630,15 @@ export default function PlannerPage() {
     newStops[targetIdx] = temp;
 
     const rescheduled = recalculateScheduleTimes(newStops);
-    const updatedPlan = { ...activePlan, stops: rescheduled };
+    const summedDuration = rescheduled.reduce(
+      (sum: number, s: any) => sum + (Number(s.travelMinutes) || 0) + (Number(s.visitMinutes) || 0),
+      0
+    );
+    const updatedPlan = {
+      ...activePlan,
+      stops: rescheduled,
+      totalDurationMinutes: summedDuration,
+    };
 
     // Update in plans array
     if (result?.plans && result.plans.length > 0) {

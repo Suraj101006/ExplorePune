@@ -5,6 +5,7 @@ import { buildItinerary, RouteCandidate, TravelMode, PlannerResult } from '@/lib
 import { getPublicTransitRoute } from '@/lib/publicTransit';
 import { getCachedPlacesData } from '@/lib/serverPlaces';
 import { ALL_STRUCTURED_PLACES } from '@/lib/chatKnowledgeEngine';
+import { isPlaceClosedOnIstDate, parseOpeningHoursRange } from '@/lib/operatingHours';
 
 const Schema = z.object({
   startMinuteOfDay: z.number().min(0).max(1439).default(540),
@@ -157,6 +158,15 @@ export async function POST(req: NextRequest) {
       }
     }
 
+    // Exclude places closed today in IST (weekly_closure) unless doing so leaves zero candidates
+    const openTodayRows = rows.filter((p) => !isPlaceClosedOnIstDate(p.weekly_closure).isClosed);
+    const closedTodayNames = rows
+      .filter((p) => isPlaceClosedOnIstDate(p.weekly_closure).isClosed)
+      .map((p) => p.name);
+    if (openTodayRows.length > 0) {
+      rows = openTodayRows;
+    }
+
     const parseTimeToMinutes = (t?: string | null): number | undefined => {
       if (!t || typeof t !== 'string') return undefined;
       const m = t.match(/(\d{1,2}):(\d{2})/);
@@ -182,8 +192,9 @@ export async function POST(req: NextRequest) {
       const firstOpenHour = Array.isArray(p.place_hours)
         ? p.place_hours.find((h: any) => !h.is_closed && h.opens_at && h.closes_at)
         : undefined;
-      const opensMinuteOfDay = parseTimeToMinutes(firstOpenHour?.opens_at);
-      const closesMinuteOfDay = parseTimeToMinutes(firstOpenHour?.closes_at);
+      const parsedHours = parseOpeningHoursRange(p.opening_hours);
+      const opensMinuteOfDay = parseTimeToMinutes(firstOpenHour?.opens_at) ?? parsedHours.opensMinuteOfDay;
+      const closesMinuteOfDay = parseTimeToMinutes(firstOpenHour?.closes_at) ?? parsedHours.closesMinuteOfDay;
 
       return {
         id: p.id,
@@ -196,7 +207,7 @@ export async function POST(req: NextRequest) {
         entryCost,
         opensMinuteOfDay,
         closesMinuteOfDay,
-        isHoursVerified: Boolean(verified),
+        isHoursVerified: Boolean(verified && (opensMinuteOfDay !== undefined || firstOpenHour)),
         tier: p.data_tier || 'listed',
       };
     });
@@ -218,6 +229,13 @@ export async function POST(req: NextRequest) {
     // Plan 1: Primary Optimal Sequence
     const rawPlan1 = buildItinerary(inp, [...candidates], getTravel);
     const plan1 = hydratePlan(rawPlan1, inp, coords, placesMap, wasClamped);
+    if (closedTodayNames.length > 0 && openTodayRows.length > 0) {
+      const sample = closedTodayNames.slice(0, 3).join(', ');
+      const extra = closedTodayNames.length > 3 ? ` (+${closedTodayNames.length - 3} more)` : '';
+      plan1.warnings.push(`Excluded today due to weekly closure: ${sample}${extra}.`);
+    } else if (closedTodayNames.length > 0 && openTodayRows.length === 0) {
+      plan1.warnings.push(`Note: Matching places (${closedTodayNames.slice(0, 3).join(', ')}) are normally closed today.`);
+    }
 
     // Plan 2: Alternate Route Sequence (different starting anchor or varied score distribution)
     const topStop1 = plan1.stops[0]?.placeId;

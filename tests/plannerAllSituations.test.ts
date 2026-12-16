@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { NextRequest } from 'next/server';
 import { POST } from '@/app/api/v1/itineraries/generate/route';
+import { isPlaceClosedOnIstDate, parseOpeningHoursRange } from '@/lib/operatingHours';
 
 async function callPlanner(body: Record<string, unknown>) {
   const req = new NextRequest('http://localhost:3000/api/v1/itineraries/generate', {
@@ -108,5 +109,54 @@ describe('Trip Planner — Correct Output in All Situations', () => {
     expect(json.data.feasible).toBe(true);
     expect(json.data.stops.length).toBeGreaterThanOrEqual(2);
     expect(json.data.totalDurationMinutes).toBeLessThanOrEqual(600);
+  });
+
+  it('8. parses dataset opening_hours strings accurately into minutes of day', () => {
+    expect(parseOpeningHoursRange('06:00 AM - 06:00 PM (Night entry prohibited by Forest Dept)')).toEqual({
+      opensMinuteOfDay: 360,
+      closesMinuteOfDay: 1080,
+    });
+    expect(parseOpeningHoursRange('09:00 AM - 01:00 PM & 04:00 PM - 08:00 PM')).toEqual({
+      opensMinuteOfDay: 540,
+      closesMinuteOfDay: 1200,
+    });
+    expect(parseOpeningHoursRange('10:00 AM - 10:30 PM')).toEqual({
+      opensMinuteOfDay: 600,
+      closesMinuteOfDay: 1350,
+    });
+  });
+
+  it('9. detects weekly_closure accurately in IST (Wednesdays, Sundays, 2nd/4th Saturdays)', () => {
+    // 2026-12-16 is a Wednesday in IST (12:00 PM IST = 06:30 UTC)
+    const wednesdayIst = new Date('2026-12-16T06:30:00.000Z');
+    expect(isPlaceClosedOnIstDate('Closed on Wednesdays', wednesdayIst).isClosed).toBe(true);
+    expect(isPlaceClosedOnIstDate('Wednesdays & Public Holidays', wednesdayIst).isClosed).toBe(true);
+    expect(isPlaceClosedOnIstDate('Open all 7 days', wednesdayIst).isClosed).toBe(false);
+
+    // 2026-12-13 is a Sunday in IST
+    const sundayIst = new Date('2026-12-13T06:30:00.000Z');
+    expect(isPlaceClosedOnIstDate('Closed on Sundays and 2nd/4th Saturdays', sundayIst).isClosed).toBe(true);
+
+    // 2026-12-12 is the 2nd Saturday of Dec 2026 in IST
+    const secondSatIst = new Date('2026-12-12T06:30:00.000Z');
+    expect(isPlaceClosedOnIstDate('Closed on Sundays and 2nd/4th Saturdays', secondSatIst).isClosed).toBe(true);
+
+    // 2026-12-05 is the 1st Saturday of Dec 2026 in IST
+    const firstSatIst = new Date('2026-12-05T06:30:00.000Z');
+    expect(isPlaceClosedOnIstDate('Closed on Sundays and 2nd/4th Saturdays', firstSatIst).isClosed).toBe(false);
+  });
+
+  it('10. prefers places actually open at 8:00 PM over 6:00 PM-closing places', async () => {
+    const { status, json } = await callPlanner({
+      availableMinutes: 120,
+      mode: 'driving',
+      startMinuteOfDay: 1200, // 8:00 PM
+      interests: ['temples'],
+    });
+    expect(status).toBe(200);
+    expect(json.data.feasible).toBe(true);
+    // Dagdusheth Ganpati (open till 10:30 PM) or late-evening temples should be prioritized without outside-hours fallback
+    expect(json.data.stops.length).toBeGreaterThanOrEqual(1);
+    expect(json.data.stops[0].warnings || []).not.toContain('outside verified opening hours');
   });
 });
