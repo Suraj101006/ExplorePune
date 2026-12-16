@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Explore Pune — Official Promotional Ad (9:16)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #070d16;
+      color: #f8fafc;
+      font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #stage {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 22%, #0f2922 0%, #070d16 58%, #04080e 100%);
+    }
+
+    /* Subtle animated topographic grid + ambient orbs */
+    #bg-contours {
+      position: absolute;
+      inset: -80px;
+      opacity: 0.16;
+      pointer-events: none;
+    }
+
+    .ambient-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(110px);
+      pointer-events: none;
+    }
+
+    .scene {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 90px 64px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1.5px solid rgba(52, 211, 153, 0.35);
+      color: #34d399;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
+    .kicker.gold {
+      background: rgba(245, 158, 11, 0.14);
+      border-color: rgba(251, 191, 36, 0.4);
+      color: #fbbf24;
+    }
+
+    .headline {
+      font-size: 92px;
+      font-weight: 900;
+      line-height: 0.98;
+      letter-spacing: -0.035em;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .headline .accent-emerald { color: #34d399; }
+    .headline .accent-gold { color: #fbbf24; }
+
+    .subcopy {
+      margin-top: 24px;
+      font-size: 32px;
+      line-height: 1.4;
+      color: #cbd5e1;
+      text-align: center;
+      max-width: 860px;
+      font-weight: 500;
+    }
+
+    /* Pill tags */
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 44px;
+    }
+
+    .pill {
+      padding: 16px 28px;
+      border-radius: 16px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1.5px solid rgba(148, 163, 184, 0.25);
+      font-size: 26px;
+      font-weight: 700;
+      color: #e2e8f0;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .pill.warn {
+      border-color: rgba(248, 113, 113, 0.45);
+      color: #fca5a5;
+      background: rgba(127, 29, 29, 0.28);
+    }
+
+    .pill.emerald {
+      border-color: rgba(52, 211, 153, 0.45);
+      color: #6ee7b7;
+      background: rgba(6, 78, 59, 0.38);
+    }
+
+    /* Destination photo grid for Scene 2 */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      width: 100%;
+      margin-top: 52px;
+    }
+
+    .photo-card {
+      position: relative;
+      height: 360px;
+      border-radius: 26px;
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.55);
+      background: #0f172a;
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .photo-card .label {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 44px 20px 18px;
+      background: linear-gradient(to top, rgba(4, 8, 14, 0.92), transparent);
+      font-size: 24px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .photo-card .tag {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 17px;
+      font-weight: 800;
+      background: rgba(6, 95, 70, 0.92);
+      color: #d1fae5;
+      border: 1px solid rgba(52, 211, 153, 0.5);
+    }
+
+    /* Device / UI Mockup Frame */
+    .device-stage {
+      position: relative;
+      width: 920px;
+      margin-top: 48px;
+      perspective: 1400px;
+    }
+
+    .browser-frame {
+      width: 100%;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.16);
+      background: #0f172a;
+      box-shadow: 0 40px 90px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(52, 211, 153, 0.15);
+    }
+
+    .browser-bar {
+      height: 46px;
+      background: #111827;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      gap: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .dot { width: 13px; height: 13px; border-radius: 50%; }
+    .dot.r { background: #ef4444; }
+    .dot.y { background: #f59e0b; }
+    .dot.g { background: #10b981; }
+
+    .url-pill {
+      margin-left: 16px;
+      padding: 5px 16px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      color: #94a3b8;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .browser-frame img {
+      width: 100%;
+      height: 580px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    /* Floating secondary card */
+    .float-card {
+      position: absolute;
+      right: -18px;
+      bottom: -44px;
+      width: 440px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 2px solid rgba(251, 191, 36, 0.45);
+      background: #0b1120;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.72);
+    }
+
+    .float-card img {
+      width: 100%;
+      height: 270px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    /* Transit stat grid for Scene 4 */
+    .transit-card {
+      width: 100%;
+      margin-top: 48px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1.5px solid rgba(52, 211, 153, 0.35);
+      border-radius: 30px;
+      padding: 36px;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+    }
+
+    .transit-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .metric-box {
+      background: rgba(6, 78, 59, 0.3);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      border-radius: 20px;
+      padding: 24px 16px;
+      text-align: center;
+    }
+
+    .metric-val {
+      font-size: 46px;
+      font-weight: 900;
+      color: #34d399;
+      line-height: 1;
+    }
+
+    .metric-lbl {
+      margin-top: 10px;
+      font-size: 20px;
+      font-weight: 700;
+      color: #cbd5e1;
+    }
+
+    .route-step {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      border-radius: 18px;
+      background: rgba(30, 41, 59, 0.7);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      margin-top: 14px;
+      font-size: 25px;
+      font-weight: 700;
+    }
+
+    /* Persistent sleek progress bar & watermark */
+    #top-bar {
+      position: absolute;
+      top: 40px;
+      left: 56px;
+      right: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 50;
+    }
+
+    .brand-chip {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(8px);
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .brand-chip img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+    }
+
+    .progress-track {
+      width: 220px;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+    }
+
+    #progress-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #10b981, #fbbf24);
+      border-radius: 999px;
+    }
+
+    /* Final brand lockup */
+    .logo-ring {
+      width: 190px;
+      height: 190px;
+      border-radius: 44px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(245, 158, 11, 0.18));
+      border: 2.5px solid rgba(52, 211, 153, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 36px;
+      box-shadow: 0 24px 60px rgba(16, 185, 129, 0.28);
+    }
+
+    .logo-ring img {
+      width: 132px;
+      height: 132px;
+    }
+
+    .cta-pill {
+      margin-top: 44px;
+      padding: 24px 48px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      font-size: 34px;
+      font-weight: 900;
+      letter-spacing: 0.01em;
+      box-shadow: 0 20px 50px rgba(16, 185, 129, 0.4);
+      border: 2px solid rgba(167, 243, 208, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <!-- Ambient Orbs -->
+    <div id="orb-1" class="ambient-orb" style="width: 680px; height: 680px; background: rgba(16, 185, 129, 0.22); top: -120px; left: -140px;"></div>
+    <div id="orb-2" class="ambient-orb" style="width: 620px; height: 620px; background: rgba(245, 158, 11, 0.16); bottom: 120px; right: -160px;"></div>
+
+    <!-- Subtle Topographic Contour SVG -->
+    <svg id="bg-contours" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M-80 340C220 260 440 420 760 320C980 250 1120 300 1180 360" stroke="#34d399" stroke-width="2" />
+      <path d="M-80 440C240 360 460 520 780 420C1000 350 1120 400 1180 460" stroke="#34d399" stroke-width="1.5" />
+      <path d="M-80 1320C180 1240 460 1420 740 1300C960 1210 1100 1280 1180 1350" stroke="#fbbf24" stroke-width="2" />
+      <path d="M-80 1440C200 1360 480 1540 760 1420C980 1330 1100 1400 1180 1470" stroke="#fbbf24" stroke-width="1.5" />
+    </svg>
+
+    <!-- Persistent Top Bar -->
+    <div id="top-bar">
+      <div class="brand-chip">
+        <img src="../../public/images/logo.svg" alt="Explore Pune" />
+        <span>Explore Pune</span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- SCENE 1 (0.0s - 3.0s): THE HOOK -->
+    <section id="s1" class="scene">
+      <div class="kicker gold">PUNE TRAVEL-TECH GUIDE</div>
+      <h1 class="headline">
+        STOP<br />
+        GUESSING<br />
+        <span class="accent-emerald">PUNE.</span>
+      </h1>
+      <p class="subcopy">One smart guide for every fort, wada, temple, bus &amp; metro route.</p>
+      <div class="pill-row">
+        <div class="pill warn" id="s1-p1">Closed Gates?</div>
+        <div class="pill warn" id="s1-p2">Wrong PMPML Bus?</div>
+        <div class="pill warn" id="s1-p3">Outdated Hours?</div>
+      </div>
+    </section>
+
+    <!-- SCENE 2 (3.0s - 7.5s): 106+ DESTINATIONS & LIVE STATUS -->
+    <section id="s2" class="scene">
+      <div class="kicker">VERIFIED CURATED ARCHIVE</div>
+      <h2 class="headline" style="font-size: 82px;">
+        <span class="accent-gold">106+</span> PLACES.<br />
+        LIVE ALERTS.
+      </h2>
+      <p class="subcopy">Verified timings, entry fees &amp; real-time safety advisories before you leave.</p>
+      <div class="photo-grid">
+        <div class="photo-card" id="s2-c1">
+          <img src="../../public/images/places/sinhagad-fort.jpg" alt="Sinhagad Fort" />
+          <span class="tag">Curfew Advisory</span>
+          <div class="label">Sinhagad Fort</div>
+        </div>
+        <div class="photo-card" id="s2-c2">
+          <img src="../../public/images/places/shaniwar-wada.jpg" alt="Shaniwar Wada" />
+          <span class="tag">Open · 09:30–17:30</span>
+          <div class="label">Shaniwar Wada</div>
+        </div>
+        <div class="photo-card" id="s2-c3">
+          <img src="../../public/images/places/aga-khan-palace.jpg" alt="Aga Khan Palace" />
+          <span class="tag">Verified Heritage</span>
+          <div class="label">Aga Khan Palace</div>
+        </div>
+        <div class="photo-card" id="s2-c4">
+          <img src="../../public/images/places/shreemant-dagdusheth-halwai-ganpati.jpg" alt="Dagdusheth Ganpati" />
+          <span class="tag">Live Darshan Info</span>
+          <div class="label">Dagdusheth Ganpati</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 3 (7.5s - 12.0s): AI TRIP PLANNER + PDF -->
+    <section id="s3" class="scene">
+      <div class="kicker gold">SMART ITINERARY ENGINE</div>
+      <h2 class="headline" style="font-size: 82px;">
+        PLAN YOUR DAY<br />
+        <span class="accent-emerald">IN 10 SECONDS.</span>
+      </h2>
+      <p class="subcopy">Filter by time, budget &amp; travel mode — export a ready PDF itinerary.</p>
+      <div class="device-stage" id="s3-device">
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="url-pill">explorepune-guide.vercel.app/planner</span>
+          </div>
+          <img src="../captures/planner-config.png" alt="Trip Planner Config" />
+        </div>
+        <div class="float-card" id="s3-float">
+          <img src="../captures/planner-schedule.png" alt="Generated Schedule" />
+        </div>
+      </div>
+      <div class="pill-row" style="margin-top: 74px;">
+        <div class="pill emerald">⏱️ Time &amp; Budget Fit</div>
+        <div class="pill emerald">🗺️ Route Map</div>
+        <div class="pill emerald">📄 Instant PDF</div>
+      </div>
+    </section>
+
+    <!-- SCENE 4 (12.0s - 16.5s): PMPML & PUNE METRO -->
+    <section id="s4" class="scene">
+      <div class="kicker">PUBLIC TRANSIT FINDER</div>
+      <h2 class="headline" style="font-size: 82px;">
+        GPS → <span class="accent-emerald">BUS</span><br />
+        &amp; <span class="accent-gold">METRO.</span>
+      </h2>
+      <p class="subcopy">Built right into every destination guide. Zero guesswork.</p>
+      <div class="transit-card" id="s4-card">
+        <div class="transit-metrics">
+          <div class="metric-box">
+            <div class="metric-val">315</div>
+            <div class="metric-lbl">PMPML Routes</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">6,745</div>
+            <div class="metric-lbl">Bus Stops</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">2 Lines</div>
+            <div class="metric-lbl">Pune Metro</div>
+          </div>
+        </div>
+        <div class="route-step">
+          <span>📍 Current GPS Location</span>
+          <span style="color: #34d399;">Auto-Detected</span>
+        </div>
+        <div class="route-step">
+          <span>🚇 Metro + PMPML Match</span>
+          <span style="color: #fbbf24;">Stop-by-Stop</span>
+        </div>
+        <div class="route-step">
+          <span>📱 Official Apli PMPML &amp; Metro Links</span>
+          <span style="color: #93c5fd;">Verified</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 5 (16.5s - 21.0s): 3D PUNE DISTRICT ATLAS -->
+    <section id="s5" class="scene">
+      <div class="kicker gold">DEM-BASED 3D ATLAS</div>
+      <h2 class="headline" style="font-size: 80px;">
+        3D PUNE<br />
+        <span class="accent-gold">DISTRICT MAP.</span>
+      </h2>
+      <p class="subcopy">Real Sahyadri elevation, taluka boundaries &amp; Sinhagad 3D.</p>
+      <div class="device-stage" id="s5-device">
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="url-pill">explorepune-guide.vercel.app/experience</span>
+          </div>
+          <img src="../captures/map-overview.png" alt="3D Pune Experience" />
+        </div>
+        <div class="float-card" id="s5-float">
+          <img src="../captures/map-destination-drawer.png" alt="Taluka Drawer" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 6 (21.0s - 23.5s): MY JOURNEY, BADGES & AI GUIDE -->
+    <section id="s6" class="scene">
+      <div class="kicker">PERSONAL TRAVEL LOG</div>
+      <h2 class="headline" style="font-size: 76px;">
+        EARN <span class="accent-emerald">BADGES.</span><br />
+        TRAVEL <span class="accent-gold">SAFE.</span>
+      </h2>
+      <div class="device-stage" id="s6-device" style="margin-top: 34px;">
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="url-pill">explorepune-guide.vercel.app/milestones</span>
+          </div>
+          <img src="../captures/journey-milestones.png" alt="Milestones and Badges" style="height: 500px;" />
+        </div>
+      </div>
+      <div class="pill-row" style="margin-top: 36px;">
+        <div class="pill emerald">🤖 AI Pune Guide</div>
+        <div class="pill emerald">🌐 English &amp; मराठी</div>
+        <div class="pill emerald">🚨 112 Helplines</div>
+      </div>
+    </section>
+
+    <!-- SCENE 7 (23.5s - 26.0s): FINALE CTA -->
+    <section id="s7" class="scene">
+      <div class="logo-ring" id="s7-logo">
+        <img src="../../public/images/logo.svg" alt="Explore Pune Logo" />
+      </div>
+      <h2 class="headline" style="font-size: 94px;">
+        EXPLORE<br />
+        <span class="accent-emerald">PUNE.</span>
+      </h2>
+      <p class="subcopy" style="font-size: 30px; margin-top: 22px;">
+        106+ Places · AI Planner · 3D Atlas · PMPML &amp; Metro
+      </p>
+      <div class="cta-pill" id="s7-cta">
+        explorepune-guide.vercel.app
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const clamp = (v, min = 0, max = 1) => Math.max(min, Math.min(max, v));
+    const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
+    const lerp = (a, b, t) => a + (b - a) * t;
+
+    function sceneEnvelope(t, start, end, fade = 0.28) {
+      if (t < start || t > end) return 0;
+      const inP = clamp((t - start) / fade);
+      const outP = clamp((end - t) / fade);
+      return Math.min(easeOut(inP), easeOut(outP));
+    }
+
+    function animEl(id, p, yOffset = 50, scaleStart = 0.94) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const e = easeOut(p);
+      el.style.opacity = e;
+      el.style.transform = `translateY(${lerp(yOffset, 0, e)}px) scale(${lerp(scaleStart, 1, e)})`;
+    }
+
+    window.setTimelineTime = function (t) {
+      const total = 26.0;
+      document.getElementById('progress-fill').style.width = `${clamp(t / total) * 100}%`;
+
+      // Ambient drift
+      document.getElementById('orb-1').style.transform = `translate(${Math.sin(t * 0.6) * 40}px, ${Math.cos(t * 0.5) * 30}px)`;
+      document.getElementById('orb-2').style.transform = `translate(${Math.cos(t * 0.5) * 45}px, ${Math.sin(t * 0.7) * 35}px)`;
+      document.getElementById('bg-contours').style.transform = `translateY(${-t * 6}px)`;
+
+      // Scene visibility & kinetic beats
+      const s1 = document.getElementById('s1');
+      const o1 = sceneEnvelope(t, 0.0, 3.1, 0.25);
+      s1.style.opacity = o1;
+      s1.style.transform = `scale(${lerp(0.95, 1.0, easeOut(clamp(t / 0.5)))})`;
+      animEl('s1-p1', (t - 0.55) / 0.35, 30);
+      animEl('s1-p2', (t - 0.85) / 0.35, 30);
+      animEl('s1-p3', (t - 1.15) / 0.35, 30);
+
+      const s2 = document.getElementById('s2');
+      const o2 = sceneEnvelope(t, 2.9, 7.6, 0.28);
+      s2.style.opacity = o2;
+      animEl('s2-c1', (t - 3.2) / 0.45, 60, 0.9);
+      animEl('s2-c2', (t - 3.45) / 0.45, 60, 0.9);
+      animEl('s2-c3', (t - 3.7) / 0.45, 60, 0.9);
+      animEl('s2-c4', (t - 3.95) / 0.45, 60, 0.9);
+
+      const s3 = document.getElementById('s3');
+      const o3 = sceneEnvelope(t, 7.4, 12.1, 0.28);
+      s3.style.opacity = o3;
+      const p3 = clamp((t - 7.5) / 0.7);
+      const tilt3 = lerp(8, -2, easeOut(clamp((t - 7.5) / 4.2)));
+      document.getElementById('s3-device').style.transform = `translateY(${lerp(70, 0, easeOut(p3))}px) rotateY(${tilt3}deg)`;
+      animEl('s3-float', (t - 8.4) / 0.55, 50, 0.9);
+
+      const s4 = document.getElementById('s4');
+      const o4 = sceneEnvelope(t, 11.9, 16.6, 0.28);
+      s4.style.opacity = o4;
+      animEl('s4-card', (t - 12.1) / 0.55, 60, 0.95);
+
+      const s5 = document.getElementById('s5');
+      const o5 = sceneEnvelope(t, 16.4, 21.1, 0.28);
+      s5.style.opacity = o5;
+      const p5 = clamp((t - 16.5) / 0.7);
+      const tilt5 = lerp(-7, 3, easeOut(clamp((t - 16.5) / 4.2)));
+      document.getElementById('s5-device').style.transform = `translateY(${lerp(70, 0, easeOut(p5))}px) rotateY(${tilt5}deg)`;
+      animEl('s5-float', (t - 17.3) / 0.55, 50, 0.9);
+
+      const s6 = document.getElementById('s6');
+      const o6 = sceneEnvelope(t, 20.9, 23.6, 0.25);
+      s6.style.opacity = o6;
+      animEl('s6-device', (t - 21.0) / 0.5, 55, 0.95);
+
+      const s7 = document.getElementById('s7');
+      const o7 = t >= 23.35 ? easeOut(clamp((t - 23.35) / 0.35)) : 0;
+      s7.style.opacity = o7;
+      animEl('s7-logo', (t - 23.4) / 0.45, 40, 0.85);
+      animEl('s7-cta', (t - 23.8) / 0.45, 35, 0.92);
+    };
+
+    // Default preview at t = 1.8s when opened directly
+    window.setTimelineTime(1.8);
+  </script>
+</body>
+</html>
