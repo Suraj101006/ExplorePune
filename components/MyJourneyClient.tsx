@@ -46,6 +46,7 @@ import { ALL_STRUCTURED_PLACES, StructuredPlace } from '@/lib/chatKnowledgeEngin
 import { downloadTravelMemoryPdf } from '@/lib/generateTravelMemoryPdf';
 
 import MyMemoriesView from '@/components/journey/MyMemoriesView';
+import MyTravelMemoriesSection from '@/components/journey/MyTravelMemoriesSection';
 import CreateJourneyModal from '@/components/journey/CreateJourneyModal';
 import JourneyTimelineModal from '@/components/journey/JourneyTimelineModal';
 
@@ -1618,14 +1619,22 @@ export default function MyJourneyClient() {
 
             {/* TAB 4: PHOTOS & NOTES */}
             {activeTab === 'memories' && (
-              <MyMemoriesView
-                allMemories={memories}
-                allPlaces={ALL_STRUCTURED_PLACES}
-                isMr={isMr}
-                userId={user?.uid}
-                onOpenCreateReel={() => {}}
-                onDownloadMemoryPdf={handleDownloadMemoryPdf}
-              />
+              <>
+                <MyTravelMemoriesSection
+                  userId={user?.uid}
+                  visits={visits}
+                  allPlaces={ALL_STRUCTURED_PLACES}
+                  isMr={isMr}
+                />
+                <MyMemoriesView
+                  allMemories={memories}
+                  allPlaces={ALL_STRUCTURED_PLACES}
+                  isMr={isMr}
+                  userId={user?.uid}
+                  onOpenCreateReel={() => {}}
+                  onDownloadMemoryPdf={handleDownloadMemoryPdf}
+                />
+              </>
             )}
           </main>
         )}

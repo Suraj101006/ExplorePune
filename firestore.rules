@@ -40,6 +40,59 @@ service cloud.firestore {
       return request.resource.data[field] == resource.data[field];
     }
 
+    // Validates normalized pan/zoom crop map for memory photos and render settings.
+    function isValidPhotoCrop(crop) {
+      return crop is map &&
+        crop.keys().hasAll(['x', 'y', 'zoom']) &&
+        crop.keys().hasOnly(['x', 'y', 'zoom']) &&
+        crop.x is number && crop.x >= -1 && crop.x <= 1 &&
+        crop.y is number && crop.y >= -1 && crop.y <= 1 &&
+        crop.zoom is number && crop.zoom >= 1 && crop.zoom <= 3;
+    }
+
+    // Validates memory_photos document schema on create and update.
+    function isValidMemoryPhoto(data) {
+      return data.keys().hasAll(['id', 'user_id', 'destination_id', 'visit_date', 'storage_path', 'data_url', 'crop', 'created_at']) &&
+        data.keys().hasOnly(['id', 'user_id', 'destination_id', 'visit_date', 'storage_path', 'data_url', 'source_credit', 'crop', 'created_at']) &&
+        data.id is string && data.id.size() > 0 && data.id.size() <= 150 &&
+        data.user_id is string && data.user_id.size() > 0 && data.user_id.size() <= 128 &&
+        data.destination_id is string && data.destination_id.size() > 0 && data.destination_id.size() <= 120 &&
+        data.visit_date is string && data.visit_date.size() > 0 && data.visit_date.size() <= 32 &&
+        data.storage_path is string && data.storage_path.size() <= 300 &&
+        data.data_url is string && data.data_url.size() > 0 && data.data_url.size() <= 900000 &&
+        (!('source_credit' in data) || data.source_credit == null || (data.source_credit is string && data.source_credit.size() <= 200)) &&
+        isValidPhotoCrop(data.crop) &&
+        data.created_at is string && data.created_at.size() > 0 && data.created_at.size() <= 40;
+    }
+
+    // Validates optional render settings map on memories documents.
+    function isValidMemorySettings(s) {
+      return s is map &&
+        s.keys().hasOnly(['customTitle', 'customDateText', 'fontChoice', 'accentColor', 'paperTone', 'selectedPhotoIds', 'photoCrop', 'collageSeed']) &&
+        (!('customTitle' in s) || s.customTitle == null || (s.customTitle is string && s.customTitle.size() <= 120)) &&
+        (!('customDateText' in s) || s.customDateText == null || (s.customDateText is string && s.customDateText.size() <= 64)) &&
+        (!('fontChoice' in s) || s.fontChoice in ['editorial', 'modern', 'heritage', 'script']) &&
+        (!('accentColor' in s) || (s.accentColor is string && s.accentColor.size() <= 32)) &&
+        (!('paperTone' in s) || s.paperTone in ['ivory', 'sand', 'charcoal', 'sage']) &&
+        (!('selectedPhotoIds' in s) || (s.selectedPhotoIds is list && s.selectedPhotoIds.size() <= 50)) &&
+        (!('photoCrop' in s) || isValidPhotoCrop(s.photoCrop)) &&
+        (!('collageSeed' in s) || s.collageSeed is number);
+    }
+
+    // Validates memories document schema on create and update.
+    function isValidMemory(data) {
+      return data.keys().hasAll(['id', 'user_id', 'category', 'period_key', 'updated_at']) &&
+        data.keys().hasOnly(['id', 'user_id', 'category', 'period_key', 'destination_id', 'settings', 'image_path', 'updated_at']) &&
+        data.id is string && data.id.size() > 0 && data.id.size() <= 200 &&
+        data.user_id is string && data.user_id.size() > 0 && data.user_id.size() <= 128 &&
+        data.category in ['place', 'day_trip', 'monthly', 'yearly'] &&
+        data.period_key is string && data.period_key.size() > 0 && data.period_key.size() <= 120 &&
+        (!('destination_id' in data) || data.destination_id == null || (data.destination_id is string && data.destination_id.size() <= 120)) &&
+        (!('settings' in data) || isValidMemorySettings(data.settings)) &&
+        (!('image_path' in data) || data.image_path == null || (data.image_path is string && data.image_path.size() <= 300)) &&
+        data.updated_at is string && data.updated_at.size() > 0 && data.updated_at.size() <= 40;
+    }
+
     // ===============================================================
     // Collection Rules
     // ===============================================================
@@ -175,6 +228,32 @@ service cloud.firestore {
     // Mail queue: server Admin SDK (lib/mail.ts) handles mail; no unauthenticated or non-staff client writes allowed.
     match /mail/{mailId} {
       allow read, write: if isStaff();
+    }
+
+    // My Travel Memories - Photo uploads: strictly private, owner-only access.
+    match /memory_photos/{photoId} {
+      allow get, list: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create: if isAuthenticated() &&
+        request.resource.data.user_id == request.auth.uid &&
+        isValidMemoryPhoto(request.resource.data);
+      allow update: if isAuthenticated() &&
+        resource.data.user_id == request.auth.uid &&
+        isOwnerFieldUnchanged('user_id') &&
+        isValidMemoryPhoto(request.resource.data);
+      allow delete: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+    }
+
+    // My Travel Memories - Saved memory cards: strictly private, owner-only access.
+    match /memories/{memoryId} {
+      allow get, list: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create: if isAuthenticated() &&
+        request.resource.data.user_id == request.auth.uid &&
+        isValidMemory(request.resource.data);
+      allow update: if isAuthenticated() &&
+        resource.data.user_id == request.auth.uid &&
+        isOwnerFieldUnchanged('user_id') &&
+        isValidMemory(request.resource.data);
+      allow delete: if isAuthenticated() && resource.data.user_id == request.auth.uid;
     }
 
     // Default deny for any unmatched collections
