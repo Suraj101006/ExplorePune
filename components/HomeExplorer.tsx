@@ -108,13 +108,18 @@ export const PUNE_GEOGRAPHIC_ZONES = [
 ];
 
 function getPlaceLocality(place: any, isMr: boolean): string {
-  if (isMr && place.address_mr) {
-    const parts = place.address_mr.split(',');
-    return parts[0]?.trim() || 'पुणे';
-  }
-  if (place.address) {
-    const parts = place.address.split(',');
-    return parts[0]?.trim() || 'Pune';
+  const raw = isMr && place.address_mr ? place.address_mr : place.address;
+  if (raw && typeof raw === 'string') {
+    const parts = raw
+      .split(',')
+      .map((s: string) => s.trim())
+      .filter(Boolean);
+    const meaningful = parts.find(
+      (part: string) =>
+        !/^\d+([-/\\]\d+)?$/.test(part) &&
+        !/^\d+(st|nd|rd|th)\s+floor$/i.test(part)
+    );
+    return meaningful || parts[0] || (isMr ? 'पुणे' : 'Pune');
   }
   return isMr ? 'पुणे' : 'Pune';
 }

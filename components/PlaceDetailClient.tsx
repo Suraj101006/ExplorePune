@@ -755,7 +755,7 @@ export default function PlaceDetailClient({
     <main className="wrap" style={{ paddingTop: 36, paddingBottom: 60 }}>
       <div style={{ maxWidth: '1080px', margin: '0 auto' }}>
         <Link
-          href="/"
+          href="/destinations"
           className="chip"
           style={{ marginBottom: 20, display: 'inline-flex', fontSize: 13, gap: 6 }}
         >

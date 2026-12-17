@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import WebsiteGuideClient from '@/components/WebsiteGuideClient';
 
 export const metadata: Metadata = {
-  title: 'Website Guide & Explorer’s Handbook | Explore Pune',
+  title: 'Website Guide & Explorer’s Handbook',
   description:
     'The official interactive handbook for Explore Pune. Master the 106-destination master registry, AI trip planner, Pune Metro Lines 1 & 2 transit guides, Sinhagad night safety rules, and Sahyadri trail itineraries through a digital notebook experience.',
   alternates: {

@@ -61,6 +61,7 @@ const SLUG_ALIASES: Record<string, string> = {
 
 async function getPlaceData(slug: string) {
   const target = SLUG_ALIASES[slug] || slug;
+  const verifiedLocal = ALL_STRUCTURED_PLACES.find((p) => p.slug === target || p.id === target) as any;
 
   try {
     const q = query(
@@ -77,16 +78,32 @@ async function getPlaceData(slug: string) {
       if (!byId.empty) snap = byId;
     }
     if (!snap.empty) {
-      return { id: snap.docs[0].id, ...snap.docs[0].data() } as any;
+      const remote = { id: snap.docs[0].id, ...snap.docs[0].data() } as any;
+      if (verifiedLocal) {
+        return {
+          ...remote,
+          opening_hours: verifiedLocal.opening_hours ?? remote.opening_hours,
+          opening_hours_mr: verifiedLocal.opening_hours_mr ?? remote.opening_hours_mr,
+          weekly_closure: verifiedLocal.weekly_closure ?? remote.weekly_closure,
+          weekly_closure_mr: verifiedLocal.weekly_closure_mr ?? remote.weekly_closure_mr,
+          entry_fee: verifiedLocal.entry_fee ?? remote.entry_fee,
+          fee_status: verifiedLocal.fee_status ?? remote.fee_status,
+          place_prices: verifiedLocal.place_prices ?? remote.place_prices,
+          fee_details: verifiedLocal.fee_details ?? remote.fee_details,
+          address: verifiedLocal.address ?? remote.address,
+          address_mr: verifiedLocal.address_mr ?? remote.address_mr,
+          last_checked: verifiedLocal.last_checked ?? remote.last_checked,
+        };
+      }
+      return remote;
     }
   } catch (err) {
     console.warn(`[getPlaceData] Firestore query failed for ${slug}, checking fallback:`, err);
   }
 
   // Fallback to verified local structured places database
-  const fallback = ALL_STRUCTURED_PLACES.find((p) => p.slug === target || p.id === target);
-  if (fallback) {
-    return fallback as any;
+  if (verifiedLocal) {
+    return verifiedLocal;
   }
 
   return null;

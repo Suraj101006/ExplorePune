@@ -1808,7 +1808,7 @@ export default function PlannerPage() {
           =================================================================== */}
       <div className="two" style={{ alignItems: 'start' }}>
         {/* Left Form Panel with Section-by-Section Stagger (Requirement 1) */}
-        <form onSubmit={generate} className="panel" style={{ position: 'sticky', top: 90 }}>
+        <form onSubmit={generate} className="panel">
           <div
             className="planner-section-stagger"
             style={{
@@ -2963,13 +2963,28 @@ export default function PlannerPage() {
                               </>
                             )}
                             <span>
-                              {mode === 'public_transit' ? '🚇' : '🚶'} {s.travelMinutes} {isMr ? 'मि. प्रवास' : 'min travel'}
+                              {mode === 'public_transit'
+                                ? isMr
+                                  ? 'मेट्रो / बस'
+                                  : 'Transit'
+                                : mode === 'driving'
+                                  ? isMr
+                                    ? 'ड्राइव्ह'
+                                    : 'Drive'
+                                  : mode === 'cycling'
+                                    ? isMr
+                                      ? 'सायकल'
+                                      : 'Cycle'
+                                    : isMr
+                                      ? 'पायी'
+                                      : 'Walk'}{' '}
+                              • {s.travelMinutes} {isMr ? 'मि. प्रवास' : 'min travel'}
                             </span>{' '}
-                            • <span>⏱️ {s.visitMinutes} {isMr ? 'मि. भेट' : 'min visit'}</span>
+                            • <span>{s.visitMinutes} {isMr ? 'मि. भेट' : 'min visit'}</span>
                             {s.entryCost !== null && (
                               <>
                                 {' '}
-                                • <span>🎟️ {s.entryCost === 0 ? (isMr ? 'मोफत' : 'Free') : `₹${s.entryCost}`}</span>
+                                • <span>{s.entryCost === 0 ? (isMr ? 'मोफत' : 'Free') : `₹${s.entryCost}`}</span>
                               </>
                             )}
                           </div>

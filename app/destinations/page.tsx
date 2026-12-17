@@ -182,7 +182,9 @@ export default async function DestinationsPage({
               fontSize: 13,
             }}
           >
-            {allPlaces.map((p) => {
+            {[...allPlaces]
+              .sort((a, b) => (a.name || '').localeCompare(b.name || ''))
+              .map((p) => {
               const slug = p.slug || p.id;
               return (
                 <Link

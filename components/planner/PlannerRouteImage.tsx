@@ -225,8 +225,8 @@ export default function PlannerRouteImage({
     });
 
     // Deterministic anti-overlap pass so nearby Pune city spots stay readable
-    const minDist = 145;
-    for (let iter = 0; iter < 28; iter++) {
+    const minDist = 178;
+    for (let iter = 0; iter < 32; iter++) {
       for (let i = 0; i < projected.length; i++) {
         for (let j = i + 1; j < projected.length; j++) {
           const a = projected[i];

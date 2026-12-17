@@ -109,10 +109,8 @@ export default function WeatherWidget() {
         alignItems: 'center',
         gap: '12px',
         padding: '7px 16px',
-        background: 'rgba(255, 255, 255, 0.95)',
-        backdropFilter: 'blur(10px)',
-        WebkitBackdropFilter: 'blur(10px)',
-        border: '1px solid #cbd5e1',
+        background: 'var(--card)',
+        border: '1px solid var(--border)',
         borderRadius: 'var(--radius-full)',
         boxShadow: '0 2px 8px rgba(15, 23, 42, 0.06)',
         fontSize: '12.5px',
@@ -122,19 +120,19 @@ export default function WeatherWidget() {
     >
       <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontWeight: 700 }}>
         <span style={{ fontSize: '16px' }}>{weather.icon}</span>
-        <span style={{ color: '#065f46' }}>Pune {weather.temp}°C</span>
+        <span style={{ color: 'var(--primary)' }}>Pune {weather.temp}°C</span>
       </div>
 
       <span style={{ color: 'var(--line)', display: 'inline-block' }}>|</span>
 
-      <span style={{ color: 'var(--ink-secondary)', fontWeight: 500 }}>
+      <span style={{ color: 'var(--ink)', fontWeight: 600 }}>
         {isMr ? weather.conditionMr : weather.conditionEn}
       </span>
 
       <span style={{ color: 'var(--line)', display: 'inline-block' }}>|</span>
 
-      <span style={{ color: 'var(--muted)', fontSize: '11.5px', fontWeight: 600 }}>
-        💨 {weather.windSpeed} km/h • 💧 {weather.humidity}%
+      <span style={{ color: 'var(--ink-secondary)', fontSize: '11.5px', fontWeight: 600 }}>
+        {weather.windSpeed} km/h • {weather.humidity}%
       </span>
 
       <span
