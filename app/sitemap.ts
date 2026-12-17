@@ -35,7 +35,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           family_friendly: 'yes',
         },
         {
-          title: 'Explore Pune — Official 60s Travel & Heritage Launch Film',
+          title: 'Explore Pune — Official 60s Travel &amp; Heritage Launch Film',
           thumbnail_loc: `${baseUrl}/images/pune-map-hero.jpg`,
           description: 'Official promotional film showcasing Pune heritage monuments, Sahyadri hill forts, 3D district atlas, and smart public transport on Explore Pune.',
           content_loc: `${baseUrl}/videos/explore-pune-full-film.mp4`,
@@ -43,7 +43,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           family_friendly: 'yes',
         },
         {
-          title: 'Explore Pune — Vertical Travel & Smart Transit Ad Reel',
+          title: 'Explore Pune — Vertical Travel &amp; Smart Transit Ad Reel',
           thumbnail_loc: `${baseUrl}/images/pune-map-hero.jpg`,
           description: 'Vertical showcase of Explore Pune destination guides, 3D Pune atlas, Trip Planner, and PMPML/Metro transit.',
           content_loc: `${baseUrl}/videos/explore-pune-ad-vertical.mp4`,
@@ -97,7 +97,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.85,
       videos: [
         {
-          title: 'Explore Pune — Metro & PMPML Transit Showcase (English)',
+          title: 'Explore Pune — Metro &amp; PMPML Transit Showcase (English)',
           thumbnail_loc: `${baseUrl}/videos/explore-pune-metro-transit-poster.jpg`,
           description: 'Official video demonstration of Pune Metro Purple and Aqua lines, Civil Court interchange, PMPML bus route 51 Sinhagad timetable, and multi-modal transit planning on Explore Pune.',
           content_loc: `${baseUrl}/videos/explore-pune-metro-transit-en.mp4`,
