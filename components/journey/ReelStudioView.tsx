@@ -431,9 +431,9 @@ export default function ReelStudioView({
         {/* 3 Studio Modes */}
         <div style={{ display: 'flex', gap: 6, background: '#f1f5f9', padding: 4, borderRadius: 12 }}>
           {[
-            { id: 'auto', label: isMr ? '⚡ ऑटो रील' : '⚡ Auto Create' },
-            { id: 'ai', label: isMr ? '🤖 AI असिस्टेड' : '🤖 AI Assisted' },
-            { id: 'manual', label: isMr ? '🎛️ मॅन्युअल एडिटर' : '🎛️ Manual Editor' },
+            { id: 'auto', label: isMr ? 'ऑटो रील' : 'Auto Create' },
+            { id: 'ai', label: isMr ? 'AI असिस्टेड' : 'AI Assisted' },
+            { id: 'manual', label: isMr ? 'मॅन्युअल एडिटर' : 'Manual Editor' },
           ].map((mode) => (
             <button
               key={mode.id}

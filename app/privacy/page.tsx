@@ -204,8 +204,8 @@ export default function PrivacyPolicyPage() {
 
         {/* Section 3: Specified Purpose & Journal Privacy */}
         <section style={{ marginBottom: 32 }}>
-          <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span>🎯</span> {isMr ? '३. माहिती प्रक्रियेचा उद्देश व गोपनीयता नियंत्रण (Section 5)' : '3. Purpose Limitation & Privacy-by-Default Controls (Section 5)'}
+          <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12 }}>
+            {isMr ? '३. माहिती प्रक्रियेचा उद्देश व गोपनीयता नियंत्रण (Section 5)' : '3. Purpose Limitation & Privacy-by-Default Controls (Section 5)'}
           </h2>
           <p>
             {isMr
@@ -230,8 +230,8 @@ export default function PrivacyPolicyPage() {
 
         {/* Section 4: Third-Party Service Providers & Data Sharing */}
         <section style={{ marginBottom: 32 }}>
-          <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span>🔗</span> {isMr ? '४. त्रयस्थ सेवा प्रदाते व डेटा साठवणूक (Data Processors)' : '4. Authorized Infrastructure & Third-Party Processors'}
+          <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12 }}>
+            {isMr ? '४. त्रयस्थ सेवा प्रदाते व डेटा साठवणूक (Data Processors)' : '4. Authorized Infrastructure & Third-Party Processors'}
           </h2>
           <p>
             {isMr

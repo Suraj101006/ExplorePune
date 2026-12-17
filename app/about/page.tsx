@@ -141,7 +141,7 @@ export default function AboutPage() {
         {/* Mission & Vision */}
         <section style={{ marginBottom: 36 }}>
           <h2 style={{ fontSize: 22, color: 'var(--ink)', fontWeight: 800, marginBottom: 14 }}>
-            🎯 {isMr ? 'आमचे ध्येय व संकल्पना (Our Mission)' : 'Our Mission & Vision'}
+            {isMr ? 'आमचे ध्येय व संकल्पना (Our Mission)' : 'Our Mission & Vision'}
           </h2>
           <p>
             {isMr ? (
@@ -159,7 +159,7 @@ export default function AboutPage() {
         {/* Founders / Engineering & Advisory Team */}
         <section style={{ marginBottom: 36, borderTop: '1px solid var(--line)', paddingTop: 28 }}>
           <h2 style={{ fontSize: 22, color: 'var(--ink)', fontWeight: 800, marginBottom: 18 }}>
-            👥 {isMr ? 'संस्थापक, सल्लागार व विकासक संघ (Leadership & Advisory Team)' : 'Meet the Founders, Advisor & Leadership Team'}
+            {isMr ? 'संस्थापक, सल्लागार व विकासक संघ (Leadership & Advisory Team)' : 'Meet the Founders, Advisor & Leadership Team'}
           </h2>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: 24 }}>

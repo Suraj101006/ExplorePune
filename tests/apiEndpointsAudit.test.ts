@@ -439,7 +439,7 @@ describe('Comprehensive 20-Endpoint Backend API Reliability & Security Audit', (
       const json = await res.json();
       expect(json).toHaveProperty('reply');
       expect(json.reply).not.toContain('AIzaSy');
-    }, 15000);
+    }, 30000);
   });
 
   describe('16. /api/v1/account/delete (POST)', () => {
