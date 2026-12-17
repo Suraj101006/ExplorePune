@@ -1154,7 +1154,7 @@ export default function PlannerPage() {
       {/* 1. Header with Upward Slide & Fade (Requirement 1) */}
       <div className="planner-header-entrance" style={{ maxWidth: 760, marginBottom: 28 }}>
         <div className="hero-pill" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, marginBottom: 10 }}>
-          <span>⚡</span> {t('planner.badge')}
+          {t('planner.badge')}
         </div>
         <h1 style={{ fontSize: 32, margin: '0 0 10px', color: 'var(--ink)' }}>{t('planner.title')}</h1>
         <p style={{ color: 'var(--muted)', fontSize: 16, margin: 0, lineHeight: 1.6 }}>
@@ -1212,7 +1212,7 @@ export default function PlannerPage() {
                 borderRadius: 999,
               }}
             >
-              🚀 {isMr ? 'सहल मार्गदर्शन सुरू ठेवा' : 'Resume Guided Tour'}
+              {isMr ? 'सहल मार्गदर्शन सुरू ठेवा' : 'Resume Guided Tour'}
             </button>
             <button
               type="button"
@@ -2447,7 +2447,7 @@ export default function PlannerPage() {
                       boxShadow: '0 2px 8px rgba(4, 120, 87, 0.25)',
                     }}
                   >
-                    🚀 {isMr ? 'थेट सहल सुरू करा' : 'Start Journey →'}
+                    {isMr ? 'थेट सहल सुरू करा' : 'Start Journey →'}
                   </button>
                   <button
                     type="button"
@@ -2455,7 +2455,7 @@ export default function PlannerPage() {
                     className="btn outline"
                     style={{ padding: '8px 14px', fontSize: 13, borderColor: '#10b981', color: '#065f46' }}
                   >
-                    🖼️ {showRouteMap ? (isMr ? 'मार्ग चित्र लपवा' : 'Hide Route Image') : (isMr ? 'मार्ग चित्र पहा' : 'View Route Image')}
+                    {showRouteMap ? (isMr ? 'मार्ग चित्र लपवा' : 'Hide Route Image') : (isMr ? 'मार्ग चित्र पहा' : 'View Route Image')}
                   </button>
                 </div>
               </div>
@@ -2472,7 +2472,7 @@ export default function PlannerPage() {
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12, flexWrap: 'wrap', gap: 8 }}>
                     <span style={{ fontSize: 13, fontWeight: 700, color: 'var(--clay)', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
-                      ✨ {t('planner.selectPlan')}
+                      {t('planner.selectPlan')}
                     </span>
                     <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600 }}>
                       {isMr ? '३ स्वतंत्र व भिन्न पर्याय' : '3 Distinct Curated Options'}
@@ -2596,12 +2596,9 @@ export default function PlannerPage() {
                   }}
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                      <span style={{ fontSize: 20 }}>🖼️</span>
-                      <strong style={{ fontSize: 14, color: 'var(--ink)' }}>
-                        {isMr ? 'निवडलेल्या ठिकाणांचा जोडलेला मार्ग (Route Image)' : 'Connected Route Image & Stops'}
-                      </strong>
-                    </div>
+                    <strong style={{ fontSize: 14, color: 'var(--ink)' }}>
+                      {isMr ? 'निवडलेल्या ठिकाणांचा जोडलेला मार्ग' : 'Connected Route Image & Stops'}
+                    </strong>
                     <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600 }}>
                       {mode === 'public_transit' ? '🚇 Metro & PMPML' : mode}
                     </span>
