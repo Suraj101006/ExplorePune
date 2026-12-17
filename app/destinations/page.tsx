@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { getCachedPlacesData, projectPlaceCardSummary } from '@/lib/serverPlaces';
 import HomeExplorer from '@/components/HomeExplorer';
 
@@ -159,6 +160,43 @@ export default async function DestinationsPage({
         totalCount={count}
         isDestinationsPage={true}
       />
+      {!term && (
+        <section
+          aria-label="Complete Pune Destinations Directory"
+          style={{
+            maxWidth: 1200,
+            margin: '32px auto 48px',
+            padding: '24px 20px',
+            borderTop: '1px solid var(--line, #e2e8f0)',
+          }}
+        >
+          <h2 style={{ fontSize: 18, fontWeight: 700, marginBottom: 12 }}>
+            Complete A–Z Pune Destinations Directory ({allPlaces.length} Places)
+          </h2>
+          <nav
+            aria-label="All Pune Destination Guides"
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))',
+              gap: '8px 16px',
+              fontSize: 13,
+            }}
+          >
+            {allPlaces.map((p) => {
+              const slug = p.slug || p.id;
+              return (
+                <Link
+                  key={slug}
+                  href={`/places/${encodeURIComponent(slug)}`}
+                  style={{ color: 'var(--primary, #047857)', textDecoration: 'none' }}
+                >
+                  {p.name}
+                </Link>
+              );
+            })}
+          </nav>
+        </section>
+      )}
     </main>
   );
 }

@@ -79,12 +79,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.95,
     },
     {
-      url: `${baseUrl}/geo/pune-destinations.geojson`,
-      lastModified: auditReleaseDate,
-      changeFrequency: 'weekly',
-      priority: 0.85,
-    },
-    {
       url: `${baseUrl}/planner`,
       lastModified: auditReleaseDate,
       changeFrequency: 'weekly',
