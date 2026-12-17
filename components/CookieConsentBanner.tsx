@@ -199,7 +199,7 @@ export default function CookieConsentBanner() {
                       एक्सप्लोर पुणे सुरक्षित ऑथेंटिकेशनसाठी आवश्यक कुकीज, तसेच डार्क मोड, मराठी भाषा पसंती आणि सुरक्षित ट्रान्झिट माहितीसाठी पर्यायी स्थानिक साठा वापरते.{' '}
                       <Link
                         href="/cookies"
-                        style={{ color: '#ea580c', fontWeight: 600, textDecoration: 'underline' }}
+                        style={{ color: '#9a3412', fontWeight: 600, textDecoration: 'underline' }}
                       >
                         सविस्तर कुकी धोरण वाचा →
                       </Link>
@@ -209,7 +209,7 @@ export default function CookieConsentBanner() {
                       Explore Pune uses essential cookies for site security and optional storage to remember your dark mode, Marathi language choice, and transit routes under India’s DPDP Act 2023.{' '}
                       <Link
                         href="/cookies"
-                        style={{ color: '#ea580c', fontWeight: 600, textDecoration: 'underline' }}
+                        style={{ color: '#9a3412', fontWeight: 600, textDecoration: 'underline' }}
                       >
                         Read Cookie Policy →
                       </Link>

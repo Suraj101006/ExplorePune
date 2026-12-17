@@ -1035,7 +1035,7 @@ export default function HomeExplorer({
               >
                 <Mountain size={20} />
               </div>
-              <span style={{ fontSize: '11px', fontWeight: 700, color: '#c2410c', background: '#ffedd5', padding: '3px 8px', borderRadius: 'var(--radius-sm)' }}>
+              <span style={{ fontSize: '11px', fontWeight: 700, color: '#9a3412', background: '#ffedd5', padding: '3px 8px', borderRadius: 'var(--radius-sm)' }}>
                 {isMr ? '१५ गड-किल्ले' : '15 Forts'}
               </span>
             </div>
@@ -1577,7 +1577,7 @@ export default function HomeExplorer({
           >
             <Image
               src="/assets/explore-pune-logo.png"
-              alt="All Places"
+              alt=""
               width={22}
               height={22}
               loading="lazy"
@@ -1626,7 +1626,7 @@ export default function HomeExplorer({
               >
                 <Image
                   src={badgeImg}
-                  alt={c.name}
+                  alt=""
                   width={22}
                   height={22}
                   loading="lazy"

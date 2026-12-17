@@ -1,6 +1,28 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
+import { Plus_Jakarta_Sans, Yatra_One, Rozha_One } from 'next/font/google';
 import './globals.css';
+
+const plusJakarta = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  display: 'swap',
+  variable: '--font-sans',
+});
+
+const yatraOne = Yatra_One({
+  subsets: ['devanagari', 'latin'],
+  weight: '400',
+  display: 'swap',
+  variable: '--font-deva',
+});
+
+const rozhaOne = Rozha_One({
+  subsets: ['devanagari', 'latin'],
+  weight: '400',
+  display: 'swap',
+  variable: '--font-serif',
+});
 import AppHeader from '@/components/AppHeader';
 import AppFooter from '@/components/AppFooter';
 import { ThemeProvider } from '@/lib/ThemeContext';
@@ -120,6 +142,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
+      className={`${plusJakarta.variable} ${yatraOne.variable} ${rozhaOne.variable}`}
       suppressHydrationWarning
     >
       <head>
@@ -140,14 +163,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/geo+json"
           href="/geo/pune-destinations.geojson"
           title="Explore Pune — Verified Heritage Destinations GeoJSON Dataset"
-        />
-
-        {/* Preconnect & Google Fonts */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" crossOrigin="" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rozha+One&family=Yatra+One&display=swap"
         />
 
         {/* Preconnect & DNS prefetch for critical origins */}

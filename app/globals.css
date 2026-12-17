@@ -1301,10 +1301,11 @@ a:hover {
 .lang-toggle-wrap {
   display: inline-flex;
   align-items: center;
+  gap: 4px;
   background: #f1f5f9;
   border: 1px solid var(--line);
   border-radius: 999px;
-  padding: 2px;
+  padding: 3px;
   font-size: 12px;
   font-weight: 700;
 }
@@ -1314,9 +1315,10 @@ a:hover {
   border-radius: 999px;
   cursor: pointer;
   transition: all 0.15s ease;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
-  padding: 4px 10px;
+  padding: 6px 12px;
+  min-height: 30px;
 }
 
 .brand-title {
@@ -2040,12 +2042,10 @@ html.dark .theme-toggle-kbd,
 }
 
 .hero h1 span.gradient {
-  background: linear-gradient(135deg, #047857 0%, #10b981 25%, #d97706 50%, #059669 75%, #047857 100%);
-  background-size: 200% auto;
+  background: linear-gradient(135deg, #047857 0%, #10b981 40%, #d97706 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
-  animation: gradientTextFlow 8s linear infinite;
 }
 
 html.dark .hero h1 span.gradient,
@@ -4543,8 +4543,7 @@ html.dark .card:hover,
 }
 
 .hero-anim-title {
-  animation: heroTitleStagger 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
-  animation-delay: 140ms;
+  opacity: 1;
 }
 
 .hero-anim-desc {
@@ -6277,12 +6276,10 @@ body.modal-open {
   0% {
     opacity: 0.25;
     transform: translateY(20px) scale(0.975);
-    filter: blur(1px);
   }
   100% {
     opacity: 1;
     transform: translateY(0) scale(1);
-    filter: blur(0px);
   }
 }
 
@@ -6352,11 +6349,9 @@ body.modal-open {
 @keyframes badgeShieldPulse {
   0%, 100% {
     transform: scale(1);
-    filter: drop-shadow(0 0 0px rgba(5, 150, 105, 0));
   }
   50% {
-    transform: scale(1.18);
-    filter: drop-shadow(0 0 4px rgba(5, 150, 105, 0.6));
+    transform: scale(1.14);
   }
 }
 

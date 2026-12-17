@@ -24,13 +24,13 @@ describe('Explore Pune Web Performance & Core Web Vitals Optimizations', () => {
     expect(content).toContain('source: "/manifest.webmanifest"');
   });
 
-  it('2. app/layout.tsx provides preconnect and DNS prefetch hints for critical third-party origins', () => {
+  it('2. app/layout.tsx self-hosts Google Fonts via next/font/google and provides DNS prefetch hints', () => {
     const layoutPath = path.join(rootDir, 'app/layout.tsx');
     const content = fs.readFileSync(layoutPath, 'utf8');
 
-    // Font preconnects
-    expect(content).toContain('rel="preconnect" href="https://fonts.googleapis.com"');
-    expect(content).toContain('rel="preconnect" href="https://fonts.gstatic.com"');
+    // Self-hosted fonts via next/font/google (no render-blocking fonts.googleapis.com stylesheet)
+    expect(content).toContain("from 'next/font/google'");
+    expect(content).not.toContain('fonts.googleapis.com/css2');
 
     // DNS prefetch hints for maps, CDN media, and analytics
     expect(content).toContain('rel="dns-prefetch" href="https://tile.openstreetmap.org"');

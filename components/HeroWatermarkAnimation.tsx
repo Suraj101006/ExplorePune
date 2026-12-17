@@ -20,6 +20,7 @@ export default function HeroWatermarkAnimation() {
           alt="Pune District 3D Map with Sinhagad Fort, Shaniwar Wada, and Marathi Calligraphy"
           width={520}
           height={500}
+          sizes="(max-width: 768px) 92vw, 520px"
           priority
           className="hero-pune-map-img"
         />
