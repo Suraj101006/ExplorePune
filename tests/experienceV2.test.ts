@@ -101,11 +101,11 @@ describe('Explore Pune Experience v2 - Specific Data Issue Resolutions', () => {
     expect(forts.length).toBe(15);
   });
 
-  it('resolves Shaniwar Wada operating hours to verified ASI standard (09:30 AM to 05:30 PM)', () => {
+  it('resolves Shaniwar Wada operating hours to verified ASI standard (09:00 AM to 06:00 PM)', () => {
     const shaniwarWada = getPlaceBySlug('shaniwar-wada');
     expect(shaniwarWada).toBeDefined();
-    expect(shaniwarWada?.opening_hours).toContain('09:30');
-    expect(shaniwarWada?.opening_hours).toContain('05:30');
+    expect(shaniwarWada?.opening_hours).toContain('09:00');
+    expect(shaniwarWada?.opening_hours).toContain('06:00');
   });
 
   it('resolves Raja Dinkar Kelkar Museum artifact count to verified 20,000+ (not 22,000)', () => {

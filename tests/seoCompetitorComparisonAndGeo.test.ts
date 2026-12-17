@@ -102,7 +102,7 @@ describe('Comprehensive SEO, GEO & Competitor Benchmark Verification', () => {
   });
 
   describe('4. Sitemap and Robots Optimization', () => {
-    it('verifies sitemap includes /sinhagad and GeoJSON endpoint', async () => {
+    it('verifies sitemap includes /sinhagad and /destinations without raw GeoJSON', async () => {
       const sitemapEntries = await sitemap();
       const urls = sitemapEntries.map((e) => e.url);
 
@@ -110,7 +110,7 @@ describe('Comprehensive SEO, GEO & Competitor Benchmark Verification', () => {
       expect(urls).toContain(`${baseUrl}/sinhagad`);
       expect(urls).toContain(`${baseUrl}/experience/sinhagad`);
       expect(urls).toContain(`${baseUrl}/destinations`);
-      expect(urls).toContain(`${baseUrl}/geo/pune-destinations.geojson`);
+      expect(urls).not.toContain(`${baseUrl}/geo/pune-destinations.geojson`);
     });
 
     it('verifies robots explicitly allows /sinhagad and /geo/', () => {
