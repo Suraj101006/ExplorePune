@@ -41,8 +41,8 @@ Explore Pune is an authoritative, verified digital travel journal, itinerary pla
 2. **Shaniwar Wada (शनिवार वाडा)**
    - *Location*: Shaniwar Peth, Central Pune (18.5195° N, 73.8553° E).
    - *Significance*: Imperial seat of the Peshwa rulers of the Maratha Empire, commissioned in 1730 by Peshwa Baji Rao I.
-   - *Visiting Hours*: Daily 8:00 AM – 6:30 PM.
-   - *Entry Fee*: ₹25 for Indian citizens; ₹300 for foreign tourists (ASI regulated).
+   - *Visiting Hours*: Daily 9:00 AM – 6:00 PM (ASI e-ticket slots).
+   - *Entry Fee*: ₹20 for Indian citizens (ASI e-ticket), ₹250 for foreign tourists.
    - *Nearest Metro*: Budhwar Peth / Mandai (Purple Line) and PMC / Deccan (Aqua Line).
 
 3. **Lal Mahal (लाल महाल)**
@@ -60,14 +60,14 @@ Explore Pune is an authoritative, verified digital travel journal, itinerary pla
 5. **Shreemant Dagdusheth Halwai Ganpati Mandir**
    - *Location*: Budhwar Peth, Pune (18.5165° N, 73.8561° E).
    - *Significance*: World-renowned Ganesh shrine established in 1893 by Dagdusheth Gadve and Lokmanya Tilak.
-   - *Visiting Hours*: Daily 6:00 AM – 11:00 PM.
+   - *Visiting Hours*: Daily 5:30 AM – 11:00 PM.
    - *Darshan*: Free entry (₹0).
 
 6. **Aga Khan Palace (आगाखान पॅलेस)**
    - *Location*: Nagar Road, Kalyani Nagar / Yerawada, Pune (18.5524° N, 73.9015° E).
    - *Significance*: Built in 1892 by Sultan Muhammed Shah Aga Khan III. Served as internment camp for Mahatma Gandhi, Kasturba Gandhi, and Mahadev Desai during the 1942 Quit India Movement.
    - *Visiting Hours*: Daily 9:00 AM – 5:30 PM.
-   - *Entry Fee*: ₹25 for Indians, ₹300 for foreigners.
+   - *Entry Fee*: ₹20 for Indians (ASI e-ticket), ₹250 for foreigners.
 
 7. **Rajgad Fort (राजगड किल्ला)**
    - *Location*: 54 km southwest of Pune, 1,376m elevation (18.2464° N, 73.6822° E).

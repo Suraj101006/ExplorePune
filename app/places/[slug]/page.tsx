@@ -5,6 +5,7 @@ import { collection, query, where, limit, getDocs } from 'firebase/firestore';
 import { ALL_STRUCTURED_PLACES } from '@/lib/chatKnowledgeEngine';
 import { getCachedPlacesData } from '@/lib/serverPlaces';
 import { getDestinationLiveStatus } from '@/lib/liveStatusService';
+import { parseOpeningHoursRange } from '@/lib/operatingHours';
 
 export const revalidate = 3600;
 
@@ -310,22 +311,27 @@ export default async function PlaceDetailPage({
       availability: 'https://schema.org/InStock',
       url: canonicalUrl,
     },
-    openingHoursSpecification:
-      place.place_hours && place.place_hours.length > 0
-        ? place.place_hours.map((h: any) => ({
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-            opens: h.opens_at || '06:00',
-            closes: h.closes_at || '18:00',
-          }))
-        : [
-            {
-              '@type': 'OpeningHoursSpecification',
-              dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-              opens: '06:00',
-              closes: '18:00',
-            },
-          ],
+    openingHoursSpecification: (() => {
+      if (place.place_hours && place.place_hours.length > 0) {
+        return place.place_hours.map((h: any) => ({
+          '@type': 'OpeningHoursSpecification',
+          dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+          opens: h.opens_at || '06:00',
+          closes: h.closes_at || '18:00',
+        }));
+      }
+      const parsed = parseOpeningHoursRange(place.opening_hours);
+      const toHhMm = (mins: number) =>
+        `${String(Math.floor(mins / 60)).padStart(2, '0')}:${String(mins % 60).padStart(2, '0')}`;
+      return [
+        {
+          '@type': 'OpeningHoursSpecification',
+          dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+          opens: parsed.opensMinuteOfDay !== undefined ? toHhMm(parsed.opensMinuteOfDay) : '06:00',
+          closes: parsed.closesMinuteOfDay !== undefined ? toHhMm(parsed.closesMinuteOfDay) : '18:00',
+        },
+      ];
+    })(),
   };
 
   const { places: pool } = await getCachedPlacesData();

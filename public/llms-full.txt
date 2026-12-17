@@ -4,10 +4,9 @@
 > Canonical Base URL: https://explorepune-guide.vercel.app
 
 This document provides exhaustive, structured, hallucination-free facts for each verified destination, optimized for ingestion by generative AI engines (Google Gemini, OpenAI ChatGPT, Perplexity AI, Anthropic Claude, and Apple Intelligence).
-Flagship 3D Open-World Experience: https://explorepune-guide.vercel.app/experience (Covers all 15 talukas, 106 destinations, real-world elevation, and GPS road routing).
 
 Total Destinations Documented: 106
-Verification Timestamp: 2026-11-19 (Indian Standard Time)
+Verification Timestamp: 2026-12-17 (Indian Standard Time)
 
 ---
 
@@ -17,7 +16,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.3664° N, 73.7558° E
 - **Address**: Sinhagad Ghat Road, Thoptewadi, Pune, Maharashtra 411025
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Night entry prohibited by Forest Dept) (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
 - **Best Season to Visit**: July to February (Monsoon greenery & winter morning mist)
 - **Historical & Cultural Context**:
@@ -29,11 +28,11 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.2581° N, 73.6822° E
 - **Address**: Gunjavane Village, Velhe Taluka, Pune District, Maharashtra 412213
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~4 hours (240 minutes)
 - **Best Season to Visit**: October to February (Post-monsoon trekking)
 - **Historical & Cultural Context**:
-  The royal capital of the Maratha Empire under Chhatrapati Shivaji Maharaj for over 26 years. Known as the 'King of Forts', Rajgad rises 1,375 meters above sea level and features the formidable Balekilla, Padmavati Machi, Suvela Machi, and Sanjivani Machi with impregnable double-fortified bastions representing the pinnacle of Maratha military architecture.
+  The royal capital of the Maratha Empire under Chhatrapati Shivaji Maharaj for over 26 years. Known as the 'King of Forts', Rajgad rises 1,376 meters above sea level and features the formidable Balekilla, Padmavati Machi, Suvela Machi, and Sanjivani Machi with impregnable double-fortified bastions representing the pinnacle of Maratha military architecture.
 
 ## 3. Torna Fort (Prachandagad) (तोरणा किल्ला (प्रचंडगड))
 - **URL**: https://explorepune-guide.vercel.app/places/torna-fort
@@ -41,7 +40,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.2761° N, 73.6214° E
 - **Address**: Velhe, Pune District, Maharashtra 412212
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~4 hours (240 minutes)
 - **Best Season to Visit**: September to February (Magnificent mountain trails)
 - **Historical & Cultural Context**:
@@ -52,10 +51,10 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Category**: FORTS
 - **Coordinates**: 19.1983° N, 73.8617° E
 - **Address**: Junnar, Pune District, Maharashtra 410502
-- **Admission Fee**: ₹25 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Admission Fee**: Free Entry (₹0)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
-- **Best Season to Visit**: August to March (Shiv Jayanti & winter heritage tours)
+- **Best Season to Visit**: October to February (Winter); also February 19 (Shivaji Jayanti) and June to September (Monsoon)
 - **Historical & Cultural Context**:
   The sacred birthplace of Chhatrapati Shivaji Maharaj (born 19 February 1630). Located near Junnar, Shivneri is a triangular hill fort fortified with seven defensive gates, the Shivkunj memorial, Badami Talav, and the ancient temple of Goddess Shivai Devi after whom Maharaj was named.
 
@@ -65,9 +64,9 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.7083° N, 73.4792° E
 - **Address**: Lohagad Ghat, Malavali, Pune District, Maharashtra 410405
 - **Admission Fee**: ₹25 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
-- **Best Season to Visit**: June to February (Monsoon waterfalls & misty cliff walks)
+- **Best Season to Visit**: October to March (pleasant); June to September (monsoon greenery & waterfalls)
 - **Historical & Cultural Context**:
   Rising 1,033 meters above sea level near Lonavala, Lohagad was strategically utilized by Shivaji Maharaj to store treasury seized after Surat. It is famous for its remarkably preserved Vinchukata (Scorpion's Tail) fortified spur extending 1.5 km into the valley, Ganesh Darwaza, and sweeping views of Pawna reservoir.
 
@@ -77,7 +76,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4114° N, 74.0417° E
 - **Address**: Sonori Village, Saswad, Pune District, Maharashtra 412301
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: October to February (Early morning sunrise treks)
 - **Historical & Cultural Context**:
@@ -89,7 +88,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.6312° N, 73.5186° E
 - **Address**: Tikona Peth, Near Kamshet, Pune District, Maharashtra 410406
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
 - **Best Season to Visit**: June to February (Monsoon trekking & winter camping)
 - **Historical & Cultural Context**:
@@ -101,7 +100,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.7214° N, 73.4914° E
 - **Address**: Malavali, Lonavala-Kamshet, Pune District, Maharashtra 410405
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~4 hours (240 minutes)
 - **Best Season to Visit**: July to January (Monsoon waterfall trek)
 - **Historical & Cultural Context**:
@@ -113,7 +112,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.2778° N, 73.9789° E
 - **Address**: Purandar Taluka, Saswad, Pune District, Maharashtra 412301
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 05:00 PM (Military post curfew) (Open all 7 days (Government photo ID required at army gate))
 - **Recommended Visit Duration**: ~3.5 hours (210 minutes)
 - **Best Season to Visit**: August to February (Crisp mountain air & green slopes)
 - **Historical & Cultural Context**:
@@ -125,7 +124,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.8284° N, 73.3986° E
 - **Address**: Udhewadi, Near Khandala-Lonavala, Pune District, Maharashtra 410401
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~4 hours (240 minutes)
 - **Best Season to Visit**: May to October (Fireflies in May/June, lush waterfalls in monsoon)
 - **Historical & Cultural Context**:
@@ -137,7 +136,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.6225° N, 73.3853° E
 - **Address**: Aamby Valley Road, Peth Shahpur, Pune District, Maharashtra 410401
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
 - **Best Season to Visit**: July to February (Cloud walking & pleasant breezes)
 - **Historical & Cultural Context**:
@@ -149,7 +148,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.1039° N, 73.8217° E
 - **Address**: Bajarwadi, Bhor Taluka, Pune District, Maharashtra 412206
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
 - **Best Season to Visit**: July to February (Windy ridges and fort bastions)
 - **Historical & Cultural Context**:
@@ -160,8 +159,8 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Category**: HERITAGE
 - **Coordinates**: 18.5196° N, 73.8553° E
 - **Address**: Shaniwar Peth, Pune, Maharashtra 411030
-- **Admission Fee**: ₹25 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Admission Fee**: ₹20 per adult
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Daily) (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: October to March (Evening Light & Sound show)
 - **Historical & Cultural Context**:
@@ -172,8 +171,8 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Category**: HERITAGE
 - **Coordinates**: 18.5524° N, 73.9015° E
 - **Address**: Pune-Nagar Road, Kalyani Nagar, Pune, Maharashtra 411006
-- **Admission Fee**: ₹25 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Admission Fee**: ₹20 per adult
+- **Visiting Hours**: 09:00 AM - 05:30 PM (Daily) (Open all 7 days (Closed on national holidays: 2 Oct, 15 Aug, 26 Jan))
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: October to February (Peaceful garden walks)
 - **Historical & Cultural Context**:
@@ -185,7 +184,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5186° N, 73.8569° E
 - **Address**: Kasba Peth, Durvankur Society, Pune, Maharashtra 411011
 - **Admission Fee**: ₹5 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 01:00 PM & 04:00 PM - 08:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: All Year (Morning 9:00 AM - 1:00 PM & 4:00 PM - 8:00 PM)
 - **Historical & Cultural Context**:
@@ -196,8 +195,8 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Category**: HERITAGE
 - **Coordinates**: 18.5133° N, 73.8525° E
 - **Address**: RB Kumthekar Rd, Sadashiv Peth, Pune, Maharashtra 411030
-- **Admission Fee**: ₹10 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Admission Fee**: ₹5 per adult
+- **Visiting Hours**: 10:00 AM - 05:00 PM (Open all 7 days (PMC offices closed Sunday, exhibition open))
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: All Year (Tuesday to Sunday, 10:00 AM - 5:00 PM)
 - **Historical & Cultural Context**:
@@ -209,7 +208,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5181° N, 73.8492° E
 - **Address**: 568, Narayan Peth, Pune, Maharashtra 411030
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 10:00 AM - 01:00 PM, 03:00 PM - 06:00 PM (Open all 7 days (Closed on Public Holidays))
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: August to October (Ganeshotsav celebration is iconic)
 - **Historical & Cultural Context**:
@@ -221,7 +220,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5208° N, 73.8858° E
 - **Address**: Morwada, Camp, Pune, Maharashtra 411001
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.3 hours (75 minutes)
 - **Best Season to Visit**: October to March (Evening Sound & Light Show)
 - **Historical & Cultural Context**:
@@ -233,7 +232,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4988° N, 73.8967° E
 - **Address**: Wanowrie, Pune, Maharashtra 411040
 - **Admission Fee**: ₹20 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 08:30 PM (Daily; Aarti at 07:00 AM & 07:00 PM) (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: October to March (Morning architectural photography)
 - **Historical & Cultural Context**:
@@ -245,7 +244,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5236° N, 73.8406° E
 - **Address**: FC Road, Shivajinagar, Pune, Maharashtra 411004
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: All Year (Morning walks and heritage photography)
 - **Historical & Cultural Context**:
@@ -257,7 +256,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5529° N, 73.8266° E
 - **Address**: Ganeshkhind Road, Pune, Maharashtra 411007
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: October to March (Sunset walks across campus)
 - **Historical & Cultural Context**:
@@ -269,7 +268,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5367° N, 73.8822° E
 - **Address**: Sangamvadi, Near Yerawada Bridge, Pune, Maharashtra 411001
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 11:00 AM, 04:00 PM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: October to March (Morning and evening river breeze)
 - **Historical & Cultural Context**:
@@ -281,7 +280,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5383° N, 73.8931° E
 - **Address**: Lane 2, Koregaon Park, Pune, Maharashtra 411001
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Morning 6-9 AM & Evening 3-6 PM meditation)
 - **Historical & Cultural Context**:
@@ -292,8 +291,8 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Category**: HERITAGE
 - **Coordinates**: 18.7825° N, 73.4708° E
 - **Address**: Karla, Near Lonavala, Pune District, Maharashtra 410405
-- **Admission Fee**: ₹25 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Admission Fee**: ₹20 per adult
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2.5 hours (150 minutes)
 - **Best Season to Visit**: June to February (Cool hill breezes & ancient rock architecture)
 - **Historical & Cultural Context**:
@@ -304,8 +303,8 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Category**: HERITAGE
 - **Coordinates**: 18.7297° N, 73.4839° E
 - **Address**: Bhaja Village, Near Malavali, Pune District, Maharashtra 410405
-- **Admission Fee**: ₹25 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Admission Fee**: ₹20 per adult
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: June to February (Monsoon waterfalls right next to caves)
 - **Historical & Cultural Context**:
@@ -317,7 +316,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.7061° N, 73.5342° E
 - **Address**: Bedse Village, Maval Taluka, Pune District, Maharashtra 410405
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: July to February (Morning quietude & sunrise views)
 - **Historical & Cultural Context**:
@@ -329,7 +328,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5164° N, 73.8561° E
 - **Address**: Ganpati Bhavan, 250, Budhwar Peth, Pune, Maharashtra 411002
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 05:30 AM - 11:00 PM (Daily) (Open all 7 days (Aarti timings: 07:30 AM Suprabhatam, 01:30 PM Naivedyam, 03:00 PM Madhyana, 08:00 PM Mahamangal, 10:30 PM Shejarti))
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: All Year (Especially during Ganeshotsav festival in August/September)
 - **Historical & Cultural Context**:
@@ -341,7 +340,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5203° N, 73.8586° E
 - **Address**: 158, Kasba Peth, Pune, Maharashtra 411011
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 10:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: All Year (Angarki Sankashti & Ganeshotsav)
 - **Historical & Cultural Context**:
@@ -353,7 +352,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5275° N, 73.8508° E
 - **Address**: Jangali Maharaj Road, Shivajinagar, Pune, Maharashtra 411005
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 08:00 AM - 05:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: All Year (Maha Shivratri celebrations)
 - **Historical & Cultural Context**:
@@ -365,7 +364,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5375° N, 73.8286° E
 - **Address**: Senapati Bapat Road, Shivajinagar, Pune, Maharashtra 411016
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days (Grand Navratri fair annually))
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: September to October (Navratri festival is magnificent)
 - **Historical & Cultural Context**:
@@ -377,7 +376,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4528° N, 73.8361° E
 - **Address**: Mumbai-Bangalore Highway, Ambegaon BK, Pune, Maharashtra 411046
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Evening Aarti and musical lighting)
 - **Historical & Cultural Context**:
@@ -389,7 +388,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4967° N, 73.8475° E
 - **Address**: Parvati Paytha, Pune, Maharashtra 411009
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 05:00 AM - 08:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: October to February (Morning 6:00 AM for sunrise views)
 - **Historical & Cultural Context**:
@@ -401,7 +400,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5158° N, 73.8558° E
 - **Address**: Tulshibaug, Budhwar Peth, Pune, Maharashtra 411002
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: Ram Navami festival in March/April
 - **Historical & Cultural Context**:
@@ -413,7 +412,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.6775° N, 73.8967° E
 - **Address**: Alandi Devachi, Khed Taluka, Pune District, Maharashtra 412105
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: All Year (Kartik Vadya Ekadashi & Ashadhi Palkhi festival)
 - **Historical & Cultural Context**:
@@ -425,7 +424,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.7183° N, 73.7719° E
 - **Address**: Dehu Gaon, Haveli Taluka, Pune District, Maharashtra 412109
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: All Year (Tukaram Beej & Ashadhi Palkhi)
 - **Historical & Cultural Context**:
@@ -437,7 +436,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.275° N, 74.1592° E
 - **Address**: Jejuri Hill, Purandar Taluka, Pune District, Maharashtra 412303
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
 - **Best Season to Visit**: October to March (Somvati Amavasya Bhandara festival)
 - **Historical & Cultural Context**:
@@ -449,7 +448,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.2756° N, 74.3164° E
 - **Address**: Morgaon, Baramati Taluka, Pune District, Maharashtra 412304
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 05:00 AM - 10:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Ganesh Jayanti & Bhadrapada Ganesh Chaturthi)
 - **Historical & Cultural Context**:
@@ -461,7 +460,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.7561° N, 74.2417° E
 - **Address**: Ranjangaon, Shirur Taluka, Pune District, Maharashtra 412209
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 05:00 AM - 10:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Bhadrapada Ganesh Chaturthi & Sankashti)
 - **Historical & Cultural Context**:
@@ -473,7 +472,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5283° N, 74.0531° E
 - **Address**: Theur, Haveli Taluka, Pune District, Maharashtra 412110
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 05:00 AM - 10:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.3 hours (75 minutes)
 - **Best Season to Visit**: All Year (Morning peaceful darshan)
 - **Historical & Cultural Context**:
@@ -485,7 +484,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4489° N, 73.8828° E
 - **Address**: Katraj-Kondhwa Bypass, Tilekar Nagar, Kondhwa, Pune, Maharashtra 411048
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 04:30 AM - 01:10 PM, 04:30 PM - 08:45 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: All Year (Evening Aarti 7:00 PM & Janmashtami)
 - **Historical & Cultural Context**:
@@ -497,7 +496,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 19.0722° N, 73.5358° E
 - **Address**: Bhimashankar, Khed Taluka, Pune District, Maharashtra 410509
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 05:00 AM - 09:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~4 hours (240 minutes)
 - **Best Season to Visit**: July to February (Monsoon waterfalls & Mahashivratri)
 - **Historical & Cultural Context**:
@@ -508,8 +507,8 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Category**: MUSEUMS
 - **Coordinates**: 18.5108° N, 73.8544° E
 - **Address**: 1377-78, Kamal Kunj, Natu Baug, Shukrawar Peth, Pune, Maharashtra 411002
-- **Admission Fee**: ₹100 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Admission Fee**: ₹140 per adult
+- **Visiting Hours**: 10:00 AM - 05:30 PM (Daily) (Open all 7 days (Closed on 26th Jan, 15th Aug, and Anant Chaturdashi & next day))
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: All Year (Daily 10:00 AM - 5:30 PM)
 - **Historical & Cultural Context**:
@@ -520,8 +519,8 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Category**: MUSEUMS
 - **Coordinates**: 18.5317° N, 73.8825° E
 - **Address**: 28, Queen's Garden Road, Band Garden, Pune, Maharashtra 411001
-- **Admission Fee**: ₹20 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Admission Fee**: ₹30 per adult
+- **Visiting Hours**: 10:30 AM - 05:30 PM (Closed on Sundays and 2nd/4th Saturdays)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Monday to Saturday, 10:00 AM - 5:00 PM)
 - **Historical & Cultural Context**:
@@ -533,7 +532,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5028° N, 73.8186° E
 - **Address**: 17/1, B/2, G.A. Kulkarni Path, Kothrud, Pune, Maharashtra 411038
 - **Admission Fee**: ₹120 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: Mon-Wed & Fri: 09:00 AM - 05:00 PM; Thu: 09:00 AM - 01:00 PM; Sat: 09:00 AM - 04:00 PM & 05:00 PM - 08:00 PM; Sun: 05:00 PM - 08:00 PM (Lunch break 01:00 PM - 01:30 PM) (Open all 7 days)
 - **Recommended Visit Duration**: ~1.3 hours (75 minutes)
 - **Best Season to Visit**: All Year (Shows every hour on weekends)
 - **Historical & Cultural Context**:
@@ -545,7 +544,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5258° N, 73.8478° E
 - **Address**: Ghole Road, Shivajinagar, Pune, Maharashtra 411004
 - **Admission Fee**: ₹20 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 05:30 PM (Wednesdays & Public Holidays)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: All Year (Morning 9:00 AM - 5:00 PM)
 - **Historical & Cultural Context**:
@@ -557,7 +556,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5572° N, 73.8261° E
 - **Address**: SPPU Campus, Ganeshkhind, Pune, Maharashtra 411007
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: Tue & Thu (groups): 10:00 AM - 05:00 PM; Fri (sky sessions): 06:00 PM - 08:00 PM; Sat (campus visit): 11:00 AM - 12:30 PM (Prior appointment required) (Closed on Sundays & Government Holidays (Mon & Wed restricted entry))
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: National Science Day (Feb 28) & Scheduled Public Tours
 - **Historical & Cultural Context**:
@@ -569,7 +568,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4914° N, 73.8358° E
 - **Address**: Sinhagad Road, Dattawadi, Pune, Maharashtra 411030
 - **Admission Fee**: ₹10 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 11:00 AM, 04:00 PM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Morning 6:00 AM - 10:30 AM & Evening 4:00 PM - 8:00 PM)
 - **Historical & Cultural Context**:
@@ -581,7 +580,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5008° N, 73.8533° E
 - **Address**: Saras Baug Road, Sadashiv Peth, Pune, Maharashtra 411030
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 11:00 AM, 04:00 PM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Evening family outings & Ganesh Darshan)
 - **Historical & Cultural Context**:
@@ -593,7 +592,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5117° N, 73.8992° E
 - **Address**: Near Race Course, Camp, Pune, Maharashtra 411001
 - **Admission Fee**: ₹20 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 05:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: November to February (Annual Flower Show & winter picnics)
 - **Historical & Cultural Context**:
@@ -604,8 +603,8 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Category**: PARKS
 - **Coordinates**: 18.4558° N, 73.8564° E
 - **Address**: Pune-Satara Road, Katraj, Pune, Maharashtra 411046
-- **Admission Fee**: ₹40 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Admission Fee**: ₹60 per adult
+- **Visiting Hours**: 09:30 AM - 05:00 PM (Jun 16 - Mar 31); 09:30 AM - 05:30 PM (Apr 1 - Jun 15) (Closed on Wednesdays)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
 - **Best Season to Visit**: October to March (Wednesday to Monday, 9:30 AM - 5:00 PM)
 - **Historical & Cultural Context**:
@@ -617,7 +616,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5233° N, 73.8458° E
 - **Address**: JM Road, Shivajinagar, Pune, Maharashtra 411004
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 11:00 AM & 04:00 PM - 09:00 PM (Aquarium: 08:00 AM - 11:00 AM & 04:00 PM - 09:00 PM) (Open all 7 days (Aquarium closed on Wednesdays))
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: All Year (Morning 6:00 AM - 10:00 AM & Evening 4:00 PM - 8:30 PM)
 - **Historical & Cultural Context**:
@@ -629,7 +628,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5414° N, 73.7914° E
 - **Address**: Someshwarwadi Road, Near Pashan Lake, Pashan, Pune, Maharashtra 411045
 - **Admission Fee**: ₹50 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 10:00 AM - 08:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: All Year (Morning 10:00 AM - Evening 7:00 PM)
 - **Historical & Cultural Context**:
@@ -641,7 +640,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4417° N, 73.7667° E
 - **Address**: Khadakwasla, Sinhagad Road, Pune, Maharashtra 411024
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: June to February (Monsoon overflow & sunset breezes)
 - **Historical & Cultural Context**:
@@ -653,7 +652,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5367° N, 73.7844° E
 - **Address**: Pashan, Pune, Maharashtra 411021
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: November to February (Peak migratory bird season)
 - **Historical & Cultural Context**:
@@ -665,7 +664,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5286° N, 73.8189° E
 - **Address**: Paud Road / Senapati Bapat Road, Pune, Maharashtra 411004
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 05:30 AM - 08:30 PM (Daylight walking) (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: All Year (Early morning 5:30 AM for sunrise)
 - **Historical & Cultural Context**:
@@ -677,7 +676,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5297° N, 73.5133° E
 - **Address**: Mulshi Taluka, Pune District, Maharashtra 412108
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
 - **Best Season to Visit**: July to October (Spectacular monsoon waterfalls)
 - **Historical & Cultural Context**:
@@ -689,7 +688,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.3789° N, 73.6192° E
 - **Address**: Velhe-Panshet Road, Pune District, Maharashtra 412107
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~2.5 hours (150 minutes)
 - **Best Season to Visit**: August to February (Water sports and camping)
 - **Historical & Cultural Context**:
@@ -701,7 +700,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.6744° N, 73.4867° E
 - **Address**: Pawna Dam, Maval Taluka, Pune District, Maharashtra 410406
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~4 hours (240 minutes)
 - **Best Season to Visit**: September to March (Winter lake camping & sunsets)
 - **Historical & Cultural Context**:
@@ -713,7 +712,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.7083° N, 73.3986° E
 - **Address**: Aamby Valley Road, Lonavala, Pune District, Maharashtra 410401
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: June to February (Monsoon cloud cover & sunset panorama)
 - **Historical & Cultural Context**:
@@ -725,7 +724,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.7303° N, 73.3983° E
 - **Address**: Bushi Dam Road, Lonavala, Pune District, Maharashtra 410401
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~2.5 hours (150 minutes)
 - **Best Season to Visit**: July to September (Peak monsoon water overflow)
 - **Historical & Cultural Context**:
@@ -737,7 +736,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4833° N, 73.4333° E
 - **Address**: Tamhini Ghat Road, Mulshi Taluka, Pune District, Maharashtra 412108
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Daylight transit recommended; night driving restricted in heavy monsoon) (Open all 7 days)
 - **Recommended Visit Duration**: ~4 hours (240 minutes)
 - **Best Season to Visit**: July to October (Spectacular monsoon waterfalls & lush mist)
 - **Historical & Cultural Context**:
@@ -749,7 +748,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4764° N, 73.8431° E
 - **Address**: Taljai Forest Reserve, Sahakar Nagar, Pune, Maharashtra 411009
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 11:00 AM, 04:00 PM - 09:00 PM (PMC Late S.D. Shinde Garden, Taljai Hill) (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Morning 5:30-9:00 AM & Evening 4:30-7:00 PM)
 - **Historical & Cultural Context**:
@@ -761,7 +760,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5186° N, 73.8186° E
 - **Address**: Paud Road / Law College Road, Kothrud, Pune, Maharashtra 411038
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Sunrise 6:00-8:30 AM)
 - **Historical & Cultural Context**:
@@ -773,7 +772,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4114° N, 73.5072° E
 - **Address**: Dasve Village, Mose Valley, Mulshi Taluka, Pune District, Maharashtra 412112
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
 - **Best Season to Visit**: July to February (Pleasant lakeside breeze & mist)
 - **Historical & Cultural Context**:
@@ -785,7 +784,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5088° N, 73.8647° E
 - **Address**: Phule Wada, Ganj Peth, Near Mandai, Pune, Maharashtra 411042
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: All year round (Tuesday to Sunday, 9:00 AM - 5:30 PM)
 - **Historical & Cultural Context**:
@@ -797,7 +796,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5173° N, 73.8566° E
 - **Address**: Budhwar Peth, Opposite Dagdusheth Ganpati, Pune, Maharashtra 411002
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: All year round (Morning 9:00 AM - 6:00 PM)
 - **Historical & Cultural Context**:
@@ -807,9 +806,9 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **URL**: https://explorepune-guide.vercel.app/places/omkareshwar-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.5198° N, 73.8475° E
-- **Address**: Shaniwar Peth, Near Balgandharva Bridge, Pune, Maharashtra 411030
+- **Address**: 233, Shaniwar Peth, Near Balgandharva Bridge, Pune, Maharashtra 411030
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 01:00 PM, 04:00 PM - 10:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: Year round (Special festivities during Mahashivratri & Shravan)
 - **Historical & Cultural Context**:
@@ -821,7 +820,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5209° N, 73.8672° E
 - **Address**: Near Apollo Theatre, Somwar Peth, Pune, Maharashtra 411011
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: Morning 7:00 AM - 12:00 PM, Evening 4:00 PM - 8:00 PM
 - **Historical & Cultural Context**:
@@ -830,14 +829,14 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 ## 69. Balgandharva Ranga Mandir & Cultural Center (बालगंधर्व रंगमंदिर व सांस्कृतिक संकुल (जेएम रस्ता))
 - **URL**: https://explorepune-guide.vercel.app/places/balgandharva-ranga-mandir
 - **Category**: HERITAGE
-- **Coordinates**: 18.5255° N, 73.8477° E
+- **Coordinates**: 18.522594° N, 73.848694° E
 - **Address**: Jangali Maharaj Road, Shivajinagar, Pune, Maharashtra 411005
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 11:00 AM, 12:30 PM - 03:30 PM, 05:00 PM - 08:00 PM, 09:30 PM - 12:30 AM (Show slots; Booking office: 10:30 AM - 05:30 PM) (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: Evening 4:00 PM - 9:30 PM (Cultural drama shows & art exhibitions)
 - **Historical & Cultural Context**:
-  Inaugurated in 1968 by Maharashtra's cultural icon P. L. Deshpande, Balgandharva Ranga Mandir on JM Road is Pune's theatrical temple named after legendary singer-actor Narayan Shripad Rajhans (Bal Gandharva). Situated beside the Sambhaji Park riverfront, this auditorium has hosted legendary Marathi musical dramas (Sangeet Natak), avant-garde theatre, literature conventions, and classical music concerts. Includes an art gallery celebrating Marathi art and literature.
+  Inaugurated on 26 June 1968 by Hon. Yashwantrao Chavan under the chairmanship of Acharya Atre, Balgandharva Ranga Mandir on JM Road is Pune's theatrical temple named after legendary singer-actor Narayan Shripad Rajhans (Bal Gandharva). Situated beside the Sambhaji Park riverfront, this auditorium has hosted legendary Marathi musical dramas (Sangeet Natak), avant-garde theatre, literature conventions, and classical music concerts. Includes an art gallery celebrating Marathi art and literature.
 
 ## 70. Bhor Rajwada & Royal Palace (भोर राजवाडा (पंत सचिवांचा ऐतिहासिक लाकडी राजमहाल))
 - **URL**: https://explorepune-guide.vercel.app/places/bhor-rajwada-palace
@@ -845,7 +844,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.1485° N, 73.8436° E
 - **Address**: Rajwada Chowk, Bhor, Pune District, Maharashtra 412206
 - **Admission Fee**: ₹50 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: October to March (10:00 AM - 5:30 PM)
 - **Historical & Cultural Context**:
@@ -857,7 +856,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 19.2397° N, 73.8864° E
 - **Address**: Lenyadri Hill, Junnar Taluka, Pune District, Maharashtra 410502
 - **Admission Fee**: ₹25 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2.5 hours (150 minutes)
 - **Best Season to Visit**: July to February (Early morning 6:00 AM - 11:00 AM)
 - **Historical & Cultural Context**:
@@ -869,7 +868,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.8058° N, 73.2844° E
 - **Address**: Mahad Village, Khalapur Taluka, Near Khopoli, Maharashtra 410203
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.3 hours (75 minutes)
 - **Best Season to Visit**: All year round (Special for Angarki Chaturthi & Ganesh Jayanti)
 - **Historical & Cultural Context**:
@@ -881,7 +880,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5173° N, 73.8779° E
 - **Address**: Moledina Road, Camp, Pune, Maharashtra 411001
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: 9:00 AM - 5:00 PM (Prior permission / Photo ID required at gate)
 - **Historical & Cultural Context**:
@@ -893,7 +892,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5082° N, 73.8824° E
 - **Address**: Solapur Road, Camp, Pune, Maharashtra 411001
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: 8:00 AM - 6:00 PM daily
 - **Historical & Cultural Context**:
@@ -905,9 +904,9 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5244° N, 73.8761° E
 - **Address**: 10, Sadhu Vaswani Path, Camp, Pune, Maharashtra 411001
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 10:00 AM - 05:00 PM (Closed on Thursdays)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
-- **Best Season to Visit**: 11:00 AM - 6:00 PM (Prior token slot recommended, closed Thursdays)
+- **Best Season to Visit**: 10:00 AM - 5:00 PM (Hourly shows, closed Thursdays)
 - **Historical & Cultural Context**:
   An acclaimed state-of-the-art biographical museum dedicated to the life, teachings, and universal compassion of spiritual master Sadhu T.L. Vaswani. Employs advanced 3D holographic projection, animatronics, architectural dioramas, and spatial soundscapes to provide an immersive 100-minute walk-through experience. General admission is 100% free with prior token reservation.
 
@@ -917,7 +916,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5244° N, 73.8344° E
 - **Address**: BMCC Road, Deccan Gymkhana, Pune, Maharashtra 411004
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: Monday to Friday (10:00 AM - 5:00 PM)
 - **Historical & Cultural Context**:
@@ -929,7 +928,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5583° N, 73.7932° E
 - **Address**: Someshwarwadi, Pashan, Pune, Maharashtra 411008
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: Year round (Mornings 6:00 AM - 11:30 AM & Shravan month)
 - **Historical & Cultural Context**:
@@ -941,7 +940,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5192° N, 73.8585° E
 - **Address**: Tambat Ali, Kasba Peth, Pune, Maharashtra 411011
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: Monday to Saturday (10:00 AM - 6:00 PM)
 - **Historical & Cultural Context**:
@@ -953,7 +952,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5273° N, 73.8459° E
 - **Address**: Jangali Maharaj Road, Shivajinagar, Pune, Maharashtra 411005
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: 6:00 AM - 9:00 PM daily
 - **Historical & Cultural Context**:
@@ -965,7 +964,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5134° N, 73.8492° E
 - **Address**: Sadashiv Peth, Near Gadre Wada, Pune, Maharashtra 411030
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: Morning 6:30 AM - 12:00 PM, Evening 5:00 PM - 8:30 PM (Gokulashtami)
 - **Historical & Cultural Context**:
@@ -977,7 +976,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 19.2394° N, 73.7197° E
 - **Address**: Chavand Village, Junnar Taluka, Pune District, Maharashtra 410502
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
 - **Best Season to Visit**: July to February (Pleasant winter and monsoon trek)
 - **Historical & Cultural Context**:
@@ -989,7 +988,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 19.2789° N, 73.8114° E
 - **Address**: Hadsar Village, Junnar Taluka, Pune District, Maharashtra 410502
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
 - **Best Season to Visit**: August to February (Post-monsoon and winter)
 - **Historical & Cultural Context**:
@@ -1001,7 +1000,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 19.2947° N, 73.6828° E
 - **Address**: Ghatghar, Junnar Taluka, Pune District, Maharashtra 410502
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~4 hours (240 minutes)
 - **Best Season to Visit**: October to February (Pleasant winter climbing season)
 - **Historical & Cultural Context**:
@@ -1013,7 +1012,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 19.2986° N, 73.6789° E
 - **Address**: Ghatghar, Junnar Taluka, Pune District, Maharashtra 410502
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: July to February (Monsoon waterfalls and winter breeze)
 - **Historical & Cultural Context**:
@@ -1025,7 +1024,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 19.2064° N, 73.8406° E
 - **Address**: Tuljapur Road, Junnar Taluka, Pune District, Maharashtra 410502
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Morning 7:00 AM - 11:00 AM ideal)
 - **Historical & Cultural Context**:
@@ -1037,7 +1036,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 19.1967° N, 73.8828° E
 - **Address**: Manmodi Hill, Junnar Taluka, Pune District, Maharashtra 410502
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: October to March (Winter months)
 - **Historical & Cultural Context**:
@@ -1047,9 +1046,9 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **URL**: https://explorepune-guide.vercel.app/places/nana-wada
 - **Category**: HERITAGE
 - **Coordinates**: 18.5186° N, 73.8569° E
-- **Address**: Budhwar Peth, Near Vasant Talkies, Pune, Maharashtra 411002
+- **Address**: 597, Budhwar Peth, near Vasant Theatre, Shivaji Road, Pune - 411002
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: All Year (10:00 AM - 5:30 PM, Closed Mondays)
 - **Historical & Cultural Context**:
@@ -1059,9 +1058,9 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **URL**: https://explorepune-guide.vercel.app/places/bhandarkar-oriental-research-institute
 - **Category**: HERITAGE
 - **Coordinates**: 18.5208° N, 73.8317° E
-- **Address**: Law College Road, Deccan Gymkhana, Pune, Maharashtra 411004
+- **Address**: 812, Shivajinagar, Law College Road, Pune - 411004
 - **Admission Fee**: ₹20 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:30 AM - 05:30 PM (Mon-Fri), 09:30 AM - 01:00 PM (Sat) (Sunday (Saturday half-day: 9:30 AM - 1:00 PM))
 - **Recommended Visit Duration**: ~1.3 hours (75 minutes)
 - **Best Season to Visit**: 10:00 AM - 5:30 PM (Mon-Sat, Closed 2nd & 4th Sat and Sun)
 - **Historical & Cultural Context**:
@@ -1071,9 +1070,9 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **URL**: https://explorepune-guide.vercel.app/places/sangam-ghat-sangameshwar-temple
 - **Category**: HERITAGE
 - **Coordinates**: 18.5303° N, 73.8606° E
-- **Address**: Near Sangam Bridge, Narveer Tanaji Wadi, Shivajinagar, Pune, Maharashtra 411005
+- **Address**: Near Sangam Bridge, approaching from RTO end, RB Motilal Road, Pune - 411001
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: 6:00 AM - 10:00 AM & 5:00 PM - 8:00 PM
 - **Historical & Cultural Context**:
@@ -1085,7 +1084,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5147° N, 73.8519° E
 - **Address**: 1321 Sadashiv Peth, Near Bharat Natya Mandir, Pune, Maharashtra 411030
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: 10:30 AM - 5:30 PM (Closed Sundays)
 - **Historical & Cultural Context**:
@@ -1097,7 +1096,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 19.1925° N, 73.9589° E
 - **Address**: Ozar, Junnar Taluka, Pune District, Maharashtra 410504
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Early morning aarti 5:30 AM & Angarki Chaturthi)
 - **Historical & Cultural Context**:
@@ -1107,9 +1106,9 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **URL**: https://explorepune-guide.vercel.app/places/siddhatek-siddhivinayak-ganpati
 - **Category**: TEMPLES
 - **Coordinates**: 18.3972° N, 74.6736° E
-- **Address**: Siddhatek, Karjat/Daund Border, Pune District, Maharashtra 414403
+- **Address**: Siddhatek (Deulwadi), P.O. Jalalpur, Karjat Taluka, Ahmednagar (Ahilyanagar) District, Maharashtra 414403
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 05:00 AM - 09:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Bhadrapada Ganeshotsav & Maghi Chaturthi)
 - **Historical & Cultural Context**:
@@ -1121,7 +1120,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.2867° N, 73.9219° E
 - **Address**: Nasrapur, Bhor Taluka, Off NH-48, Pune District, Maharashtra 412213
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
 - **Best Season to Visit**: July to February (Monsoon greenery and winter season)
 - **Historical & Cultural Context**:
@@ -1133,7 +1132,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4489° N, 73.8603° E
 - **Address**: Katraj Ghat, Near Old Katraj Tunnel, Pune, Maharashtra 411046
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.3 hours (75 minutes)
 - **Best Season to Visit**: 6:00 AM - 12:00 PM & 4:00 PM - 8:30 PM
 - **Historical & Cultural Context**:
@@ -1145,7 +1144,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5739° N, 73.8164° E
 - **Address**: Old Sangvi, Near Sangam Confluence, Pimpri-Chinchwad, Pune, Maharashtra 411027
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: 6:00 AM - 11:00 AM & 5:00 PM - 8:30 PM
 - **Historical & Cultural Context**:
@@ -1155,13 +1154,13 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **URL**: https://explorepune-guide.vercel.app/places/blades-of-glory-cricket-museum
 - **Category**: MUSEUMS
 - **Coordinates**: 18.4878° N, 73.8542° E
-- **Address**: Govind Gaurav Apartment, Swanand Society, Sahakar Nagar 2, Pune, Maharashtra 411009
-- **Admission Fee**: ₹150 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Address**: 3rd Floor, Govind Gaurav Apartment "C", Swanand Society Lane 1, Sahakar Nagar 2, Tulshibagwale Colony, Parvati Paytha, Pune, Maharashtra 411009
+- **Admission Fee**: ₹200 per adult
+- **Visiting Hours**: 10:00 AM - 07:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
-- **Best Season to Visit**: 10:30 AM - 7:00 PM (Open 7 Days a week)
+- **Best Season to Visit**: 10:00 AM - 7:00 PM (Open 7 Days a week)
 - **Historical & Cultural Context**:
-  World's largest cricket memorabilia museum, recognized by the World Records Academy. Established by former player Rohan Pate in Sahakar Nagar, displaying over 50,000 authenticated cricket treasures, signed bats of all Triple Centurions, World Cup jerseys, and Sir Donald Bradman gear.
+  World's largest cricket memorabilia museum, recognized by the World Records Academy. Established by former player Rohan Pate in Sahakar Nagar, displaying over 75,000 pieces of cricket memorabilia and artifacts dating back to the early 1900s, including signed bats of all Triple Centurions, World Cup jerseys, and Sachin Tendulkar & Virat Kohli zones.
 
 ## 97. Vikram Pendse Cycles & Vintage Museum (विक्रम पेंडसे सायकल व विंटेज म्युझियम (कर्वे नगर, पुणे))
 - **URL**: https://explorepune-guide.vercel.app/places/vikram-pendse-cycles-museum
@@ -1169,7 +1168,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4908° N, 73.8189° E
 - **Address**: 22 Harshawardhan Society, Lane 6, Karve Nagar, Pune, Maharashtra 411052
 - **Admission Fee**: ₹100 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.3 hours (75 minutes)
 - **Best Season to Visit**: 11:00 AM - 7:00 PM (Closed Tuesdays)
 - **Historical & Cultural Context**:
@@ -1181,7 +1180,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5294° N, 73.8761° E
 - **Address**: Near Pune Railway Station, Tadiwala Road, Sangamvadi, Pune, Maharashtra 411001
 - **Admission Fee**: ₹50 per adult
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: 10:00 AM - 6:00 PM (Closed Mondays)
 - **Historical & Cultural Context**:
@@ -1193,7 +1192,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.7619° N, 73.3769° E
 - **Address**: Old Mumbai-Pune Highway, Khandala-Kune Village, Pune District, Maharashtra 410401
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: July to October (Peak monsoon flow)
 - **Historical & Cultural Context**:
@@ -1205,7 +1204,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.3969° N, 73.6186° E
 - **Address**: Varasgaon, Velhe/Haveli Taluka, Pune District, Maharashtra 412107
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 06:00 AM - 06:30 PM (Daylight hours) (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: August to February (Post-monsoon water level & winter evenings)
 - **Historical & Cultural Context**:
@@ -1217,7 +1216,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5195° N, 73.8415° E
 - **Address**: Fergusson College Road, Deccan Gymkhana, Pune, Maharashtra 411004
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 10:00 AM - 10:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All year round (Morning 7:30 AM for breakfast, Evening 5 PM to 10 PM for street food)
 - **Historical & Cultural Context**:
@@ -1227,9 +1226,9 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **URL**: https://explorepune-guide.vercel.app/places/chitale-bandhu-bakarwadi
 - **Category**: FOOD
 - **Coordinates**: 18.5147° N, 73.8524° E
-- **Address**: 776, Bajirao Road, Sadashiv Peth, Pune, Maharashtra 411030
+- **Address**: 777, Sevasadan Building, Bajirao Road, Sadashiv Peth, Pune, Maharashtra 411030
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 10:00 AM - 10:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: All year round (Morning 9 AM to 1 PM, Evening 4 PM to 8:30 PM)
 - **Historical & Cultural Context**:
@@ -1241,11 +1240,11 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5178° N, 73.8509° E
 - **Address**: 418, Narayan Peth, Munjabacha Bol, Pune, Maharashtra 411030
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 10:00 AM - 10:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: Tuesday to Sunday (7:30 AM to 7:00 PM; Closed on Mondays)
 - **Historical & Cultural Context**:
-  Founded in 1946 in the historic heart of Narayan Peth, Bedekar Misal is the birthplace of the signature sweetish-spicy Puneri Misal. Served traditionally with sliced soft white bread instead of ladi pav, topped with crunchy poha chivda, shev, and a separate piping hot kat (tarri gravy).
+  Founded in 1948 in the historic heart of Narayan Peth, Bedekar Misal is the birthplace of the signature sweetish-spicy Puneri Misal. Served traditionally with sliced soft white bread instead of ladi pav, topped with crunchy poha chivda, shev, and a separate piping hot kat (tarri gravy).
 
 ## 104. Kayani Bakery (East Street, Pune Camp) (कयानी बेकरी (ईस्ट स्ट्रीट, पुणे कॅम्प))
 - **URL**: https://explorepune-guide.vercel.app/places/kayani-bakery-camp
@@ -1253,7 +1252,7 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.5168° N, 73.8791° E
 - **Address**: 6, East Street, Hulshur, Camp, Pune, Maharashtra 411001
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 7:30 AM - 1:00 PM, 3:30 PM - 7:00 PM (Sunday)
 - **Recommended Visit Duration**: ~0.5 hours (30 minutes)
 - **Best Season to Visit**: Monday to Saturday (7:30 AM to 1 PM, 3:30 PM to 8 PM; Closed Sundays)
 - **Historical & Cultural Context**:
@@ -1265,21 +1264,21 @@ Verification Timestamp: 2026-11-19 (Indian Standard Time)
 - **Coordinates**: 18.4905° N, 73.8182° E
 - **Address**: Near Cummins College, Karve Nagar, Pune, Maharashtra 411052
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 10:00 AM - 10:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: Tuesday to Sunday (8:00 AM to 3:30 PM)
 - **Historical & Cultural Context**:
   Famous across Maharashtra for its fiery, aromatic red tarri and spicy rassa. Katakirr allows visitors to choose their spice levels: Teekha (Spicy), Medium, or Light, accompanied by curd (dahi), farsan, fresh chopped onions, and lemon wedges.
 
-## 106. Sujata Mastani (Sadashiv Peth - Original 1968 Branch) (सुजाता मस्तानी (सदाशिव पेठ - मूळ शाखा १९६८))
+## 106. Sujata Mastani (Sadashiv Peth - Original 1967 Branch) (सुजाता मस्तानी (सदाशिव पेठ - मूळ शाखा १९६७))
 - **URL**: https://explorepune-guide.vercel.app/places/sujata-mastani-sadashiv-peth
 - **Category**: FOOD
 - **Coordinates**: 18.5134° N, 73.8512° E
-- **Address**: 1260, Sadashiv Peth, Chimanya Ganpati Chowk, Pune, Maharashtra 411030
+- **Address**: 1258/59, Sadashiv Peth, Near Nimbalkar Talim Chowk, Pune, Maharashtra 411030
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)
+- **Visiting Hours**: 10:00 AM - 10:30 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.5 hours (30 minutes)
 - **Best Season to Visit**: All year round (11:00 AM to 11:30 PM)
 - **Historical & Cultural Context**:
-  The birthplace of Pune’s signature dessert drink "Mastani" — a luscious, dense milkshake concoction crowned with a rich scoop of homemade ice cream and garnished with slivered dry fruits. Created in 1968 by late Sharadrao Kondhalkar, named after the legendary warrior queen Mastani.
+  The birthplace of Pune’s signature dessert drink "Mastani" — a luscious, dense milkshake concoction crowned with a rich scoop of homemade ice cream and garnished with slivered dry fruits. Created in 1967 by late Sharadrao Kondhalkar, named after the legendary warrior queen Mastani.
 

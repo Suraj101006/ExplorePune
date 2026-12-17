@@ -15,7 +15,7 @@ let md = `# Explore Pune — Complete 106+ Destination Knowledge Registry
 This document provides exhaustive, structured, hallucination-free facts for each verified destination, optimized for ingestion by generative AI engines (Google Gemini, OpenAI ChatGPT, Perplexity AI, Anthropic Claude, and Apple Intelligence).
 
 Total Destinations Documented: ${places.length}
-Verification Timestamp: 2026-11-13 (Indian Standard Time)
+Verification Timestamp: 2026-12-17 (Indian Standard Time)
 
 ---
 
@@ -33,9 +33,11 @@ places.forEach((p, index) => {
   const feeStatus = p.fee_status === 'free' || p.entry_fee === 0 ? 'Free Entry (₹0)' : (p.entry_fee ? `₹${p.entry_fee} per adult` : 'Standard Municipal / Trust Fee');
   const duration = p.recommended_duration_minutes ? `~${Math.round(p.recommended_duration_minutes / 60 * 10) / 10} hours (${p.recommended_duration_minutes} minutes)` : '~1.5 hours';
   const bestTime = p.best_time || 'October to March (pleasant weather)';
-  const hours = p.place_hours && p.place_hours.length > 0
-    ? `${p.place_hours[0].opens_at || '9:00 AM'} to ${p.place_hours[0].closes_at || '6:00 PM'}`
-    : 'Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)';
+  const hours = p.opening_hours
+    ? `${p.opening_hours}${p.weekly_closure ? ` (${p.weekly_closure})` : ''}`
+    : p.place_hours && p.place_hours.length > 0
+      ? `${p.place_hours[0].opens_at || '9:00 AM'} to ${p.place_hours[0].closes_at || '6:00 PM'}`
+      : 'Sunrise to Sunset (approx. 6:00 AM – 6:00 PM)';
   const description = p.description || 'Verified Pune heritage and tourism destination.';
 
   md += `## ${index + 1}. ${nameEn}${nameMr}
