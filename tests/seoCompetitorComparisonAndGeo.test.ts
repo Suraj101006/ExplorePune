@@ -1,6 +1,13 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
+
+vi.mock('next/font/google', () => ({
+  Plus_Jakarta_Sans: () => ({ variable: '--font-sans', className: '' }),
+  Yatra_One: () => ({ variable: '--font-deva', className: '' }),
+  Rozha_One: () => ({ variable: '--font-serif', className: '' }),
+}));
+
 import robots from '@/app/robots';
 import sitemap from '@/app/sitemap';
 import { metadata as layoutMetadata } from '@/app/layout';
