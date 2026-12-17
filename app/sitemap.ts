@@ -15,7 +15,7 @@ function withTimeout<T>(promise: Promise<T>, ms = 1500): Promise<T> {
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://explorepune-guide.vercel.app';
   // Stable audit and release timestamp to eliminate Search Console dynamic lastmod churn
-  const auditReleaseDate = new Date('2026-12-15T00:00:00.000Z');
+  const auditReleaseDate = new Date('2026-12-17T00:00:00.000Z');
 
   // Core public indexable routes
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -24,6 +24,32 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: auditReleaseDate,
       changeFrequency: 'daily',
       priority: 1.0,
+      images: [`${baseUrl}/images/pune-map-hero.jpg`],
+      videos: [
+        {
+          title: 'Explore Pune — Heritage, Forts and Smart Mobility Platform Tour',
+          thumbnail_loc: `${baseUrl}/images/pune-map-hero.jpg`,
+          description: 'Complete interactive guide to historic forts, Peshwa wadas, ancient temples, museums, and Sahyadri trails in Pune.',
+          content_loc: `${baseUrl}/videos/explore-pune-intro.mp4`,
+          duration: 30,
+          family_friendly: 'yes',
+        },
+        {
+          title: 'Explore Pune — Official 60s Travel & Heritage Launch Film',
+          thumbnail_loc: `${baseUrl}/images/pune-map-hero.jpg`,
+          description: 'Official promotional film showcasing Pune heritage monuments, Sahyadri hill forts, 3D district atlas, and smart public transport on Explore Pune.',
+          content_loc: `${baseUrl}/videos/explore-pune-full-film.mp4`,
+          duration: 60,
+          family_friendly: 'yes',
+        },
+        {
+          title: 'Explore Pune — Vertical Travel & Smart Transit Ad Reel',
+          thumbnail_loc: `${baseUrl}/images/pune-map-hero.jpg`,
+          description: 'Vertical showcase of Explore Pune destination guides, 3D Pune atlas, Trip Planner, and PMPML/Metro transit.',
+          content_loc: `${baseUrl}/videos/explore-pune-ad-vertical.mp4`,
+          family_friendly: 'yes',
+        },
+      ],
     },
     {
       url: `${baseUrl}/experience`,
@@ -75,6 +101,32 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: auditReleaseDate,
       changeFrequency: 'weekly',
       priority: 0.85,
+      videos: [
+        {
+          title: 'Explore Pune — Metro & PMPML Transit Showcase (English)',
+          thumbnail_loc: `${baseUrl}/videos/explore-pune-metro-transit-poster.jpg`,
+          description: 'Official video demonstration of Pune Metro Purple and Aqua lines, Civil Court interchange, PMPML bus route 51 Sinhagad timetable, and multi-modal transit planning on Explore Pune.',
+          content_loc: `${baseUrl}/videos/explore-pune-metro-transit-en.mp4`,
+          duration: 112,
+          family_friendly: 'yes',
+        },
+        {
+          title: 'Explore Pune — पुणे मेट्रो आणि PMPML बस प्रवास माहिती (मराठी)',
+          thumbnail_loc: `${baseUrl}/videos/explore-pune-metro-transit-poster.jpg`,
+          description: 'पुणे मेट्रो पर्पल व अ‍ॅक्वा लाईन, सिव्हिल कोर्ट इंटरचेंज, PMPML बस रूट ५१ सिंहगड वेळापत्रक आणि एक्सप्लोर पुणे पोर्टलचे अधिकृत प्रात्यक्षिक.',
+          content_loc: `${baseUrl}/videos/explore-pune-metro-transit-mr.mp4`,
+          duration: 112,
+          family_friendly: 'yes',
+        },
+        {
+          title: 'Explore Pune — Public Transit Short Teaser (25s)',
+          thumbnail_loc: `${baseUrl}/videos/explore-pune-metro-transit-poster.jpg`,
+          description: '25-second quick tour of Pune Metro, PMPML bus schedules, and geospatial trip planner on Explore Pune.',
+          content_loc: `${baseUrl}/videos/explore-pune-metro-transit-short.mp4`,
+          duration: 25,
+          family_friendly: 'yes',
+        },
+      ],
     },
     ...['forts', 'heritage', 'temples', 'museums', 'nature', 'parks', 'food', 'free'].map(
       (cat) => ({
@@ -171,10 +223,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   const destinationRoutes: MetadataRoute.Sitemap = Array.from(placeSlugs).map((slug) => {
-    const place = ALL_STRUCTURED_PLACES.find((p) => (p.slug || p.id) === slug);
-    const placeDate = place?.verification?.lastChecked
-      ? new Date(place.verification.lastChecked)
-      : auditReleaseDate;
+    const place = ALL_STRUCTURED_PLACES.find((p) => (p.slug || p.id) === slug) as any;
+    const rawDate = place?.last_checked || place?.verification?.lastChecked;
+    const placeDate = rawDate ? new Date(rawDate) : auditReleaseDate;
 
     return {
       url: `${baseUrl}/places/${encodeURIComponent(slug)}`,
