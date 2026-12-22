@@ -1148,8 +1148,15 @@ export default function PlaceDetailClient({
               <span>{isMr ? 'महत्त्वाचे तपशील एका दृष्टीक्षेपात' : 'Verified Visitor Summary • At a Glance'}</span>
             </span>
             <span style={{ fontSize: 11, color: 'var(--muted)' }}>
-              {isMr ? 'अधिकृत नोंदीनुसार तपासणी' : 'Field-verified facts for travelers & search answers'}
+              {!place.needs_verification
+                ? (isMr ? 'स्रोत-पडताळलेली अधिकृत माहिती' : 'Source-verified facts for travelers')
+                : (isMr ? 'स्थानिक मार्गदर्शक माहिती (भेटीपूर्वी खात्री करा)' : 'Community guide (confirm locally before visiting)')}
             </span>
+            {place.operationalStatus && place.operationalStatus !== 'Open' && (
+              <span style={{ fontSize: 11, fontWeight: 700, padding: '2px 8px', borderRadius: 999, background: '#fef3c7', color: '#92400e', border: '1px solid #fde68a' }}>
+                {place.operationalStatus}
+              </span>
+            )}
           </div>
 
           <div
@@ -1165,9 +1172,11 @@ export default function PlaceDetailClient({
                 {isMr ? 'प्रवेश शुल्क' : 'Admission'}
               </div>
               <div style={{ fontWeight: 800, color: 'var(--clay)', marginTop: 2 }}>
-                {place.fee_status === 'free' || place.entry_fee === 0
-                  ? (isMr ? 'विनामूल्य (₹०)' : 'Free Entry (₹0)')
-                  : (place.entry_fee ? `₹${place.entry_fee} per person` : (isMr ? 'स्थानिक तिकीट' : 'Entry Ticket'))}
+                {place.fee_status === 'not_applicable'
+                  ? (price?.label || (isMr ? 'मेनूनुसार दर' : 'À la carte (No ticket)'))
+                  : place.fee_status === 'free' || place.entry_fee === 0
+                    ? (isMr ? 'विनामूल्य (₹०)' : 'Free Entry (₹0)')
+                    : (place.entry_fee ? `₹${place.entry_fee} per person` : (isMr ? 'स्थानिक तिकीट' : 'Entry Ticket'))}
               </div>
             </div>
 
@@ -1176,9 +1185,10 @@ export default function PlaceDetailClient({
                 {isMr ? 'वेळ / तास' : 'Visiting Hours'}
               </div>
               <div style={{ fontWeight: 700, color: 'var(--ink)', marginTop: 2 }}>
-                {place.place_hours && place.place_hours.length > 0
-                  ? `${place.place_hours[0].opens_at || '9:00 AM'} - ${place.place_hours[0].closes_at || '6:00 PM'}`
-                  : (isMr ? 'सूर्य्योदय ते सूर्यास्त' : 'Sunrise to Sunset')}
+                {(isMr ? (place.opening_hours_mr || place.opening_hours) : place.opening_hours)
+                  || (place.place_hours && place.place_hours.length > 0
+                    ? `${place.place_hours[0].opens_at || '9:00 AM'} - ${place.place_hours[0].closes_at || '6:00 PM'}`
+                    : (isMr ? 'सूर्योदय ते सूर्यास्त' : 'Sunrise to Sunset'))}
               </div>
             </div>
 
@@ -1583,6 +1593,9 @@ export default function PlaceDetailClient({
                 </span>
                 <p style={{ fontSize: '15px', fontWeight: 700, margin: 0, color: 'var(--clay)' }}>
                   {(() => {
+                    if (place.fee_status === 'not_applicable') {
+                      return price?.label || (isMr ? 'मेनूनुसार दर (प्रवेश शुल्क नाही)' : 'À la carte (No entry ticket)');
+                    }
                     if (place.fee_status === 'free' || place.entry_fee === 0 || (price?.is_free && place.fee_status !== 'paid')) {
                       return isMr ? 'विनामूल्य प्रवेश (सर्व पर्यटकांसाठी ₹०)' : 'Verified Free Entry (₹0 for all visitors)';
                     }
@@ -1601,12 +1614,12 @@ export default function PlaceDetailClient({
                 </p>
                 {place.fee_details?.notes && (
                   <p style={{ fontSize: '12px', color: 'var(--muted)', marginTop: 4, marginBottom: 0, lineHeight: 1.4 }}>
-                    ℹ️ {isMr ? (place.fee_details.notes_mr || place.fee_details.notes) : place.fee_details.notes}
+                    {isMr ? (place.fee_details.notes_mr || place.fee_details.notes) : place.fee_details.notes}
                   </p>
                 )}
                 {place.fee_details?.parking && (
                   <p style={{ fontSize: '11.5px', color: 'var(--muted)', marginTop: 2, marginBottom: 0 }}>
-                    🚗 {place.fee_details.parking}
+                    Parking: {place.fee_details.parking}
                   </p>
                 )}
               </div>
@@ -3017,11 +3030,11 @@ export default function PlaceDetailClient({
                 const rpImage = rp.image_url || `/images/places/${encodeURIComponent(rpSlug)}.jpg`;
                 const rpCategory = rp.category_slug || rp.category || 'heritage';
                 const rpFee =
-                  rp.fee_status === 'free' || rp.entry_fee === 0
-                    ? isMr
-                      ? 'विनामूल्य'
-                      : 'Free Entry'
-                    : `₹${rp.entry_fee}`;
+                  rp.fee_status === 'not_applicable'
+                    ? (isMr ? 'मेनूनुसार' : 'À la carte')
+                    : rp.fee_status === 'free' || rp.entry_fee === 0
+                      ? (isMr ? 'विनामूल्य' : 'Free Entry')
+                      : (typeof rp.entry_fee === 'number' && rp.entry_fee > 0 ? `₹${rp.entry_fee}` : (isMr ? 'माहिती पहा' : 'View Guide'));
 
                 return (
                   <Link
