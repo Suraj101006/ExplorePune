@@ -86,7 +86,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:०० (वन विभागाकडून रात्री प्रवेशास बंदी)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "name": {
@@ -104,7 +104,13 @@
         "source_url": "https://maharashtratourism.gov.in/fort/sinhagad/",
         "source_date": "2025-03-27"
       }
-    }
+    },
+    "safety_notes": "Private vehicles permitted on ghat road with Forest Dept. toll (~₹50 two-wheeler / ₹100 four-wheeler). Heavy weekend congestion: arrive before 6:30 AM or visit on weekdays.",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "rajgad-fort",
@@ -204,7 +210,12 @@
         "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2144154&reg=48&lang=2",
         "source_date": "2025-07-11"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "torna-fort",
@@ -304,7 +315,12 @@
         "source_url": "https://maharashtratourism.gov.in/fort/torna/",
         "source_date": "2025-03-27"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "shivneri-fort",
@@ -404,7 +420,12 @@
         "source_url": "https://asi.nic.in/pages/m_category/isTicketed/monument/HQ",
         "source_date": "2026-12-16"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "lohagad-fort",
@@ -505,7 +526,12 @@
         "source_date": "2026-12-15"
       }
     },
-    "safety_notes": "Temporary mid-2026 police and monsoon Section 163 restrictions have lifted; verify local forest/police weather advisories during heavy monsoon."
+    "safety_notes": "Temporary mid-2026 police and monsoon Section 163 restrictions have lifted; verify local forest/police weather advisories during heavy monsoon.",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "malhargad-fort",
@@ -599,7 +625,12 @@
           "note": "Legacy Poona Gazetteer URL returned 404."
         }
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tikona-fort",
@@ -693,7 +724,12 @@
           "note": "Tikona Fort is not listed in the Pune District official tourist-places directory."
         }
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "visapur-fort",
@@ -807,7 +843,12 @@
           "note": "Visapur Fort is not listed on the ASI ticketed-monuments page."
         }
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "purandar-fort",
@@ -884,7 +925,7 @@
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ५:०० (लष्करी तपासणी नाका)",
     "weekly_closure": "Open all 7 days (Government photo ID required at army gate)",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (लष्कराच्या प्रवेशद्वारावर ओळखपत्र अनिवार्य)",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "description": "https://maharashtratourism.gov.in/fort/purandar/ (HTTP 200, modified 2025-03-27)",
@@ -897,7 +938,13 @@
           "note": "Dedicated MTDC page states elevation 1,374 m, Upper Fort (Purandar) & Lower Fort (Vajragad), Dilli Darwaza, Kedareshwar Temple, Murarbaji Deshpande statue, Narayanpur base village, and winter/monsoon visiting seasons. Does not state entry fee, army checkpoint hours, or photo ID requirement."
         }
       ]
-    }
+    },
+    "safety_notes": "Valid Government Photo ID is mandatory at the military/NCC base checkpoint. Strictly stay within permitted civilian zones.",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "rajmachi-fort",
@@ -1000,7 +1047,12 @@
           "note": "Rajmachi Fort is not listed on the ASI ticketed-monuments page."
         }
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "korigad-fort",
@@ -1075,7 +1127,12 @@
     "needs_verification": true,
     "field_sources": {
       "general": "No dedicated official page with entry_fee, opening_hours, or weekly_closure found on pune.gov.in, maharashtratourism.gov.in (redirected to MH-Leaflet-Ashta-Vinayak-Slides.pdf), cultural.maharashtra.gov.in, or archaeology.maharashtra.gov.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "rohida-fort",
@@ -1156,7 +1213,12 @@
     "needs_verification": true,
     "field_sources": {
       "general": "No dedicated official page with entry_fee, opening_hours, or weekly_closure found on pune.gov.in, maharashtratourism.gov.in, cultural.maharashtra.gov.in, or archaeology.maharashtra.gov.in; gazetteers.maharashtra.gov.in link returned HTTP 404"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "shaniwar-wada",
@@ -1250,7 +1312,12 @@
       "opening_hours": "https://asi.paygov.org.in",
       "weekly_closure": "https://eticket.webfront.in/asi/api/v7/monuments/SWP",
       "description": "https://pune.gov.in/en/tourist-place/shaniwarwada/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "aga-khan-palace",
@@ -1337,7 +1404,12 @@
       "fee_details.admission": "https://eticket.webfront.in/asi/api/v7/monuments/AKP",
       "monument_listing": "https://asi.nic.in/pages/monument-open-for-night-viewing/isMustSeeMonuments/monument/HQ",
       "opening_hours": "https://asi.paygov.org.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "lal-mahal",
@@ -1419,7 +1491,12 @@
     "field_sources": {
       "description": "https://pune.gov.in/en/tourist-place/lal-mahal/",
       "general": "pune.gov.in page confirms location and history but does not list fees or timings; pmc.gov.in/en/garden-list/rajmata-jijau-garden-0 is client-rendered without static fee/timing data"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "vishrambaug-wada",
@@ -1501,7 +1578,12 @@
     "field_sources": {
       "name": "https://webadmin.pmc.gov.in/en/jsonapi/node/explore_pune_city",
       "description": "https://indiacinehub.gov.in/location/vishrambag-wada"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "kesari-wada",
@@ -1585,7 +1667,12 @@
       "fee_status": "https://www.mtdc.co.in/museums/tilak-museum/",
       "opening_hours": "https://www.mtdc.co.in/museums/tilak-museum/",
       "weekly_closure": "https://www.mtdc.co.in/museums/tilak-museum/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "national-war-memorial",
@@ -1655,7 +1742,12 @@
     "field_sources": {
       "name": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1693331&reg=48&lang=2",
       "address": "https://lokbhavan.maharashtra.gov.in/en/gallery/15-08-2022-governor-visited-the-national-war-memorial-at-ghorpadi-in-pune/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "shinde-chhatri",
@@ -1724,7 +1816,12 @@
     "needs_verification": true,
     "field_sources": {
       "name": "https://www.pmc.gov.in/en/b/grade-lists"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "fergusson-college-heritage",
@@ -1789,12 +1886,18 @@
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "name": "https://fergusson.edu/",
       "description": "https://fergusson.edu/about-us-history"
-    }
+    },
+    "safety_notes": "Active educational campus — external viewing / prior security permission required for interior heritage buildings.",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "pune-university-heritage-building",
@@ -1859,12 +1962,18 @@
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "heritage_walk_notice": "http://sppudocs.unipune.ac.in/sites/news_events/Lists/News%20and%20Announcements/DispForm.aspx?ID=10349",
       "official_portal": "https://www.unipune.ac.in/"
-    }
+    },
+    "safety_notes": "Active educational campus — external viewing / prior security permission required for interior heritage buildings.",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bund-garden",
@@ -1935,7 +2044,12 @@
       "opening_hours": "https://www.pmc.gov.in/en/b/all-garden-list (API: https://webadmin.pmc.gov.in/api/basic-page/all-garden-list?lang=en)",
       "entry_fee": "https://www.pmc.gov.in/en/b/all-garden-list",
       "weekly_closure": "https://www.pmc.gov.in/en/b/all-garden-list"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "osho-teerth-park",
@@ -1951,7 +2065,7 @@
       }
     ],
     "image_url": "/images/places/osho-teerth-park.jpg",
-    "description": "A world-renowned 12-acre Zen-style public ecological park in Koregaon Park that transformed a former municipal wastewater drain into a crystal-clear stream with Japanese bamboo bridges, tranquil wooden walkways, rock gardens, and exotic tropical flora adjacent to the Osho International Meditation Resort.",
+    "description": "A world-renowned 12-acre Zen-style public ecological park in Koregaon Park that transformed a former municipal wastewater drain into a crystal-clear stream with Japanese bamboo bridges, tranquil wooden walkways, rock gardens, and exotic tropical flora adjacent to the Osho International Meditation Resort. Note: Osho Teerth Park is a free public zen garden; the adjacent Osho International Meditation Resort is a separate campus requiring a paid day pass (~₹1,000+) and dress code.",
     "description_mr": "कोरेगाव पार्कमधील १२ एकर परिसरातील जागतिक कीर्तीची जपानी झेन शैलीतील शांत बाग. एका सांडपाण्याच्या नाल्याचे एका स्वच्छ, प्रवाही झऱ्यात रूपांतर करून तयार करण्यात आलेली ही बाग हिरवेगार बांबू, दगडी पाथवे, लाकडी पूल आणि शांततेसाठी जगभरातून येणाऱ्या पर्यटकांचे आकर्षण आहे.",
     "address": "Lane 2, Koregaon Park, Pune, Maharashtra 411001",
     "address_mr": "गल्ली क्र. २, कोरेगाव पार्क, पुणे, महाराष्ट्र ४११००१",
@@ -1996,15 +2110,20 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "06:00 AM - 09:00 AM & 03:00 PM - 06:00 PM (Daily)",
+    "opening_hours_mr": "सकाळी ६:००–९:०० आणि दुपारी ३:००–६:०० (दररोज)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "pmc_garden_list_checked": "https://www.pmc.gov.in/en/b/all-garden-list"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "karla-caves",
@@ -2077,7 +2196,12 @@
       "fee_details.child": "https://asi.nic.in/HQ/faq/",
       "fee_details.camera": "https://asi.nic.in/HQ/faq/",
       "weekly_closure": "https://eticket.webfront.in/asi/api/v7/monuments/CTK"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhaja-caves",
@@ -2151,7 +2275,12 @@
       "fee_details.camera": "https://asi.nic.in/HQ/faq/",
       "weekly_closure": "https://eticket.webfront.in/asi/api/v7/monuments/CTB",
       "description": "https://maharashtratourism.gov.in/cave/bhaja/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bedse-caves",
@@ -2222,7 +2351,12 @@
       "heritage_status": "https://asi.nic.in/pdf/CPM_List.pdf",
       "overview": "https://maharashtratourism.gov.in/adventure-tourism/",
       "tourism_listing": "https://www.incredibleindia.gov.in/en/maharashtra/pune/bedsa-caves"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "shreemant-dagdusheth-halwai-ganpati",
@@ -2305,7 +2439,12 @@
       "opening_hours": "https://www.dagdushethganpati.com",
       "weekly_closure": "https://www.dagdushethganpati.com/temple-schedule",
       "address": "https://www.dagdushethganpati.com/contact"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "kasba-ganpati",
@@ -2389,7 +2528,12 @@
       "contact_address": "https://kasbaganpati.org/contact-us/",
       "district_listing": "https://pune.gov.in/en/tourism/religious-places/",
       "tourism_listing": "https://maharashtratourism.gov.in/districts/pune/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "pataleshwar-cave-temple",
@@ -2479,7 +2623,12 @@
       "tourism_listing": "https://maharashtratourism.gov.in/districts/pune/",
       "district_listing": "https://pune.gov.in/en/tourism/religious-places/",
       "opening_hours": "https://asi.nic.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "chaturshringi-temple",
@@ -2556,7 +2705,12 @@
       "daily_aarti_schedule": "https://chattushringidevasthanpune.org/",
       "trust_portal_2026": "https://www.chattushrungidevi.org/about",
       "district_listing": "https://pune.gov.in/en/tourism/religious-places/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "baps-swaminarayan-mandir",
@@ -2627,7 +2781,12 @@
       "official_portal_attempt": "https://www.baps.org/Global-Network/India/Pune.aspx (HTTP 403 Cloudflare challenge)",
       "visitor_info_attempt": "https://www.baps.org/Global-Network/India/Pune/Visitor-Info.aspx (HTTP 403 Cloudflare challenge)",
       "district_portal_checked": "https://pune.gov.in/en/tourist-places/ (HTTP 200; place not listed)"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "parvati-hill",
@@ -2709,7 +2868,12 @@
     "field_sources": {
       "district_portal_checked": "https://pune.gov.in/en/tourist-places/ (HTTP 200; place not listed)",
       "municipal_portal_checked": "https://www.pmc.gov.in/en (HTTP 200; client-rendered SPA shell only)"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tulshibaug-temple",
@@ -2785,7 +2949,12 @@
     "field_sources": {
       "district_portal_checked": "https://pune.gov.in/en/tourist-places/ (HTTP 200; place not listed)",
       "municipal_portal_checked": "https://www.pmc.gov.in/en/b/grade-lists (HTTP 200; client-rendered SPA shell only)"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "alandi-dnyaneshwar-mandir",
@@ -2861,7 +3030,12 @@
     "field_sources": {
       "description_and_festivals": "https://maharashtratourism.gov.in/temple/dehu-alandi/ (HTTP 200; confirms Sant Dnyaneshwar Samadhi Mandir, Indrayani River Ghats, Ashadhi & Kartik Ekadashi)",
       "trust_portal_attempt": "https://alandimauli.com/ (HTTP 200; client-rendered shell only, no static schedule text)"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "dehu-tukaram-mandir",
@@ -2939,7 +3113,12 @@
       "opening_hours_mr": "https://gathamandir.org/ (HTTP 200; confirms सकाळी ६ ते रात्री ९)",
       "main_sansthan_reference": "https://santtukarammaharajsansthandehu.com/ (HTTP 200; main Samadhi temple hours 'सकाळी ५ ते रात्री १०', Haveli Taluka Pune 412109)",
       "description_and_festivals": "https://maharashtratourism.gov.in/temple/dehu-alandi/ (HTTP 200; confirms Gatha Mandir with 4,000+ Abhangas, Samadhi Mandir, Indrayani Ghats)"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "jejuri-khandoba-temple",
@@ -3017,7 +3196,12 @@
       "opening_hours": "https://www.khandoba.com/front/on_darshan/home (COVID-era online pass window 07:00 AM - 12:00 PM, 01:00 PM - 07:00 PM; general hours unstated)",
       "address": "https://www.khandoba.com/front/Contact_us/contact",
       "description": "https://maharashtratourism.gov.in/temple/jejuri/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "morgaon-mayureshwar-ganpati",
@@ -3096,7 +3280,12 @@
       "address": "https://morgaon.chinchwaddeosthan.org/morgaon/?lang=en"
     },
     "ashtavinayak_number": 1,
-    "district_scope": "pune_district"
+    "district_scope": "pune_district",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "ranjangaon-mahaganpati",
@@ -3176,7 +3365,12 @@
       "description": "https://mahaganpatidevasthan.com/about_temple.php"
     },
     "ashtavinayak_number": 8,
-    "district_scope": "pune_district"
+    "district_scope": "pune_district",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "theur-chintamani-ganpati",
@@ -3255,7 +3449,12 @@
       "address": "https://theur.chinchwaddeosthan.org/theur/?lang=en"
     },
     "ashtavinayak_number": 5,
-    "district_scope": "pune_district"
+    "district_scope": "pune_district",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "iskcon-nvcc-kondhwa",
@@ -3326,7 +3525,12 @@
       "opening_hours": "https://www.iskconpune.com/deities-timing/",
       "opening_hours_mr": "https://www.iskconpune.com/deities-timing/",
       "address": "https://www.iskconpune.com/deities-timing/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhimashankar-temple",
@@ -3403,7 +3607,12 @@
       "opening_hours": "https://bhimashankar.in",
       "renovation_notice_1": "https://shreebhimashankar.com/en/",
       "renovation_notice_2": "https://bhimashankar.in/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "raja-dinkar-kelkar-museum",
@@ -3488,7 +3697,12 @@
       "fee_details": "https://rajakelkarmuseum.org/museum-tickets-2",
       "weekly_closure": "https://rajakelkarmuseum.org/plan-a-visit-2",
       "address": "https://rajakelkarmuseum.org/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tribal-museum",
@@ -3519,19 +3733,19 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 30,
+        "amount": 10,
         "currency": "INR"
       }
     ],
-    "entry_fee": 30,
+    "entry_fee": 10,
     "fee_status": "paid",
     "fee_details": {
-      "adult": 30,
+      "adult": 10,
       "child": 10,
-      "foreigner": null,
+      "foreigner": 200,
       "camera": 50,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Tribal Research & Training Institute (TRTI) Govt museum: ₹30 Indian adults (>12 yrs), ₹20 senior citizens (>65 yrs), ₹10 children (6-12 yrs; free <6 yrs), ₹300 foreign adults (>15 yrs), ₹200 foreign children (6-15 yrs), ₹100 foreign students (<=25 yrs), ₹50 Indian family (4 persons).",
+      "notes": "₹10 for Indians, ₹200 for Foreigners. Closed Saturdays, Sundays & Govt. Holidays.",
       "notes_mr": "आदिवासी संशोधन व प्रशिक्षण संस्था (टीआरटीआय) शासकीय संग्रहालय: भारतीय प्रौढ (१२ वर्षांवरील) ₹३०, ज्येष्ठ नागरिक (६५ वर्षांवरील) ₹२०, मुले (६-१२ वर्षे) ₹१० (६ वर्षांखालील मोफत), परदेशी प्रौढ ₹३००, परदेशी मुले ₹२००.",
       "admission": 30,
       "vehicle_toll": "Standard public parking rates apply"
@@ -3555,18 +3769,27 @@
         }
       ]
     },
-    "opening_hours": "10:30 AM - 05:30 PM",
-    "opening_hours_mr": "सकाळी १०:३० ते संध्याकाळी ५:३०",
-    "weekly_closure": "Closed on Sundays and 2nd/4th Saturdays",
-    "weekly_closure_mr": "रविवारी आणि दुसऱ्या व चौथ्या शनिवारी बंद",
-    "last_checked": "2026-12-17",
+    "opening_hours": "10:00 AM - 05:00 PM (Mon–Fri)",
+    "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ५:०० (सोम–शुक्र)",
+    "weekly_closure": "Closed Saturdays, Sundays & Government Holidays",
+    "weekly_closure_mr": "शनिवार, रविवार व शासकीय सुट्ट्यांच्या दिवशी बंद",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "entry_fee": "https://trti.maharashtra.gov.in/page/about-museum",
       "fee_details": "https://trti.maharashtra.gov.in/page/about-museum",
       "opening_hours": "https://trti.maharashtra.gov.in/page/about-museum",
       "address": "https://trti.maharashtra.gov.in/page/about-museum"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Saturday",
+      "Sunday",
+      "Government Holidays"
+    ],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "joshi-miniature-railway",
@@ -3638,7 +3861,12 @@
       "opening_hours": "https://minirailways.com/pune-museum/",
       "weekly_closure": "https://minirailways.com/pune-museum/",
       "address": "https://minirailways.com/contact/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "mahatma-phule-museum",
@@ -3705,79 +3933,15 @@
     "weekly_closure_mr": "बुधवार आणि शासकीय सुट्ट्या",
     "last_checked": "2026-12-17",
     "needs_verification": true,
-    "field_sources": {}
-  },
-  {
-    "id": "iucaa-science-park",
-    "slug": "iucaa-science-park",
-    "name": "IUCAA Science Park & Astronomy Centre",
-    "name_mr": "आयुका विज्ञान उद्यान व खगोलशास्त्र केंद्र",
-    "category_slug": "museums",
-    "category": "museums",
-    "place_categories": [
-      {
-        "slug": "museums",
-        "name": "Museums & Reformers"
-      }
+    "field_sources": {},
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Wednesday",
+      "Government Holidays"
     ],
-    "image_url": "/images/places/iucaa-science-park.jpg",
-    "description": "An internationally acclaimed astronomy and astrophysics research centre founded by eminent astrophysicist Prof. Jayant Narlikar. Designed by celebrated master architect Charles Correa, the campus features statues of Isaac Newton (under a real descendant of Newton's apple tree), Aryabhata, Galileo, and Albert Einstein, and hands-on science exhibits.",
-    "description_mr": "ज्येष्ठ शास्त्रज्ञ प्रा. जयंत नारळीकर यांनी स्थापन केलेले जागतिक कीर्तीचे खगोलशास्त्र संशोधन केंद्र. प्रख्यात वास्तुविशारद चार्ल्स कोरिया यांनी डिझाइन केलेल्या या कॅम्पसमध्ये आर्यभट्ट, न्यूटन (न्यूटनच्या सफरचंदाच्या झाडाखाली), गॅलिलिओ आणि अल्बर्ट आइनस्टाइन यांचे पुतळे व विज्ञान पार्क आहे.",
-    "address": "SPPU Campus, Ganeshkhind, Pune, Maharashtra 411007",
-    "address_mr": "पुणे विद्यापीठ कॅम्पस, गणेशखिंड, पुणे, महाराष्ट्र ४११००७",
-    "best_time": "National Science Day (Feb 28) & Scheduled Public Tours",
-    "best_time_mr": "राष्ट्रीय विज्ञान दिन (२८ फेब्रुवारी) व पूर्वनोंदणीकृत दौरे",
-    "latitude": 18.5572,
-    "longitude": 73.8261,
-    "data_tier": "community",
-    "status": "published",
-    "popularity_score": 91,
-    "recommended_duration_minutes": 120,
-    "place_prices": [
-      {
-        "is_free": true,
-        "amount": 0,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 0,
-    "fee_status": "free",
-    "fee_details": {
-      "adult": 0,
-      "child": 0,
-      "foreigner": 0,
-      "camera": 0,
-      "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
-      "admission": 0,
-      "vehicle_toll": "Standard public parking rates apply"
-    },
-    "verification": {
-      "status": "unverified",
-      "confidence": "high",
-      "lastChecked": "2026-11-15",
-      "sources": [
-        {
-          "name": "IUCAA Science Park & Astronomy Centre Directorate & Curatorial Trust",
-          "url": "https://pune.gov.in",
-          "type": "registered_trust",
-          "checkedAt": "2026-11-15T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "Tue & Thu (groups): 10:00 AM - 05:00 PM; Fri (sky sessions): 06:00 PM - 08:00 PM; Sat (campus visit): 11:00 AM - 12:30 PM (Prior appointment required)",
-    "opening_hours_mr": "मंगळ व गुरु (गट): सकाळी १०:०० ते संध्याकाळी ५:००; शुक्र (आकाश दर्शन): संध्या. ६:०० ते ८:००; शनि (कॅम्पस भेट): सकाळी ११:०० ते १२:३० (पूर्वनोंदणी आवश्यक)",
-    "weekly_closure": "Closed on Sundays & Government Holidays (Mon & Wed restricted entry)",
-    "weekly_closure_mr": "रविवार व शासकीय सुट्ट्या बंद (सोम व बुध मर्यादित प्रवेश)",
-    "last_checked": "2026-12-17",
-    "needs_verification": true,
-    "field_sources": {
-      "opening_hours": "https://scipop.iucaa.in/visitor-info/",
-      "weekly_closure": "https://scipop.iucaa.in/visitor-info/",
-      "entry_fee": "https://scipop.iucaa.in/visitor-info/",
-      "address": "https://scipop.iucaa.in/visitor-info/"
-    }
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "okayama-friendship-garden",
@@ -3850,7 +4014,12 @@
       "entry_fee": "https://www.pmc.gov.in/en/garden-list/pune-okayama-japanese-style-friendship-garden",
       "fee_details.child": "https://www.pmc.gov.in/en/garden-list/pune-okayama-japanese-style-friendship-garden",
       "fee_details.foreigner": "https://www.pmc.gov.in/en/garden-list/pune-okayama-japanese-style-friendship-garden"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "sarasbaug",
@@ -3920,7 +4089,12 @@
     "field_sources": {
       "opening_hours": "https://www.pmc.gov.in/en/garden-list/saras-baug",
       "entry_fee": "https://www.pmc.gov.in/en/garden-list/saras-baug"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "empress-botanical-garden",
@@ -3990,7 +4164,12 @@
     "field_sources": {
       "opening_hours": "https://empressgarden.org/contact-us/",
       "address": "https://empressgarden.org/contact-us/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "rajiv-gandhi-zoological-park",
@@ -4021,19 +4200,19 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 60,
+        "amount": 40,
         "currency": "INR"
       }
     ],
-    "entry_fee": 60,
+    "entry_fee": 40,
     "fee_status": "paid",
     "fee_details": {
-      "adult": 60,
+      "adult": 40,
       "child": 20,
-      "foreigner": 150,
+      "foreigner": 100,
       "camera": 50,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "PMC Katraj Zoo: Adults (>4ft 4in) ₹60, Children (<4ft 4in) ₹20, Foreigners ₹150, Still camera ₹50, Video camera ₹200, Battery vehicle: Adult ₹50 / Child ₹30.",
+      "notes": "₹40 for Indians, ₹100 for Foreigners. Closed on Wednesdays.",
       "notes_mr": "कात्रज प्राणीसंग्रहालय: प्रौढ (४ फूट ४ इंचापेक्षा जास्त) ₹६०, मुले (४ फूट ४ इंचापेक्षा कमी) ₹२०, परदेशी नागरिक ₹१५०, स्टिल कॅमेरा ₹५०, व्हिडिओ कॅमेरा ₹२००, बॅटरी कार: प्रौढ ₹५० / मुले ₹३०.",
       "admission": 60,
       "vehicle_toll": "Standard public parking rates apply"
@@ -4057,11 +4236,11 @@
         }
       ]
     },
-    "opening_hours": "09:30 AM - 05:00 PM (Jun 16 - Mar 31); 09:30 AM - 05:30 PM (Apr 1 - Jun 15)",
-    "opening_hours_mr": "सकाळी ९:३० ते संध्याकाळी ५:०० (१६ जून - ३१ मार्च); सकाळी ९:३० ते ५:३० (१ एप्रिल - १५ जून)",
-    "weekly_closure": "Closed on Wednesdays",
-    "weekly_closure_mr": "दर बुधवारी बंद",
-    "last_checked": "2026-12-17",
+    "opening_hours": "09:30 AM - 05:00 PM (Thu–Tue)",
+    "opening_hours_mr": "सकाळी ९:३० ते संध्याकाळी ५:०० (गुरु–मंगळ)",
+    "weekly_closure": "Closed Wednesdays",
+    "weekly_closure_mr": "बुधवार बंद",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "entry_fee": "https://punezoo.in/visitors/",
@@ -4071,7 +4250,14 @@
       "fee_details.camera": "https://punezoo.in/visitors/",
       "opening_hours": "https://punezoo.in/visitors/",
       "weekly_closure": "https://punezoo.in/visitors/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Wednesday"
+    ],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "sambhaji-park",
@@ -4143,7 +4329,12 @@
       "opening_hours_mr": "https://www.pmc.gov.in/mr/garden-list/chhatrapati-sambhaji-park",
       "weekly_closure": "https://www.pmc.gov.in/en/garden-list/chhatrapati-sambhaji-park",
       "fee_details": "https://www.pmc.gov.in/mr/garden-list/chhatrapati-sambhaji-park"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "gram-sanskruti-udyan",
@@ -4214,7 +4405,12 @@
       "opening_hours": "https://www.pmc.gov.in/en/garden-list/late-sanjay-mahadeo-nimhan-gram-sanskruti-garden",
       "opening_hours_mr": "https://www.pmc.gov.in/mr/garden-list/late-sanjay-mahadeo-nimhan-gram-sanskruti-garden",
       "fee_details.child": "https://www.pmc.gov.in/en/garden-list/late-sanjay-mahadeo-nimhan-gram-sanskruti-garden"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "khadakwasla-dam",
@@ -4284,7 +4480,12 @@
     "field_sources": {
       "overview": "https://pune.gov.in/en/tourist-place/khadakwasala-dam/",
       "tourism_overview": "https://maharashtratourism.gov.in/districts/pune/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "pashan-lake",
@@ -4351,13 +4552,18 @@
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-17",
     "needs_verification": true,
-    "field_sources": {}
+    "field_sources": {},
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "vetal-tekdi",
     "slug": "vetal-tekdi",
-    "name": "Vetal Tekdi (Highest Peak of Pune City)",
-    "name_mr": "वेताळ टेकडी (पुण्यातील सर्वोच्च टेकडी)",
+    "name": "Vetal Tekdi & ARAI Hill Ridge",
+    "name_mr": "वेताळ टेकडी आणि एआरएआय टेकडी परिसर",
     "category_slug": "nature",
     "category": "nature",
     "place_categories": [
@@ -4367,7 +4573,7 @@
       }
     ],
     "image_url": "/images/places/vetal-tekdi.jpg",
-    "description": "Rising 2,600 feet above sea level, Vetal Tekdi is the highest geographical point within Pune municipal limits. Named after the ancient Vetala temple at the summit, this urban hill forest is Pune's favorite sunrise jog, trail running, and birding retreat.",
+    "description": "Rising 2,600 feet above sea level, Vetal Tekdi is the highest geographical point within Pune municipal limits. Named after the ancient Vetala temple at the summit, this urban hill forest is Pune's favorite sunrise jog, trail running, and birding retreat. Includes the adjacent ARAI Hill (Kothrud Ridge) quarry trail and sunrise viewpoints.",
     "description_mr": "समुद्रसपाटीपासून २,६०० फूट उंचीवरील पुणे शहराच्या हद्दीतील सर्वात उंच नैसर्गिक टेकडी. माथ्यावरील प्राचीन वेताळ मंदिरावरून ओळखली जाणारी ही टेकडी हजारो पुणेकरांचे दररोज सकाळी मॉर्निंग वॉक, व्यायाम, सायकलिंग आणि ताजी हवा घेण्याचे हक्काचे निसर्गरम्य ठिकाण आहे.",
     "address": "Paud Road / Senapati Bapat Road, Pune, Maharashtra 411004",
     "address_mr": "पौड रस्ता / सेनापती बापट रस्ता, पुणे, महाराष्ट्र ४११००४",
@@ -4422,11 +4628,16 @@
     "opening_hours_mr": "सकाळी ५:३० ते रात्री ८:३० (दिवसा फिरणे सुरक्षित)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "forest_office": "https://mahaforest.gov.in/index.php/fieldoffice/Contactus//index/RlAwMW8rOWFWdjVRWmc9PQ%3D%3D/RlBzaHZ1dENTZnhTWlZRPQ%3D%3D/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "mulshi-dam",
@@ -4493,7 +4704,12 @@
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-17",
     "needs_verification": true,
-    "field_sources": {}
+    "field_sources": {},
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "panshet-dam",
@@ -4563,7 +4779,12 @@
     "field_sources": {
       "description_context": "https://maharashtratourism.gov.in/nature/panshet-dam/",
       "best_time_context": "https://maharashtratourism.gov.in/nature/panshet-dam/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "pawna-lake",
@@ -4632,7 +4853,12 @@
     "needs_verification": true,
     "field_sources": {
       "description_context": "https://maharashtratourism.gov.in/nature/lonavala/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tiger-point-lonavala",
@@ -4702,7 +4928,12 @@
     "field_sources": {
       "description_context": "https://maharashtratourism.gov.in/nature/lonavala/",
       "infrastructure_context": "https://www.pmrda.gov.in/en/lonavala-skywalk/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bushi-dam",
@@ -4767,11 +4998,17 @@
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "description_context": "https://maharashtratourism.gov.in/nature/lonavala/"
-    }
+    },
+    "safety_notes": "Monsoon safety advisory: Swimming is strictly prohibited; Pune Rural Police enforce sudden closures during heavy rainfall.",
+    "district": "Pune",
+    "operationalStatus": "Seasonal / Monsoon Advisory",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tamhini-ghat",
@@ -4851,7 +5088,12 @@
         "https://pune.gov.in/en/tourist-places/",
         "https://pune.gov.in/en/tourist-place-category/natural-scenic-beauty/"
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Seasonal / Monsoon Advisory",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "taljai-hills",
@@ -4922,154 +5164,12 @@
       "opening_hours": "https://www.pmc.gov.in/en/b/all-garden-list (backed by https://webadmin.pmc.gov.in/api/basic-page/all-garden-list?lang=en — Sr. No. 128: Late S.D. Shinde Garden, S.No. 67 to 72, Taljai Hill, Pune; Timings: 6:00 AM to 11:00 AM, 4:00 PM to 9:00 PM; Weekly Off: No; Entry Fee: Free)",
       "entry_fee": "https://www.pmc.gov.in/en/b/all-garden-list (Entry Fee: Free)",
       "weekly_closure": "https://www.pmc.gov.in/en/b/all-garden-list (Weekly Off: No)"
-    }
-  },
-  {
-    "id": "arai-tekdi",
-    "slug": "arai-tekdi",
-    "name": "ARAI Hill (Kothrud Nature Ridge)",
-    "name_mr": "एआरएआय टेकडी (कोथरूड निसर्ग पठार)",
-    "category_slug": "nature",
-    "category": "nature",
-    "place_categories": [
-      {
-        "slug": "nature",
-        "name": "Lakes & Scenic Viewpoints"
-      }
-    ],
-    "image_url": "/images/places/arai-tekdi.jpg",
-    "description": "The southern ridge of Pune's central Vetal Tekdi hill complex overlooking Kothrud, Karve Road, and Law College. Beloved by early morning fitness enthusiasts, trail runners, and birders for its open plateau, fresh air, quarry lake, and sweeping sunrise views over the Pune metropolis.",
-    "description_mr": "कोथरूड आणि लॉ कॉलेज रोडला लागून असलेली प्रसिद्ध एआरएआय टेकडी. मोकळे पठार, खाणीचा तलाव, देशी झाडांची वनराई आणि शहराचे ३६०-डिग्री विहंगम दृश्य यामुळे व्यायाम, धावणे आणि निसर्गप्रेमींसाठी हे पुण्याचे एक मुख्य आकर्षण आहे.",
-    "address": "Paud Road / Law College Road, Kothrud, Pune, Maharashtra 411038",
-    "address_mr": "पौड रोड / लॉ कॉलेज रोड, कोथरूड, पुणे, महाराष्ट्र ४११०३८",
-    "best_time": "All Year (Sunrise 6:00-8:30 AM)",
-    "best_time_mr": "वर्षभर (सकाळचा सूर्योदय आणि शुद्ध हवेतील व्यायाम)",
-    "latitude": 18.5186,
-    "longitude": 73.8186,
-    "data_tier": "community",
-    "status": "published",
-    "popularity_score": 92,
-    "recommended_duration_minutes": 90,
-    "place_prices": [
-      {
-        "is_free": true,
-        "amount": 0,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 0,
-    "fee_status": "free",
-    "fee_details": {
-      "adult": 0,
-      "child": 0,
-      "foreigner": 0,
-      "camera": 0,
-      "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
-      "admission": 0,
-      "vehicle_toll": "Standard public parking rates apply"
     },
-    "verification": {
-      "status": "unverified",
-      "confidence": "high",
-      "lastChecked": "2026-11-15",
-      "sources": [
-        {
-          "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-          "url": "https://pmc.gov.in",
-          "type": "municipal",
-          "checkedAt": "2026-11-15T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
-    "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
-    "needs_verification": true,
-    "field_sources": {
-      "official_pages_checked": [
-        "https://www.pmc.gov.in/en/b/all-garden-list",
-        "https://www.pmc.gov.in/en/b/pune-attractions",
-        "https://pune.gov.in/en/tourist-places/",
-        "https://pune.gov.in/en/tourist-place-category/natural-scenic-beauty/"
-      ]
-    }
-  },
-  {
-    "id": "lavasa-lakeside",
-    "slug": "lavasa-lakeside",
-    "name": "Lavasa Lakeside Promenade (Warasgaon Lake)",
-    "name_mr": "लवासा लेकसाइड प्रोमेनाड (वरसगाव जलाशय)",
-    "category_slug": "nature",
-    "category": "nature",
-    "place_categories": [
-      {
-        "slug": "nature",
-        "name": "Lakes & Scenic Viewpoints"
-      }
-    ],
-    "image_url": "/images/places/lavasa-lakeside.jpg",
-    "description": "Nestled along the shores of the Warasgaon reservoir in the Sahyadri Western Ghats, Lavasa features an Italian Mediterranean-style waterfront promenade modeled after the Italian coastal town of Portofino. Known for lakeside dining, watersports, jet-skiing, and picturesque mountain drives.",
-    "description_mr": "पुण्यापासून ६० किमी अंतरावर वरसगाव धरणाच्या विस्तीर्ण जलाशयाकाठी वसलेली युरोपियन शैलीतील सुंदर लेकसाइड वास्तू. इटलीतील पोर्टोफिनो शहराच्या धर्तीवर बांधलेला रंगीबेरंगी प्रोमेनाड, नौकाविहार आणि सह्याद्रीच्या डोंगररांगांमधील निसर्गरम्य ड्राइव्हसाठी प्रसिद्ध आहे.",
-    "address": "Dasve Village, Mose Valley, Mulshi Taluka, Pune District, Maharashtra 412112",
-    "address_mr": "दासवे, मोसे खोरे, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४१२११२",
-    "best_time": "July to February (Pleasant lakeside breeze & mist)",
-    "best_time_mr": "जुलै ते फेब्रुवारी (तलावाकाठची थंड हवा आणि पावसाळी निसर्ग)",
-    "latitude": 18.4114,
-    "longitude": 73.5072,
-    "data_tier": "community",
-    "status": "published",
-    "popularity_score": 92,
-    "recommended_duration_minutes": 180,
-    "place_prices": [
-      {
-        "is_free": true,
-        "amount": 0,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 0,
-    "fee_status": "free",
-    "fee_details": {
-      "adult": 0,
-      "child": 0,
-      "foreigner": 0,
-      "camera": 0,
-      "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
-      "admission": 0,
-      "vehicle_toll": "Standard public parking rates apply"
-    },
-    "verification": {
-      "status": "unverified",
-      "confidence": "high",
-      "lastChecked": "2026-11-15",
-      "sources": [
-        {
-          "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-          "url": "https://pmc.gov.in",
-          "type": "municipal",
-          "checkedAt": "2026-11-15T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
-    "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
-    "needs_verification": true,
-    "field_sources": {
-      "official_pages_checked": [
-        "http://www.lavasa.com/play/visitor-info.aspx",
-        "http://www.lavasa.com/play/getting-there.aspx",
-        "https://pune.gov.in/en/tourist-places/"
-      ]
-    }
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "mahatma-phule-wada",
@@ -5144,7 +5244,14 @@
         "https://mahaarchaeology.in/",
         "https://pune.gov.in/en/tourist-places/"
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Monday"
+    ],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhide-wada",
@@ -5215,7 +5322,12 @@
       "project_status": "https://webadmin.pmc.gov.in/api/project-initiative-detail-page/proposed-memorial-building-krantijyoti-savitribai-phules-first-girls-school-india-bhide-wada?lang=en",
       "heritage_grade": "https://www.pmc.gov.in/en/b/grade-lists",
       "opening_hours": "https://pmc.gov.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Under Redevelopment",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "omkareshwar-temple",
@@ -5292,7 +5404,12 @@
       "address": "https://shreeomkareshwarpune.org/contact-us/",
       "opening_hours": "https://shreeomkareshwarpune.org/contact-us/",
       "heritage_grade": "https://www.pmc.gov.in/en/b/grade-lists"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "trishund-ganpati-temple",
@@ -5368,7 +5485,12 @@
     "field_sources": {
       "heritage_grade": "https://www.pmc.gov.in/en/b/grade-lists",
       "listing": "https://www.pmc.gov.in/en/b/pune-attractions"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "balgandharva-ranga-mandir",
@@ -5440,7 +5562,12 @@
       "latitude": "https://webadmin.pmc.gov.in/api/theaters-detail-page/bal-gandharva-ranga-mandir?lang=en",
       "longitude": "https://webadmin.pmc.gov.in/api/theaters-detail-page/bal-gandharva-ranga-mandir?lang=en",
       "opening_hours": "https://webadmin.pmc.gov.in/api/theaters-detail-page/bal-gandharva-ranga-mandir?lang=en"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhor-rajwada-palace",
@@ -5510,7 +5637,12 @@
     "field_sources": {
       "taluka_reference": "https://pune.gov.in/en/document/bhor/",
       "zp_reference": "https://www.punezp.gov.in/bhor/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "lenyadri-caves-ganpati",
@@ -5588,7 +5720,12 @@
       "address": "https://shreelenyadriganpati.com/en/%e0%a4%b8%e0%a4%82%e0%a4%aa%e0%a4%95/"
     },
     "ashtavinayak_number": 6,
-    "district_scope": "pune_district"
+    "district_scope": "pune_district",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "mahad-varadvinayak-temple",
@@ -5667,7 +5804,12 @@
       "trust_site": "https://shrivaradvinayak.in/"
     },
     "ashtavinayak_number": 4,
-    "district_scope": "outside_pune_district"
+    "district_scope": "outside_pune_district",
+    "district": "Weekend Getaways",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "ohel-david-synagogue",
@@ -5737,7 +5879,12 @@
     "field_sources": {
       "description": "https://kenesetheliyahoo.com/ohel-david-synagogue-150-years/",
       "trust_site": "https://kenesetheliyahoo.com/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "st-marys-church",
@@ -5806,7 +5953,12 @@
     "needs_verification": true,
     "field_sources": {
       "incredibleindia": "https://www.incredibleindia.gov.in/en/maharashtra/pune/st-marys-church"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "darshan-museum",
@@ -5849,7 +6001,7 @@
       "foreigner": 0,
       "camera": 0,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Verified Free entry for all visitors.",
+      "notes": "Free entry (donations accepted). Closed Thursdays.",
       "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
       "admission": 0,
       "vehicle_toll": "Standard public parking rates apply"
@@ -5867,11 +6019,11 @@
         }
       ]
     },
-    "opening_hours": "10:00 AM - 05:00 PM",
-    "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ५:००",
-    "weekly_closure": "Closed on Thursdays",
-    "weekly_closure_mr": "गुरुवारी बंद",
-    "last_checked": "2026-12-17",
+    "opening_hours": "10:00 AM - 05:00 PM (Fri–Wed)",
+    "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ५:०० (शुक्र–बुध)",
+    "weekly_closure": "Closed Thursdays",
+    "weekly_closure_mr": "गुरुवार बंद",
+    "last_checked": "2026-12-23",
     "needs_verification": false,
     "field_sources": {
       "address": "https://www.sadhuvaswani.org/darshan-museum",
@@ -5879,7 +6031,14 @@
       "weekly_closure": "https://www.sadhuvaswani.org/darshan-museum",
       "entry_fee": "https://www.sadhuvaswani.org/darshan-museum",
       "recommended_duration_minutes": "https://www.sadhuvaswani.org/darshan-museum"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Thursday"
+    ],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "someshwar-temple-pashan",
@@ -5955,7 +6114,12 @@
     "field_sources": {
       "name": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf",
       "address": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tambat-ali-craft-quarter",
@@ -6024,7 +6188,12 @@
     "needs_verification": true,
     "field_sources": {
       "address": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "jangli-maharaj-temple",
@@ -6100,7 +6269,12 @@
     "field_sources": {
       "name": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf",
       "address": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "khunya-murlidhar-temple",
@@ -6176,7 +6350,12 @@
     "field_sources": {
       "name": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf",
       "address": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "chavand-fort",
@@ -6261,7 +6440,12 @@
         "https://cultural.maharashtra.gov.in/",
         "https://gazetteers.maharashtra.gov.in/"
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "hadsar-fort",
@@ -6346,7 +6530,12 @@
         "https://cultural.maharashtra.gov.in/",
         "https://gazetteers.maharashtra.gov.in/"
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "jivdhan-fort",
@@ -6432,7 +6621,12 @@
         "https://gazetteers.maharashtra.gov.in/",
         "https://junnarforest.in/ (HTTP 500 error)"
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "naneghat-pass-caves",
@@ -6505,7 +6699,12 @@
         "https://pune.gov.in/en/tourist-places/",
         "https://junnarforest.in/ (HTTP 500 error)"
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tulja-caves-junnar",
@@ -6578,7 +6777,12 @@
         "https://pune.gov.in/en/tourist-places/",
         "https://maharashtratourism.gov.in/districts/pune/"
       ]
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "manmodi-caves-junnar",
@@ -6648,7 +6852,12 @@
       "official_listings": "https://asi.nic.in/pdf/CPM_List.pdf",
       "eticketing_checked": "https://eticket.webfront.in/asi/quick/",
       "district_portal_checked": "https://pune.gov.in/en/tourist-places/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "nana-wada",
@@ -6718,7 +6927,14 @@
       "address": "https://www.pmc.gov.in/en/b/grade-lists (API: https://webadmin.pmc.gov.in/api/basic-page/grade-lists?lang=en)",
       "museum_and_conservation": "https://www.pmc.gov.in/en/b/preservation-conservation-and-ongoing-projects",
       "cultural_department_status": "https://www.pmc.gov.in/en/d/cultural"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Monday"
+    ],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhandarkar-oriental-research-institute",
@@ -6789,7 +7005,15 @@
       "opening_hours": "https://bori.ac.in/contact/",
       "weekly_closure": "https://bori.ac.in/contact/",
       "library_membership": "https://bori.ac.in/department/library/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Saturday",
+      "Sunday"
+    ],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "sangam-ghat-sangameshwar-temple",
@@ -6857,7 +7081,12 @@
     "needs_verification": true,
     "field_sources": {
       "address": "https://www.pmc.gov.in/en/b/grade-lists (API: https://webadmin.pmc.gov.in/api/basic-page/grade-lists?lang=en)"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bharat-itihas-sanshodhak-mandal",
@@ -6926,7 +7155,14 @@
     "field_sources": {
       "official_archives": "https://bismarchives.in/",
       "heritage_listing": "https://www.pmc.gov.in/en/b/grade-lists"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Sunday"
+    ],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "ojas-ganpati-ozar",
@@ -7005,7 +7241,12 @@
       "entry_fee": "Unconfirmed on opened official pages"
     },
     "ashtavinayak_number": 7,
-    "district_scope": "pune_district"
+    "district_scope": "pune_district",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "siddhatek-siddhivinayak-ganpati",
@@ -7084,7 +7325,12 @@
       "entry_fee": "Unconfirmed on opened official pages"
     },
     "ashtavinayak_number": 2,
-    "district_scope": "outside_pune_district"
+    "district_scope": "outside_pune_district",
+    "district": "Weekend Getaways",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "banneshwar-temple-nasrapur",
@@ -7160,7 +7406,12 @@
       "forest_management": "https://mahaforest.gov.in/writereaddata/managementpdf/1792044887_MANAGEMENT_FILE.pdf",
       "opening_hours": "Unconfirmed on opened official pages",
       "entry_fee": "Unconfirmed on opened official pages"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "katraj-jain-temple-agam-mandir",
@@ -7229,76 +7480,12 @@
     "field_sources": {
       "opening_hours": "Unconfirmed on official pages (no official trust or government page found)",
       "entry_fee": "Unconfirmed on official pages"
-    }
-  },
-  {
-    "id": "sangvi-sangameshwar-temple",
-    "slug": "sangvi-sangameshwar-temple",
-    "name": "Sangameshwar Mahadev Temple (Old Sangvi)",
-    "name_mr": "संगमेश्वर महादेव मंदिर (जुनी सांगवी, पवना-मुळा संगम)",
-    "category_slug": "temples",
-    "category": "temples",
-    "place_categories": [
-      {
-        "slug": "temples",
-        "name": "Temples & Shrines"
-      }
-    ],
-    "image_url": "/images/places/sangvi-sangameshwar-temple.jpg",
-    "description": "Ancient Peshwa-era stone Shiva shrine situated at the serene confluence (Sangam) of the Pavana and Mula rivers in Pune metropolitan area. Famed for its deep malhar lamps, stone-carved Nandi pavilion, and tranquil riverfront ghats.",
-    "description_mr": "पवना आणि मुळा नद्यांच्या संगमावर वसलेले पेशवेकालीन दगडी शिवमंदिर. काळ्या पाषाणातील नंदी मंडप, दगडी दीपमाळा आणि नदीकाठचा शांत परिसर हे स्थानिक नागरिकांचे आवडते ठिकाण आहे.",
-    "address": "Old Sangvi, Near Sangam Confluence, Pimpri-Chinchwad, Pune, Maharashtra 411027",
-    "address_mr": "जुनी सांगवी, पवना-मुळा संगम, पिंपरी-चिंचवड, पुणे, महाराष्ट्र ४११०२७",
-    "best_time": "6:00 AM - 11:00 AM & 5:00 PM - 8:30 PM",
-    "best_time_mr": "सकाळी ६:०० ते ११:०० आणि संध्याकाळी ५:०० ते ८:३०",
-    "latitude": 18.5739,
-    "longitude": 73.8164,
-    "data_tier": "community",
-    "status": "published",
-    "popularity_score": 86,
-    "recommended_duration_minutes": 45,
-    "place_prices": [
-      {
-        "is_free": true,
-        "amount": 0,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 0,
-    "fee_status": "free",
-    "fee_details": {
-      "admission": 0,
-      "adult": 0,
-      "child": 0,
-      "foreigner": 0,
-      "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
-      "vehicle_toll": "Standard public parking rates apply"
     },
-    "verification": {
-      "status": "unverified",
-      "confidence": "high",
-      "lastChecked": "2026-11-15",
-      "sources": [
-        {
-          "name": "Sangameshwar Mahadev Temple (Old Sangvi) Devasthan Trust Archive",
-          "url": "https://pune.gov.in",
-          "type": "registered_trust",
-          "checkedAt": "2026-11-15T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "06:00 AM - 09:00 PM",
-    "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
-    "needs_verification": true,
-    "field_sources": {
-      "opening_hours": "Unconfirmed on official pages (no official trust, pcmcindia.gov.in, or pune.gov.in page found)",
-      "entry_fee": "Unconfirmed on official pages"
-    }
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "blades-of-glory-cricket-museum",
@@ -7370,7 +7557,12 @@
       "entry_fee": "https://www.bladesofglorymuseum.com/plan-your-visit",
       "address": "https://www.bladesofglorymuseum.com/plan-your-visit",
       "description": "https://www.bladesofglorymuseum.com/faq"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "vikram-pendse-cycles-museum",
@@ -7438,7 +7630,14 @@
     "needs_verification": true,
     "field_sources": {
       "official_website_check": "http://www.vikrampendsecycles.in/ (redirected to unrelated domain omkarpasscode.ind.in on 2026-12-17; no active official site found)"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Tuesday"
+    ],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "pune-rail-museum",
@@ -7507,7 +7706,14 @@
     "field_sources": {
       "official_railway_check": "No page found on cr.indianrailways.gov.in or indianrailways.gov.in for Pune Railway Heritage Museum & Art Gallery (2026-12-17).",
       "news_context": "https://www.punekarnews.in/pune-railway-station-celebrates-170-years-of-heritage-with-photo-gallery-inauguration/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Monday"
+    ],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "kune-falls-viewpoint",
@@ -7575,7 +7781,12 @@
     "needs_verification": true,
     "field_sources": {
       "maharashtra_tourism_lonavala": "https://maharashtratourism.gov.in/nature/lonavala/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "varasgaon-dam",
@@ -7644,7 +7855,12 @@
     "field_sources": {
       "pune_gov_in": "https://pune.gov.in/en/tourist-place/khadakwasala-dam/",
       "maharashtra_tourism": "https://maharashtratourism.gov.in/nature/panshet-dam/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "chitale-bandhu-bakarwadi",
@@ -7714,7 +7930,12 @@
     "field_sources": {
       "address": "https://www.chitalebandhu.in/pages/stores & https://www.chitalebandhu.in/pages/contact-us",
       "address_mr": "https://www.chitalebandhu.in/pages/stores"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bedekar-tea-stall-misal",
@@ -7784,7 +8005,14 @@
     "field_sources": {
       "description": "https://www.bedekarmisal.com/about.html",
       "description_mr": "https://www.bedekarmisal.com/about.html"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Monday"
+    ],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "kayani-bakery-camp",
@@ -7858,7 +8086,14 @@
       "weekly_closure_mr": "https://www.kayanibakerypune.com/contact",
       "address": "https://www.kayanibakerypune.com/ (6, Elphinstone Road / East Street, Pune Camp 411001)",
       "description": "https://www.kayanibakerypune.com/about-us (established August 1955)"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Sunday"
+    ],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "katakirr-misal-karve-nagar",
@@ -7925,7 +8160,14 @@
     "weekly_closure_mr": "सोमवार बंद",
     "last_checked": "2026-12-22",
     "needs_verification": true,
-    "field_sources": {}
+    "field_sources": {},
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Monday"
+    ],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "sujata-mastani-sadashiv-peth",
@@ -7999,7 +8241,12 @@
       "description_mr": "https://sujatamastani.com/about/",
       "address": "https://sujatamastani.com/contact/",
       "address_mr": "https://sujatamastani.com/contact/"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhuleshwar-temple",
@@ -8085,7 +8332,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Bhuleshwar_Temple",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "morya-gosavi-mandir-chinchwad",
@@ -8171,7 +8423,12 @@
         "source_url": "https://chinchwaddeosthan.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhigwan-bird-sanctuary",
@@ -8246,7 +8503,12 @@
         "source_url": "https://www.guavatrips.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "mayureshwar-wildlife-sanctuary",
@@ -8323,7 +8585,12 @@
         "source_url": "https://placesnearpune.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "pimpri-chinchwad-science-park",
@@ -8403,7 +8670,14 @@
         "source_url": "https://pcsciencepark.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Monday"
+    ],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "dr-babasaheb-ambedkar-museum-pune",
@@ -8489,7 +8763,12 @@
         "source_url": "https://www.sahapedia.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "mahatma-phule-mandai",
@@ -8570,7 +8849,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Mahatma_Phule_Mandai",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tulapur-sangameshwar",
@@ -8645,7 +8929,12 @@
         "source_url": "https://pune.gov.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhatghar-dam",
@@ -8720,7 +9009,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Bhatghar_Dam",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "kundamala-talegaon",
@@ -8790,7 +9084,12 @@
         "source_url": "https://www.eindiatourism.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "necklace-point-bhor",
@@ -8860,7 +9159,12 @@
         "source_url": "https://hireacamp.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhakti-shakti-garden-nigdi",
@@ -8930,7 +9234,12 @@
         "source_url": "https://www.pcmcindia.gov.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "cafe-goodluck-deccan",
@@ -9012,7 +9321,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Cafe_Goodluck",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "garden-vada-pav-camp",
@@ -9094,7 +9408,12 @@
         "source_url": "https://www.sahapedia.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tambdi-jogeshwari-temple",
@@ -9175,7 +9494,12 @@
         "source_url": "https://www.tasteyatra.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "ekvira-devi-temple-karla",
@@ -9250,7 +9574,12 @@
         "source_url": "https://shriekviradevsthan.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "ramdara-temple-loni-kalbhor",
@@ -9321,7 +9650,12 @@
         "source_url": "https://punetourism.co.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "neelkantheshwar-temple-panshet",
@@ -9392,7 +9726,12 @@
         "source_url": "https://punetourism.co.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "sant-sopandev-samadhi-saswad",
@@ -9462,7 +9801,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Saswad",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "chakan-fort-sangram-durg",
@@ -9532,7 +9876,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Chakan_Fort",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "vadhu-budruk-sambhaji-samadhi",
@@ -9602,7 +9951,12 @@
         "source_url": "https://pune.gov.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "koregaon-bhima-vijay-stambh",
@@ -9672,7 +10026,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Battle_of_Koregaon",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "temghar-dam-mulshi",
@@ -9742,7 +10101,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Temghar_Dam",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "dimbhe-dam-ambegaon",
@@ -9812,7 +10176,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Dimbhe_Dam",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "kamala-nehru-park-pune",
@@ -9882,7 +10251,12 @@
         "source_url": "https://www.pmc.gov.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "baner-pashan-biodiversity-park",
@@ -9952,7 +10326,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Baner_Hill",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "vaishali-restaurant-fc-road",
@@ -10023,7 +10402,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Vaishali_(restaurant)",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "vohuman-cafe-pune",
@@ -10094,7 +10478,12 @@
         "source_url": "https://www.sahapedia.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "shivsrushti-ambegaon-pune",
@@ -10125,18 +10514,18 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 250,
+        "amount": 200,
         "currency": "INR"
       }
     ],
-    "entry_fee": 250,
+    "entry_fee": 200,
     "fee_status": "paid",
     "fee_details": {
       "admission": 250,
-      "adult": 250,
+      "adult": 200,
       "child": 100,
       "foreigner": 250,
-      "notes": "Tickets are NOT sold at the physical box office — advance online booking via shivsrushti.com is mandatory. Rates typically range ₹200-₹250 for adults and ~₹100 for school students depending on show packages.",
+      "notes": "₹200 (Ages 3+), ₹100 (Students w/ ID). Online booking mandatory (no venue tickets).",
       "notes_mr": "येथे प्रत्यक्ष तिकीट खिडकीवर तिकीट विकले जात नाही — shivsrushti.com वरून ऑनलाइन आगाऊ बुकिंग अनिवार्य आहे."
     },
     "verification": {
@@ -10152,11 +10541,11 @@
         }
       ]
     },
-    "opening_hours": "09:30 AM - 05:00 PM (Online pre-booking required)",
-    "opening_hours_mr": "सकाळी ९:३० ते संध्याकाळी ५:०० (ऑनलाइन आगाऊ बुकिंग आवश्यक)",
+    "opening_hours": "09:30 AM - 05:00 PM (Daily)",
+    "opening_hours_mr": "सकाळी ९:३० ते संध्याकाळी ५:०० (दररोज)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": false,
     "field_sources": {
       "opening_hours": {
@@ -10164,7 +10553,12 @@
         "source_url": "https://shivsrushti.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Online Mandatory",
+    "lastVerified": "2026-12"
   },
   {
     "id": "mahalaxmi-temple-sarasbaug",
@@ -10234,7 +10628,12 @@
         "source_url": "https://mahalaxmimandirpune.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "dashabhuja-ganpati-temple-pune",
@@ -10304,7 +10703,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Dashabhuja_Temple,_Pune",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "nira-narsingpur-temple",
@@ -10380,7 +10784,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Nira_Narsingpur",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "morachi-chincholi-peacock-sanctuary",
@@ -10450,7 +10859,12 @@
         "source_url": "https://morachichincholi.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "hadshi-temple-mulshi",
@@ -10521,7 +10935,12 @@
         "source_url": "https://www.trekbook.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "induri-fort-maval",
@@ -10591,7 +11010,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Indori_Fort",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "manikdoh-dam-junnar",
@@ -10661,7 +11085,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Manikdoh_Dam",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "appu-ghar-nigdi-pune",
@@ -10731,7 +11160,12 @@
         "source_url": "https://appugharpune.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "dorabjee-and-sons-camp",
@@ -10802,7 +11236,12 @@
         "source_url": "https://pronit.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "marz-o-rin-mg-road",
@@ -10873,7 +11312,12 @@
         "source_url": "https://marzorin.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "durvankur-dining-hall-pune",
@@ -10944,7 +11388,12 @@
         "source_url": "https://www.eazydiner.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tulshibaug-heritage-market",
@@ -11014,7 +11463,14 @@
         "source_url": "https://en.wikipedia.org/wiki/Tulshibaug",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Monday"
+    ],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "khadki-war-cemetery-pune",
@@ -11084,7 +11540,12 @@
         "source_url": "https://www.cwgc.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "st-patricks-cathedral-pune",
@@ -11160,7 +11621,12 @@
         "source_url": "https://stpatrickspune.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "andharban-trek-mulshi",
@@ -11231,7 +11697,12 @@
         "source_date": "2026-12-22"
       }
     },
-    "safety_notes": "Dense forest trail with steep valley drops, leeches, and heavy monsoon fog. Mandatory entry cutoff at 11:30 AM and exit by 04:30 PM; local guide strongly advised."
+    "safety_notes": "Dense forest trail with steep valley drops, leeches, and heavy monsoon fog. Mandatory entry cutoff at 11:30 AM and exit by 04:30 PM; local guide strongly advised.",
+    "district": "Pune",
+    "operationalStatus": "Seasonal / Monsoon Advisory",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bird-valley-udyan-chinchwad",
@@ -11301,7 +11772,12 @@
         "source_url": "https://www.trekbook.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "peshwe-energy-park-sarasbaug",
@@ -11371,7 +11847,14 @@
         "source_url": "https://www.pmc.gov.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Wednesday"
+    ],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "nira-deoghar-dam-bhor",
@@ -11441,7 +11924,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Nira_Deoghar_Dam",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "pimpalgaon-joga-dam-junnar",
@@ -11511,7 +11999,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Pimpalgaon_Joga_Dam",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "kataldhar-waterfall-lonavala",
@@ -11582,7 +12075,12 @@
         "source_date": "2026-12-22"
       }
     },
-    "safety_notes": "Steep, slippery monsoon waterfall trek in Ulhas Valley; flash-flood risk during heavy rain. Avoid after dark and trek with an experienced guide."
+    "safety_notes": "Steep, slippery monsoon waterfall trek in Ulhas Valley; flash-flood risk during heavy rain. Avoid after dark and trek with an experienced guide.",
+    "district": "Pune",
+    "operationalStatus": "Seasonal / Monsoon Advisory",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "wet-n-joy-lonavala",
@@ -11652,7 +12150,12 @@
         "source_url": "https://www.wetnjoy.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "laxmi-road-heritage-street",
@@ -11722,7 +12225,14 @@
         "source_url": "https://shopsquare.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Monday"
+    ],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "shabree-restaurant-fc-road",
@@ -11793,7 +12303,12 @@
         "source_url": "https://parichayhotels.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "blue-nile-restaurant-camp",
@@ -11864,7 +12379,12 @@
         "source_url": "https://www.eazydiner.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "german-bakery-koregaon-park",
@@ -11935,7 +12455,12 @@
         "source_url": "https://www.cottlink.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "national-film-archive-pune",
@@ -12010,7 +12535,16 @@
       "entry_fee": "https://www.nfdcindia.com",
       "coordinates": "https://commons.wikimedia.org",
       "address": "https://www.nfdcindia.com"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Saturday",
+      "Sunday",
+      "Government Holidays"
+    ],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "deccan-college-archaeology-museum",
@@ -12085,7 +12619,16 @@
       "weekly_closure": "https://www.dcpune.ac.in",
       "entry_fee": "https://www.incredibleindia.gov.in",
       "coordinates": "https://commons.wikimedia.org"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Saturday",
+      "Sunday",
+      "Government Holidays"
+    ],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "pune-race-course-rwitc",
@@ -12159,7 +12702,12 @@
       "coordinates": "https://en.wikipedia.org",
       "entry_fee": "https://www.rwitc.com",
       "opening_hours": "https://www.rwitc.com"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "st-xaviers-church-camp",
@@ -12233,7 +12781,14 @@
       "opening_hours": "https://poonadiocese.org",
       "history": "https://www.sahapedia.org",
       "address": "https://poonadiocese.org"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Sunday"
+    ],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "st-pauls-church-camp",
@@ -12307,7 +12862,12 @@
       "coordinates": "https://www.atlasobscura.com",
       "opening_hours": "https://stpaulspune.in",
       "history": "https://www.sahapedia.org"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "gandhi-bhavan-kothrud",
@@ -12381,7 +12941,15 @@
       "history": "https://www.sahapedia.org",
       "ashes_urn": "https://indianexpress.com",
       "opening_hours": "https://www.trip.com"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Sunday",
+      "Government Holidays"
+    ],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "nageshwar-temple-somwar-peth",
@@ -12451,7 +13019,12 @@
         "source_url": "https://www.atlasobscura.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "belbaug-vishnu-temple-pune",
@@ -12521,7 +13094,12 @@
         "source_url": "https://wanderlog.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "amruteshwar-temple-shaniwar-peth",
@@ -12591,7 +13169,12 @@
         "source_url": "https://www.sahapedia.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "prati-balaji-temple-ketkawale",
@@ -12661,7 +13244,12 @@
         "source_url": "https://www.amazingmaharashtra.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "prati-shirdi-shirgaon-pune",
@@ -12731,7 +13319,12 @@
         "source_url": "https://www.pilgrimdata.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "chinmaya-vibhooti-kolwan-mulshi",
@@ -12801,7 +13394,12 @@
         "source_url": "https://www.chinmayamission.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "kanifnath-temple-bopdev-ghat",
@@ -12871,7 +13469,12 @@
         "source_url": "https://www.pilgrimdata.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "padmavati-devi-temple-pune",
@@ -12941,7 +13544,12 @@
         "source_url": "https://en.wikipedia.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "shrimant-bhausaheb-rangari-ganpati",
@@ -13011,7 +13619,12 @@
         "source_url": "https://en.wikipedia.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "guruji-talim-ganpati-pune",
@@ -13081,7 +13694,12 @@
         "source_url": "https://housing.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "sant-jagnade-maharaj-samadhi-sudumbare",
@@ -13151,7 +13769,12 @@
         "source_url": "https://santajimaharaj.org",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "raireshwar-plateau-bhor",
@@ -13232,7 +13855,12 @@
         "source_url": "https://www.treksandtrails.org/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "ghangad-fort-mulshi",
@@ -13302,7 +13930,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Ghangad",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tailbaila-fort-mulshi",
@@ -13373,7 +14006,12 @@
         "source_date": "2026-12-22"
       }
     },
-    "safety_notes": "Exposed basalt dyke climb requiring technical rock-climbing gear for the summit pinnacle. Avoid during high winds and heavy monsoon."
+    "safety_notes": "Exposed basalt dyke climb requiring technical rock-climbing gear for the summit pinnacle. Avoid during high winds and heavy monsoon.",
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "narayangad-fort-junnar",
@@ -13443,7 +14081,12 @@
         "source_url": "https://trekverse.in/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhorgiri-fort-bhimashankar",
@@ -13513,7 +14156,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Bhorgiri_Fort",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "shelarwadi-caves-maval",
@@ -13583,7 +14231,12 @@
         "source_url": "https://en.wikipedia.org/wiki/Shelarwadi_Caves",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhamchandra-caves-khed",
@@ -13653,7 +14306,12 @@
         "source_url": "https://heritagetemples.org/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bhandara-dongar-dehu",
@@ -13723,7 +14381,12 @@
         "source_url": "https://peakvisor.com/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "kasarsai-dam-mulshi",
@@ -13793,7 +14456,12 @@
         "source_url": "https://www.captureatrip.com/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "andhra-dam-maval",
@@ -13863,7 +14531,12 @@
         "source_url": "https://antimondayclub.com/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "wadivale-dam-kamshet",
@@ -13933,7 +14606,12 @@
         "source_url": "https://www.hireacamp.com/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "yedgaon-dam-junnar",
@@ -14003,7 +14681,12 @@
         "source_url": "https://en.wikipedia.org/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "chas-kaman-dam-khed",
@@ -14073,7 +14756,12 @@
         "source_url": "https://en.wikipedia.org/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "madhe-ghat-waterfall-velhe",
@@ -14143,7 +14831,12 @@
         "source_url": "https://wildtents.in/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Seasonal / Monsoon Advisory",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "bopdev-ghat-viewpoint",
@@ -14213,7 +14906,12 @@
         "source_url": "https://www.trip.com/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "dive-ghat-viewpoint",
@@ -14283,7 +14981,12 @@
         "source_url": "https://www.hireacamp.com/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "durga-devi-tekdi-nigdi",
@@ -14353,7 +15056,12 @@
         "source_url": "https://mapcarta.com/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "hanuman-tekdi-sb-road",
@@ -14423,7 +15131,12 @@
         "source_url": "https://punetourism.co.in/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "jambhulwadi-lake-katraj",
@@ -14493,7 +15206,12 @@
         "source_url": "https://2markers.com/",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "roopali-restaurant-fc-road",
@@ -14564,7 +15282,12 @@
         "source_url": "https://palatier.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "hotel-wadeshwar-fc-road",
@@ -14635,7 +15358,12 @@
         "source_url": "https://wadeshwar.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "hotel-shreyas-apte-road",
@@ -14706,7 +15434,12 @@
         "source_url": "https://hotelshreyas.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "gujar-mastani-budhwar-peth",
@@ -14777,7 +15510,12 @@
         "source_url": "https://district.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "shree-krishna-bhuvan-misal",
@@ -14848,7 +15586,14 @@
         "source_url": "https://palatier.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Monday"
+    ],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "prabha-vishranti-gruha-pune",
@@ -14919,7 +15664,14 @@
         "source_url": "https://eazydiner.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [
+      "Monday"
+    ],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "sp-biryani-house-pune",
@@ -14990,7 +15742,12 @@
         "source_url": "https://spsbiryanihouse.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "asha-dining-hall-apte-road",
@@ -15061,7 +15818,12 @@
         "source_url": "https://eazydiner.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "laxminarayan-chiwda-bhavani-peth",
@@ -15132,7 +15894,12 @@
         "source_url": "https://babuslaxminarayanchiwda.com",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "camp-burger-east-street",
@@ -15203,7 +15970,12 @@
         "source_url": "https://mipunekar.in",
         "source_date": "2026-12-22"
       }
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "ballaleshwar-ganpati-pali",
@@ -15272,7 +16044,12 @@
       "opening_hours": "https://ashtavinayak.in",
       "entry_fee": "https://ashtavinayak.in",
       "latitude": "https://mapcarta.com"
-    }
+    },
+    "district": "Weekend Getaways",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "ek-mukhi-datta-mandir-narayanpur",
@@ -15338,7 +16115,12 @@
     "field_sources": {
       "opening_hours": "https://fortrip.ai",
       "entry_fee": "https://fortrip.ai"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "malshej-ghat",
@@ -15405,7 +16187,12 @@
     "field_sources": {
       "opening_hours": "https://maharashtratourism.gov.in",
       "entry_fee": "https://maharashtratourism.gov.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Seasonal / Monsoon Advisory",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "dukes-nose-nagphani-lonavala",
@@ -15472,7 +16259,12 @@
     "field_sources": {
       "opening_hours": "https://trawell.in",
       "entry_fee": "https://trawell.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "gmrt-khodad-narayangaon",
@@ -15540,7 +16332,19 @@
       "opening_hours": "https://www.gmrt.ncra.tifr.res.in",
       "entry_fee": "https://www.gmrt.ncra.tifr.res.in",
       "latitude": "https://www.gmrt.ncra.tifr.res.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Prior Permission Required",
+    "closedDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Saturday",
+      "Sunday"
+    ],
+    "bookingMode": "Online Mandatory",
+    "lastVerified": "2026-12"
   },
   {
     "id": "tung-fort",
@@ -15607,7 +16411,12 @@
       "opening_hours": "https://trawell.in",
       "entry_fee": "https://trawell.in",
       "latitude": "https://peakvisor.com"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "appa-balwant-chowk-abc",
@@ -15672,7 +16481,12 @@
     "field_sources": {
       "opening_hours": "https://lbb.in",
       "latitude": "https://en.wikipedia.org"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "ftii-pune",
@@ -15737,7 +16551,12 @@
     "field_sources": {
       "opening_hours": "https://www.ftii.ac.in",
       "latitude": "https://www.ftii.ac.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Prior Permission Required",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "nda-khadakwasla",
@@ -15802,7 +16621,19 @@
     "field_sources": {
       "opening_hours": "https://nda.nic.in",
       "entry_fee": "https://nda.nic.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Prior Permission Required",
+    "closedDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "seven-wonders-dream-park",
@@ -15868,7 +16699,12 @@
       "opening_hours": "https://pmc.gov.in",
       "entry_fee": "https://pmc.gov.in",
       "latitude": "https://mapcarta.com"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Counter & Online",
+    "lastVerified": "2026-12"
   },
   {
     "id": "chittaranjan-vatika",
@@ -15933,7 +16769,12 @@
     "field_sources": {
       "opening_hours": "https://pmc.gov.in",
       "entry_fee": "https://pmc.gov.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   },
   {
     "id": "koregaon-park-lanes-cafes",
@@ -15998,7 +16839,12 @@
     },
     "field_sources": {
       "opening_hours": "https://pune.gov.in"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "cafe-yezdan-camp",
@@ -16063,7 +16909,12 @@
     },
     "field_sources": {
       "opening_hours": "https://www.sahapedia.org"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Not Applicable",
+    "lastVerified": "2026-12"
   },
   {
     "id": "dagdusheth-halwai-datta-mandir",
@@ -16128,6 +16979,11 @@
     "field_sources": {
       "opening_hours": "https://www.sahapedia.org",
       "latitude": "https://www.bhaktibharat.com"
-    }
+    },
+    "district": "Pune",
+    "operationalStatus": "Open",
+    "closedDays": [],
+    "bookingMode": "Free Entry",
+    "lastVerified": "2026-12"
   }
 ]

@@ -18,7 +18,7 @@ import { getExperienceV2I18n } from '../lib/experience/i18n';
 describe('Explore Pune Experience v2 - Data Engine & Ground Truths', () => {
   it('loads exactly 220 verified destinations with valid coordinates and slugs', () => {
     const places = getAllPlaces();
-    expect(places.length).toBe(218);
+    expect(places.length).toBe(214);
 
     places.forEach((place) => {
       expect(place.id).toBeDefined();
@@ -40,7 +40,7 @@ describe('Explore Pune Experience v2 - Data Engine & Ground Truths', () => {
     expect(categories.length).toBe(7);
 
     const totalPlaces = categories.reduce((sum, c) => sum + c.count, 0);
-    expect(totalPlaces).toBe(218);
+    expect(totalPlaces).toBe(214);
 
     const countsBySlug: Record<string, number> = {};
     categories.forEach((c) => {
@@ -49,10 +49,10 @@ describe('Explore Pune Experience v2 - Data Engine & Ground Truths', () => {
 
     // Verified category breakdowns
     expect(countsBySlug['heritage']).toBe(44);
-    expect(countsBySlug['temples']).toBe(53);
+    expect(countsBySlug['temples']).toBe(52);
     expect(countsBySlug['forts']).toBe(22);
-    expect(countsBySlug['nature']).toBe(39);
-    expect(countsBySlug['museums']).toBe(14);
+    expect(countsBySlug['nature']).toBe(37);
+    expect(countsBySlug['museums']).toBe(13);
     expect(countsBySlug['parks']).toBe(19);
     expect(countsBySlug['food']).toBe(27);
   });
@@ -80,7 +80,7 @@ describe('Explore Pune Experience v2 - Data Engine & Ground Truths', () => {
   it('generates valid GeoJSON FeatureCollections for places, zones and boundary', () => {
     const placesGeoJson = getPlacesGeoJson();
     expect(placesGeoJson.type).toBe('FeatureCollection');
-    expect(placesGeoJson.features.length).toBe(218);
+    expect(placesGeoJson.features.length).toBe(214);
     expect(placesGeoJson.features[0].geometry.type).toBe('Point');
 
     const zonesGeoJson = getZonesGeoJson();
@@ -195,7 +195,7 @@ describe('Explore Pune Experience v2 - Editorial Intro Content Selectors', () =>
 
   it('calculates accurate aggregate numbers from verified data', () => {
     const stats = getStatsSummary();
-    expect(stats.totalPlaces).toBe(218);
+    expect(stats.totalPlaces).toBe(214);
     expect(stats.totalCategories).toBe(7);
     expect(stats.totalZones).toBe(5);
     expect(stats.totalItineraries).toBeGreaterThanOrEqual(8);
@@ -312,7 +312,7 @@ describe('Explore Pune Experience - Pune District Coordinate & Real Satellite En
     const { getAllPlaces } = await import('../lib/experience/selectors');
 
     const places = getAllPlaces();
-    expect(places.length).toBe(218);
+    expect(places.length).toBe(214);
 
     // 1. Real 3D Terrain & Elevation
     places.forEach((p) => {

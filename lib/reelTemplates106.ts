@@ -292,109 +292,6 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "fivePlusPhotos": "Deeply emotional devotional montage with taal, pakhawaj, and abhang chanting."
     }
   },
-  "arai-tekdi": {
-    "placeId": "arai-tekdi",
-    "slug": "arai-tekdi",
-    "placeName": "ARAI Hill (Kothrud Nature Ridge)",
-    "placeNameMr": "एआरएआय टेकडी (कोथरूड निसर्ग पठार)",
-    "category": "nature",
-    "templateTitle": "ARAI Hill — Nature Ridge of Kothrud & Morning Silence",
-    "templateTitleMr": "एआरएआय टेकडी • कोथरूड निसर्ग पठार व शांत मॉर्निंग वॉक",
-    "conceptTaglineEn": "The continuous nature ridge connecting Law College Road and Kothrud, famous for the ARAI institute, quiet sunrise walks, and birdwatching.",
-    "conceptTaglineMr": "लॉ कॉलेज रस्ता व कोथरूडला जोडणारे विस्तीर्ण निसर्ग पठार, जिथे शांत सूर्योदय आणि निसर्गप्रेमींची गर्दी जमते.",
-    "subtitle": "Kothrud • Pune 411038",
-    "elevationOrEra": "Scenic City Ridge",
-    "visualMood": "Wide windswept grassy plateau, mist clinging to acacia trees, morning joggers, and sweeping sunset over Kothrud.",
-    "palette": {
-      "primary": "#059669",
-      "secondary": "#064e3b",
-      "accent": "#6ee7b7",
-      "overlayGradient": "linear-gradient(180deg, rgba(6,78,59,0.18) 0%, rgba(10,25,18,0.9) 100%)",
-      "canvasFilter": "contrast(1.08) saturate(1.18) brightness(1.02)"
-    },
-    "typography": {
-      "headerFont": "Cinzel, Georgia, serif",
-      "bodyFont": "Plus Jakarta Sans, sans-serif",
-      "accentCase": "uppercase"
-    },
-    "motionPresets": {
-      "pacingSpeed": "breezy",
-      "kenBurnsScale": 1.15,
-      "transitionEffect": "crossfade",
-      "speedRampFactor": 1.2
-    },
-    "musicMapping": {
-      "primaryTrackId": "song-roohani-pune",
-      "culturalGenre": "ghazal_acoustic",
-      "bpm": 88,
-      "dropTimestampSec": 15,
-      "socialAudioAttribution": {
-        "instagramQuery": "ARAI Tekdi Kothrud Pune Sunrise Walk Reel",
-        "youtubeQuery": "ARAI Hill Pune Kothrud Walking Trail 4K Nature",
-        "recommendedSoundName": "Roohani Pune • Nostalgic Sunset Walk"
-      },
-      "fallbackTrackId": "pune_ambient"
-    },
-    "acts": [
-      {
-        "actNumber": 1,
-        "actName": "hook",
-        "durationSec": 3.5,
-        "titleEn": "Kothrud’s Beloved Morning Sanctuary",
-        "titleMr": "कोथरूडकरांचे आवडते शांत निसर्ग पठार",
-        "subtitleEn": "ARAI Tekdi, Law College to Kothrud Ridge",
-        "subtitleMr": "एआरएआय टेकडी, कोथरूड",
-        "motionPreset": "slow_drift"
-      },
-      {
-        "actNumber": 2,
-        "actName": "establishing",
-        "durationSec": 6,
-        "titleEn": "Home of the Automotive Research Association of India",
-        "titleMr": "ऑटोमोटिव्ह रिसर्च असोसिएशन ऑफ इंडियाचा निसर्गरम्य परिसर",
-        "subtitleEn": "Connecting Pune’s Educational & Cultural Hubs",
-        "subtitleMr": "पुण्याच्या विविध पेठा व उपनगरांना जोडणारी टेकडी",
-        "motionPreset": "pan_horizontal"
-      },
-      {
-        "actNumber": 3,
-        "actName": "immersion",
-        "durationSec": 7.5,
-        "titleEn": "Quiet Canopy Trails, Chirping Hornbills & Sunrise Yoga",
-        "titleMr": "शांत पायवाटा, दुर्मिळ पक्षी, आणि सकाळचे ध्यान",
-        "subtitleEn": "Golden Rays Piercing Through Dense Green Boughs",
-        "subtitleMr": "झाडांच्या फांद्यांमधून येणारी कोवळी सोनेरी किरणे",
-        "motionPreset": "texture_macro"
-      },
-      {
-        "actNumber": 4,
-        "actName": "climax",
-        "durationSec": 9,
-        "titleEn": "A Gentle Breath of Fresh Mountain Air Everyday",
-        "titleMr": "रोजच्या धावपळीत शरीराला मिळणारा ताजा प्राणवायू",
-        "quoteEn": "“Every morning spent here adds a touch of stillness to the fast-paced city life.”",
-        "quoteMr": "“येथील प्रत्येक सकाळ मनाला दिवसभरासाठी सकारात्मक ऊर्जा आणि शांतता देते.”",
-        "motionPreset": "speed_ramp_climax"
-      },
-      {
-        "actNumber": 5,
-        "actName": "heroEnding",
-        "durationSec": 6,
-        "titleEn": "ARAI Tekdi • Everyday Green Solitude",
-        "titleMr": "एआरएआय टेकडी • निवांत निसर्गाची गोड भेट",
-        "subtitleEn": "Urban Green Haven • Explore Pune",
-        "subtitleMr": "शहरी निसर्ग वारसा • एक्सप्लोर पुणे",
-        "motionPreset": "cinematic_vignette_fade"
-      }
-    ],
-    "photoFallbackRules": {
-      "onePhoto": "Gentle horizontal drift across the open plateau with Kothrud cityscape below.",
-      "twoPhotos": "Photo 1 captures shaded tree trail (Acts 1-2); Photo 2 shows sunrise over open grassy plateau (Acts 3-5).",
-      "threePhotos": "P1: Tree-lined pathway; P2: Open grassy plateau; P3: Sunrise over hills.",
-      "fourPhotos": "P1: Gate trail; P2: Woods; P3: Ridge view; P4: Morning light.",
-      "fivePlusPhotos": "Crisp, refreshing morning walker progression."
-    }
-  },
   "balgandharva-ranga-mandir": {
     "placeId": "balgandharva-ranga-mandir",
     "slug": "balgandharva-ranga-mandir",
@@ -2867,109 +2764,6 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "fivePlusPhotos": "Joyful, vibrant kirtan-synced progression with rich warm lighting."
     }
   },
-  "iucaa-science-park": {
-    "placeId": "iucaa-science-park",
-    "slug": "iucaa-science-park",
-    "placeName": "IUCAA Science Park & Astronomy Centre",
-    "placeNameMr": "आयुका विज्ञान उद्यान व खगोलशास्त्र केंद्र",
-    "category": "museums",
-    "templateTitle": "IUCAA Science Park — Newton’s Apple Tree & Cosmic Wonders",
-    "templateTitleMr": "आयुका सायन्स पार्क • न्यूटनचे सफरचंदाचे झाड व खगोलशास्त्र चमत्कार",
-    "conceptTaglineEn": "The interactive outdoor science park at Pune University founded under Prof. Jayant Narlikar, featuring working physics pendulums and a graft of Newton’s apple tree.",
-    "conceptTaglineMr": "पुणे विद्यापीठातील डॉ. जयंत नारळीकरांनी स्थापन केलेले खगोलशास्त्र केंद्र जिथे प्रत्यक्ष न्यूटनच्या झाडाची फांदी आहे.",
-    "subtitle": "Savitribai Phule Pune University • Pune 411007",
-    "elevationOrEra": "Founded 1988",
-    "visualMood": "Stately red brick colonial lawns, bronze busts of Galileo and Einstein, giant sun dials, and cosmic curiosity.",
-    "palette": {
-      "primary": "#4338ca",
-      "secondary": "#1e1b4b",
-      "accent": "#a5b4fc",
-      "overlayGradient": "linear-gradient(180deg, rgba(67,56,202,0.18) 0%, rgba(15,10,35,0.9) 100%)",
-      "canvasFilter": "contrast(1.08) saturate(1.15) brightness(1.0)"
-    },
-    "typography": {
-      "headerFont": "Cinzel, Georgia, serif",
-      "bodyFont": "Plus Jakarta Sans, sans-serif",
-      "accentCase": "uppercase"
-    },
-    "motionPresets": {
-      "pacingSpeed": "breezy",
-      "kenBurnsScale": 1.15,
-      "transitionEffect": "crossfade",
-      "speedRampFactor": 1.2
-    },
-    "musicMapping": {
-      "primaryTrackId": "song-roohani-pune",
-      "culturalGenre": "ghazal_acoustic",
-      "bpm": 88,
-      "dropTimestampSec": 15,
-      "socialAudioAttribution": {
-        "instagramQuery": "IUCAA Pune Science Park Newtons Apple Tree Reel",
-        "youtubeQuery": "IUCAA Pune Astronomy Jayant Narlikar Science Park",
-        "recommendedSoundName": "Roohani Pune • Nostalgic Sunset Walk"
-      },
-      "fallbackTrackId": "pune_ambient"
-    },
-    "acts": [
-      {
-        "actNumber": 1,
-        "actName": "hook",
-        "durationSec": 3.5,
-        "titleEn": "Where Newton’s Apple Tree Truly Grows",
-        "titleMr": "जिथे आजही बहरते न्यूटनच्या सफरचंदाचे झाड",
-        "subtitleEn": "IUCAA, Savitribai Phule Pune University",
-        "subtitleMr": "आयुका, सावित्रीबाई फुले पुणे विद्यापीठ",
-        "motionPreset": "zoom_punch"
-      },
-      {
-        "actNumber": 2,
-        "actName": "establishing",
-        "durationSec": 6,
-        "titleEn": "Founded by Renowned Astrophysicist Jayant Narlikar",
-        "titleMr": "ज्येष्ठ खगोलशास्त्रज्ञ डॉ. जयंत नारळीकर यांची संकल्पना",
-        "subtitleEn": "Inter-University Centre for Astronomy and Astrophysics",
-        "subtitleMr": "आंतरविद्यापीठ खगोलशास्त्र आणि खगोलभौतिकी केंद्र",
-        "motionPreset": "pan_horizontal"
-      },
-      {
-        "actNumber": 3,
-        "actName": "immersion",
-        "durationSec": 7.5,
-        "titleEn": "Statues of Einstein, Galileo, Aryabhata & Sun Dials",
-        "titleMr": "गॅलिलिओ, आईनस्टाईन, आर्यभट्ट यांचे पुतळे व सूर्यघड्याळ",
-        "subtitleEn": "Interactive Optical Mirrors, Sound Pipes & Pendulums",
-        "subtitleMr": "ध्वनी नळ्या, आरसे आणि भौतिकशास्त्राचे जिवंत खेळ",
-        "motionPreset": "texture_macro"
-      },
-      {
-        "actNumber": 4,
-        "actName": "climax",
-        "durationSec": 9,
-        "titleEn": "Inspiring Scientific Curiosity Under Sahyadri Skies",
-        "titleMr": "तरुणांच्या मनात विज्ञानाची आणि विश्वाची जिज्ञासा चेतवणारे स्थान",
-        "quoteEn": "“Under these trees, students gaze up and wonder about the infinite cosmos.”",
-        "quoteMr": "“येथे झाडाखाली बसून विद्यार्थी विश्वाच्या अनंत गूढाचा शोध घेतात.”",
-        "motionPreset": "speed_ramp_climax"
-      },
-      {
-        "actNumber": 5,
-        "actName": "heroEnding",
-        "durationSec": 6,
-        "titleEn": "IUCAA • Pune’s Gateway to the Stars",
-        "titleMr": "आयुका • विज्ञानाची विस्मयकारक पंढरी",
-        "subtitleEn": "Scientific Sanctuary • Explore Pune",
-        "subtitleMr": "विज्ञान वारसा • एक्सप्लोर पुणे",
-        "motionPreset": "cinematic_vignette_fade"
-      }
-    ],
-    "photoFallbackRules": {
-      "onePhoto": "Panoramic drift starting from the Newton tree up toward the striking modern IUCAA campus tower.",
-      "twoPhotos": "Photo 1 showcases campus courtyard and statues (Acts 1-2); Photo 2 focuses on science models or sun dials (Acts 3-5).",
-      "threePhotos": "P1: Campus courtyard; P2: Newton tree and statue; P3: Science park models.",
-      "fourPhotos": "P1: Entry; P2: Statues; P3: Apple tree; P4: Sundial.",
-      "fivePlusPhotos": "Curiosity-driven intellectual journey with clean architectural framing."
-    }
-  },
   "jangli-maharaj-temple": {
     "placeId": "jangli-maharaj-temple",
     "slug": "jangli-maharaj-temple",
@@ -4513,109 +4307,6 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "threePhotos": "P1: Red exterior arch; P2: Jijabai & Shivaji statue; P3: Shaista Khan raid painting gallery.",
       "fourPhotos": "P1: Facade; P2: Golden plow statue; P3: Hall; P4: Sunset dome.",
       "fivePlusPhotos": "Heroic, red-and-gold historical narrative progression."
-    }
-  },
-  "lavasa-lakeside": {
-    "placeId": "lavasa-lakeside",
-    "slug": "lavasa-lakeside",
-    "placeName": "Lavasa Lakeside Promenade (Warasgaon Lake)",
-    "placeNameMr": "लवासा लेकसाइड प्रोमेनाड (वरसगाव जलाशय)",
-    "category": "nature",
-    "templateTitle": "Lavasa Lakeside — Italianate Promenade on Warasgaon Shore",
-    "templateTitleMr": "लवासा लेकसाइड • वरसगाव काठचे रंगीबेरंगी शहर व जलपर्यटन",
-    "conceptTaglineEn": "The planned hill city modeled on the Italian fishing village of Portofino, featuring colourful pastel waterfront facades and scenic lake promenades.",
-    "conceptTaglineMr": "इटलीच्या पोर्टोफिनो शहराच्या धर्तीवर वसलेले, वरसगाव तलावाकाठचे रंगीबेरंगी इमारतींचे निसर्गरम्य शहर.",
-    "subtitle": "Dasve Village, Mose Valley • Pune 412112",
-    "elevationOrEra": "Planned Hill City",
-    "visualMood": "Pastel terracotta and mustard yellow Italian facades, sparkling blue lake promenade, European street lamps, and quiet mountain reflections.",
-    "palette": {
-      "primary": "#ea580c",
-      "secondary": "#0284c7",
-      "accent": "#fde047",
-      "overlayGradient": "linear-gradient(180deg, rgba(234,88,12,0.18) 0%, rgba(10,25,45,0.9) 100%)",
-      "canvasFilter": "contrast(1.08) saturate(1.22) brightness(1.02)"
-    },
-    "typography": {
-      "headerFont": "Cinzel, Georgia, serif",
-      "bodyFont": "Plus Jakarta Sans, sans-serif",
-      "accentCase": "uppercase"
-    },
-    "motionPresets": {
-      "pacingSpeed": "breezy",
-      "kenBurnsScale": 1.15,
-      "transitionEffect": "crossfade",
-      "speedRampFactor": 1.2
-    },
-    "musicMapping": {
-      "primaryTrackId": "song-roohani-pune",
-      "culturalGenre": "ghazal_acoustic",
-      "bpm": 88,
-      "dropTimestampSec": 15,
-      "socialAudioAttribution": {
-        "instagramQuery": "Lavasa City Pune Italian Promenade Weekend Drive Reel",
-        "youtubeQuery": "Lavasa Hill City Drone 4K Dasve Lake Promenade",
-        "recommendedSoundName": "Roohani Pune • Nostalgic Sunset Walk"
-      },
-      "fallbackTrackId": "pune_ambient"
-    },
-    "acts": [
-      {
-        "actNumber": 1,
-        "actName": "hook",
-        "durationSec": 3.5,
-        "titleEn": "An Italian Village in the Heart of the Sahyadris",
-        "titleMr": "सह्याद्रीच्या कुशीत इटालियन शैलीचे रंगीबेरंगी शहर",
-        "subtitleEn": "Dasve Lakeside Promenade, Lavasa",
-        "subtitleMr": "दासवे लेकसाइड प्रोमेनाड, लवासा",
-        "motionPreset": "slow_drift"
-      },
-      {
-        "actNumber": 2,
-        "actName": "establishing",
-        "durationSec": 6,
-        "titleEn": "Inspired by the Coastal Italian Town of Portofino",
-        "titleMr": "इटलीतील प्रसिद्ध पोर्टोफिनो शहराच्या वास्तुकलेचा प्रभाव",
-        "subtitleEn": "Winding Mountain Drives from Temghar Dam",
-        "subtitleMr": "टेमघर धरणावरून जाणारा सुंदर घाटरस्ता",
-        "motionPreset": "pan_horizontal"
-      },
-      {
-        "actNumber": 3,
-        "actName": "immersion",
-        "durationSec": 7.5,
-        "titleEn": "Pastel Waterfront Architecture & Watersports Cruises",
-        "titleMr": "रंगीबेरंगी इमारती, बोटिंग आणि तलावाकाठची शांत सायंकाळ",
-        "subtitleEn": "Bridges, Cobbled Streets & Open-Air Promenade Cafes",
-        "subtitleMr": "पूल, फिरण्यासाठी सुंदर मार्ग आणि लेकसाइड कॅफे",
-        "motionPreset": "texture_macro"
-      },
-      {
-        "actNumber": 4,
-        "actName": "climax",
-        "durationSec": 9,
-        "titleEn": "European Charm Merged with Sahyadri Majesty",
-        "titleMr": "युरोपियन सौंदर्य आणि सह्याद्रीच्या डोंगरांचा अनोखा मेळ",
-        "quoteEn": "“Walking along the lake as evening lights reflect on the water feels like a European dream.”",
-        "quoteMr": "“पाण्यात पडणारे रंगीबेरंगी दिवे आणि गार वाऱ्यात फिरण्याचा आनंद युरोपची आठवण करून देतो.”",
-        "motionPreset": "speed_ramp_climax"
-      },
-      {
-        "actNumber": 5,
-        "actName": "heroEnding",
-        "durationSec": 6,
-        "titleEn": "Lavasa • The Lakeside Vista",
-        "titleMr": "लवासा • लेकसाइडची देखणी सफर",
-        "subtitleEn": "Scenic Promenade • Explore Pune",
-        "subtitleMr": "निसर्गरम्य शहर • एक्सप्लोर पुणे",
-        "motionPreset": "cinematic_vignette_fade"
-      }
-    ],
-    "photoFallbackRules": {
-      "onePhoto": "Smooth horizontal glide across the colorful pastel waterfront buildings reflected in the lake.",
-      "twoPhotos": "Photo 1 showcases overall lake promenade with pastel architecture (Acts 1-2); Photo 2 shows close-up walkway or bridge (Acts 3-5).",
-      "threePhotos": "P1: Wide lake view; P2: Promenade buildings; P3: Evening bridge lights.",
-      "fourPhotos": "P1: Drive; P2: Facade; P3: Boats; P4: Sunset reflections.",
-      "fivePlusPhotos": "Vibrant, colourful architectural and waterfront progression."
     }
   },
   "lenyadri-caves-ganpati": {
@@ -8015,109 +7706,6 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "threePhotos": "P1: Confluence of Mula-Mutha; P2: Stone ghat steps; P3: Sangameshwar temple entrance.",
       "fourPhotos": "P1: River; P2: Ghat; P3: Spire; P4: Shivalinga.",
       "fivePlusPhotos": "Serene, historically grounded river confluence progression with classical sitar tones."
-    }
-  },
-  "sangvi-sangameshwar-temple": {
-    "placeId": "sangvi-sangameshwar-temple",
-    "slug": "sangvi-sangameshwar-temple",
-    "placeName": "Sangameshwar Mahadev Temple (Old Sangvi)",
-    "placeNameMr": "संगमेश्वर महादेव मंदिर (जुनी सांगवी, पवना-मुळा संगम)",
-    "category": "temples",
-    "templateTitle": "Sangvi Sangameshwar — Confluence of Pavana and Mula",
-    "templateTitleMr": "संगमेश्वर महादेव मंदिर जुनी सांगवी • पवना-मुळा संगम शिवमंदिर",
-    "conceptTaglineEn": "The historic river-confluence Shiva temple in Old Sangvi, situated at the sacred meeting of Pavana and Mula rivers, dating back to the Yadava era.",
-    "conceptTaglineMr": "जुनी सांगवी येथील पवना आणि मुळा नद्यांच्या पवित्र संगमावर वसलेले, यादवकालीन ऐतिहासिक संगमेश्वर शिवमंदिर.",
-    "subtitle": "Old Sangvi, PCMC • Pune 411027",
-    "elevationOrEra": "Yadava / Peshwa Era Confluence",
-    "visualMood": "Two merging river currents, broad stone bathing ghats, whitewashed temple shikhara, and tranquil river breezes.",
-    "palette": {
-      "primary": "#0284c7",
-      "secondary": "#075985",
-      "accent": "#38bdf8",
-      "overlayGradient": "linear-gradient(180deg, rgba(7,89,133,0.18) 0%, rgba(10,25,45,0.92) 100%)",
-      "canvasFilter": "contrast(1.08) saturate(1.2) brightness(1.0)"
-    },
-    "typography": {
-      "headerFont": "Cinzel, Georgia, serif",
-      "bodyFont": "Plus Jakarta Sans, sans-serif",
-      "accentCase": "uppercase"
-    },
-    "motionPresets": {
-      "pacingSpeed": "meditative",
-      "kenBurnsScale": 1.15,
-      "transitionEffect": "crossfade",
-      "speedRampFactor": 1.15
-    },
-    "musicMapping": {
-      "primaryTrackId": "song-dagdusheth-aarti",
-      "culturalGenre": "abhang_devotional",
-      "bpm": 92,
-      "dropTimestampSec": 16,
-      "socialAudioAttribution": {
-        "instagramQuery": "Sangameshwar Temple Sangvi Pune River Confluence Reel",
-        "youtubeQuery": "Sangvi Sangameshwar Temple Mula Pavana Sangam 4K Drone",
-        "recommendedSoundName": "Majha Ganaraya • Dagdusheth Sanctum Aarti"
-      },
-      "fallbackTrackId": "peaceful_flute"
-    },
-    "acts": [
-      {
-        "actNumber": 1,
-        "actName": "hook",
-        "durationSec": 3.5,
-        "titleEn": "Where Pavana Meets Mula at the Holy Sangam",
-        "titleMr": "पवना आणि मुळा नद्यांच्या पवित्र संगमावर",
-        "subtitleEn": "Sangameshwar Mahadev Mandir, Old Sangvi",
-        "subtitleMr": "संगमेश्वर महादेव मंदिर, जुनी सांगवी",
-        "motionPreset": "slow_drift"
-      },
-      {
-        "actNumber": 2,
-        "actName": "establishing",
-        "durationSec": 6,
-        "titleEn": "An Ancient River Confluence Shrine of the Yadava Era",
-        "titleMr": "यादवकाळापासून चालत आलेले पवित्र नदी संगम तीर्थ",
-        "subtitleEn": "Surrounded by Wide Stone Bathing Ghats",
-        "subtitleMr": "विस्तीर्ण दगडी घाट आणि संथ पाण्याचे प्रवाह",
-        "motionPreset": "pan_horizontal"
-      },
-      {
-        "actNumber": 3,
-        "actName": "immersion",
-        "durationSec": 7.5,
-        "titleEn": "Ancient Shivalinga, Nandi Mandapa & Gentle River Breezes",
-        "titleMr": "प्राचीन शिवलिंग, नंदी मंडप आणि नदीवरून येणारा गार वारा",
-        "subtitleEn": "Quiet Evening Prayers with Waters Merging on Both Sides",
-        "subtitleMr": "दोन्ही बाजूंनी वाहणाऱ्या पाण्याच्या साक्षीने होणारी आरती",
-        "motionPreset": "texture_macro"
-      },
-      {
-        "actNumber": 4,
-        "actName": "climax",
-        "durationSec": 9,
-        "titleEn": "Where Two Rivers Merge into a Single Sacred Current",
-        "titleMr": "दोन नद्यांच्या मिलनासारखीच भक्ताची ईश्वराशी होणारी एकरूपता",
-        "quoteEn": "“At the meeting of waters, the soul finds its quietest reflection.”",
-        "quoteMr": "“नद्यांच्या संगमावर उभे राहताच मनाला मिळते अथांग तृप्ती आणि शांती.”",
-        "motionPreset": "speed_ramp_climax"
-      },
-      {
-        "actNumber": 5,
-        "actName": "heroEnding",
-        "durationSec": 6,
-        "titleEn": "Sangameshwar • The Sacred Sangam",
-        "titleMr": "संगमेश्वर • नद्यांच्या संगमावरील पावन तीर्थ",
-        "subtitleEn": "River Confluence Sanctuary • Explore Pune",
-        "subtitleMr": "संगम तीर्थ वारसा • एक्सप्लोर पुणे",
-        "motionPreset": "cinematic_vignette_fade"
-      }
-    ],
-    "photoFallbackRules": {
-      "onePhoto": "Smooth horizontal pan across the merging river waters up to the white temple spire on the bank.",
-      "twoPhotos": "Photo 1 captures the river confluence and stone ghats (Acts 1-2); Photo 2 shows Shivalinga sanctum (Acts 3-5).",
-      "threePhotos": "P1: Confluence water view; P2: Stone river ghat steps; P3: Sangameshwar temple entrance.",
-      "fourPhotos": "P1: River; P2: Ghat; P3: Spire; P4: Sanctum.",
-      "fivePlusPhotos": "Tranquil river water progression with soft evening reflections."
     }
   },
   "sarasbaug": {
@@ -22593,9 +22181,8 @@ const SLUG_ALIASES: Record<string, string> = {
   'bushi': 'bushi-dam',
   'tiger-point': 'tiger-point-lonavala',
   'kune-falls': 'kune-falls-viewpoint',
-  'lavasa': 'lavasa-lakeside',
   'vetal': 'vetal-tekdi',
-  'arai': 'arai-tekdi',
+  'arai': 'vetal-tekdi',
   'taljai': 'taljai-hills',
   'pashan': 'pashan-lake',
   'bedekar-tea-stall': 'bedekar-tea-stall-misal',
@@ -22646,7 +22233,7 @@ export function getReelTemplateForPlace(placeIdOrSlug?: string | null): ReelTemp
 }
 
 /**
- * Returns all 218 unique cinematic templates
+ * Returns all 214 unique cinematic templates
  */
 export function getAllReelTemplates106(): ReelTemplate106[] {
   return Object.values(REEL_TEMPLATES_106);
@@ -22663,7 +22250,7 @@ export function getReelTemplatesByCategory(category: string): ReelTemplate106[] 
 }
 
 /**
- * Programmatic Validation Engine for the 218 Reel Templates
+ * Programmatic Validation Engine for the 214 Reel Templates
  */
 export function validateReelTemplates106(): { valid: boolean; errors: string[]; count: number } {
   const errors: string[] = [];
@@ -22671,8 +22258,8 @@ export function validateReelTemplates106(): { valid: boolean; errors: string[]; 
   const titles = new Set<string>();
   const titlesMr = new Set<string>();
 
-  if (entries.length !== 218) {
-    errors.push(`Expected exactly 218 templates, found ${entries.length}`);
+  if (entries.length !== 214) {
+    errors.push(`Expected exactly 214 templates, found ${entries.length}`);
   }
 
   for (const [slug, t] of entries) {

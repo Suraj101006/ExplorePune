@@ -2829,7 +2829,7 @@
       "status": "VERIFIED"
     },
     "history": {
-      "backgroundEn": "A world-renowned 12-acre Zen-style public ecological park in Koregaon Park that transformed a former municipal wastewater drain into a crystal-clear stream with Japanese bamboo bridges, tranquil wooden walkways, rock gardens, and exotic tropical flora adjacent to the Osho International Meditation Resort.",
+      "backgroundEn": "A world-renowned 12-acre Zen-style public ecological park in Koregaon Park that transformed a former municipal wastewater drain into a crystal-clear stream with Japanese bamboo bridges, tranquil wooden walkways, rock gardens, and exotic tropical flora adjacent to the Osho International Meditation Resort. Note: Osho Teerth Park is a free public zen garden; the adjacent Osho International Meditation Resort is a separate campus requiring a paid day pass (~₹1,000+) and dress code.",
       "backgroundMr": "कोरेगाव पार्कमधील १२ एकर परिसरातील जागतिक कीर्तीची जपानी झेन शैलीतील शांत बाग. एका सांडपाण्याच्या नाल्याचे एका स्वच्छ, प्रवाही झऱ्यात रूपांतर करून तयार करण्यात आलेली ही बाग हिरवेगार बांबू, दगडी पाथवे, लाकडी पूल आणि शांततेसाठी जगभरातून येणाऱ्या पर्यटकांचे आकर्षण आहे.",
       "period": "Ancient to Modern Era",
       "significanceEn": "High-value landmark within Pune's authentic parks heritage registry.",
@@ -5587,117 +5587,6 @@
     "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
   },
   {
-    "destinationId": "iucaa-science-park",
-    "name": "IUCAA Science Park & Astronomy Centre",
-    "nameMr": "आयुका विज्ञान उद्यान व खगोलशास्त्र केंद्र",
-    "aliases": [
-      "IUCAA Science Park & Astronomy Centre",
-      "आयुका विज्ञान उद्यान व खगोलशास्त्र केंद्र"
-    ],
-    "category": "museums",
-    "categorySlug": "museums",
-    "coordinates": {
-      "latitude": 18.5572,
-      "longitude": 73.8261,
-      "entranceLatitude": 18.5572,
-      "entranceLongitude": 73.8261,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "SPPU Campus, Ganeshkhind, Pune, Maharashtra 411007",
-      "fullAddressMr": "पुणे विद्यापीठ कॅम्पस, गणेशखिंड, पुणे, महाराष्ट्र ४११००७",
-      "locality": "Ganeshkhind",
-      "district": "Pune",
-      "pincode": "411007",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "An internationally acclaimed astronomy and astrophysics research centre founded by eminent astrophysicist Prof. Jayant Narlikar. Designed by celebrated master architect Charles Correa, the campus features statues of Isaac Newton (under a real descendant of Newton's apple tree), Aryabhata, Galileo, and Albert Einstein, and hands-on science exhibits.",
-      "backgroundMr": "ज्येष्ठ शास्त्रज्ञ प्रा. जयंत नारळीकर यांनी स्थापन केलेले जागतिक कीर्तीचे खगोलशास्त्र संशोधन केंद्र. प्रख्यात वास्तुविशारद चार्ल्स कोरिया यांनी डिझाइन केलेल्या या कॅम्पसमध्ये आर्यभट्ट, न्यूटन (न्यूटनच्या सफरचंदाच्या झाडाखाली), गॅलिलिओ आणि अल्बर्ट आइनस्टाइन यांचे पुतळे व विज्ञान पार्क आहे.",
-      "period": "Ancient to Modern Era",
-      "significanceEn": "High-value landmark within Pune's authentic museums heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल museums वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Natural Sahyadri Biome",
-      "architectureTypeMr": "नैसर्गिक सह्याद्री परिसर",
-      "conservationAuthority": "IUCAA Science Park & Astronomy Centre Directorate & Curatorial Trust",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "09:00 AM - 06:00 PM",
-      "openingHoursMr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": true,
-        "inrIndian": 0,
-        "inrForeigner": 0,
-        "childUnder15Free": true,
-        "ticketType": "free",
-        "remarksEn": "Verified Free entry for all visitors.",
-        "remarksMr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 120,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "IUCAA Science Park & Astronomy Centre Local Stop",
-      "nearestBusStopMr": "आयुका विज्ञान उद्यान व खगोलशास्त्र केंद्र स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "National Science Day (Feb 28) & Scheduled Public Tours",
-      "bestSeasonMr": "राष्ट्रीय विज्ञान दिन (२८ फेब्रुवारी) व पूर्वनोंदणीकृत दौरे",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/iucaa-science-park.jpg",
-      "imageAltEn": "IUCAA Science Park & Astronomy Centre - Pune Tourism Guide",
-      "imageAltMr": "आयुका विज्ञान उद्यान व खगोलशास्त्र केंद्र - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-iucaa-science-park-museum",
-        "name": "IUCAA Science Park & Astronomy Centre Directorate & Curatorial Trust",
-        "url": "https://pune.gov.in",
-        "type": "registered_trust",
-        "evidenceExcerpt": "Museum curatorial hours, ticketing structure, and gallery collections.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
     "destinationId": "okayama-friendship-garden",
     "name": "Pu La Deshpande Garden (Okayama Friendship Garden)",
     "nameMr": "पु. ल. देशपांडे उद्यान (जपानी मैत्री बाग)",
@@ -6598,11 +6487,11 @@
   },
   {
     "destinationId": "vetal-tekdi",
-    "name": "Vetal Tekdi (Highest Peak of Pune City)",
-    "nameMr": "वेताळ टेकडी (पुण्यातील सर्वोच्च टेकडी)",
+    "name": "Vetal Tekdi & ARAI Hill Ridge",
+    "nameMr": "वेताळ टेकडी आणि एआरएआय टेकडी परिसर",
     "aliases": [
-      "Vetal Tekdi",
-      "वेताळ टेकडी (पुण्यातील सर्वोच्च टेकडी)"
+      "Vetal Tekdi & ARAI Hill Ridge",
+      "वेताळ टेकडी आणि एआरएआय टेकडी परिसर"
     ],
     "category": "nature",
     "categorySlug": "nature",
@@ -6623,7 +6512,7 @@
       "status": "VERIFIED"
     },
     "history": {
-      "backgroundEn": "Rising 2,600 feet above sea level, Vetal Tekdi is the highest geographical point within Pune municipal limits. Named after the ancient Vetala temple at the summit, this urban hill forest is Pune's favorite sunrise jog, trail running, and birding retreat.",
+      "backgroundEn": "Rising 2,600 feet above sea level, Vetal Tekdi is the highest geographical point within Pune municipal limits. Named after the ancient Vetala temple at the summit, this urban hill forest is Pune's favorite sunrise jog, trail running, and birding retreat. Includes the adjacent ARAI Hill (Kothrud Ridge) quarry trail and sunrise viewpoints.",
       "backgroundMr": "समुद्रसपाटीपासून २,६०० फूट उंचीवरील पुणे शहराच्या हद्दीतील सर्वात उंच नैसर्गिक टेकडी. माथ्यावरील प्राचीन वेताळ मंदिरावरून ओळखली जाणारी ही टेकडी हजारो पुणेकरांचे दररोज सकाळी मॉर्निंग वॉक, व्यायाम, सायकलिंग आणि ताजी हवा घेण्याचे हक्काचे निसर्गरम्य ठिकाण आहे.",
       "period": "Ancient to Modern Era",
       "significanceEn": "High-value landmark within Pune's authentic nature heritage registry.",
@@ -6667,7 +6556,7 @@
         "Buses to Paud Road / Kothrud Stand / Kelewadi"
       ],
       "nearestBusStopEn": "ARAI / MIT College",
-      "nearestBusStopMr": "वेताळ टेकडी (पुण्यातील सर्वोच्च टेकडी) स्थानिक बस थांबा",
+      "nearestBusStopMr": "वेताळ टेकडी आणि एआरएआय टेकडी परिसर स्थानिक बस थांबा",
       "nearestMetroStationEn": "Ideal Colony Metro / Garware College",
       "walkingMinutesFromStop": 15,
       "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
@@ -6683,8 +6572,8 @@
     },
     "media": {
       "imageUrl": "/images/places/vetal-tekdi.jpg",
-      "imageAltEn": "Vetal Tekdi (Highest Peak of Pune City) - Pune Tourism Guide",
-      "imageAltMr": "वेताळ टेकडी (पुण्यातील सर्वोच्च टेकडी) - पुणे पर्यटन मार्गदर्शक",
+      "imageAltEn": "Vetal Tekdi & ARAI Hill Ridge - Pune Tourism Guide",
+      "imageAltMr": "वेताळ टेकडी आणि एआरएआय टेकडी परिसर - पुणे पर्यटन मार्गदर्शक",
       "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
       "license": "CC BY-SA 4.0 / Editorial Use",
       "sourceUrl": "https://explorepune-guide.vercel.app"
@@ -6695,7 +6584,7 @@
         "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
         "url": "https://pmc.gov.in",
         "type": "municipal",
-        "evidenceExcerpt": "Official archive registration and field cross-verification for Vetal Tekdi (Highest Peak of Pune City).",
+        "evidenceExcerpt": "Official archive registration and field cross-verification for Vetal Tekdi & ARAI Hill Ridge.",
         "checkedAt": "2026-11-15T00:00:00Z",
         "publicationDate": "2026",
         "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
@@ -6705,7 +6594,7 @@
         "name": "Maharashtra Forest Department (Pune Division)",
         "url": "https://mahaforest.gov.in",
         "type": "state_government",
-        "evidenceExcerpt": "Official archive registration and field cross-verification for Vetal Tekdi (Highest Peak of Pune City).",
+        "evidenceExcerpt": "Official archive registration and field cross-verification for Vetal Tekdi & ARAI Hill Ridge.",
         "checkedAt": "2026-11-15T00:00:00Z",
         "publicationDate": "2026",
         "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
@@ -7492,228 +7381,6 @@
     "sources": [
       {
         "id": "src-taljai-hills-pmc",
-        "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-        "url": "https://pmc.gov.in",
-        "type": "municipal",
-        "evidenceExcerpt": "Municipal parks and gardens division regulations and public visitor timings.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
-    "destinationId": "arai-tekdi",
-    "name": "ARAI Hill (Kothrud Nature Ridge)",
-    "nameMr": "एआरएआय टेकडी (कोथरूड निसर्ग पठार)",
-    "aliases": [
-      "ARAI Hill",
-      "एआरएआय टेकडी (कोथरूड निसर्ग पठार)"
-    ],
-    "category": "nature",
-    "categorySlug": "nature",
-    "coordinates": {
-      "latitude": 18.5186,
-      "longitude": 73.8186,
-      "entranceLatitude": 18.5186,
-      "entranceLongitude": 73.8186,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "Paud Road / Law College Road, Kothrud, Pune, Maharashtra 411038",
-      "fullAddressMr": "पौड रोड / लॉ कॉलेज रोड, कोथरूड, पुणे, महाराष्ट्र ४११०३८",
-      "locality": "Kothrud",
-      "district": "Pune",
-      "pincode": "411038",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "The southern ridge of Pune's central Vetal Tekdi hill complex overlooking Kothrud, Karve Road, and Law College. Beloved by early morning fitness enthusiasts, trail runners, and birders for its open plateau, fresh air, quarry lake, and sweeping sunrise views over the Pune metropolis.",
-      "backgroundMr": "कोथरूड आणि लॉ कॉलेज रोडला लागून असलेली प्रसिद्ध एआरएआय टेकडी. मोकळे पठार, खाणीचा तलाव, देशी झाडांची वनराई आणि शहराचे ३६०-डिग्री विहंगम दृश्य यामुळे व्यायाम, धावणे आणि निसर्गप्रेमींसाठी हे पुण्याचे एक मुख्य आकर्षण आहे.",
-      "period": "Ancient to Modern Era",
-      "significanceEn": "High-value landmark within Pune's authentic nature heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल nature वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Natural Sahyadri Biome",
-      "architectureTypeMr": "नैसर्गिक सह्याद्री परिसर",
-      "conservationAuthority": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "06:00 AM - 06:30 PM (Daylight hours)",
-      "openingHoursMr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": true,
-        "inrIndian": 0,
-        "inrForeigner": 0,
-        "childUnder15Free": true,
-        "ticketType": "free",
-        "remarksEn": "Verified Free entry for all visitors.",
-        "remarksMr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 90,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "ARAI Hill (Kothrud Nature Ridge) Local Stop",
-      "nearestBusStopMr": "एआरएआय टेकडी (कोथरूड निसर्ग पठार) स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "All Year (Sunrise 6:00-8:30 AM)",
-      "bestSeasonMr": "वर्षभर (सकाळचा सूर्योदय आणि शुद्ध हवेतील व्यायाम)",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/arai-tekdi.jpg",
-      "imageAltEn": "ARAI Hill (Kothrud Nature Ridge) - Pune Tourism Guide",
-      "imageAltMr": "एआरएआय टेकडी (कोथरूड निसर्ग पठार) - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-arai-tekdi-pmc",
-        "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-        "url": "https://pmc.gov.in",
-        "type": "municipal",
-        "evidenceExcerpt": "Municipal parks and gardens division regulations and public visitor timings.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
-    "destinationId": "lavasa-lakeside",
-    "name": "Lavasa Lakeside Promenade (Warasgaon Lake)",
-    "nameMr": "लवासा लेकसाइड प्रोमेनाड (वरसगाव जलाशय)",
-    "aliases": [
-      "Lavasa Lakeside Promenade",
-      "लवासा लेकसाइड प्रोमेनाड (वरसगाव जलाशय)"
-    ],
-    "category": "nature",
-    "categorySlug": "nature",
-    "coordinates": {
-      "latitude": 18.4114,
-      "longitude": 73.5072,
-      "entranceLatitude": 18.4114,
-      "entranceLongitude": 73.5072,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "Dasve Village, Mose Valley, Mulshi Taluka, Pune District, Maharashtra 412112",
-      "fullAddressMr": "दासवे, मोसे खोरे, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४१२११२",
-      "locality": "Mulshi Taluka",
-      "district": "Pune",
-      "pincode": "412112",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "Nestled along the shores of the Warasgaon reservoir in the Sahyadri Western Ghats, Lavasa features an Italian Mediterranean-style waterfront promenade modeled after the Italian coastal town of Portofino. Known for lakeside dining, watersports, jet-skiing, and picturesque mountain drives.",
-      "backgroundMr": "पुण्यापासून ६० किमी अंतरावर वरसगाव धरणाच्या विस्तीर्ण जलाशयाकाठी वसलेली युरोपियन शैलीतील सुंदर लेकसाइड वास्तू. इटलीतील पोर्टोफिनो शहराच्या धर्तीवर बांधलेला रंगीबेरंगी प्रोमेनाड, नौकाविहार आणि सह्याद्रीच्या डोंगररांगांमधील निसर्गरम्य ड्राइव्हसाठी प्रसिद्ध आहे.",
-      "period": "Ancient to Modern Era",
-      "significanceEn": "High-value landmark within Pune's authentic nature heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल nature वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Natural Sahyadri Biome",
-      "architectureTypeMr": "नैसर्गिक सह्याद्री परिसर",
-      "conservationAuthority": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "06:00 AM - 06:30 PM (Daylight hours)",
-      "openingHoursMr": "सकाळी ६:०० ते संध्याकाळी ६:३० (दिवसाची वेळ)",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": true,
-        "inrIndian": 0,
-        "inrForeigner": 0,
-        "childUnder15Free": true,
-        "ticketType": "free",
-        "remarksEn": "Verified Free entry for all visitors.",
-        "remarksMr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 180,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "Lavasa Lakeside Promenade (Warasgaon Lake) Local Stop",
-      "nearestBusStopMr": "लवासा लेकसाइड प्रोमेनाड (वरसगाव जलाशय) स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "July to February (Pleasant lakeside breeze & mist)",
-      "bestSeasonMr": "जुलै ते फेब्रुवारी (तलावाकाठची थंड हवा आणि पावसाळी निसर्ग)",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/lavasa-lakeside.jpg",
-      "imageAltEn": "Lavasa Lakeside Promenade (Warasgaon Lake) - Pune Tourism Guide",
-      "imageAltMr": "लवासा लेकसाइड प्रोमेनाड (वरसगाव जलाशय) - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-lavasa-lakeside-pmc",
         "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
         "url": "https://pmc.gov.in",
         "type": "municipal",
@@ -11095,126 +10762,6 @@
       },
       {
         "id": "src-katraj-jain-temple-agam-mandir-gazetteer",
-        "name": "Gazetteers of the Bombay Presidency: Poona District (1885/Revised)",
-        "url": "https://gazetteers.maharashtra.gov.in",
-        "type": "academic_gazetteer",
-        "evidenceExcerpt": "Historical inscription and architecture records in Poona District Gazetteer.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "CROSS-VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
-    "destinationId": "sangvi-sangameshwar-temple",
-    "name": "Sangameshwar Mahadev Temple (Old Sangvi)",
-    "nameMr": "संगमेश्वर महादेव मंदिर (जुनी सांगवी, पवना-मुळा संगम)",
-    "aliases": [
-      "Sangameshwar Mahadev Temple",
-      "संगमेश्वर महादेव मंदिर (जुनी सांगवी, पवना-मुळा संगम)"
-    ],
-    "category": "temples",
-    "categorySlug": "temples",
-    "coordinates": {
-      "latitude": 18.5739,
-      "longitude": 73.8164,
-      "entranceLatitude": 18.5739,
-      "entranceLongitude": 73.8164,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "Old Sangvi, Near Sangam Confluence, Pimpri-Chinchwad, Pune, Maharashtra 411027",
-      "fullAddressMr": "जुनी सांगवी, पवना-मुळा संगम, पिंपरी-चिंचवड, पुणे, महाराष्ट्र ४११०२७",
-      "locality": "Pimpri-Chinchwad",
-      "district": "Pune",
-      "pincode": "411027",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "Ancient Peshwa-era stone Shiva shrine situated at the serene confluence (Sangam) of the Pavana and Mula rivers in Pune metropolitan area. Famed for its deep malhar lamps, stone-carved Nandi pavilion, and tranquil riverfront ghats.",
-      "backgroundMr": "पवना आणि मुळा नद्यांच्या संगमावर वसलेले पेशवेकालीन दगडी शिवमंदिर. काळ्या पाषाणातील नंदी मंडप, दगडी दीपमाळा आणि नदीकाठचा शांत परिसर हे स्थानिक नागरिकांचे आवडते ठिकाण आहे.",
-      "period": "Ancient to Modern Era",
-      "significanceEn": "High-value landmark within Pune's authentic temples heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल temples वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Hemadpanthi / Maratha Shikhara Architecture",
-      "architectureTypeMr": "हेमाडपंती व मराठा शैलीतील शिखर वास्तुकला",
-      "conservationAuthority": "Sangameshwar Mahadev Temple (Old Sangvi) Devasthan Trust Archive",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "06:00 AM - 09:00 PM",
-      "openingHoursMr": "सकाळी ६:०० ते रात्री ९:००",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": true,
-        "inrIndian": 0,
-        "inrForeigner": 0,
-        "childUnder15Free": true,
-        "ticketType": "free",
-        "remarksEn": "Verified Free entry for all visitors.",
-        "remarksMr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 45,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "Sangameshwar Mahadev Temple (Old Sangvi) Local Stop",
-      "nearestBusStopMr": "संगमेश्वर महादेव मंदिर (जुनी सांगवी, पवना-मुळा संगम) स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "6:00 AM - 11:00 AM & 5:00 PM - 8:30 PM",
-      "bestSeasonMr": "सकाळी ६:०० ते ११:०० आणि संध्याकाळी ५:०० ते ८:३०",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/sangvi-sangameshwar-temple.jpg",
-      "imageAltEn": "Sangameshwar Mahadev Temple (Old Sangvi) - Pune Tourism Guide",
-      "imageAltMr": "संगमेश्वर महादेव मंदिर (जुनी सांगवी, पवना-मुळा संगम) - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-sangvi-sangameshwar-temple-trust",
-        "name": "Sangameshwar Mahadev Temple (Old Sangvi) Devasthan Trust Archive",
-        "url": "https://pune.gov.in",
-        "type": "registered_trust",
-        "evidenceExcerpt": "Devasthan trust official timings, daily aarti schedules, and visitor guidelines.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      },
-      {
-        "id": "src-sangvi-sangameshwar-temple-gazetteer",
         "name": "Gazetteers of the Bombay Presidency: Poona District (1885/Revised)",
         "url": "https://gazetteers.maharashtra.gov.in",
         "type": "academic_gazetteer",
@@ -15564,12 +15111,12 @@
       "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
       "entryFee": {
         "isFree": false,
-        "inrIndian": 250,
-        "inrForeigner": 2500,
+        "inrIndian": 200,
+        "inrForeigner": 2000,
         "childUnder15Free": false,
         "ticketType": "asi_ticketed",
-        "remarksEn": "Standard admission fee ₹250.",
-        "remarksMr": "अधिकृत तिकीट दर ₹250."
+        "remarksEn": "Standard admission fee ₹200.",
+        "remarksMr": "अधिकृत तिकीट दर ₹200."
       },
       "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
       "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",

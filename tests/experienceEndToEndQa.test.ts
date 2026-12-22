@@ -17,9 +17,9 @@ describe('Explore Pune — Complete End-to-End QA & Verification Suite', () => {
     const allPlaces = getAllPlaces();
 
     it('verifies exact count of 220 unique destinations without duplicates or omissions', () => {
-      expect(allPlaces.length).toBe(218);
+      expect(allPlaces.length).toBe(214);
       const slugs = new Set(allPlaces.map((p) => p.slug));
-      expect(slugs.size).toBe(218);
+      expect(slugs.size).toBe(214);
     });
 
     it('confirms every destination has valid coordinates strictly inside Pune District boundaries', () => {

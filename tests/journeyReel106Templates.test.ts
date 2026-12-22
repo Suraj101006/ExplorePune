@@ -17,21 +17,21 @@ describe('220 Unique Cinematic Journey Reel Templates Master Suite', () => {
     }
     expect(report.valid).toBe(true);
     expect(report.errors).toHaveLength(0);
-    expect(report.count).toBe(218);
+    expect(report.count).toBe(214);
   });
 
   it('contains exactly 220 uniquely authored templates with no duplicates', () => {
     const all = getAllReelTemplates106();
-    expect(all).toHaveLength(218);
+    expect(all).toHaveLength(214);
 
     const keys = Object.keys(REEL_TEMPLATES_106);
-    expect(keys).toHaveLength(218);
+    expect(keys).toHaveLength(214);
 
     const titles = new Set(all.map((t) => t.templateTitle));
-    expect(titles.size).toBe(218);
+    expect(titles.size).toBe(214);
 
     const titlesMr = new Set(all.map((t) => t.templateTitleMr));
-    expect(titlesMr.size).toBe(218);
+    expect(titlesMr.size).toBe(214);
   });
 
   it('verifies exact category counts matching the verified published places audit', () => {
@@ -44,10 +44,10 @@ describe('220 Unique Cinematic Journey Reel Templates Master Suite', () => {
     const food = getReelTemplatesByCategory('food');
 
     expect(forts).toHaveLength(22);
-    expect(temples).toHaveLength(53);
+    expect(temples).toHaveLength(52);
     expect(heritage).toHaveLength(44);
-    expect(nature).toHaveLength(39);
-    expect(museums).toHaveLength(14);
+    expect(nature).toHaveLength(37);
+    expect(museums).toHaveLength(13);
     expect(parks).toHaveLength(19);
     expect(food).toHaveLength(27);
 
@@ -59,7 +59,7 @@ describe('220 Unique Cinematic Journey Reel Templates Master Suite', () => {
         museums.length +
         parks.length +
         food.length
-    ).toBe(218);
+    ).toBe(214);
   });
 
   it('verifies that every template has valid 5-act narrative structures', () => {

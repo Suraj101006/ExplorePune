@@ -36,7 +36,7 @@ describe('Advanced SEO, GEO, AEO & AI-Powered Discovery Engine', () => {
       expect(fs.existsSync(fullPath)).toBe(true);
       const content = fs.readFileSync(fullPath, 'utf8');
 
-      expect(content).toContain('Total Destinations Documented: 218');
+      expect(content).toContain('Total Destinations Documented: 214');
       expect(content).toContain('Sinhagad Fort');
       expect(content).toContain('Shaniwar Wada');
       expect(content).toContain('Aga Khan Palace');
@@ -74,7 +74,7 @@ describe('Advanced SEO, GEO, AEO & AI-Powered Discovery Engine', () => {
     it('generates ranked recommendations matching 2 hours near FC Road with transparent match reasons', () => {
       const result = recommendDestinations({
         startingLocation: PUNE_REFERENCE_HUBS['fc-road'],
-        availableMinutes: 218,
+        availableMinutes: 214,
         interests: ['heritage'],
         travelMode: 'driving',
       });
@@ -111,7 +111,7 @@ describe('Advanced SEO, GEO, AEO & AI-Powered Discovery Engine', () => {
     it('associates authentic local culinary stops near the recommended route', () => {
       const result = recommendDestinations({
         startingLocation: PUNE_REFERENCE_HUBS['fc-road'],
-        availableMinutes: 218,
+        availableMinutes: 214,
         interests: ['heritage', 'food'],
       });
 
@@ -159,7 +159,7 @@ describe('Advanced SEO, GEO, AEO & AI-Powered Discovery Engine', () => {
         method: 'POST',
         body: JSON.stringify({
           startingLocation: { lat: 18.5283, lng: 73.8407, name: 'FC Road' },
-          availableMinutes: 218,
+          availableMinutes: 214,
           budgetInr: 50,
           interests: ['heritage'],
           travelMode: 'driving',

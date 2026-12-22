@@ -569,7 +569,7 @@ export function getTopStories(): StoryItem[] {
       coverImage: '/images/places/vetal-tekdi.jpg',
       excerptEn: 'From ARAI to Vetal Tekdi, the basalt hillocks that cup the city are more than parks — they are daily community commons where peacocks call and generations walk together.',
       excerptMr: 'वेताळ टेकडी आणि एआरएआय म्हणजे केवळ डोंगर नव्हे, तर पुणेकरांच्या दिवसाची ऊर्जा देणारे ऑक्सिजन हब आहेत.',
-      featuredSlugs: ['vetal-tekdi', 'arai-tekdi'],
+      featuredSlugs: ['vetal-tekdi'],
       route: '/blogs/tekdi-culture-vetal',
     },
   ];

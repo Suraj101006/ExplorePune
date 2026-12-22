@@ -553,7 +553,7 @@
         "name_mr": "ओशो तीर्थ पार्क व ध्यान आश्रम (कोरेगाव पार्क)",
         "category": "parks",
         "address": "Lane 2, Koregaon Park, Pune, Maharashtra 411001",
-        "opening_hours": "09:00 AM - 06:00 PM",
+        "opening_hours": "06:00 AM - 09:00 AM & 03:00 PM - 06:00 PM (Daily)",
         "entry_fee": 0,
         "fee_status": "free",
         "popularity_score": 91,
@@ -1033,8 +1033,8 @@
         "name_mr": "आदिवासी सांस्कृतिक वस्तुसंग्रहालय",
         "category": "museums",
         "address": "28, Queen's Garden Road, Band Garden, Pune, Maharashtra 411001",
-        "opening_hours": "10:30 AM - 05:30 PM",
-        "entry_fee": 30,
+        "opening_hours": "10:00 AM - 05:00 PM (Mon–Fri)",
+        "entry_fee": 10,
         "fee_status": "paid",
         "popularity_score": 87,
         "url": "https://explorepune-guide.vercel.app/places/tribal-museum"
@@ -1086,30 +1086,6 @@
         "fee_status": "paid",
         "popularity_score": 86,
         "url": "https://explorepune-guide.vercel.app/places/mahatma-phule-museum"
-      }
-    },
-    {
-      "id": "iucaa-science-park",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8261,
-          18.5572
-        ]
-      },
-      "properties": {
-        "id": "iucaa-science-park",
-        "slug": "iucaa-science-park",
-        "name": "IUCAA Science Park & Astronomy Centre",
-        "name_mr": "आयुका विज्ञान उद्यान व खगोलशास्त्र केंद्र",
-        "category": "museums",
-        "address": "SPPU Campus, Ganeshkhind, Pune, Maharashtra 411007",
-        "opening_hours": "Tue & Thu (groups): 10:00 AM - 05:00 PM; Fri (sky sessions): 06:00 PM - 08:00 PM; Sat (campus visit): 11:00 AM - 12:30 PM (Prior appointment required)",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 91,
-        "url": "https://explorepune-guide.vercel.app/places/iucaa-science-park"
       }
     },
     {
@@ -1201,8 +1177,8 @@
         "name_mr": "राजीव गांधी प्राणीसंग्रहालय व कात्रज सर्पोद्यान",
         "category": "parks",
         "address": "Pune-Satara Road, Katraj, Pune, Maharashtra 411046",
-        "opening_hours": "09:30 AM - 05:00 PM (Jun 16 - Mar 31); 09:30 AM - 05:30 PM (Apr 1 - Jun 15)",
-        "entry_fee": 60,
+        "opening_hours": "09:30 AM - 05:00 PM (Thu–Tue)",
+        "entry_fee": 40,
         "fee_status": "paid",
         "popularity_score": 95,
         "url": "https://explorepune-guide.vercel.app/places/rajiv-gandhi-zoological-park"
@@ -1317,8 +1293,8 @@
       "properties": {
         "id": "vetal-tekdi",
         "slug": "vetal-tekdi",
-        "name": "Vetal Tekdi (Highest Peak of Pune City)",
-        "name_mr": "वेताळ टेकडी (पुण्यातील सर्वोच्च टेकडी)",
+        "name": "Vetal Tekdi & ARAI Hill Ridge",
+        "name_mr": "वेताळ टेकडी आणि एआरएआय टेकडी परिसर",
         "category": "nature",
         "address": "Paud Road / Senapati Bapat Road, Pune, Maharashtra 411004",
         "opening_hours": "05:30 AM - 08:30 PM (Daylight walking)",
@@ -1494,54 +1470,6 @@
         "fee_status": "free",
         "popularity_score": 93,
         "url": "https://explorepune-guide.vercel.app/places/taljai-hills"
-      }
-    },
-    {
-      "id": "arai-tekdi",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8186,
-          18.5186
-        ]
-      },
-      "properties": {
-        "id": "arai-tekdi",
-        "slug": "arai-tekdi",
-        "name": "ARAI Hill (Kothrud Nature Ridge)",
-        "name_mr": "एआरएआय टेकडी (कोथरूड निसर्ग पठार)",
-        "category": "nature",
-        "address": "Paud Road / Law College Road, Kothrud, Pune, Maharashtra 411038",
-        "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 92,
-        "url": "https://explorepune-guide.vercel.app/places/arai-tekdi"
-      }
-    },
-    {
-      "id": "lavasa-lakeside",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.5072,
-          18.4114
-        ]
-      },
-      "properties": {
-        "id": "lavasa-lakeside",
-        "slug": "lavasa-lakeside",
-        "name": "Lavasa Lakeside Promenade (Warasgaon Lake)",
-        "name_mr": "लवासा लेकसाइड प्रोमेनाड (वरसगाव जलाशय)",
-        "category": "nature",
-        "address": "Dasve Village, Mose Valley, Mulshi Taluka, Pune District, Maharashtra 412112",
-        "opening_hours": "06:00 AM - 06:30 PM (Daylight hours)",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 92,
-        "url": "https://explorepune-guide.vercel.app/places/lavasa-lakeside"
       }
     },
     {
@@ -1801,7 +1729,7 @@
         "name_mr": "दर्शन संग्रहालय (साधू वासवानी मिशन, पुणे)",
         "category": "museums",
         "address": "10, Sadhu Vaswani Path, Camp, Pune, Maharashtra 411001",
-        "opening_hours": "10:00 AM - 05:00 PM",
+        "opening_hours": "10:00 AM - 05:00 PM (Fri–Wed)",
         "entry_fee": 0,
         "fee_status": "free",
         "popularity_score": 94,
@@ -2238,30 +2166,6 @@
         "fee_status": "free",
         "popularity_score": 89,
         "url": "https://explorepune-guide.vercel.app/places/katraj-jain-temple-agam-mandir"
-      }
-    },
-    {
-      "id": "sangvi-sangameshwar-temple",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8164,
-          18.5739
-        ]
-      },
-      "properties": {
-        "id": "sangvi-sangameshwar-temple",
-        "slug": "sangvi-sangameshwar-temple",
-        "name": "Sangameshwar Mahadev Temple (Old Sangvi)",
-        "name_mr": "संगमेश्वर महादेव मंदिर (जुनी सांगवी, पवना-मुळा संगम)",
-        "category": "temples",
-        "address": "Old Sangvi, Near Sangam Confluence, Pimpri-Chinchwad, Pune, Maharashtra 411027",
-        "opening_hours": "06:00 AM - 09:00 PM",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 86,
-        "url": "https://explorepune-guide.vercel.app/places/sangvi-sangameshwar-temple"
       }
     },
     {
@@ -3193,8 +3097,8 @@
         "name_mr": "शिवसृष्टी ऐतिहासिक थीम पार्क (आंबेगाव बुद्रुक)",
         "category": "museums",
         "address": "Bhintade Nagar, Janaki Nagar, Ambegaon Budruk, Katraj-Pune Bypass, Pune 411046",
-        "opening_hours": "09:30 AM - 05:00 PM (Online pre-booking required)",
-        "entry_fee": 250,
+        "opening_hours": "09:30 AM - 05:00 PM (Daily)",
+        "entry_fee": 200,
         "fee_status": "paid",
         "popularity_score": 92,
         "url": "https://explorepune-guide.vercel.app/places/shivsrushti-ambegaon-pune"
