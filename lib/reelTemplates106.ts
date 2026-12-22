@@ -4059,7 +4059,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
         "actName": "establishing",
         "durationSec": 6,
         "titleEn": "Incorporated into Swarajya by Shivaji Maharaj in 1657",
-        "titleMr": "२२०७ मध्ये शिवरायांनी स्वराज्यात समाविष्ट केलेला किल्ला",
+        "titleMr": "१६५७ मध्ये शिवरायांनी स्वराज्यात समाविष्ट केलेला किल्ला",
         "subtitleEn": "A Rare Sprawling High-Altitude Tableland",
         "subtitleMr": "सह्याद्रीच्या कुशीतील विस्तीर्ण सपाट पठार",
         "motionPreset": "pan_horizontal"
@@ -6790,7 +6790,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
     "templateTitle": "Purandar Fort — Birthplace of Sambhaji Maharaj & Vajragad Sentinel",
     "templateTitleMr": "पुरंदर • छत्रपती संभाजी महाराजांचे जन्मस्थान व वज्रगडाचा अजिंक्य पहारा",
     "conceptTaglineEn": "The formidable twin fortress where Chhatrapati Sambhaji Maharaj was born in 1657, immortalized by Murarbaji Deshpande’s legendary defense.",
-    "conceptTaglineMr": "२२०७ मध्ये छत्रपती संभाजी महाराजांचे जन्मस्थान आणि मुरारबाजी देशपांड्यांच्या अतुलनीय शौर्याने पावन झालेला भव्य पुरंदर.",
+    "conceptTaglineMr": "१६५७ मध्ये छत्रपती संभाजी महाराजांचे जन्मस्थान आणि मुरारबाजी देशपांड्यांच्या अतुलनीय शौर्याने पावन झालेला भव्य पुरंदर.",
     "subtitle": "Saswad, Purandar • Pune 412205",
     "elevationOrEra": "Elevation 1,387 m",
     "visualMood": "Twin hill peaks, sweeping Saswad plains, soaring eagle perches, historic church ruins, and heroic Maratha ramparts.",
@@ -7460,7 +7460,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
         "titleEn": "Three Intact Historical Gates Carved with Inscriptions",
         "titleMr": "फारसी व देवनागरी शिलालेख असलेले तीन भव्य दरवाजे",
         "subtitleEn": "Held by the Yadavas, Nizamshahi, and Shivaji Maharaj",
-        "subtitleMr": "२२०६ मध्ये शिवरायांनी जिंकून मजबूत केलेला किल्ला",
+        "subtitleMr": "१६५६ मध्ये शिवरायांनी जिंकून मजबूत केलेला किल्ला",
         "motionPreset": "pan_horizontal"
       },
       {
@@ -9314,7 +9314,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
         "titleEn": "Commanding Watch Over Pavana Trade Passages",
         "titleMr": "पवना आणि मावळच्या व्यापारी मार्गांवर अखंड नजर",
         "subtitleEn": "Controlled by Malik Ahmad Nizam Shah in 1585",
-        "subtitleMr": "२२०७ मध्ये शिवरायांनी जिंकून स्वराज्यात आणलेला दुर्ग",
+        "subtitleMr": "१६५७ मध्ये शिवरायांनी जिंकून स्वराज्यात आणलेला दुर्ग",
         "motionPreset": "pan_horizontal"
       },
       {

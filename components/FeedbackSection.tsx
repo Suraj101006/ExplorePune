@@ -316,8 +316,8 @@ export default function FeedbackSection() {
                     ? 'पाठवत आहे…'
                     : 'Sending…'
                   : isMr
-                  ? 'अभिप्राय पाठवा ✨'
-                  : 'Submit Feedback ✨'}
+                  ? 'अभिप्राय पाठवा'
+                  : 'Submit Feedback'}
               </button>
             </div>
           </form>

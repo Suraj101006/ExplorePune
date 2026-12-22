@@ -1050,7 +1050,7 @@ export default function CreateJourneyReelModal({
                 { phase: 0, text: isMr ? '📸 तुमच्या आठवणी गोळा करत आहोत' : 'Collecting your memories' },
                 { phase: 1, text: isMr ? '🗺️ ऐतिहासिक स्थाने क्रमाने मांडत आहोत' : 'Arranging your places' },
                 { phase: 2, text: isMr ? '🎵 वातावरणास साजेसे संगीत जुळवत आहोत' : 'Matching the music' },
-                { phase: 3, text: isMr ? '✨ सिनेमॅटिक ट्रान्झिशन्स जोडत आहोत' : 'Adding cinematic transitions' },
+                { phase: 3, text: isMr ? 'सिनेमॅटिक ट्रान्झिशन्स जोडत आहोत' : 'Adding cinematic transitions' },
                 { phase: 4, text: isMr ? '🎬 तुमचा रील सज्ज झाला आहे!' : 'Your reel is ready' },
               ].map((item) => {
                 const isDone = genPhase > item.phase;

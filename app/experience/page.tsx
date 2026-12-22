@@ -874,7 +874,7 @@ export default function ExperiencePage() {
     '@context': 'https://schema.org',
     '@type': 'TouristDestination',
     name: isMr ? 'पुणे जिल्हा थेट संवादी नकाशा व GTA ओपन-वर्ल्ड अनुभव' : 'Pune District Open-World 3D Map & GPS Navigation',
-    description: 'Explore live coordinates, 3D terrain, 15 talukas, minimap radar, and all 220 destinations across Pune District.',
+    description: 'Explore live coordinates, 3D terrain, 15 talukas, minimap radar, and all 214 destinations across Pune District.',
     url: 'https://explorepune-guide.vercel.app/experience',
     geo: {
       '@type': 'GeoCoordinates',

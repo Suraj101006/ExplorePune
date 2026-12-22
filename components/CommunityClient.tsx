@@ -422,7 +422,7 @@ function CommunityContent() {
               </span>
               <span>•</span>
               <span title="AI travel assistant for contextual queries">
-                <strong style={{ color: '#2563eb' }}>🤖 {isMr ? 'एआय सहाय्यक' : 'AI Assistant'}</strong>
+                <strong style={{ color: '#2563eb' }}>{isMr ? 'पुणे मार्गदर्शक' : 'Local Guide'}</strong>
               </span>
             </div>
           </div>
@@ -577,7 +577,7 @@ function CommunityContent() {
                 <option value="latest">⏱️ {isMr ? 'नवीनतम (Latest)' : 'Latest Discussions'}</option>
                 <option value="helpful">👍 {isMr ? 'सर्वाधिक उपयुक्त (Most Helpful)' : 'Most Helpful'}</option>
                 <option value="discussed">💬 {isMr ? 'सर्वाधिक चर्चा (Most Discussed)' : 'Most Discussed'}</option>
-                <option value="trending">🔥 {isMr ? 'ट्रेंडिंग (Trending)' : 'Trending'}</option>
+                <option value="trending">{isMr ? 'ट्रेंडिंग (Trending)' : 'Trending'}</option>
               </select>
             </div>
           </div>
@@ -607,7 +607,7 @@ function CommunityContent() {
                 gap: 4,
               }}
             >
-              🔥 {isMr ? 'लोकप्रिय:' : 'Popular:'}
+              {isMr ? 'लोकप्रिय:' : 'Popular:'}
             </span>
             {POPULAR_PLACE_CHIPS.map((chip) => {
               const isActive = selectedPlaceId === chip.id;

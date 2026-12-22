@@ -178,7 +178,7 @@ export default function NewBlog() {
             </button>
           </div>
           <p style={{ fontSize: 13, color: 'var(--muted)', marginTop: 14 }}>
-            💡 To maintain reliable and safe community content, submitted stories are briefly reviewed by moderators.
+            To maintain reliable and safe community content, submitted stories are briefly reviewed by moderators.
           </p>
         </div>
 

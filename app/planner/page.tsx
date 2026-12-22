@@ -1455,7 +1455,7 @@ export default function PlannerPage() {
                 animation: 'stepFadeSlide 0.25s cubic-bezier(0.22, 1, 0.36, 1)',
               }}
             >
-              <span>🎯</span>
+              
               <span>{checkinNotice}</span>
             </div>
           )}
@@ -1862,7 +1862,7 @@ export default function PlannerPage() {
                 {isLocatingGps ? (
                   <>⏳ {t('planner.locating')}</>
                 ) : (
-                  <>🎯 {isMr ? 'थेट GPS स्थान वापरा' : 'Use Live Device GPS'}</>
+                  <>{isMr ? 'थेट GPS स्थान वापरा' : 'Use Live Device GPS'}</>
                 )}
               </button>
             </div>
@@ -1895,7 +1895,7 @@ export default function PlannerPage() {
                   gap: 6,
                 }}
               >
-                <span>🎯</span>
+                
                 <span>
                   <strong>{t('planner.gpsDetected')}:</strong> {userCoords.lat.toFixed(4)}° N, {userCoords.lng.toFixed(4)}° E
                   {gpsAccuracy && ` (±${Math.round(gpsAccuracy)}m)`}

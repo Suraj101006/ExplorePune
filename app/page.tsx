@@ -9,14 +9,14 @@ const PAGE = 16;
 export const metadata: Metadata = {
   title: 'Explore Pune — Top Places to Visit, Tourist Attractions, Forts & Trip Planner',
   description:
-    'The complete Pune tourism field guide to 220+ destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
+    'The complete Pune tourism field guide to 214 destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: 'Explore Pune — Top Places to Visit, Tourist Attractions & Heritage Guide',
     description:
-      'The complete Pune tourism field guide to 220+ destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
+      'The complete Pune tourism field guide to 214 destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
     url: '/',
     siteName: 'Explore Pune',
     locale: 'en_IN',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Explore Pune — Top Places to Visit, Tourist Attractions & Heritage Guide',
     description:
-      'The complete Pune tourism field guide to 220+ destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
+      'The complete Pune tourism field guide to 214 destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
     images: ['/images/pune-map-hero.jpg'],
   },
 };

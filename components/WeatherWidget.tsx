@@ -146,7 +146,7 @@ export default function WeatherWidget() {
           border: '1px solid var(--primary-border)',
         }}
       >
-        ✨ {isMr ? weather.adviceMr : weather.adviceEn}
+        {isMr ? weather.adviceMr : weather.adviceEn}
       </span>
     </div>
   );

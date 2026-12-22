@@ -1107,7 +1107,7 @@ export default function LoginPage() {
               <p style={{ fontSize: 14.5, lineHeight: 1.6, color: '#cbd5e1', margin: '0 0 24px' }}>
                 {isMr
                   ? 'तुमचे आवडते किल्ले सेव्ह करा, वैयक्तिक प्रवास वेळापत्रक तयार करा आणि एक्सप्लोरर पदके मिळवा.'
-                  : 'Create one free explorer pass to sync saved landmarks, download custom day trips, and earn heritage milestones across 220+ destinations.'}
+                  : 'Create one free explorer pass to sync saved landmarks, download custom day trips, and earn heritage milestones across 214 destinations.'}
               </p>
 
               <ul className="auth-showcase-benefits">
@@ -1169,7 +1169,7 @@ export default function LoginPage() {
                     Explore Pune
                   </div>
                   <div style={{ fontSize: 11, color: '#94a3b8' }}>
-                    {isMr ? '२२०+ प्रमाणित ऐतिहासिक स्थळे' : '220+ Verified Heritage Sites'}
+                    {isMr ? '२१४ प्रमाणित ऐतिहासिक स्थळे' : '214 Verified Heritage Sites'}
                   </div>
                 </div>
               </div>

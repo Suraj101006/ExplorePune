@@ -779,7 +779,7 @@ export default function JourneyReelPlayerModal({
                     textShadow: '0 1px 6px rgba(0,0,0,0.8)',
                   }}
                 >
-                  ✨ {isMr ? currentScene.place.templateTitleMr || currentScene.place.templateTitle : currentScene.place.templateTitle}
+                  {isMr ? currentScene.place.templateTitleMr || currentScene.place.templateTitle : currentScene.place.templateTitle}
                 </div>
               )}
 

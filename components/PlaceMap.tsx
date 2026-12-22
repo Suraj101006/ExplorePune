@@ -288,7 +288,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13 }}>
-          <span>🎯</span>
+          
           {gpsDistance ? (
             <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
               <span style={{ color: 'var(--primary)', fontWeight: 600 }}>

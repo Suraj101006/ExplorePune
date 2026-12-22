@@ -65,7 +65,7 @@ export const GUIDE_CHAPTERS: GuideChapterMeta[] = [
     number: '01',
     titleEn: 'Welcome to Explore Pune',
     titleMr: 'एक्सप्लोर पुणे मध्ये आपले स्वागत',
-    subtitleEn: 'The Philosophy, 220-Place Master Registry & Architecture',
+    subtitleEn: 'The Philosophy, 214-Place Master Registry & Architecture',
     subtitleMr: 'संकल्पना, २२० अधिकृत ठिकाणे आणि पुणे वारसा मार्गदर्शक',
     readTime: '2 min',
     icon: '🏛️',
@@ -143,7 +143,7 @@ export const GUIDE_CHAPTERS: GuideChapterMeta[] = [
     number: '07',
     titleEn: 'My Journey & Cinematic Reels',
     titleMr: 'माझी सफर व सिनेमॅटिक रील्स',
-    subtitleEn: 'Tracking Visits, Logging Memories & 220-Template Video Engine',
+    subtitleEn: 'Tracking Visits, Logging Memories & 214-Template Video Engine',
     subtitleMr: 'भेट दिलेल्या ठिकाणांची नोंद, आठवणी आणि ५-अंकी रील्स',
     readTime: '3 min',
     icon: '🎬',
@@ -832,8 +832,8 @@ export default function WebsiteGuideClient() {
                     </h1>
                     <p style={{ fontSize: 16, color: 'var(--muted)', lineHeight: 1.6, margin: 0, maxWidth: 720 }}>
                       {isMr
-                        ? 'पुण्यनगरीतील २२० प्रमाणित ऐतिहासिक किल्ले, पेशवेकालीन वाडे, प्रसिद्ध मंदिरे, निसर्ग टेकड्या, सार्वजनिक वाहतूक (मेट्रो व पीएमपीएमएल) आणि एआय सहल नियोजनाचा परिपूर्ण वापर कसा करावा याचे प्रात्यक्षिकांसह मार्गदर्शन.'
-                        : 'Learn how to navigate 220 verified Sahyadri hill forts, Peshwa wadas, ancient rock-cut caves, public transit corridors, and custom AI journey tools with ease.'}
+                        ? 'पुण्यनगरीतील २१४ प्रमाणित ऐतिहासिक किल्ले, पेशवेकालीन वाडे, प्रसिद्ध मंदिरे, निसर्ग टेकड्या, सार्वजनिक वाहतूक (मेट्रो व पीएमपीएमएल) आणि एआय सहल नियोजनाचा परिपूर्ण वापर कसा करावा याचे प्रात्यक्षिकांसह मार्गदर्शन.'
+                        : 'Learn how to navigate 214 verified Sahyadri hill forts, Peshwa wadas, ancient rock-cut caves, public transit corridors, and custom AI journey tools with ease.'}
                     </p>
                   </div>
 
@@ -1004,12 +1004,12 @@ export default function WebsiteGuideClient() {
 
                   <div style={{ background: 'var(--surface)', padding: 20, borderRadius: 14, border: '1.5px solid var(--line)' }}>
                     <h3 style={{ margin: '0 0 10px', fontSize: 16, fontWeight: 800, color: 'var(--ink)' }}>
-                      🎯 {isMr ? 'एक्सप्लोर पुणे चे ४ प्रमुख स्तंभ' : 'The 4 Core Pillars of Explore Pune'}
+                      {isMr ? 'एक्सप्लोर पुणे चे ४ प्रमुख स्तंभ' : 'The 4 Core Pillars of Explore Pune'}
                     </h3>
                     <ul style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 8, fontSize: 14, color: 'var(--ink-secondary)' }}>
                       <li>
                         <strong>{isMr ? '२२० मास्टर नोंदणी:' : '220 Master Registry:'}</strong>{' '}
-                        {isMr ? 'सर्व २२० ठिकाणे प्रत्यक्ष पडताळलेली आहेत. एकही ठिकाण अस्पष्ट किंवा अंदाजे नाही.' : 'Every single landmark is fully mapped with coordinates, ticket fees, operating hours, and historical provenance.'}
+                        {isMr ? 'सर्व २१४ ठिकाणे प्रत्यक्ष पडताळलेली आहेत. एकही ठिकाण अस्पष्ट किंवा अंदाजे नाही.' : 'Every single landmark is fully mapped with coordinates, ticket fees, operating hours, and historical provenance.'}
                       </li>
                       <li>
                         <strong>{isMr ? 'थेट सार्वजनिक वाहतूक जोडणी:' : 'Integrated Transit Engine:'}</strong>{' '}
@@ -1057,8 +1057,8 @@ export default function WebsiteGuideClient() {
 
                   <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--ink)', margin: 0 }}>
                     {isMr
-                      ? 'पुण्यातील २२० ठिकाणे शोधण्यासाठी मुख्य पृष्ठावर अत्याधुनिक द्विभाषिक शोध (Bilingual Search) आणि ७ प्रमुख श्रेणींची गोल स्क्रोलिंग बॅज प्रणाली दिलेली आहे. तुम्ही इंग्रजी किंवा मराठी कोणत्याही भाषेत नाव टाईप करून त्वरित ठिकाण शोधू शकता.'
-                      : 'Browsing across 220 destinations is streamlined through fuzzy bilingual search and a native-scrolling category navigation bar. Whether you search "Sinhagad" in English or "सिंहगड" in Devanagari Marathi, results filter instantly with sub-millisecond edge resolution.'}
+                      ? 'पुण्यातील २१४ ठिकाणे शोधण्यासाठी मुख्य पृष्ठावर अत्याधुनिक द्विभाषिक शोध (Bilingual Search) आणि ७ प्रमुख श्रेणींची गोल स्क्रोलिंग बॅज प्रणाली दिलेली आहे. तुम्ही इंग्रजी किंवा मराठी कोणत्याही भाषेत नाव टाईप करून त्वरित ठिकाण शोधू शकता.'
+                      : 'Browsing across 214 destinations is streamlined through fuzzy bilingual search and a native-scrolling category navigation bar. Whether you search "Sinhagad" in English or "सिंहगड" in Devanagari Marathi, results filter instantly with sub-millisecond edge resolution.'}
                   </p>
 
                   {/* Interactive Category Selector Demo */}
@@ -1304,7 +1304,7 @@ export default function WebsiteGuideClient() {
                               {isMr ? stop.nameMr : stop.nameEn}
                             </div>
                             <div style={{ fontSize: 11.5, color: 'var(--muted)', marginTop: 2 }}>
-                              💡 <strong>{isMr ? 'निवडीचे कारण:' : 'Why selected:'}</strong> {isMr ? stop.whyMr : stop.whyEn}
+                              <strong>{isMr ? 'निवडीचे कारण:' : 'Why selected:'}</strong> {isMr ? stop.whyMr : stop.whyEn}
                             </div>
                           </div>
                           <span style={{ fontSize: 11.5, fontWeight: 700, color: '#c2410c', background: 'rgba(194,65,12,0.08)', padding: '3px 8px', borderRadius: 6 }}>
@@ -1352,7 +1352,7 @@ export default function WebsiteGuideClient() {
                   <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--ink)', margin: 0 }}>
                     {isMr
                       ? 'पुण्यात पर्यटनासाठी स्वतःचे वाहन नसले तरी पुणे मेट्रो आणि पीएमपीएमएल बस सेवेने तुम्ही संपूर्ण शहर व उपनगरे अत्यंत स्वस्तात व जलद गतीने फिरू शकता.'
-                      : 'Explore Pune seamlessly integrates the modern Pune Metro network (Lines 1 & 2) and the dense PMPML suburban bus network to make vehicle-free tourism accessible, affordable, and sustainable.'}
+                      : 'Explore Pune integrates the modern Pune Metro network (Lines 1 & 2) and the dense PMPML suburban bus network to make vehicle-free tourism accessible, affordable, and sustainable.'}
                   </p>
 
                   {/* Metro Network Card */}

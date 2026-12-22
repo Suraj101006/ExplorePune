@@ -423,7 +423,7 @@ export default function ReelStudioView({
             <span style={{ fontSize: 13, color: '#64748b' }}>
               {isMr
                 ? '२२० पुणे टेम्पलेट्स, अस्सल मराठी संगीत व रिअल MP4 एक्सपोर्ट'
-                : '220 Pune templates, authentic Marathi soundtracks, and real MP4 export.'}
+                : '214 Pune templates, authentic Marathi soundtracks, and real MP4 export.'}
             </span>
           </div>
         </div>
@@ -712,7 +712,7 @@ export default function ReelStudioView({
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 12 }}>
               <div>
                 <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#475569', marginBottom: 4 }}>
-                  {isMr ? 'पुणे ठिकाण निवडा' : 'Select Pune Destination (220)'}
+                  {isMr ? 'पुणे ठिकाण निवडा' : 'Select Pune Destination (214)'}
                 </label>
                 <select
                   value={selectedPlaceId}

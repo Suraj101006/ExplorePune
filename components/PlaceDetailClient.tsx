@@ -1906,7 +1906,7 @@ export default function PlaceDetailClient({
               }}
             >
               <strong style={{ fontSize: 13, color: '#c2410c', display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
-                <span>💡</span> {isMr ? 'स्थानिक तज्ज्ञ सूचना (Local Pro-Tips):' : 'Local Expert Pro-Tips:'}
+                {isMr ? 'स्थानिक तज्ज्ञ सूचना (Local Pro-Tips):' : 'Local Expert Pro-Tips:'}
               </strong>
               <ul style={{ margin: 0, paddingLeft: 18, fontSize: 12.5, color: '#7c2d12', lineHeight: 1.6 }}>
                 {(isMr ? guidelines.proTipsMr : guidelines.proTipsEn).map((tip, tIdx) => (
@@ -2374,7 +2374,7 @@ export default function PlaceDetailClient({
                         lineHeight: 1.4,
                       }}
                     >
-                      💡 {isMr ? activeTransit.nearestMetro.transferNoteMr : activeTransit.nearestMetro.transferNoteEn}
+                      {isMr ? activeTransit.nearestMetro.transferNoteMr : activeTransit.nearestMetro.transferNoteEn}
                     </div>
                   ) : (
                     <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 10 }}>
@@ -2999,7 +2999,7 @@ export default function PlaceDetailClient({
                   color: 'var(--clay)',
                 }}
               >
-                <span>{isMr ? 'सर्व २२० ठिकाणे पहा' : 'View all 220 places'}</span>
+                <span>{isMr ? 'सर्व २१४ ठिकाणे पहा' : 'View all 214 places'}</span>
                 <span aria-hidden="true">&rarr;</span>
               </Link>
             </div>

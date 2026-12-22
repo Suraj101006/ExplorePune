@@ -229,7 +229,7 @@ export default function TermsOfServicePage() {
         {/* Section 5: AI Assistant, Maps & Public Transit Disclaimer */}
         <section style={{ marginBottom: 32 }}>
           <h2 style={{ fontSize: 20, color: 'var(--ink)', fontWeight: 800, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span>🤖</span> {isMr ? '५. AI सहाय्यक, नकाशे व सार्वजनिक वाहतूक मर्यादा (AI & Transit Disclaimer)' : '5. AI Guidance, Maps & Public Transit Disclaimer'}
+            {isMr ? '५. AI सहाय्यक, नकाशे व सार्वजनिक वाहतूक मर्यादा (AI & Transit Disclaimer)' : '5. AI Guidance, Maps & Public Transit Disclaimer'}
           </h2>
           <p>
             {isMr

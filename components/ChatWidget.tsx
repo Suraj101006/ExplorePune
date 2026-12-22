@@ -911,7 +911,7 @@ export default function ChatWidget() {
                 >
                   <span>{isMr ? 'पुणे दर्शन मित्र' : 'Explore Pune Mitra'}</span>
                   <span className="chat-gemini-shimmer">
-                    ✨ AI Guide
+                    Pune Local Guide
                   </span>
                 </div>
 
@@ -1054,7 +1054,7 @@ export default function ChatWidget() {
                       </p>
 
                       <div className="chat-welcome-badges">
-                        <span className="chat-welcome-pill">✓ 220+ Verified Places</span>
+                        <span className="chat-welcome-pill">✓ 214 Verified Places</span>
                         <span className="chat-welcome-pill">🚌 PMPML &amp; Metro</span>
                         <span className="chat-welcome-pill">🗺️ 3D Atlas</span>
                         <span className="chat-welcome-pill">🚨 112 Safety</span>
@@ -1161,7 +1161,7 @@ export default function ChatWidget() {
 
                           {m.isGemini && !m.isStreaming && (
                             <div className="chat-model-badge">
-                              <span>✨</span>
+                              
                               <span>{m.model || 'Gemini'} • Explore Pune AI</span>
                             </div>
                           )}
@@ -1392,7 +1392,7 @@ export default function ChatWidget() {
                                 className="chat-starter-btn"
                                 style={{ fontSize: 11.5, padding: '6px 11px' }}
                               >
-                                💡 {s}
+                                {s}
                               </button>
                             ))}
                           </div>

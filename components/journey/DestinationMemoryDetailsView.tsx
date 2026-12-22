@@ -93,9 +93,9 @@ export default function DestinationMemoryDetailsView({
 
     const vignetteMr = `${visitCountTextMr}${tagMr} येथे आल्यावर पुण्यातील समृद्ध इतिहासाचा आणि संस्कृतीचा प्रत्यक्ष अनुभव येतो. ${recentNote ? `वैयक्तिक आठवण: "${recentNote}".` : ''} सह्याद्रीचे वारे आणि या भूमीचे वैभव मनाला एक नवी ऊर्जा आणि शांतता देऊन जाते.`;
 
-    const captionEn = `Echoes of Pune • ${place.name} 🌿✨\n${tagEn}\n\nCaptured memories from the cultural capital of Maharashtra.\n#ExplorePune #${(place.slug || 'pune').replace(/-/g, '')} #PuneTravel #IncredibleMaharashtra #TravelDiaries`;
+    const captionEn = `Echoes of Pune • ${place.name} \n${tagEn}\n\nCaptured memories from the cultural capital of Maharashtra.\n#ExplorePune #${(place.slug || 'pune').replace(/-/g, '')} #PuneTravel #IncredibleMaharashtra #TravelDiaries`;
 
-    const captionMr = `पुण्यातील अविस्मरणीय सफर • ${placeName} 🚩✨\n${tagMr}\n\nसह्याद्रीच्या कुशीतील आणि पुण्याच्या इतिहासातील एक अनमोल ठेवा.\n#ExplorePune #${(place.slug || 'pune').replace(/-/g, '')} #पुणे #पुणेकर #महाराष्ट्रपर्यटन #माझीसफर`;
+    const captionMr = `पुण्यातील अविस्मरणीय सफर • ${placeName} \n${tagMr}\n\nसह्याद्रीच्या कुशीतील आणि पुण्याच्या इतिहासातील एक अनमोल ठेवा.\n#ExplorePune #${(place.slug || 'pune').replace(/-/g, '')} #पुणे #पुणेकर #महाराष्ट्रपर्यटन #माझीसफर`;
 
     const diaryQuoteEn = `“In ${place.name}, time slows down just enough to hear the quiet poetry of history.”`;
     const diaryQuoteMr = `“${placeName} येथे आल्यावर काळाची गती थांबते आणि इतिहासाचे मूक काव्य मनाला स्पर्श करते.”`;
