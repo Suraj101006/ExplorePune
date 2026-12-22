@@ -334,8 +334,8 @@ export default function MilestonesPage() {
     if (!imagePreview) {
       setFormError(
         isMr
-          ? '⚠️ यशोगाथा पदक पूर्ण करण्यासाठी कृपया या ठिकाणाचे छायाचित्र (फोटो) जोडा.'
-          : '⚠️ To complete the milestone check-in, please add a photo of this place.'
+          ? 'यशोगाथा पदक पूर्ण करण्यासाठी कृपया या ठिकाणाचे छायाचित्र (फोटो) जोडा.'
+          : 'To complete the milestone check-in, please add a photo of this place.'
       );
       return;
     }
@@ -816,7 +816,7 @@ export default function MilestonesPage() {
                 </div>
                 <div style={{ padding: '8px 10px' }}>
                   <strong style={{ fontSize: 12, color: 'var(--ink)', display: 'block', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                    📍 {item.place_name}
+                    {item.place_name}
                   </strong>
                   <div style={{ fontSize: 11, color: 'var(--muted)', display: 'flex', justifyContent: 'space-between', marginTop: 3 }}>
                     <span>👤 {item.user_name}</span>

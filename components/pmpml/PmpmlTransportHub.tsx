@@ -771,7 +771,7 @@ export default function PmpmlTransportHub({
             <p style={{ margin: '4px 0 0' }}>
               Planning a multi-stop itinerary? Open the{' '}
               <Link href="/planner" style={{ fontWeight: 700, color: 'var(--primary)', textDecoration: 'underline' }}>
-                AI Trip Planner
+                Trip Planner
               </Link>{' '}
               or inspect destination pages for nearest PMPML stops.
             </p>

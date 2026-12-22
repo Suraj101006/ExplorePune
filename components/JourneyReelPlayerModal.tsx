@@ -698,7 +698,7 @@ export default function JourneyReelPlayerModal({
               >
                 <span>📅 {currentScene.dateLabel}</span>
                 <span>•</span>
-                <span>📍 {currentScene.placesCount} {isMr ? 'ठिकाणे' : 'Places'}</span>
+                <span>{currentScene.placesCount} {isMr ? 'ठिकाणे' : 'Places'}</span>
               </div>
             </div>
           </div>
@@ -1290,8 +1290,8 @@ export default function JourneyReelPlayerModal({
 
             <h3 style={{ fontSize: 20, fontWeight: 800, margin: '0 0 6px' }}>
               {isMr
-                ? `🎉 ${exportedVideo.format.toUpperCase()} रील सज्ज झाली!`
-                : `🎉 ${exportedVideo.format.toUpperCase()} Reel Exported Successfully!`}
+                ? `${exportedVideo.format.toUpperCase()} रील सज्ज झाली!`
+                : `${exportedVideo.format.toUpperCase()} Reel Exported Successfully!`}
             </h3>
 
             <p style={{ fontSize: 13, color: '#94a3b8', margin: '0 0 20px', maxWidth: 300 }}>

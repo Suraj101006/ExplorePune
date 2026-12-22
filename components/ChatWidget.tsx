@@ -791,17 +791,17 @@ export default function ChatWidget() {
       return isMr
         ? [
             { label: `⏰ ${pName} ची वेळ व प्रवेश शुल्क`, q: `${pName} ची वेळ आणि प्रवेश शुल्क किती आहे?` },
-            { label: `🚌 ${pName} ला कसे जावे?`, q: `${pName} ला मेट्रो किंवा पीएमपीएमएल बसने कसे जावे?` },
+            { label: `${pName} ला कसे जावे?`, q: `${pName} ला मेट्रो किंवा पीएमपीएमएल बसने कसे जावे?` },
             { label: `📜 ${pName} चा इतिहास`, q: `${pName} बद्दल ऐतिहासिक माहिती व वैशिष्ट्ये सांगा.` },
-            { label: `📍 ${pName} जवळील ठिकाणे`, q: `${pName} जवळ पाहण्यासारखी कोणती ठिकाणे आहेत?` },
-            { label: `🗺️ ४ तासांची सहल आखा`, q: `${pName} पासून सुरू होणारी ४ तासांची सहल आखा.` },
+            { label: `${pName} जवळील ठिकाणे`, q: `${pName} जवळ पाहण्यासारखी कोणती ठिकाणे आहेत?` },
+            { label: `४ तासांची सहल आखा`, q: `${pName} पासून सुरू होणारी ४ तासांची सहल आखा.` },
           ]
         : [
             { label: `⏰ ${pName} timings & entry fee`, q: `What are the verified timings and entry fee for ${pName}?` },
-            { label: `🚌 How to reach ${pName}`, q: `How do I reach ${pName} by Pune Metro or PMPML bus?` },
+            { label: `How to reach ${pName}`, q: `How do I reach ${pName} by Pune Metro or PMPML bus?` },
             { label: `📜 History of ${pName}`, q: `Tell me the history and highlights of ${pName}.` },
-            { label: `📍 Places near ${pName}`, q: `What attractions are near ${pName}?` },
-            { label: `🗺️ Plan a trip with ${pName}`, q: `Plan a 4-hour Pune itinerary including ${pName}.` },
+            { label: `Places near ${pName}`, q: `What attractions are near ${pName}?` },
+            { label: `Plan a trip with ${pName}`, q: `Plan a 4-hour Pune itinerary including ${pName}.` },
           ];
     }
 
@@ -811,16 +811,16 @@ export default function ChatWidget() {
           { label: '🏛️ ऐतिहासिक वास्तू व वाडे', q: 'पुण्यातील प्रसिद्ध ऐतिहासिक वास्तू सांगा' },
           { label: '🛕 प्रसिद्ध मंदिरे', q: 'पुण्यातील मानाची मंदिरे व गणपती देवस्थाने कोणती?' },
           { label: '🌿 निसर्गरम्य टेकड्या व तलाव', q: 'पुण्यातील निसर्गरम्य टेकड्या व तलाव सांगा' },
-          { label: '🗺️ ४ तासांची सहल आखा', q: 'माझ्याकडे ४ तास आहेत, पुण्याची सहल आखा' },
-          { label: '📍 माझ्याजवळील ठिकाणे', action: 'near_me' as const },
+          { label: '४ तासांची सहल आखा', q: 'माझ्याकडे ४ तास आहेत, पुण्याची सहल आखा' },
+          { label: 'माझ्याजवळील ठिकाणे', action: 'near_me' as const },
         ]
       : [
           { label: '🏰 Best Forts in Pune', q: 'What are the best forts to visit in Pune?' },
           { label: '🏛️ Historic Wadas & Heritage', q: 'Tell me about historic wadas and heritage places in Pune' },
           { label: '🛕 Famous Temples', q: 'What are the famous temples and religious places in Pune?' },
           { label: '🌿 Nature & Tekdis', q: 'Scenic nature spots, tekdis and lakes in Pune' },
-          { label: '🗺️ Plan a 4-Hour Trip', q: 'I have 4 hours in Pune, plan my trip' },
-          { label: '📍 Places Near Me', action: 'near_me' as const },
+          { label: 'Plan a 4-Hour Trip', q: 'I have 4 hours in Pune, plan my trip' },
+          { label: 'Places Near Me', action: 'near_me' as const },
         ];
   }, [currentPlaceContext, isMr]);
 
@@ -944,7 +944,7 @@ export default function ChatWidget() {
                     className="chat-locality-btn"
                     title={isMr ? 'पुणे परिसर निवडा किंवा बदला' : 'Choose or change Pune locality'}
                   >
-                    <span>📍</span>
+                    
                     <span>
                       {savedLoc
                         ? isMr
@@ -1055,8 +1055,8 @@ export default function ChatWidget() {
 
                       <div className="chat-welcome-badges">
                         <span className="chat-welcome-pill">✓ 214 Verified Places</span>
-                        <span className="chat-welcome-pill">🚌 PMPML &amp; Metro</span>
-                        <span className="chat-welcome-pill">🗺️ 3D Atlas</span>
+                        <span className="chat-welcome-pill">PMPML &amp; Metro</span>
+                        <span className="chat-welcome-pill">3D Atlas</span>
                         <span className="chat-welcome-pill">🚨 112 Safety</span>
                       </div>
 
@@ -1072,7 +1072,7 @@ export default function ChatWidget() {
                             )
                           }
                         >
-                          <span>📍</span>
+                          
                           <span>
                             {isMr
                               ? `${currentPlaceContext.name_mr || currentPlaceContext.name} बद्दल विचारा`
@@ -1200,7 +1200,7 @@ export default function ChatWidget() {
                         <div className="chat-plan-card">
                           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
                             <strong style={{ color: '#065f46', fontSize: 13.5, display: 'flex', alignItems: 'center', gap: 6 }}>
-                              <span>🗺️</span> {m.planPayload.title}
+                               {m.planPayload.title}
                             </strong>
                             <span style={{ fontSize: 11, background: '#dcfce7', color: '#166534', padding: '2px 8px', borderRadius: 999, fontWeight: 700 }}>
                               {m.planPayload.hours} {isMr ? 'तास' : 'Hours'}
@@ -1211,7 +1211,7 @@ export default function ChatWidget() {
                             className="chat-plan-btn"
                             onClick={() => handleOpenInTripPlanner(m.planPayload!)}
                           >
-                            <span>🗺️</span>
+                            
                             <span>{isMr ? 'हा मार्ग सहल नियोजकात उघडा →' : 'Plan this trip →'}</span>
                           </button>
                         </div>
@@ -1280,7 +1280,7 @@ export default function ChatWidget() {
                                 </strong>
                               </div>
                               <div style={{ color: 'var(--muted)', fontSize: 11 }}>
-                                🚌 {isMr ? 'बस क्र.:' : 'Routes:'}{' '}
+                                {isMr ? 'बस क्र.:' : 'Routes:'}{' '}
                                 <strong style={{ color: 'var(--ink)' }}>{m.transit.nearestBus.routeNumbers.join(', ')}</strong>
                               </div>
                             </div>

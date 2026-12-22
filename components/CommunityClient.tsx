@@ -535,7 +535,7 @@ function CommunityContent() {
                 }}
                 aria-label="Select place filter"
               >
-                <option value="all">📍 {isMr ? 'सर्व ठिकाणे (All Places)' : 'All Places'}</option>
+                <option value="all">{isMr ? 'सर्व ठिकाणे (All Places)' : 'All Places'}</option>
                 {ALL_STRUCTURED_PLACES.map((p) => (
                   <option key={p.id} value={p.id}>
                     {p.name} {p.name_mr ? `(${p.name_mr})` : ''}

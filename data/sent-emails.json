@@ -1,5 +1,82 @@
 [
   {
+    "id": "mail_1797966949973_2rrs9",
+    "timestamp": "2026-12-22T19:15:49.973Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 706289",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 706289\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "706289"
+    }
+  },
+  {
+    "id": "mail_1797966890801_h3ix7",
+    "timestamp": "2026-12-22T19:14:50.801Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 386781",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 386781\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "386781"
+    }
+  },
+  {
+    "id": "mail_1797966881612_13teg",
+    "timestamp": "2026-12-22T19:14:41.612Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 242349",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 242349\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "242349"
+    }
+  },
+  {
+    "id": "mail_1797966881605_2k5r1",
+    "timestamp": "2026-12-22T19:14:41.605Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 248633",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 248633\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "248633"
+    }
+  },
+  {
+    "id": "mail_1797966858316_v5yc6",
+    "timestamp": "2026-12-22T19:14:18.316Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 768723",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 768723\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "768723"
+    }
+  },
+  {
+    "id": "mail_1797966848522_mdki6",
+    "timestamp": "2026-12-22T19:14:08.522Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 204243",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 204243\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "204243"
+    }
+  },
+  {
+    "id": "mail_1797966848513_utmkj",
+    "timestamp": "2026-12-22T19:14:08.513Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 188094",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 188094\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "188094"
+    }
+  },
+  {
     "id": "mail_1797966704441_idf72",
     "timestamp": "2026-12-22T19:11:44.441Z",
     "type": "auth_verification_code",
@@ -1050,84 +1127,6 @@
       "userName": "SURAJ DHOK",
       "planTitle": "Plan 1: Royal Peshwa Wadas & Palaces",
       "stopsCount": 3
-    }
-  },
-  {
-    "id": "mail_1792650505629_w2rky",
-    "timestamp": "2026-10-22T06:28:25.629Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "suraj.dhok24@mmit.edu.in",
-    "subject": "Your Custom Pune Itinerary & PDF Guide: Plan 1: Best of Museums 🗺️ | ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nPlan 1: Best of Museums\n\nDear SURAJ DHOK,\n\nThank you for using Explore Pune! Your custom itinerary starting from Central Pune (Shaniwar Wada) at 09:30 has been created.\nTotal Duration: ~1 hrs\nEstimated Entry/Transit Cost: ₹15\n\nStops:\n1. Mahatma Phule Museum (09:35 AM - 10:35 AM) - Stay: 60m\n\nAttached PDF:\nWe have ",
-    "metadata": {
-      "userName": "SURAJ DHOK",
-      "planTitle": "Plan 1: Best of Museums",
-      "stopsCount": 1
-    }
-  },
-  {
-    "id": "mail_1792650299688_yktpw",
-    "timestamp": "2026-10-22T06:24:59.689Z",
-    "type": "admin_feedback_notification",
-    "to": "suraj10.pp@gmail.com",
-    "subject": "[New Feedback] SURAJ DHOK (5★ - Travel Experience & Insights)",
-    "preview": "\n[New Feedback Received on Explore Pune]\n=========================================\nExplorer: SURAJ DHOK\nEmail: suraj.dhok24@mmit.edu.in\nRating: 5/5 (★★★★★)\nCategory: Travel Experience & Insights\nTime: 22/10/2026, 11:54:59 am IST\n\nMessage:\n\"best i love sahil\"\n\nFeedback ID: N/A\n=========================================\n",
-    "metadata": {
-      "userEmail": "suraj.dhok24@mmit.edu.in",
-      "rating": 5,
-      "type": "experience",
-      "feedbackId": ""
-    }
-  },
-  {
-    "id": "mail_1792650299682_03une",
-    "timestamp": "2026-10-22T06:24:59.682Z",
-    "type": "user_feedback_thank_you",
-    "to": "suraj.dhok24@mmit.edu.in",
-    "subject": "Thank You for Using Explore Pune & Your Valuable Feedback! 🙏 | ExplorePune Team",
-    "preview": "\nExplore Pune | एक्सप्लोर पुणे\n==================================================\nThank You for Using Explore Pune! 🙏\n\nDear SURAJ DHOK,\n\nThank you very much for using Explore Pune and sharing your feedback with us.\n\nOur ExplorePune team has received your message and is actively reviewing it. If you reported any issue or suggested a correction, our team is on it and working hard to resolve it as q",
-    "metadata": {
-      "rating": 5,
-      "type": "experience"
-    }
-  },
-  {
-    "id": "mail_1792649574715_ryf89",
-    "timestamp": "2026-10-22T06:12:54.715Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "suraj10.pp@gmail.com",
-    "subject": "Your Custom Pune Itinerary & PDF Guide: Heritage & Forts Tour 🗺️ | ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nHeritage & Forts Tour\n\nDear Suraj Dhok,\n\nThank you for using Explore Pune! Your custom itinerary starting from Pune Station at 09:00 AM has been created.\nTotal Duration: ~6 hrs\nEstimated Entry/Transit Cost: ₹150\n\nStops:\n1. Shaniwar Wada (09:30 AM - 11:00 AM) - Stay: 90m\n\nAttached PDF:\nWe have attached your officia",
-    "metadata": {
-      "userName": "Suraj Dhok",
-      "planTitle": "Heritage & Forts Tour",
-      "stopsCount": 1
-    }
-  },
-  {
-    "id": "mail_1792649539616_tsoan",
-    "timestamp": "2026-10-22T06:12:19.616Z",
-    "type": "admin_feedback_notification",
-    "to": "suraj10.pp@gmail.com",
-    "subject": "[New Feedback] Suraj Test (5★ - Suggestion)",
-    "preview": "\n[New Feedback Received on Explore Pune]\n=========================================\nExplorer: Suraj Test\nEmail: suraj10.pp@gmail.com\nRating: 5/5 (★★★★★)\nCategory: Suggestion\nTime: 22/10/2026, 11:42:19 am IST\n\nMessage:\n\"Explore Pune test feedback message\"\n\nFeedback ID: N/A\n=========================================\n",
-    "metadata": {
-      "userEmail": "suraj10.pp@gmail.com",
-      "rating": 5,
-      "type": "Suggestion",
-      "feedbackId": ""
-    }
-  },
-  {
-    "id": "mail_1792649539611_6oh0o",
-    "timestamp": "2026-10-22T06:12:19.611Z",
-    "type": "user_feedback_thank_you",
-    "to": "suraj10.pp@gmail.com",
-    "subject": "Thank You for Using Explore Pune & Your Valuable Feedback! 🙏 | ExplorePune Team",
-    "preview": "\nExplore Pune | एक्सप्लोर पुणे\n==================================================\nThank You for Using Explore Pune! 🙏\n\nDear Suraj Test,\n\nThank you very much for using Explore Pune and sharing your feedback with us.\n\nOur ExplorePune team has received your message and is actively reviewing it. If you reported any issue or suggested a correction, our team is on it and working hard to resolve it as q",
-    "metadata": {
-      "rating": 5,
-      "type": "Suggestion"
     }
   }
 ]

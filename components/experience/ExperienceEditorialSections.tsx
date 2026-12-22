@@ -318,7 +318,7 @@ export default function ExperienceEditorialSections({
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 12 }}>
             {[
               { href: '/destinations', title: 'All 214 Destinations', desc: 'Browse complete curated guides', Icon: Compass },
-              { href: '/planner', title: 'AI Trip Planner', desc: 'Build time-aware itineraries', Icon: Route },
+              { href: '/planner', title: 'Trip Planner', desc: 'Build time-aware itineraries', Icon: Route },
               { href: '/pmpml', title: 'PMPML Bus & Metro', desc: '315 routes & 6,745 GTFS stops', Icon: Bus },
               { href: '/journey', title: 'My Journey', desc: 'Track visits & memory reels', Icon: Footprints },
               { href: '/experience/sinhagad', title: 'Sinhagad 3D Simulation', desc: 'Historic fort bastion walk', Icon: Castle },

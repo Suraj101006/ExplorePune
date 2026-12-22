@@ -230,7 +230,7 @@ export default function JourneyHeader({
           { id: 'journeys', label: isMr ? '📔 सर्व सफरी (Journeys)' : '📔 All Journeys', count: totalJourneys },
           { id: 'memories', label: isMr ? '📸 आठवणी गॅलरी (Memories)' : '📸 Memory Gallery', count: totalMemories },
           { id: 'reels', label: isMr ? '🎬 रील स्टुडिओ (Reels)' : '🎬 Reel Studio', count: totalReels },
-          { id: 'saved', label: isMr ? '📍 जतन केलेली ठिकाणे' : '📍 Saved Places' },
+          { id: 'saved', label: isMr ? 'जतन केलेली ठिकाणे' : 'Saved Places' },
         ].map((tab) => {
           const isActive = activeTab === tab.id;
           return (

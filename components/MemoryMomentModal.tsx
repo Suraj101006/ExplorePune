@@ -183,7 +183,7 @@ export default function MemoryMomentModal({
                 marginBottom: 2,
               }}
             >
-              📍 {heroPlace?.categoryName || 'Heritage Landmark'}
+              {heroPlace?.categoryName || 'Heritage Landmark'}
             </span>
             <h3 style={{ fontSize: 22, fontWeight: 800, margin: '0 0 4px', color: '#ffffff' }}>
               {isMr ? (heroPlace?.placeNameMr || heroPlace?.placeName) : heroPlace?.placeName}

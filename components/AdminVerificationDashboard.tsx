@@ -553,7 +553,7 @@ export default function AdminVerificationDashboard() {
                 <div><strong>Last Verified:</strong> {currentPlace.lastVerifiedAt}</div>
                 <div><strong>Updated Timestamp:</strong> {currentPlace.updatedAt}</div>
                 <div><strong>Overall Governance Status:</strong> <code>{currentPlace.overallStatus}</code></div>
-                <div><strong>Production Sign-off:</strong> {currentPlace.adminApproved ? '✅ Approved' : '⏳ Pending Review'}</div>
+                <div><strong>Production Sign-off:</strong> {currentPlace.adminApproved ? 'Approved' : 'Pending Review'}</div>
               </div>
             )}
           </div>

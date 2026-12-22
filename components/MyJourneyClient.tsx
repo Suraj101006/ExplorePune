@@ -1229,7 +1229,7 @@ export default function MyJourneyClient() {
                                   )}
                                   {address && (
                                     <div style={{ whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                                      📍 {address}
+                                      {address}
                                     </div>
                                   )}
                                 </div>

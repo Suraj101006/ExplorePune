@@ -241,7 +241,7 @@ export default function TermsOfServicePage() {
         {/* Section 6: Adventure Trails & Trekker Safety Warning */}
         <section style={{ marginBottom: 32, background: 'var(--amber-bg)', border: '1.5px solid var(--amber-border)', borderRadius: 12, padding: 20 }}>
           <h2 style={{ fontSize: 18, color: 'var(--amber-ink)', fontWeight: 800, marginTop: 0, marginBottom: 10, display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span>⚠️</span> {isMr ? '६. ट्रेकिंग, सह्याद्री दुर्ग व पावसाळी सुरक्षितता इशारा (Trekker Safety)' : '6. Outdoor Trekking & Monsoon Safety Disclaimer'}
+             {isMr ? '६. ट्रेकिंग, सह्याद्री दुर्ग व पावसाळी सुरक्षितता इशारा (Trekker Safety)' : '6. Outdoor Trekking & Monsoon Safety Disclaimer'}
           </h2>
           <p style={{ margin: 0, fontSize: 13.5, color: 'var(--amber-ink)', lineHeight: 1.65 }}>
             {isMr

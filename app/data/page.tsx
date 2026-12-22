@@ -227,7 +227,7 @@ export default function DataMethodologyPage() {
                 <div style={{ color: '#64748b', fontSize: 11.5 }}>Registered public trust, management board, official website</div>
               </div>
               <div style={{ background: '#ffffff', padding: '10px 14px', borderRadius: 8, border: '1px solid #e2e8f0' }}>
-                <strong style={{ color: '#0f172a', display: 'block' }}>⏳ Historical Significance</strong>
+                <strong style={{ color: '#0f172a', display: 'block' }}>Historical Significance</strong>
                 <span style={{ color: '#059669', fontWeight: 800, fontSize: 14 }}>+20 points</span>
                 <div style={{ color: '#64748b', fontSize: 11.5 }}>Shivaji Maharaj era, Peshwa era, Freedom Struggle, ancient caves</div>
               </div>
@@ -237,7 +237,7 @@ export default function DataMethodologyPage() {
                 <div style={{ color: '#64748b', fontSize: 11.5 }}>Gramdaivat of Pune, Manache Ganpati, Vetal Tekdi conservation</div>
               </div>
               <div style={{ background: '#ffffff', padding: '10px 14px', borderRadius: 8, border: '1px solid #e2e8f0' }}>
-                <strong style={{ color: '#0f172a', display: 'block' }}>📍 Geographic Presence</strong>
+                <strong style={{ color: '#0f172a', display: 'block' }}>Geographic Presence</strong>
                 <span style={{ color: '#059669', fontWeight: 800, fontSize: 14 }}>+10 points</span>
                 <div style={{ color: '#64748b', fontSize: 11.5 }}>Verified physical access, OSM polygon, zero ghost listings</div>
               </div>
@@ -355,7 +355,7 @@ export default function DataMethodologyPage() {
         {/* Public Transit Corridors & PMPML GTFS Data */}
         <section style={{ marginBottom: 36, borderTop: '1px solid #e2e8f0', paddingTop: 28 }}>
           <h2 style={{ fontSize: 22, color: '#0f172a', fontWeight: 800, marginBottom: 14 }}>
-            🚌 {isMr ? 'अधिकृत PMPML GTFS बस व पुणे मेट्रो डेटा एकत्रीकरण' : 'Official PMPML GTFS Transit & Pune Metro Integration'}
+            {isMr ? 'अधिकृत PMPML GTFS बस व पुणे मेट्रो डेटा एकत्रीकरण' : 'Official PMPML GTFS Transit & Pune Metro Integration'}
           </h2>
           <p>
             {isMr ? (

@@ -497,7 +497,7 @@ export default function MonthlyJourneyView({
             }}
           >
             <strong style={{ fontSize: 14, color: '#ffffff' }}>
-              ⚡ {isMr ? 'शॉर्ट रिकॅप' : 'Short Recap'}
+              {isMr ? 'शॉर्ट रिकॅप' : 'Short Recap'}
             </strong>
             <span style={{ fontSize: 12, color: '#c4b5fd', fontWeight: 700 }}>
               30 - 45 {isMr ? 'सेकंद' : 'Seconds'}

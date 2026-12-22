@@ -171,7 +171,7 @@ export default async function BlogsPage() {
             <div className="card-body" style={{ padding: '18px 20px 20px', display: 'flex', flexDirection: 'column', flex: 1 }}>
               <div className="card-top" style={{ marginBottom: 8, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                 <span className="cat" style={{ fontSize: '11.5px' }}>
-                  {b.place_name ? `📍 ${b.place_name}` : '🎒 Travel Story'}
+                  {b.place_name ? `${b.place_name}` : 'Travel Story'}
                 </span>
                 {b.published_at && !isNaN(new Date(b.published_at).getTime()) && (
                   <span style={{ fontSize: '12px', color: 'var(--muted)', fontWeight: 600 }}>

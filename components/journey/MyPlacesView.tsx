@@ -227,7 +227,7 @@ export default function MyPlacesView({
           {[
             { id: 'all', label: isMr ? 'सर्व (२१४)' : 'All (214)' },
             { id: 'visited', label: isMr ? '✓ भेट दिलेली' : '✓ Visited' },
-            { id: 'saved', label: isMr ? '📍 जतन केलेली' : '📍 Bookmarked' },
+            { id: 'saved', label: isMr ? 'जतन केलेली' : 'Bookmarked' },
             { id: 'month', label: isMr ? '🗓️ या महिन्यात' : '🗓️ This Month' },
             { id: 'has_photos', label: isMr ? '📸 फोटो असलेल्या' : '📸 With Photos' },
           ].map((tab) => {

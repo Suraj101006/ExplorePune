@@ -198,7 +198,7 @@ export default function AccountPage() {
         profile_visibility: String(f.get('v')),
         updated_at: new Date().toISOString(),
       });
-      setMsg('✅ Profile updated successfully.');
+      setMsg('Profile updated successfully.');
     } catch (error: any) {
       setErr('Could not save: ' + (error?.message ?? 'unknown error'));
     } finally {
@@ -217,7 +217,7 @@ export default function AccountPage() {
     setBusy(true);
     try {
       await updatePassword(user!, pw);
-      setMsg('✅ Password updated successfully.');
+      setMsg('Password updated successfully.');
       setPw('');
     } catch (error: any) {
       if (error?.code === 'auth/requires-recent-login') {
@@ -274,7 +274,7 @@ export default function AccountPage() {
 
       setIsPhotoUpdated(true);
       setTimeout(() => setIsPhotoUpdated(false), 700);
-      setMsg(isMr ? '✅ प्रोफाईल फोटो यशस्वीरित्या अपडेट केला.' : '✅ Profile photo updated successfully.');
+      setMsg(isMr ? 'प्रोफाईल फोटो यशस्वीरित्या अपडेट केला.' : 'Profile photo updated successfully.');
     } catch (error: any) {
       setErr('Could not save photo: ' + (error?.message ?? 'unknown error'));
       throw error;
@@ -313,7 +313,7 @@ export default function AccountPage() {
         },
       }));
 
-      setMsg(isMr ? '✅ प्रोफाईल फोटो काढण्यात आला.' : '✅ Profile photo removed.');
+      setMsg(isMr ? 'प्रोफाईल फोटो काढण्यात आला.' : 'Profile photo removed.');
     } catch (error: any) {
       setErr('Could not remove photo: ' + (error?.message ?? 'unknown error'));
       throw error;
@@ -885,7 +885,7 @@ export default function AccountPage() {
                   href={`/places/${f.place_slug || f.place_id}`}
                   style={{ fontWeight: 600, color: 'var(--ink)' }}
                 >
-                  📍 {f.place_name || f.place_slug || 'Place'}
+                  {f.place_name || f.place_slug || 'Place'}
                 </Link>
                 <button
                   className="chip"

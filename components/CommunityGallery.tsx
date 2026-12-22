@@ -110,7 +110,7 @@ export default function CommunityGallery({
 
       {loading ? (
         <div style={{ padding: '24px', textAlign: 'center', color: 'var(--muted)', fontSize: 13 }}>
-          ⏳ {isMr ? 'गॅलरी फोटो लोड होत आहेत…' : 'Loading community photos…'}
+          {isMr ? 'गॅलरी फोटो लोड होत आहेत…' : 'Loading community photos…'}
         </div>
       ) : photos.length === 0 ? (
         <div

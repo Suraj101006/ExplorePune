@@ -119,8 +119,8 @@ export default function PlaceActions({
     if (!imagePreview) {
       setErrorMsg(
         isMr
-          ? '⚠️ यशोगाथा पदक पूर्ण करण्यासाठी कृपया या ठिकाणाचे छायाचित्र (फोटो) जोडा.'
-          : '⚠️ To complete the milestone check-in, please add a photo of this place.'
+          ? 'यशोगाथा पदक पूर्ण करण्यासाठी कृपया या ठिकाणाचे छायाचित्र (फोटो) जोडा.'
+          : 'To complete the milestone check-in, please add a photo of this place.'
       );
       return;
     }
@@ -149,8 +149,8 @@ export default function PlaceActions({
       setIsPublic(false); // Reset to default private
       setMsg(
         isMr
-          ? (isPublic ? '🎉 छायाचित्र जोडले! सार्वजनिक गॅलरी व यशोगाथा अपडेट झाली.' : '🔒 भेट व खाजगी छायाचित्र यशस्वीरीत्या जतन केले!')
-          : (isPublic ? '🎉 Photo posted to Community Gallery! Milestone updated.' : '🔒 Visit & private photo verified for milestone!')
+          ? (isPublic ? 'छायाचित्र जोडले! सार्वजनिक गॅलरी व यशोगाथा अपडेट झाली.' : '🔒 भेट व खाजगी छायाचित्र यशस्वीरीत्या जतन केले!')
+          : (isPublic ? 'Photo posted to Community Gallery! Milestone updated.' : '🔒 Visit & private photo verified for milestone!')
       );
 
       // Trigger custom events so other components (e.g. Community Gallery) refresh live

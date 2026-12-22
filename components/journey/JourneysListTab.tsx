@@ -409,7 +409,7 @@ export default function JourneysListTab({
 
                   {/* Distance & duration info */}
                   <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, color: '#64748b' }}>
-                    <span>📍 {totalStops} {isMr ? 'ठिकाणे' : 'Stops'}</span>
+                    <span>{totalStops} {isMr ? 'ठिकाणे' : 'Stops'}</span>
                     <span>🛣️ ~{journey.totalDistanceKm || 12} km</span>
                     <span>⏱️ ~{journey.totalDurationMinutes || 220} min</span>
                   </div>

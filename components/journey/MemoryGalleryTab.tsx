@@ -237,7 +237,7 @@ export default function MemoryGalleryTab({ onOpenCreateReel, userId: _userId }: 
         {/* Feedback messages */}
         {uploadError && (
           <div style={{ padding: '8px 12px', borderRadius: 8, background: '#fee2e2', color: '#b91c1c', fontSize: 12.5, fontWeight: 600 }}>
-            ⚠️ {uploadError}
+            {uploadError}
           </div>
         )}
         {uploadSuccess && (
@@ -534,7 +534,7 @@ export default function MemoryGalleryTab({ onOpenCreateReel, userId: _userId }: 
                 }}
               >
                 <strong style={{ display: 'block', fontSize: 15 }}>
-                  📍 {getPlaceName(previewPhoto.placeId)}
+                  {getPlaceName(previewPhoto.placeId)}
                 </strong>
                 {previewPhoto.caption && (
                   <p style={{ margin: '4px 0 0', fontSize: 13, color: '#e2e8f0' }}>

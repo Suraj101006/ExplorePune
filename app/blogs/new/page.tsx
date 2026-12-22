@@ -48,7 +48,7 @@ export default function NewBlog() {
   if (!ready) {
     return (
       <main className="wrap" style={{ paddingTop: 60, textAlign: 'center', color: 'var(--muted)' }}>
-        ⏳ Loading editor...
+        Loading editor...
       </main>
     );
   }

@@ -673,7 +673,7 @@ export default function JourneyMapAnimation({
 
             <div style={{ fontSize: 11.5, color: 'var(--muted)' }}>
               {activePopupStop.arrivalTime && `⏰ ${activePopupStop.arrivalTime}`}
-              {activePopupStop.isVisited ? ' • ✓ Visited' : ' • 📍 Planned'}
+              {activePopupStop.isVisited ? ' • ✓ Visited' : ' • Planned'}
             </div>
 
             {activePopupStop.note && (

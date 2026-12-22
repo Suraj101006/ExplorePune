@@ -198,7 +198,7 @@ export default function CommunityModerationDashboard() {
             fontSize: 13.5,
           }}
         >
-          ⏳ {isMr ? 'सुरक्षितता तपासणी' : 'Held Review Queue'} ({reviewPosts.length})
+          {isMr ? 'सुरक्षितता तपासणी' : 'Held Review Queue'} ({reviewPosts.length})
         </button>
 
         <button

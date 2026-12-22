@@ -117,7 +117,7 @@ export default async function BlogPage({ params }: { params: Promise<{ slug: str
       <article className="panel" style={{ padding: '36px 32px' }}>
         {blog.place_name && (
           <span className="cat" style={{ display: 'block', marginBottom: 8 }}>
-            📍 Story about{' '}
+            Story about{' '}
             <Link
               href={`/places/${blog.place_slug || ''}`}
               style={{ color: 'var(--clay)', textDecoration: 'underline' }}

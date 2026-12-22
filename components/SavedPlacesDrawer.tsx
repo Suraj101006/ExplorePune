@@ -292,7 +292,7 @@ export default function SavedPlacesDrawer() {
                     fontWeight: 700,
                   }}
                 >
-                  🗺️ {isMr ? 'या ठिकाणांची सहल आखा' : 'Plan Trip with Saved Places'}
+                  {isMr ? 'या ठिकाणांची सहल आखा' : 'Plan Trip with Saved Places'}
                 </Link>
 
                 <button

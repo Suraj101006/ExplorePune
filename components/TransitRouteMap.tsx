@@ -75,7 +75,7 @@ export default function TransitRouteMap({
             🎫 ₹{transitInfo.estimatedCostInr}
           </span>
           <span style={{ background: 'rgba(255,255,255,0.2)', padding: '2px 8px', borderRadius: 6, fontSize: 11, fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-            <span>🚍 PMPML & 🚇 Metro</span>
+            <span>PMPML & Metro</span>
           </span>
         </div>
       </div>
@@ -156,7 +156,7 @@ export default function TransitRouteMap({
                 gap: 6,
               }}
             >
-              <span>🎟️</span>
+              
               <span>{isMarathi ? 'व्हॉट्सअॅप मेट्रो तिकीट' : 'WhatsApp Metro QR'}</span>
             </a>
           )}

@@ -584,7 +584,7 @@ export default function DirectionsModal() {
                     textAlign: 'left',
                   }}
                 >
-                  📍 <strong>{isMr ? 'पत्ता:' : 'Address:'}</strong> {destination.address}
+                  <strong>{isMr ? 'पत्ता:' : 'Address:'}</strong> {destination.address}
                 </div>
               )}
 
@@ -1014,7 +1014,7 @@ export default function DirectionsModal() {
             }}
           >
             <div style={{ fontSize: 12, color: '#64748b' }}>
-              📍 {destTitle}
+              {destTitle}
             </div>
 
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', width: '100%', justifyContent: 'flex-end' }}>

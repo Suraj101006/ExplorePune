@@ -49,7 +49,7 @@ describe('Interactive Website Guide & Explorer Handbook Suite', () => {
     // Chapter 04: AI Trip Planner
     const ch4 = chMap.get('smart-trip-planner');
     expect(ch4).toBeDefined();
-    expect(ch4?.titleEn).toContain('Smart AI Trip Planner');
+    expect(ch4?.titleEn).toContain('Smart Trip Planner');
 
     // Chapter 05: Metro Lines 1 & 2 + PMPML Transit
     const ch5 = chMap.get('travel-and-transport');

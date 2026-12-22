@@ -102,7 +102,7 @@ export const GUIDE_CHAPTERS: GuideChapterMeta[] = [
     id: 4,
     slug: 'smart-trip-planner',
     number: '04',
-    titleEn: 'Smart AI Trip Planner',
+    titleEn: 'Smart Trip Planner',
     titleMr: 'स्मार्ट सहल नियोजन प्रणाली',
     subtitleEn: 'Time-Optimized Routing, Transit Sequencing & PDF Export',
     subtitleMr: 'वेळेनुसार अचूक मार्ग आखणी, बस-मेट्रो जोडणी व PDF',
@@ -894,7 +894,7 @@ export default function WebsiteGuideClient() {
                     <div style={{ background: 'var(--surface)', padding: 16, borderRadius: 12, border: '1px solid var(--line)' }}>
                       <div style={{ fontSize: 24, marginBottom: 6 }}>🗺️</div>
                       <strong style={{ fontSize: 14, color: 'var(--ink)' }}>
-                        {isMr ? 'स्मार्ट ट्रिप प्लॅनर' : 'Smart AI Planner'}
+                        {isMr ? 'स्मार्ट ट्रिप प्लॅनर' : 'Smart Trip Planner'}
                       </strong>
                       <p style={{ fontSize: 12.5, color: 'var(--muted)', margin: '4px 0 0' }}>
                         {isMr ? 'वेळ व बजेटनुसार बस-मेट्रो जोडणीसह सानुकूल सहल आराखडा.' : 'Personalized itinerary calculation with transit timings & PDF export.'}
@@ -1132,14 +1132,14 @@ export default function WebsiteGuideClient() {
 
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 14 }}>
                     <div style={{ padding: 14, borderRadius: 10, background: 'var(--surface)', border: '1px solid var(--line)' }}>
-                      <strong>📍 {isMr ? 'स्थानिक परिसर निवड:' : 'Active Locality Selector:'}</strong>
+                      <strong>{isMr ? 'स्थानिक परिसर निवड:' : 'Active Locality Selector:'}</strong>
                       <p style={{ margin: '4px 0 0', fontSize: 12.5, color: 'var(--muted)' }}>
                         {isMr ? 'स्वारगेट, डेक्कन किंवा हडपसर निवडून तिथून अचूक अंतर मोजा.' : 'Select your home base (e.g. Swargate, Hinjawadi) to calculate distance & transit routes.'}
                       </p>
                     </div>
 
                     <div style={{ padding: 14, borderRadius: 10, background: 'var(--surface)', border: '1px solid var(--line)' }}>
-                      <strong>🔍 {isMr ? 'द्विभाषिक शोध क्षमता:' : 'Bilingual Keyword Match:'}</strong>
+                      <strong>{isMr ? 'द्विभाषिक शोध क्षमता:' : 'Bilingual Keyword Match:'}</strong>
                       <p style={{ margin: '4px 0 0', fontSize: 12.5, color: 'var(--muted)' }}>
                         {isMr ? '"misal", "चहा", "trek" अशा शब्दांनीही अचूक परिणाम मिळतात.' : 'Search by cultural tags like "misal", "trek trail", or "buddhist caves".'}
                       </p>
@@ -1208,7 +1208,7 @@ export default function WebsiteGuideClient() {
                     <div style={{ background: 'var(--surface)', border: '1.5px solid var(--line)', borderRadius: 14, padding: '16px 20px' }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
                         <span style={{ background: '#fef3c7', color: '#b45309', padding: '2px 8px', borderRadius: 4, fontSize: 11, fontWeight: 800 }}>
-                          🎟️ ENTRY POLICY
+                          ENTRY POLICY
                         </span>
                         <strong style={{ fontSize: 14, color: 'var(--ink)' }}>
                           {isMr ? '३. प्रवेश शुल्क पारदर्शकता (Entry Fees):' : '3. Transparent Ticket Rules:'}
@@ -1258,7 +1258,7 @@ export default function WebsiteGuideClient() {
                   </div>
 
                   <h2 style={{ fontSize: 'clamp(24px, 3.5vw, 34px)', fontWeight: 800, margin: 0, color: 'var(--ink)' }}>
-                    {isMr ? 'प्रकरण ०४ — स्मार्ट एआय सहल नियोजन (Trip Planner)' : 'Chapter 04 — Smart AI Trip Planner'}
+                    {isMr ? 'प्रकरण ०४ — स्मार्ट एआय सहल नियोजन (Trip Planner)' : 'Chapter 04 — Smart Trip Planner'}
                   </h2>
 
                   <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--ink)', margin: 0 }}>
@@ -1271,7 +1271,7 @@ export default function WebsiteGuideClient() {
                   <div style={{ background: 'var(--surface)', padding: 22, borderRadius: 16, border: '1.5px solid var(--line)' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
                       <strong style={{ fontSize: 14, color: 'var(--ink)' }}>
-                        📍 {isMr ? 'नमुना सहल आराखडा (५-थांबे ऐतिहासिक मार्ग):' : 'Sample 1-Day Heritage Itinerary Preview:'}
+                        {isMr ? 'नमुना सहल आराखडा (५-थांबे ऐतिहासिक मार्ग):' : 'Sample 1-Day Heritage Itinerary Preview:'}
                       </strong>
                       <span style={{ fontSize: 11.5, color: '#047857', fontWeight: 700 }}>
                         ✓ {isMr ? '३०५ मिनिटे • ₹७५ एकूण खर्च' : '305 Mins • ₹75 Total Cost'}
@@ -1317,7 +1317,7 @@ export default function WebsiteGuideClient() {
 
                   <div style={{ background: 'var(--surface)', padding: 18, borderRadius: 14, border: '1px solid var(--line)' }}>
                     <h3 style={{ margin: '0 0 8px', fontSize: 15, fontWeight: 800, color: 'var(--ink)' }}>
-                      📥 {isMr ? 'सहल आराखड्याची निर्यात (Export Options):' : 'Exporting & Sharing Your Itinerary:'}
+                       {isMr ? 'सहल आराखड्याची निर्यात (Export Options):' : 'Exporting & Sharing Your Itinerary:'}
                     </h3>
                     <ul style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 6, fontSize: 13, color: 'var(--muted)' }}>
                       <li><strong>PDF Download:</strong> Generates a high-resolution, branded printable itinerary PDF with official logo.</li>
@@ -1327,7 +1327,7 @@ export default function WebsiteGuideClient() {
                   </div>
 
                   <Link href="/planner" className="btn outline" style={{ alignSelf: 'flex-start', fontSize: 13 }}>
-                    🗺️ {isMr ? 'ट्रिप प्लॅनर प्रत्यक्ष वापरा →' : 'Launch Trip Planner Now →'}
+                    {isMr ? 'ट्रिप प्लॅनर प्रत्यक्ष वापरा →' : 'Launch Trip Planner Now →'}
                   </Link>
                 </div>
               )}
@@ -1358,7 +1358,7 @@ export default function WebsiteGuideClient() {
                   {/* Metro Network Card */}
                   <div style={{ background: 'var(--surface)', padding: 20, borderRadius: 16, border: '1.5px solid var(--line)' }}>
                     <h3 style={{ margin: '0 0 10px', fontSize: 16, fontWeight: 800, color: 'var(--ink)', display: 'flex', alignItems: 'center', gap: 8 }}>
-                      <span>🚇</span> {isMr ? 'पुणे मेट्रो मार्गदर्शक (Pune Metro Guide)' : 'Pune Metro Network Overview'}
+                      {isMr ? 'पुणे मेट्रो मार्गदर्शक (Pune Metro Guide)' : 'Pune Metro Network Overview'}
                     </h3>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 12 }}>
                       <div style={{ background: 'var(--card)', padding: 14, borderRadius: 10, border: '1px solid #c084fc' }}>
@@ -1721,7 +1721,7 @@ export default function WebsiteGuideClient() {
                   <div style={{ background: 'var(--surface)', padding: 22, borderRadius: 16, border: '1.5px solid var(--line)' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 }}>
                       <strong style={{ fontSize: 15, color: 'var(--ink)' }}>
-                        ✅ {isMr ? 'पुणे सहल पूर्वतयारी चेकलिस्ट (Interactive Checklist):' : 'Pre-Trip Preparation Checklist:'}
+                        {isMr ? 'पुणे सहल पूर्वतयारी चेकलिस्ट (Interactive Checklist):' : 'Pre-Trip Preparation Checklist:'}
                       </strong>
                       <span style={{ fontSize: 12, color: '#047857', fontWeight: 700 }}>
                         {checklist.filter((c) => c.checked).length} / {checklist.length} Completed
@@ -1877,7 +1877,7 @@ export default function WebsiteGuideClient() {
                       borderRadius: 999,
                     }}
                   >
-                    <span>🎉 {isMr ? 'मार्गदर्शिका पूर्ण • मुखपृष्ठावर जा' : 'Handbook Complete • Return to Cover'}</span>
+                    <span>{isMr ? 'मार्गदर्शिका पूर्ण • मुखपृष्ठावर जा' : 'Handbook Complete • Return to Cover'}</span>
                   </button>
                 )}
               </div>

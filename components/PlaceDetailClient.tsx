@@ -695,10 +695,10 @@ export default function PlaceDetailClient({
         setOriginNotice(
           isMr
             ? isCoarse
-              ? `⚠️ अंदाजे नेटवर्क स्थान (अचूकता: ±${acc > 1000 ? Math.round(acc / 1000) + ' किमी' : acc + ' मी'}) • अचूक अंतरासाठी वरून तुमचा परिसर निवडा.`
+              ? `अंदाजे नेटवर्क स्थान (अचूकता: ±${acc > 1000 ? Math.round(acc / 1000) + ' किमी' : acc + ' मी'}) • अचूक अंतरासाठी वरून तुमचा परिसर निवडा.`
               : `✓ थेट GPS जोडले गेले (अचूकता: ±${acc}m) • वेळोवेळी रिअल-टाइम ट्रॅकिंग सक्रिय!`
             : isCoarse
-            ? `⚠️ Approximate network position (Accuracy: ±${acc > 1000 ? Math.round(acc / 1000) + 'km' : acc + 'm'}) • For exact routing, choose your locality above.`
+            ? `Approximate network position (Accuracy: ±${acc > 1000 ? Math.round(acc / 1000) + 'km' : acc + 'm'}) • For exact routing, choose your locality above.`
             : `✓ Live GPS connected (Accuracy: ±${acc}m) • Real-time tracking active!`
         );
         const computed = getPublicTransitRoute(result.location.lat, result.location.lng, place, name);
@@ -831,7 +831,7 @@ export default function PlaceDetailClient({
                 letterSpacing: '0.06em',
               }}
             >
-              📍 {categoryDisplayName}
+              {categoryDisplayName}
             </span>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
               <span
@@ -1014,7 +1014,7 @@ export default function PlaceDetailClient({
               }}
               title={isMr ? `${primaryName} चा थेट मार्ग मिळवा` : `Navigate to ${primaryName}`}
             >
-              <span>📍</span>
+              
               <span>{isMr ? `${primaryName} चा मार्ग मिळवा` : `Get Directions`}</span>
             </button>
 
@@ -1104,7 +1104,7 @@ export default function PlaceDetailClient({
                 </strong>
               </span>
             )}
-            {address && <span>📍 {address}</span>}
+            {address && <span>{address}</span>}
           </div>
         </header>
 
@@ -1258,7 +1258,7 @@ export default function PlaceDetailClient({
                     gap: 8,
                   }}
                 >
-                  <span>⏳</span>
+                  
                   <span>{isMr ? 'ऐतिहासिक टप्पे व कालक्रम:' : 'Heritage Milestones & Timeline:'}</span>
                 </h3>
                 <HeritageTimeline milestones={milestones} isMarathi={isMr} />
@@ -1677,7 +1677,7 @@ export default function PlaceDetailClient({
                     {isMr ? 'अपेक्षित वेळ' : 'Recommended Time'}
                   </span>
                   <p style={{ fontSize: '14.5px', fontWeight: 600, margin: 0, color: 'var(--ink)' }}>
-                    ⏳ {place.recommended_duration_minutes} {isMr ? 'मिनिटे' : 'minutes'}
+                    {place.recommended_duration_minutes} {isMr ? 'मिनिटे' : 'minutes'}
                   </p>
                 </div>
               )}
@@ -1715,7 +1715,7 @@ export default function PlaceDetailClient({
                   cursor: 'pointer',
                 }}
               >
-                <span>📍</span>
+                
                 <span>{isMr ? 'थेट GPS नेव्हिगेशन सुरू करा' : `Get Directions to ${primaryName}`}</span>
               </button>
               <a
@@ -1725,7 +1725,7 @@ export default function PlaceDetailClient({
                 className="btn outline"
                 style={{ padding: '10px 18px', fontSize: 13 }}
               >
-                🗺️ {isMr ? 'गुगल मॅप्सवर उघडा ↗' : 'Open in Google Maps ↗'}
+                {isMr ? 'गुगल मॅप्सवर उघडा ↗' : 'Open in Google Maps ↗'}
               </a>
             </div>
           </section>
@@ -1805,7 +1805,7 @@ export default function PlaceDetailClient({
           >
             {[
               { id: 'commute', labelEn: '🧭 How to Reach (Commute)', labelMr: '🧭 कसे पोहोचावे' },
-              { id: 'timing', labelEn: '🎟️ Timing & Tickets', labelMr: '🎟️ वेळ व तिकीट' },
+              { id: 'timing', labelEn: 'Timing & Tickets', labelMr: 'वेळ व तिकीट' },
               { id: 'rules', labelEn: "📋 Rules & Do's / Don'ts", labelMr: '📋 नियम व आचारसंहिता' },
             ].map((tab) => (
               <button
@@ -2141,7 +2141,7 @@ export default function PlaceDetailClient({
                   }}
                   title={isMr ? 'पुण्यातील ३५+ परिसरांमधून थेट शोधा' : 'Search across 35+ Pune localities'}
                 >
-                  <span>📍</span>
+                  
                   <span>{isMr ? 'सर्व ३५+ परिसर शोधा' : 'Search 35+ Localities'}</span>
                 </button>
 
@@ -2296,7 +2296,7 @@ export default function PlaceDetailClient({
           >
             <div>
               <span style={{ color: '#065f46', fontWeight: 700 }}>
-                📍 {isMr ? 'सुरुवात:' : 'From:'} {originName}
+                {isMr ? 'सुरुवात:' : 'From:'} {originName}
               </span>
               <span style={{ margin: '0 6px', color: '#059669' }}>➔</span>
               <span style={{ color: '#065f46', fontWeight: 700 }}>
@@ -2404,7 +2404,7 @@ export default function PlaceDetailClient({
                       fontWeight: 700,
                     }}
                   >
-                    <span>🎟️</span>{' '}
+                    {' '}
                     {isMr
                       ? 'व्हॉट्सअॅपवर मेट्रो तिकीट बुक करा'
                       : 'Book Metro Ticket on WhatsApp'}
@@ -2509,7 +2509,7 @@ export default function PlaceDetailClient({
                     <span style={{ fontSize: 11, color: '#78350f' }}>
                       {activeTransit.nearestBus ? (
                         <>
-                          📍 {isMr ? 'अधिकृत थांबा:' : 'Official Stop:'}{' '}
+                          {isMr ? 'अधिकृत थांबा:' : 'Official Stop:'}{' '}
                           <strong>
                             {isMr
                               ? activeTransit.nearestBus.stopNameMr
@@ -2572,7 +2572,7 @@ export default function PlaceDetailClient({
                           transition: 'all 0.15s ease',
                         }}
                       >
-                        🚌 Bus {r.routeNo}
+                        Bus {r.routeNo}
                       </button>
                     );
                   })}
@@ -2615,7 +2615,7 @@ export default function PlaceDetailClient({
                     <strong>{activeTimetableRoute.lastBus}</strong>
                   </span>
                   <span>
-                    🎟️ {isMr ? 'तिकीट:' : 'Fare:'}{' '}
+                    {isMr ? 'तिकीट:' : 'Fare:'}{' '}
                     <strong>{activeTimetableRoute.fare}</strong>
                   </span>
                 </div>
@@ -2874,7 +2874,7 @@ export default function PlaceDetailClient({
                 className="btn outline"
                 style={{ padding: '4px 12px', fontSize: 11.5 }}
               >
-                🗺️ {isMr ? 'गुगल मॅप्सवर थेट बस/मेट्रो मार्ग ↗' : 'Google Maps Live Bus & Metro ↗'}
+                {isMr ? 'गुगल मॅप्सवर थेट बस/मेट्रो मार्ग ↗' : 'Google Maps Live Bus & Metro ↗'}
               </a>
             </div>
           </div>
@@ -2972,7 +2972,7 @@ export default function PlaceDetailClient({
                     marginBottom: 4,
                   }}
                 >
-                  📍 {isMr ? 'पुणे पर्यटन मार्गदर्शन' : 'Continue Your Pune Journey'}
+                  {isMr ? 'पुणे पर्यटन मार्गदर्शन' : 'Continue Your Pune Journey'}
                 </span>
                 <h2
                   id="related-places-heading"

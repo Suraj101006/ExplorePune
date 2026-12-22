@@ -332,7 +332,7 @@ export default function CreateJourneyModal({
                 fontWeight: 600,
               }}
             >
-              ⚠️ {errorMsg}
+              {errorMsg}
             </div>
           )}
 

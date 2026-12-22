@@ -859,8 +859,8 @@ export default function PlannerPage() {
       if (willBeVisited) {
         setCheckinNotice(
           isMr
-            ? `🎉 अभिनंदन! "${currentStop?.placeNameMr || currentStop?.placeName}" येथे भेट नोंदवली गेली!`
-            : `🎉 Awesome! "${currentStop?.placeName}" marked as visited!`
+            ? `अभिनंदन! "${currentStop?.placeNameMr || currentStop?.placeName}" येथे भेट नोंदवली गेली!`
+            : `Awesome! "${currentStop?.placeName}" marked as visited!`
         );
         setTimeout(() => setCheckinNotice(''), 4500);
 
@@ -1308,7 +1308,7 @@ export default function PlannerPage() {
                 className="btn outline"
                 style={{ padding: '6px 12px', fontSize: 12 }}
               >
-                <span>{downloadingPdf ? '⏳' : '📥'}</span> English PDF
+                English PDF
               </button>
               <button
                 type="button"
@@ -1317,7 +1317,7 @@ export default function PlannerPage() {
                 className="btn outline"
                 style={{ padding: '6px 12px', fontSize: 12 }}
               >
-                <span>{downloadingPdf ? '⏳' : '📥'}</span> मराठी PDF
+                मराठी PDF
               </button>
               <button
                 type="button"
@@ -1490,7 +1490,7 @@ export default function PlannerPage() {
                     backdropFilter: 'blur(4px)',
                   }}
                 >
-                  📍 {isMr ? `ठिकाण ${currStop.index} / ${totalGuidedStopsCount}` : `Stop ${currStop.index} of ${totalGuidedStopsCount}`}
+                  {isMr ? `ठिकाण ${currStop.index} / ${totalGuidedStopsCount}` : `Stop ${currStop.index} of ${totalGuidedStopsCount}`}
                 </div>
               </div>
 
@@ -1593,7 +1593,7 @@ export default function PlannerPage() {
                         {isMr ? 'प्रवेश शुल्क' : 'Entry Ticket'}
                       </span>
                       <strong style={{ color: '#047857' }}>
-                        🎟️ {currStop.entryCost === 0 ? (isMr ? 'मोफत' : 'Free Entry') : `₹${currStop.entryCost ?? 'N/A'}`}
+                        {currStop.entryCost === 0 ? (isMr ? 'मोफत' : 'Free Entry') : `₹${currStop.entryCost ?? 'N/A'}`}
                       </strong>
                     </div>
                   </div>
@@ -1651,7 +1651,7 @@ export default function PlannerPage() {
                       cursor: 'pointer',
                     }}
                   >
-                    <span>📍</span>
+                    
                     <span>{isMr ? 'नेव्हिगेशन सुरू करा (Navigate)' : 'Navigate'}</span>
                   </button>
                 </div>
@@ -1674,7 +1674,7 @@ export default function PlannerPage() {
                   >
                     {currStop.isVisited
                       ? `✓ ${isMr ? 'या ठिकाणी भेट झाली (काढा)' : 'Checked In (Undo)'}`
-                      : `✅ ${isMr ? 'येथे भेट दिली (Check In & Next)' : 'Mark as Visited & Advance'}`}
+                      : `${isMr ? 'येथे भेट दिली (Check In & Next)' : 'Mark as Visited & Advance'}`}
                   </button>
 
                   <button
@@ -1693,7 +1693,7 @@ export default function PlannerPage() {
                     className="btn outline"
                     style={{ padding: '12px 20px', fontSize: 13.5, fontWeight: 700 }}
                   >
-                    🗺️ {isMr ? 'GPS मार्ग व नेव्हिगेशन' : 'Get Directions & GPS'}
+                    {isMr ? 'GPS मार्ग व नेव्हिगेशन' : 'Get Directions & GPS'}
                   </button>
                 </div>
               </div>
@@ -1758,7 +1758,7 @@ export default function PlannerPage() {
                 );
               })}
 
-              <span style={{ fontSize: 46, display: 'block', marginBottom: 12 }}>🏆🎉</span>
+              <span style={{ fontSize: 46, display: 'block', marginBottom: 12 }}></span>
               <h3 style={{ fontSize: 22, fontWeight: 800, margin: '0 0 6px', color: '#92400e' }}>
                 {isMr ? 'अभिनंदन! तुम्ही संपूर्ण सहल यशस्वीरीत्या पूर्ण केली!' : 'Journey Complete! You explored Pune!'}
               </h3>
@@ -1787,7 +1787,7 @@ export default function PlannerPage() {
                   className="btn outline"
                   style={{ borderColor: '#d97706', color: '#92400e', fontWeight: 700 }}
                 >
-                  📥 English Summary PDF
+                   English Summary PDF
                 </button>
                 <button
                   type="button"
@@ -1795,7 +1795,7 @@ export default function PlannerPage() {
                   className="btn outline"
                   style={{ borderColor: '#047857', color: '#065f46', fontWeight: 700 }}
                 >
-                  📥 मराठी सारांश PDF
+                   मराठी सारांश PDF
                 </button>
               </div>
             </div>
@@ -1826,7 +1826,7 @@ export default function PlannerPage() {
             </h2>
             {isRecalculating && (
               <span className="inline-route-updating-pill" style={{ fontSize: 11, fontWeight: 700, color: 'var(--primary)', background: 'var(--primary-light)', padding: '3px 8px', borderRadius: 999 }}>
-                ⚡ {isMr ? 'मार्ग अद्ययावत करत आहे…' : 'Updating route…'}
+                {isMr ? 'मार्ग अद्ययावत करत आहे…' : 'Updating route…'}
               </span>
             )}
           </div>
@@ -1860,7 +1860,7 @@ export default function PlannerPage() {
                 {/* Location Pulse Only While Acquiring (Requirement 14) */}
                 {isLocatingGps && <span className="gps-pulse-outer" style={{ position: 'absolute', inset: 0, borderRadius: 999, border: '2px solid #10b981' }} />}
                 {isLocatingGps ? (
-                  <>⏳ {t('planner.locating')}</>
+                  <>{t('planner.locating')}</>
                 ) : (
                   <>{isMr ? 'थेट GPS स्थान वापरा' : 'Use Live Device GPS'}</>
                 )}
@@ -1870,7 +1870,7 @@ export default function PlannerPage() {
             <select id="start" value={start} onChange={(e) => setStart(e.target.value)}>
               {userCoords && (
                 <option value="my-live-gps">
-                  📍 {isMr ? 'माझे थेट GPS स्थान' : 'My Live GPS Location'} ({userCoords.lat.toFixed(4)}, {userCoords.lng.toFixed(4)})
+                  {isMr ? 'माझे थेट GPS स्थान' : 'My Live GPS Location'} ({userCoords.lat.toFixed(4)}, {userCoords.lng.toFixed(4)})
                 </option>
               )}
               {Object.entries(STARTS).map(([k, val]) => (
@@ -1918,7 +1918,7 @@ export default function PlannerPage() {
                   gap: 6,
                 }}
               >
-                <span>⚠️</span>
+                
                 <span>{gpsErrorMsg}</span>
               </div>
             )}
@@ -2041,7 +2041,7 @@ export default function PlannerPage() {
             </div>
             {mode === 'public_transit' && (
               <p style={{ margin: '6px 0 0', fontSize: 11.5, color: '#047857', lineHeight: 1.4 }}>
-                🚇 {isMr ? 'पुणे मेट्रो (पर्पल व अ‍ॅक्वा लाईन) आणि पीएमपीएमएल बस मार्गदर्शक समाविष्ट.' : 'Integrates Pune Metro & PMPML bus routes with transfer stops and ₹70 pass savings.'}
+                {isMr ? 'पुणे मेट्रो (पर्पल व अ‍ॅक्वा लाईन) आणि पीएमपीएमएल बस मार्गदर्शक समाविष्ट.' : 'Integrates Pune Metro & PMPML bus routes with transfer stops and ₹70 pass savings.'}
               </p>
             )}
           </div>
@@ -2185,7 +2185,7 @@ export default function PlannerPage() {
             >
               {loading ? (
                 <>
-                  <span>⏳</span>
+                  
                   <span>{isMr ? 'मार्ग तयार करत आहे…' : 'Building Your Route...'}</span>
                 </>
               ) : (
@@ -2378,7 +2378,7 @@ export default function PlannerPage() {
 
           {result && !activePlan?.feasible && (
             <div className="note" style={{ padding: 20 }}>
-              <strong>⚠️ {t('planner.noFeasible')}</strong>
+              <strong>{t('planner.noFeasible')}</strong>
             </div>
           )}
 
@@ -2567,7 +2567,7 @@ export default function PlannerPage() {
 
                 <div>
                   <span style={{ fontSize: 11.5, color: 'var(--muted)', textTransform: 'uppercase', fontWeight: 700 }}>
-                    🎟️ {t('planner.estCost')}
+                    {t('planner.estCost')}
                   </span>
                   <div style={{ fontSize: 24, fontWeight: 800, color: 'var(--clay)', marginTop: 2 }}>
                     ₹{animatedCost} {isMr ? 'अंदाजे' : 'Est.'}
@@ -2576,7 +2576,7 @@ export default function PlannerPage() {
 
                 <div>
                   <span style={{ fontSize: 11.5, color: 'var(--muted)', textTransform: 'uppercase', fontWeight: 700 }}>
-                    ⏳ {isMr ? 'शिल्लक वेळ' : 'Remaining Time'}
+                    {isMr ? 'शिल्लक वेळ' : 'Remaining Time'}
                   </span>
                   <div style={{ fontSize: 24, fontWeight: 800, color: '#047857', marginTop: 2 }}>
                     {Math.max(0, Math.floor((duration - animatedDuration) / 60))}h {Math.max(0, (duration - animatedDuration) % 60)}m
@@ -2600,7 +2600,7 @@ export default function PlannerPage() {
                       {isMr ? 'निवडलेल्या ठिकाणांचा जोडलेला मार्ग' : 'Connected Route Image & Stops'}
                     </strong>
                     <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600 }}>
-                      {mode === 'public_transit' ? '🚇 Metro & PMPML' : mode}
+                      {mode === 'public_transit' ? 'Metro & PMPML' : mode}
                     </span>
                   </div>
                   <PlannerRouteImage
@@ -2643,7 +2643,6 @@ export default function PlannerPage() {
                     cursor: 'pointer',
                   }}
                 >
-                  <span>{downloadingPdf ? '⏳' : '📥'}</span>
                   <span>{downloadingPdf ? 'Generating…' : 'English PDF'}</span>
                 </button>
 
@@ -2664,7 +2663,6 @@ export default function PlannerPage() {
                     cursor: 'pointer',
                   }}
                 >
-                  <span>{downloadingPdf ? '⏳' : '📥'}</span>
                   <span>{downloadingPdf ? 'तयार करत आहे…' : 'मराठी PDF (Marathi)'}</span>
                 </button>
 
@@ -2816,7 +2814,7 @@ export default function PlannerPage() {
               <div style={{ display: 'grid', gap: 14 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
                   <h3 style={{ margin: '8px 0 0', fontSize: 17, color: 'var(--ink)', fontWeight: 800 }}>
-                    📍 {t('planner.routeItinerary')} ({activePlan.stops?.length || 0} {isMr ? 'ठिकाणे' : 'Stops'})
+                    {t('planner.routeItinerary')} ({activePlan.stops?.length || 0} {isMr ? 'ठिकाणे' : 'Stops'})
                   </h3>
 
                   {/* Add Place CTA (Requirement 17) */}
@@ -3043,7 +3041,7 @@ export default function PlannerPage() {
                                 cursor: 'pointer',
                               }}
                             >
-                              📍 {isMr ? 'थेट GPS नेव्हिगेशन' : 'Navigate'}
+                              {isMr ? 'थेट GPS नेव्हिगेशन' : 'Navigate'}
                             </button>
 
                             <Link
@@ -3071,7 +3069,7 @@ export default function PlannerPage() {
                         >
                           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center', marginBottom: 6 }}>
                             <span style={{ background: '#047857', color: '#fff', padding: '2px 8px', borderRadius: 4, fontSize: 11, fontWeight: 700 }}>
-                              🚌 {isMr ? 'सार्वजनिक मार्ग' : 'Transit Route'}
+                              {isMr ? 'सार्वजनिक मार्ग' : 'Transit Route'}
                             </span>
                             <span style={{ fontWeight: 600, color: 'var(--ink)' }}>
                               {isMr ? s.transitDetails.summaryMr : s.transitDetails.summaryEn}
@@ -3088,7 +3086,7 @@ export default function PlannerPage() {
 
                           <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 8, paddingTop: 6, borderTop: '1px dashed #cbd5e1', fontSize: 12 }}>
                             <div style={{ color: '#047857', fontWeight: 600 }}>
-                              🎟️ {isMr ? s.transitDetails.ticketInfoMr : s.transitDetails.ticketInfoEn}
+                              {isMr ? s.transitDetails.ticketInfoMr : s.transitDetails.ticketInfoEn}
                             </div>
                             {s.transitDetails.bookingOptions?.metroWhatsApp && (
                               <a
@@ -3154,7 +3152,7 @@ export default function PlannerPage() {
                       fontWeight: 700,
                     }}
                   >
-                    <span>{downloadingPdf ? '⏳' : '📥'}</span>{' '}
+                    {' '}
                     <span>English PDF</span>
                   </button>
                   <button
@@ -3170,7 +3168,7 @@ export default function PlannerPage() {
                       fontWeight: 700,
                     }}
                   >
-                    <span>{downloadingPdf ? '⏳' : '📥'}</span>{' '}
+                    {' '}
                     <span>मराठी PDF</span>
                   </button>
                 </div>
@@ -3303,7 +3301,7 @@ export default function PlannerPage() {
 
             {loadingPlacesList ? (
               <div style={{ textAlign: 'center', padding: '24px 0', color: 'var(--muted)' }}>
-                ⏳ {isMr ? 'ठिकाणे लोड करत आहे…' : 'Loading verified places…'}
+                {isMr ? 'ठिकाणे लोड करत आहे…' : 'Loading verified places…'}
               </div>
             ) : filteredAvailablePlaces.length === 0 ? (
               <div style={{ textAlign: 'center', padding: '24px 0', color: 'var(--muted)' }}>

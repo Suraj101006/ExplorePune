@@ -615,7 +615,7 @@ export default function TravelTimelineMapView({
 
                         {(visit.locationName || place?.address) && (
                           <div style={{ fontSize: 11.5, color: 'var(--muted)', marginTop: 2 }}>
-                            📍 {visit.locationName || place?.address}
+                            {visit.locationName || place?.address}
                           </div>
                         )}
 
@@ -716,7 +716,7 @@ export default function TravelTimelineMapView({
                 }}
               >
                 <option value="overall">
-                  🗺️ {isMr ? `संपूर्ण प्रवास (${visitedMapPlaces.length} ठिकाणे)` : `All Visited Pins (${visitedMapPlaces.length})`}
+                  {isMr ? `संपूर्ण प्रवास (${visitedMapPlaces.length} ठिकाणे)` : `All Visited Pins (${visitedMapPlaces.length})`}
                 </option>
                 {journeys.map((j) => (
                   <option key={j.id} value={j.id}>

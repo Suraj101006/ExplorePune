@@ -230,7 +230,7 @@ export default function LocationPickerModal({
         >
           <div>
             <h3 style={{ margin: 0, fontSize: 17, fontWeight: 800, color: 'var(--ink)', display: 'flex', alignItems: 'center', gap: 8 }}>
-              <span>📍</span>
+              
               <span>{isMr ? 'तुमचा पुणे परिसर निवडा' : 'Select Your Pune Area'}</span>
             </h3>
             <p style={{ margin: '3px 0 0', fontSize: 12, color: '#64748b' }}>
@@ -449,7 +449,7 @@ export default function LocationPickerModal({
                 gap: 6,
               }}
             >
-              <span>⚠️</span>
+              
               <span>{gpsError}</span>
             </div>
           )}
@@ -522,7 +522,7 @@ export default function LocationPickerModal({
                   color: 'var(--muted, #64748b)',
                 }}
               >
-                ⏳ {isMr ? 'गुगल मॅप्स शोधत आहे…' : 'Searching Google Maps…'}
+                {isMr ? 'गुगल मॅप्स शोधत आहे…' : 'Searching Google Maps…'}
               </span>
             )}
           </div>
@@ -607,7 +607,7 @@ export default function LocationPickerModal({
                             display: 'block',
                           }}
                         >
-                          {isGmap ? '🗺️ ' : '🚇 '}
+                          {isGmap ? '' : ''}
                           {isMr ? loc.popularTransitHubMr : loc.popularTransitHubEn}
                         </span>
                       </div>

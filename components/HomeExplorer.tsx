@@ -1522,7 +1522,7 @@ export default function HomeExplorer({
                   fontWeight: 600,
                 }}
               >
-                ⏳ {isMr ? `${needsReviewCount ?? 0} पुनरावलोकनाधीन` : `${needsReviewCount ?? 0} Needs Review`}
+                {isMr ? `${needsReviewCount ?? 0} पुनरावलोकनाधीन` : `${needsReviewCount ?? 0} Needs Review`}
               </span>
             </div>
             {totalCount > 0 && (

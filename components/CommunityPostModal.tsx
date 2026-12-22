@@ -471,7 +471,7 @@ export default function CommunityPostModal({
           {/* Place Selector (Mandatory for place association) */}
           <div style={{ position: 'relative' }}>
             <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6, textTransform: 'uppercase', letterSpacing: '0.04em' }}>
-              📍 {isMr ? 'पुण्यातील ठिकाण निवडा *' : 'Pune Place (Mandatory) *'}
+              {isMr ? 'पुण्यातील ठिकाण निवडा *' : 'Pune Place (Mandatory) *'}
             </label>
 
             {selectedPlace ? (

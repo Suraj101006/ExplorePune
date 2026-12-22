@@ -232,7 +232,7 @@ export default function JourneyTimelineModal({
                 {isMr && journey.titleMr ? journey.titleMr : journey.title}
               </h2>
               <div style={{ display: 'flex', gap: 14, fontSize: 12.5, color: '#f1f5f9', fontWeight: 600 }}>
-                <span>📍 {totalStops} {isMr ? 'ठिकाणे' : 'Stops'}</span>
+                <span>{totalStops} {isMr ? 'ठिकाणे' : 'Stops'}</span>
                 <span>🛣️ {journey.totalDistanceKm || 15} km</span>
                 <span>⏱️ ~{journey.totalDurationMinutes || 180} min</span>
               </div>
@@ -275,7 +275,7 @@ export default function JourneyTimelineModal({
                   {visitedCount} of {totalStops} {isMr ? 'ठिकाणे भेट दिली' : 'Stops Explored'}
                 </strong>
                 <span style={{ fontSize: 11.5, color: '#64748b' }}>
-                  {progressPercent === 100 ? (isMr ? 'सफर पूर्ण झाली! 🎉' : 'Journey Complete! 🎉') : (isMr ? 'सफर प्रगतीपथावर आहे' : 'In Progress')}
+                  {progressPercent === 100 ? (isMr ? 'सफर पूर्ण झाली!' : 'Journey Complete!') : (isMr ? 'सफर प्रगतीपथावर आहे' : 'In Progress')}
                 </span>
               </div>
             </div>
@@ -470,7 +470,7 @@ export default function JourneyTimelineModal({
                           </div>
 
                           <div style={{ fontSize: 12, color: '#64748b', display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-                            <span>📍 {stop.address || 'Pune'}</span>
+                            <span>{stop.address || 'Pune'}</span>
                             {stop.elevation && <span>⛰️ {stop.elevation}m</span>}
                             <span>⏱️ {stop.recommendedDurationMinutes || 60} min</span>
                           </div>

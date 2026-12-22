@@ -1,14 +1,14 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Pune AI Trip Planner | Custom Daily Itineraries & Routes',
+  title: 'Pune Trip Planner | Custom Daily Itineraries & Routes',
   description:
     'Plan your perfect Pune day trip with customizable timings, pace, budget, transit modes, and live route optimization across historic forts, wadas, and food spots.',
   alternates: {
     canonical: '/planner',
   },
   openGraph: {
-    title: 'Pune AI Trip Planner | Custom Daily Itineraries & Routes',
+    title: 'Pune Trip Planner | Custom Daily Itineraries & Routes',
     description:
       'Plan your perfect Pune day trip with customizable timings, pace, budget, transit modes, and live route optimization.',
     url: '/planner',
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pune AI Trip Planner | Custom Daily Itineraries & Routes',
+    title: 'Pune Trip Planner | Custom Daily Itineraries & Routes',
     description:
       'Plan your perfect Pune day trip with customizable timings, pace, budget, and live route optimization.',
   },
@@ -38,14 +38,14 @@ const plannerSchemas = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'AI Trip Planner',
+          name: 'Trip Planner',
           item: 'https://explorepune-guide.vercel.app/planner',
         },
       ],
     },
     {
       '@type': 'WebApplication',
-      name: 'Explore Pune AI Trip Planner',
+      name: 'Explore Pune Trip Planner',
       url: 'https://explorepune-guide.vercel.app/planner',
       applicationCategory: 'TravelApplication',
       operatingSystem: 'All (Web, Android, iOS)',
@@ -62,7 +62,7 @@ const plannerSchemas = {
       mainEntity: [
         {
           '@type': 'Question',
-          name: 'How does the Explore Pune AI Trip Planner work?',
+          name: 'How does the Explore Pune Trip Planner work?',
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'The planner uses geospatial routing algorithms combined with verified operating hours, ticket costs, and travel times between 214 Pune heritage locations. It generates a personalized, time-optimized daily schedule based on your selected interests and pace.',

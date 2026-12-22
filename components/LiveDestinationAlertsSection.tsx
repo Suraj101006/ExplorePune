@@ -340,7 +340,7 @@ export default function LiveDestinationAlertsSection({
 
                     {alert.reopeningConditions && (
                       <span style={{ color: '#047857', fontWeight: 600 }}>
-                        ⏳ {isMarathi && alert.reopeningConditionsMr ? alert.reopeningConditionsMr : alert.reopeningConditions}
+                        {isMarathi && alert.reopeningConditionsMr ? alert.reopeningConditionsMr : alert.reopeningConditions}
                       </span>
                     )}
                   </div>

@@ -129,7 +129,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
                 transition: 'all 0.15s ease',
               }}
             >
-              🗺️ Google Maps
+              Google Maps
             </button>
             <button
               type="button"
@@ -146,7 +146,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
                 transition: 'all 0.15s ease',
               }}
             >
-              📍 OpenStreetMap
+              OpenStreetMap
             </button>
           </div>
 
@@ -227,7 +227,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
               textAlign: 'center',
             }}
           >
-            <span>{mapEngine === 'osm' ? '🗺️ Loading OpenStreetMap…' : '🗺️ Loading Google Maps…'}</span>
+            <span>{mapEngine === 'osm' ? 'Loading OpenStreetMap…' : 'Loading Google Maps…'}</span>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: 'center' }}>
               <a
                 href={gmapsSearchUrl}
@@ -322,7 +322,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
             cursor: 'pointer',
           }}
         >
-          {locatingGps ? '⏳ Acquiring GPS…' : '📍 Measure From My GPS'}
+          {locatingGps ? 'Acquiring GPS…' : 'Measure From My GPS'}
         </button>
       </div>
 
@@ -337,7 +337,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
             border: '1px solid #fecaca',
           }}
         >
-          ⚠️ {gpsError}
+          {gpsError}
         </div>
       )}
 
@@ -369,7 +369,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
           }}
           title="Click to copy exact GPS coordinates"
         >
-          📍 Precise GPS: <strong style={{ color: 'var(--ink)' }}>{lat.toFixed(5)}° N, {lng.toFixed(5)}° E</strong>
+          Precise GPS: <strong style={{ color: 'var(--ink)' }}>{lat.toFixed(5)}° N, {lng.toFixed(5)}° E</strong>
           <span style={{ fontSize: 11, color: '#059669', marginLeft: 4 }}>
             {copied ? '✓ Copied' : '📋'}
           </span>
@@ -400,7 +400,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
               border: 'none',
             }}
           >
-            <span>📍</span>
+            
             <span>Get Directions</span>
           </button>
           <a
@@ -439,7 +439,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
               fontWeight: mapEngine === 'osm' ? 700 : 500,
             }}
           >
-            <span>🗺️</span>
+            
             <span>OpenStreetMap Pin ↗</span>
           </a>
           <a
@@ -459,7 +459,7 @@ export default function PlaceMap({ latitude, longitude, name }: PlaceMapProps) {
               color: 'var(--ink)',
             }}
           >
-            <span>🔍</span>
+            
             <span>Search Nearby ↗</span>
           </a>
         </div>
