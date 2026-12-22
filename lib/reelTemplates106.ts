@@ -1,6 +1,6 @@
 /**
- * Explore Pune - 106 Unique Cinematic Journey Reel Templates Master Catalogue
- * Dedicated art-directed templates for each of the 106 destinations in Pune.
+ * Explore Pune - 220 Unique Cinematic Journey Reel Templates Master Catalogue
+ * Dedicated art-directed templates for each of the 220 destinations in Pune.
  * 
  * Features:
  * - 5-Act narrative storytelling (Hook, Establishing, Immersion, Climax, Hero Ending)
@@ -412,7 +412,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#b45309",
       "secondary": "#78350f",
       "accent": "#fde047",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.18) 0%, rgba(20,10,3,0.92) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.18) 0%, rgba(20,10,3,0.92) 100%)",
       "canvasFilter": "contrast(1.08) saturate(1.22) brightness(1.02)"
     },
     "typography": {
@@ -721,7 +721,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#b45309",
       "secondary": "#78350f",
       "accent": "#f59e0b",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.2) 0%, rgba(20,10,5,0.88) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.2) 0%, rgba(20,10,5,0.88) 100%)",
       "canvasFilter": "contrast(1.08) sepia(0.12) saturate(1.15)"
     },
     "typography": {
@@ -1133,7 +1133,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#b45309",
       "secondary": "#78350f",
       "accent": "#fef08a",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.2) 0%, rgba(20,10,5,0.92) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.2) 0%, rgba(20,10,5,0.92) 100%)",
       "canvasFilter": "contrast(1.08) sepia(0.18) saturate(1.15)"
     },
     "typography": {
@@ -1636,7 +1636,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
     "slug": "bund-garden",
     "placeName": "Bund Garden & Fitzgerald Bridge",
     "placeNameMr": "बंड गार्डन व फिट्झगेराल्ड पूल",
-    "category": "heritage",
+    "category": "parks",
     "templateTitle": "Bund Garden — Fitzgerald Bridge & Mutha Waters",
     "templateTitleMr": "बंड गार्डन • फिट्झगेराल्ड पूल व मुठा नदीकाठची सायंकाळ",
     "conceptTaglineEn": "The historic municipal pleasure garden on the Mula-Mutha river, built in 1869 by Sir Jamshetji Jeejeebhoy alongside the historic Fitzgerald stone-arch bridge.",
@@ -2455,109 +2455,6 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "fivePlusPhotos": "Atmospheric green canopy journey with soft sunlight flares."
     }
   },
-  "fc-road-culinary-trail": {
-    "placeId": "fc-road-culinary-trail",
-    "slug": "fc-road-culinary-trail",
-    "placeName": "FC Road & Deccan Food Heritage (Cafe Goodluck, Vaishali & Roopali)",
-    "placeNameMr": "एफसी रोड व डेक्कन खाद्यसंस्कृती (कॅफे गडलक, वैशाली व रुपाली)",
-    "category": "food",
-    "templateTitle": "FC Road Culinary Trail — Sizzling Dosas & Student Nostalgia",
-    "templateTitleMr": "एफसी रोड खाद्यसंस्कृती • गडलक, वैशाली व रुपालीचे चविष्ट कट्टे",
-    "conceptTaglineEn": "Pune’s most vibrant culinary strip where historic Irani cafes meet student debate khattas.",
-    "conceptTaglineMr": "पुण्यातील सर्वात गजबजलेला चविष्ट खाद्यमार्ग जिथे इराणी कॅफे आणि विद्यार्थ्यांच्या गप्पांचे कट्टे रंगतात.",
-    "subtitle": "Deccan Gymkhana • Pune 411004",
-    "elevationOrEra": "Since 1935",
-    "visualMood": "Youthful energy, sizzling butter dosas, streaming filter kaapi, and lively evening street lights.",
-    "palette": {
-      "primary": "#e11d48",
-      "secondary": "#881337",
-      "accent": "#fbbf24",
-      "overlayGradient": "linear-gradient(180deg, rgba(136,19,55,0.2) 0%, rgba(20,5,10,0.88) 100%)",
-      "canvasFilter": "contrast(1.1) saturate(1.28) brightness(1.02)"
-    },
-    "typography": {
-      "headerFont": "Cinzel, Georgia, serif",
-      "bodyFont": "Plus Jakarta Sans, sans-serif",
-      "accentCase": "uppercase"
-    },
-    "motionPresets": {
-      "pacingSpeed": "punchy",
-      "kenBurnsScale": 1.18,
-      "transitionEffect": "zoom_punch",
-      "speedRampFactor": 1.35
-    },
-    "musicMapping": {
-      "primaryTrackId": "song-puneri-khadya-jingle",
-      "culturalGenre": "folk_celebration",
-      "bpm": 124,
-      "dropTimestampSec": 12,
-      "socialAudioAttribution": {
-        "instagramQuery": "FC Road Pune Street Food Reel Audio / Cafe Goodluck",
-        "youtubeQuery": "Pune Food Crawl Fast Beat Song Vaishali Goodluck",
-        "recommendedSoundName": "Puneri Chawad • Spicy Food Crawl Anthem"
-      },
-      "fallbackTrackId": "food_trail"
-    },
-    "acts": [
-      {
-        "actNumber": 1,
-        "actName": "hook",
-        "durationSec": 3.5,
-        "titleEn": "Where Every Corner Smells of Bun Maska",
-        "titleMr": "कडक चहा आणि खमंग बन मस्काचा सुगंध",
-        "subtitleEn": "Fergusson College Road, Pune",
-        "subtitleMr": "फर्ग्युसन कॉलेज रस्ता, पुणे",
-        "motionPreset": "zoom_punch"
-      },
-      {
-        "actNumber": 2,
-        "actName": "establishing",
-        "durationSec": 6,
-        "titleEn": "Decades of Irani Bun Maska & Filter Kaapi",
-        "titleMr": "१९३५ पासूनचा कॅफे गडलक व वैशालीचा वारसा",
-        "subtitleEn": "Cafe Goodluck, Vaishali & Roopali Strip",
-        "subtitleMr": "डेक्कन जिमखान्यावरील ऐतिहासिक चवीचे कट्टे",
-        "motionPreset": "pan_horizontal"
-      },
-      {
-        "actNumber": 3,
-        "actName": "immersion",
-        "durationSec": 7.5,
-        "titleEn": "Sizzling Butter Dosas & Steaming Sambar",
-        "titleMr": "खमंग लोणी डोसा, सांबार आणि वाफाळलेली कॉफी",
-        "subtitleEn": "Tactile Street Aromas & Fast Table Service",
-        "subtitleMr": "चपळ सेवा आणि गजबजलेल्या टेबलांवरील हशा",
-        "motionPreset": "texture_macro"
-      },
-      {
-        "actNumber": 4,
-        "actName": "climax",
-        "durationSec": 9,
-        "titleEn": "The Immortal Heartbeat of Puneri Youth",
-        "titleMr": "पुणेरी तरुणाईच्या गप्पांचा कधी न संपणारा कट्टा",
-        "quoteEn": "“Where every street corner smells of crisp dosas and sweet nostalgia.”",
-        "quoteMr": "“पुण्याच्या गप्पांचे कट्टे आणि प्रत्येक कोपऱ्यातील चविष्ट आठवणी.”",
-        "motionPreset": "speed_ramp_climax"
-      },
-      {
-        "actNumber": 5,
-        "actName": "heroEnding",
-        "durationSec": 6,
-        "titleEn": "FC Road • The Pulsing Soul of Pune",
-        "titleMr": "एफसी रोड • अस्सल चव आणि अखंड आठवणी",
-        "subtitleEn": "Verified Food Heritage • Explore Pune",
-        "subtitleMr": "प्रमाणित खाद्यसंस्कृती • एक्सप्लोर पुणे",
-        "motionPreset": "cinematic_vignette_fade"
-      }
-    ],
-    "photoFallbackRules": {
-      "onePhoto": "Deep pan from cafe signage down to sizzling plate, zooming into steam ripples.",
-      "twoPhotos": "Photo 1 covers buzzing cafe facade (Acts 1-2); Photo 2 focuses on iconic food macro (Acts 3-5).",
-      "threePhotos": "P1: Street exterior; P2: Table spread and steaming coffee; P3: Evening crowd ambiance.",
-      "fourPhotos": "P1: Signboard hook; P2: Seating aura; P3: Food preparation; P4: Sunset street lights.",
-      "fivePlusPhotos": "Sequential 5-act culinary montage synchronized to dholak rhythm."
-    }
-  },
   "fergusson-college-heritage": {
     "placeId": "fergusson-college-heritage",
     "slug": "fergusson-college-heritage",
@@ -2661,109 +2558,6 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "fivePlusPhotos": "Youthful yet majestic historical campus progression."
     }
   },
-  "gokhale-institute-heritage": {
-    "placeId": "gokhale-institute-heritage",
-    "slug": "gokhale-institute-heritage",
-    "placeName": "Gokhale Institute of Politics and Economics",
-    "placeNameMr": "गोखले अर्थशास्त्र व राज्यशास्त्र संस्था (ऐतिहासिक वारसा)",
-    "category": "heritage",
-    "templateTitle": "Gokhale Institute — Servants of India & Economic Thought",
-    "templateTitleMr": "गोखले अर्थशास्त्र संस्था • भारत सेवक समाज व राष्ट्रीय विचार वारसा",
-    "conceptTaglineEn": "The historic academic campus founded in 1930 on the grounds of Gopal Krishna Gokhale’s Servants of India Society, cradle of Indian economic policy and constitutional debates.",
-    "conceptTaglineMr": "गोपाळ कृष्ण गोखल्यांच्या भारत सेवक समाजाच्या पावन भूमीवर १९३० मध्ये स्थापन झालेली अर्थशास्त्र व राष्ट्रनिर्माणाची ऐतिहासिक संस्था.",
-    "subtitle": "BMCC Road, Deccan • Pune 411004",
-    "elevationOrEra": "Founded 1930 (GIPE)",
-    "visualMood": "Stately stone heritage halls, towering banyan shade, antique economics libraries, and solemn nationalist intellectual aura.",
-    "palette": {
-      "primary": "#047857",
-      "secondary": "#064e3b",
-      "accent": "#6ee7b7",
-      "overlayGradient": "linear-gradient(180deg, rgba(6,78,59,0.18) 0%, rgba(10,25,18,0.92) 100%)",
-      "canvasFilter": "contrast(1.08) saturate(1.15) brightness(1.0)"
-    },
-    "typography": {
-      "headerFont": "Cinzel, Georgia, serif",
-      "bodyFont": "Plus Jakarta Sans, sans-serif",
-      "accentCase": "uppercase"
-    },
-    "motionPresets": {
-      "pacingSpeed": "regal",
-      "kenBurnsScale": 1.15,
-      "transitionEffect": "crossfade",
-      "speedRampFactor": 1.2
-    },
-    "musicMapping": {
-      "primaryTrackId": "song-roohani-pune",
-      "culturalGenre": "ghazal_acoustic",
-      "bpm": 88,
-      "dropTimestampSec": 15,
-      "socialAudioAttribution": {
-        "instagramQuery": "Gokhale Institute Pune Servants of India Society Reel",
-        "youtubeQuery": "Gokhale Institute of Politics and Economics Pune Heritage Walk",
-        "recommendedSoundName": "Roohani Pune • Nostalgic Sunset Walk"
-      },
-      "fallbackTrackId": "pune_ambient"
-    },
-    "acts": [
-      {
-        "actNumber": 1,
-        "actName": "hook",
-        "durationSec": 3.5,
-        "titleEn": "The Intellectual Cradle of Modern Indian Economics",
-        "titleMr": "भारताच्या आर्थिक आणि राष्ट्रीय धोरणांचे जन्मस्थान — गोखले संस्था",
-        "subtitleEn": "Gokhale Institute of Politics & Economics, Deccan (1930)",
-        "subtitleMr": "गोखले अर्थशास्त्र व राज्यशास्त्र संस्था, डेक्कन (१९३०)",
-        "motionPreset": "slow_drift"
-      },
-      {
-        "actNumber": 2,
-        "actName": "establishing",
-        "durationSec": 6,
-        "titleEn": "Founded by the Servants of India Society in 1930",
-        "titleMr": "गोपाळ कृष्ण गोखले यांच्या भारत सेवक समाजाची पावन भूमी",
-        "subtitleEn": "Where Dr. B.R. Ambedkar and National Leaders Debated Policy",
-        "subtitleMr": "डॉ. बाबासाहेब आंबेडकर व राष्ट्रीय नेत्यांच्या विचारांनी समृद्ध",
-        "motionPreset": "pan_horizontal"
-      },
-      {
-        "actNumber": 3,
-        "actName": "immersion",
-        "durationSec": 7.5,
-        "titleEn": "Dhananjayrao Gadgil Library — 280,000 Rare Volumes & British Bluebooks",
-        "titleMr": "धनंजयराव गाडगीळ ग्रंथालय — पावणेतीन लाख दुर्मिळ ग्रंथ व सनदा",
-        "subtitleEn": "Shaded Banyan Trees Where Gopal Krishna Gokhale Mentored Gandhi",
-        "subtitleMr": "जिथे गोखल्यांनी गांधीजींना भारताची सेवा करण्याचा मार्ग दाखवला",
-        "motionPreset": "texture_macro"
-      },
-      {
-        "actNumber": 4,
-        "actName": "climax",
-        "durationSec": 9,
-        "titleEn": "Service of the Motherland Through Integrity and Intellect",
-        "titleMr": "विद्वत्ता आणि निस्वार्थी सेवेतून राष्ट्र उभारणीचा आदर्श",
-        "quoteEn": "“Public life must be spiritualized; here that noble principle still guides the intellect.”",
-        "quoteMr": "“सार्वजनिक जीवन निष्कलंक आणि सेवेने भरलेले असावे हा गोखल्यांचा विचार येथे जिवंत आहे.”",
-        "motionPreset": "speed_ramp_climax"
-      },
-      {
-        "actNumber": 5,
-        "actName": "heroEnding",
-        "durationSec": 6,
-        "titleEn": "Gokhale Institute • Temple of Governance",
-        "titleMr": "गोखले संस्था • राष्ट्रसेवेचा बौद्धिक दीपस्तंभ",
-        "subtitleEn": "National Thought Heritage • Explore Pune",
-        "subtitleMr": "राष्ट्रीय विचार वारसा • एक्सप्लोर पुणे",
-        "motionPreset": "cinematic_vignette_fade"
-      }
-    ],
-    "photoFallbackRules": {
-      "onePhoto": "Slow upward pan across the stately stone portico to the ancient shaded banyan tree.",
-      "twoPhotos": "Photo 1 captures heritage campus building (Acts 1-2); Photo 2 shows Dhananjayrao Gadgil library interior (Acts 3-5).",
-      "threePhotos": "P1: Campus entrance stone gate; P2: Historic library building; P3: Gokhale memorial bust.",
-      "fourPhotos": "P1: Drive; P2: Facade; P3: Reading hall; P4: Shaded trees.",
-      "fivePlusPhotos": "Solemn, intellectual collegiate progression with acoustic guitar tones."
-    }
-  },
   "gram-sanskruti-udyan": {
     "placeId": "gram-sanskruti-udyan",
     "slug": "gram-sanskruti-udyan",
@@ -2781,7 +2575,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#b45309",
       "secondary": "#78350f",
       "accent": "#fef08a",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.2) 0%, rgba(20,10,5,0.88) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.2) 0%, rgba(20,10,5,0.88) 100%)",
       "canvasFilter": "contrast(1.08) sepia(0.12) saturate(1.15)"
     },
     "typography": {
@@ -4017,7 +3811,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#d97706",
       "secondary": "#78350f",
       "accent": "#fde68a",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.18) 0%, rgba(25,12,5,0.88) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.18) 0%, rgba(25,12,5,0.88) 100%)",
       "canvasFilter": "contrast(1.06) saturate(1.18) brightness(1.02)"
     },
     "typography": {
@@ -4120,7 +3914,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#b45309",
       "secondary": "#78350f",
       "accent": "#facc15",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.2) 0%, rgba(20,10,3,0.92) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.2) 0%, rgba(20,10,3,0.92) 100%)",
       "canvasFilter": "contrast(1.08) sepia(0.12) saturate(1.15)"
     },
     "typography": {
@@ -4471,7 +4265,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
         "actName": "establishing",
         "durationSec": 6,
         "titleEn": "Incorporated into Swarajya by Shivaji Maharaj in 1657",
-        "titleMr": "१६५७ मध्ये शिवरायांनी स्वराज्यात समाविष्ट केलेला किल्ला",
+        "titleMr": "२२०७ मध्ये शिवरायांनी स्वराज्यात समाविष्ट केलेला किल्ला",
         "subtitleEn": "A Rare Sprawling High-Altitude Tableland",
         "subtitleMr": "सह्याद्रीच्या कुशीतील विस्तीर्ण सपाट पठार",
         "motionPreset": "pan_horizontal"
@@ -5047,7 +4841,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#d97706",
       "secondary": "#78350f",
       "accent": "#fef08a",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.18) 0%, rgba(20,10,3,0.92) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.18) 0%, rgba(20,10,3,0.92) 100%)",
       "canvasFilter": "contrast(1.08) saturate(1.22) brightness(1.02)"
     },
     "typography": {
@@ -5181,8 +4975,8 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
         "actNumber": 1,
         "actName": "hook",
         "durationSec": 3.5,
-        "titleEn": "135 Years of Maharashtra’s Industrial Dawn",
-        "titleMr": "महाराष्ट्राच्या औद्योगिक प्रगतीचा १३५ वर्षे जुना वारसा",
+        "titleEn": "220 Years of Maharashtra’s Industrial Dawn",
+        "titleMr": "महाराष्ट्राच्या औद्योगिक प्रगतीचा २२० वर्षे जुना वारसा",
         "subtitleEn": "Mahatma Phule Museum, Ghole Road",
         "subtitleMr": "महात्मा फुले वस्तुसंग्रहालय, घोले रस्ता",
         "motionPreset": "slow_drift"
@@ -5253,7 +5047,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#d97706",
       "secondary": "#78350f",
       "accent": "#fde047",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.18) 0%, rgba(20,10,5,0.92) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.18) 0%, rgba(20,10,5,0.92) 100%)",
       "canvasFilter": "contrast(1.08) saturate(1.2) brightness(1.02)"
     },
     "typography": {
@@ -5356,7 +5150,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#d97706",
       "secondary": "#78350f",
       "accent": "#fef08a",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.2) 0%, rgba(20,10,5,0.92) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.2) 0%, rgba(20,10,5,0.92) 100%)",
       "canvasFilter": "contrast(1.1) saturate(1.18) brightness(1.0)"
     },
     "typography": {
@@ -6477,7 +6271,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
     "slug": "osho-teerth-park",
     "placeName": "Osho Teerth Park & Ashram (Koregaon Park)",
     "placeNameMr": "ओशो तीर्थ पार्क व ध्यान आश्रम (कोरेगाव पार्क)",
-    "category": "heritage",
+    "category": "parks",
     "templateTitle": "Osho Teerth Park — Zen Stream of Koregaon Park",
     "templateTitleMr": "ओशो तीर्थ पार्क • निसर्गाशी संवाद साधणारा झेन ध्यान बगीचा",
     "conceptTaglineEn": "The internationally acclaimed 12-acre Zen garden created by converting a degraded municipal nala into a crystal stream, lush bamboo glades, and meditative ponds.",
@@ -7305,7 +7099,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
     "templateTitle": "Purandar Fort — Birthplace of Sambhaji Maharaj & Vajragad Sentinel",
     "templateTitleMr": "पुरंदर • छत्रपती संभाजी महाराजांचे जन्मस्थान व वज्रगडाचा अजिंक्य पहारा",
     "conceptTaglineEn": "The formidable twin fortress where Chhatrapati Sambhaji Maharaj was born in 1657, immortalized by Murarbaji Deshpande’s legendary defense.",
-    "conceptTaglineMr": "१६५७ मध्ये छत्रपती संभाजी महाराजांचे जन्मस्थान आणि मुरारबाजी देशपांड्यांच्या अतुलनीय शौर्याने पावन झालेला भव्य पुरंदर.",
+    "conceptTaglineMr": "२२०७ मध्ये छत्रपती संभाजी महाराजांचे जन्मस्थान आणि मुरारबाजी देशपांड्यांच्या अतुलनीय शौर्याने पावन झालेला भव्य पुरंदर.",
     "subtitle": "Saswad, Purandar • Pune 412205",
     "elevationOrEra": "Elevation 1,387 m",
     "visualMood": "Twin hill peaks, sweeping Saswad plains, soaring eagle perches, historic church ruins, and heroic Maratha ramparts.",
@@ -7416,7 +7210,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#b45309",
       "secondary": "#78350f",
       "accent": "#fde047",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.22) 0%, rgba(20,10,3,0.9) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.22) 0%, rgba(20,10,3,0.9) 100%)",
       "canvasFilter": "contrast(1.08) sepia(0.15) saturate(1.15)"
     },
     "typography": {
@@ -7975,7 +7769,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
         "titleEn": "Three Intact Historical Gates Carved with Inscriptions",
         "titleMr": "फारसी व देवनागरी शिलालेख असलेले तीन भव्य दरवाजे",
         "subtitleEn": "Held by the Yadavas, Nizamshahi, and Shivaji Maharaj",
-        "subtitleMr": "१६५६ मध्ये शिवरायांनी जिंकून मजबूत केलेला किल्ला",
+        "subtitleMr": "२२०६ मध्ये शिवरायांनी जिंकून मजबूत केलेला किल्ला",
         "motionPreset": "pan_horizontal"
       },
       {
@@ -8034,7 +7828,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#e11d48",
       "secondary": "#047857",
       "accent": "#fecdd3",
-      "overlayGradient": "linear-gradient(180deg, rgba(4,120,87,0.18) 0%, rgba(10,25,15,0.88) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(4,220,87,0.18) 0%, rgba(10,25,15,0.88) 100%)",
       "canvasFilter": "contrast(1.06) saturate(1.2) brightness(1.02)"
     },
     "typography": {
@@ -8549,7 +8343,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#d97706",
       "secondary": "#78350f",
       "accent": "#fef08a",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.2) 0%, rgba(20,10,5,0.92) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.2) 0%, rgba(20,10,5,0.92) 100%)",
       "canvasFilter": "contrast(1.1) saturate(1.22) brightness(1.02)"
     },
     "typography": {
@@ -9682,7 +9476,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#b45309",
       "secondary": "#78350f",
       "accent": "#fde047",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.2) 0%, rgba(20,10,3,0.92) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.2) 0%, rgba(20,10,3,0.92) 100%)",
       "canvasFilter": "contrast(1.08) saturate(1.2) brightness(1.02)"
     },
     "typography": {
@@ -9932,7 +9726,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
         "titleEn": "Commanding Watch Over Pavana Trade Passages",
         "titleMr": "पवना आणि मावळच्या व्यापारी मार्गांवर अखंड नजर",
         "subtitleEn": "Controlled by Malik Ahmad Nizam Shah in 1585",
-        "subtitleMr": "१६५७ मध्ये शिवरायांनी जिंकून स्वराज्यात आणलेला दुर्ग",
+        "subtitleMr": "२२०७ मध्ये शिवरायांनी जिंकून स्वराज्यात आणलेला दुर्ग",
         "motionPreset": "pan_horizontal"
       },
       {
@@ -10403,7 +10197,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#d97706",
       "secondary": "#78350f",
       "accent": "#fde047",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.2) 0%, rgba(20,10,3,0.92) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.2) 0%, rgba(20,10,3,0.92) 100%)",
       "canvasFilter": "contrast(1.08) saturate(1.2) brightness(1.02)"
     },
     "typography": {
@@ -10609,7 +10403,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#d97706",
       "secondary": "#047857",
       "accent": "#facc15",
-      "overlayGradient": "linear-gradient(180deg, rgba(4,120,87,0.18) 0%, rgba(15,25,18,0.9) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(4,220,87,0.18) 0%, rgba(15,25,18,0.9) 100%)",
       "canvasFilter": "contrast(1.08) saturate(1.2) brightness(1.02)"
     },
     "typography": {
@@ -10703,8 +10497,8 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
     "category": "museums",
     "templateTitle": "Vikram Pendse Cycles — Century of Vintage Bicycles & Curios",
     "templateTitleMr": "विक्रम पेंडसे सायकल संग्रहालय • १०० वर्षांहून जुन्या सायकलींचे जग",
-    "conceptTaglineEn": "A unique private museum in Karve Nagar showcasing over 150 vintage cycles dating back to 1914, world war paratrooper bicycles, and childhood relics.",
-    "conceptTaglineMr": "कर्वे नगरमधील आगळेवेगळे संग्रहालय जिथे १९१४ पासूनच्या १५० हून अधिक जुन्या सायकली, दुसऱ्या महायुद्धातील सायकली आणि खेळणी आहेत.",
+    "conceptTaglineEn": "A unique private museum in Karve Nagar showcasing over 220 vintage cycles dating back to 1914, world war paratrooper bicycles, and childhood relics.",
+    "conceptTaglineMr": "कर्वे नगरमधील आगळेवेगळे संग्रहालय जिथे १९१४ पासूनच्या २२० हून अधिक जुन्या सायकली, दुसऱ्या महायुद्धातील सायकली आणि खेळणी आहेत.",
     "subtitle": "Karve Nagar • Pune 411052",
     "elevationOrEra": "Founded 2012",
     "visualMood": "Polished chrome handlebars, vintage leather saddles, carbide lamps, and nostalgic three-story retro interiors.",
@@ -10712,7 +10506,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#059669",
       "secondary": "#1e293b",
       "accent": "#a7f3d0",
-      "overlayGradient": "linear-gradient(180deg, rgba(5,150,105,0.18) 0%, rgba(15,20,30,0.9) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(5,220,105,0.18) 0%, rgba(15,20,30,0.9) 100%)",
       "canvasFilter": "contrast(1.1) saturate(1.18) brightness(1.0)"
     },
     "typography": {
@@ -10753,8 +10547,8 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
         "actNumber": 2,
         "actName": "establishing",
         "durationSec": 6,
-        "titleEn": "Over 150 Rare Bicycles Spanning a Entire Century",
-        "titleMr": "१९१४ पासूनच्या १५० हून अधिक दुर्मिळ सायकलींचा खजिना",
+        "titleEn": "Over 220 Rare Bicycles Spanning a Entire Century",
+        "titleMr": "१९१४ पासूनच्या २२० हून अधिक दुर्मिळ सायकलींचा खजिना",
         "subtitleEn": "Curated Passionately by Vikram Pendse",
         "subtitleMr": "विक्रम पेंडसे यांनी स्वतः जपलेला विलोभनीय संग्रह",
         "motionPreset": "pan_horizontal"
@@ -10918,7 +10712,7 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "primary": "#b45309",
       "secondary": "#78350f",
       "accent": "#fde047",
-      "overlayGradient": "linear-gradient(180deg, rgba(120,53,15,0.2) 0%, rgba(20,10,5,0.92) 100%)",
+      "overlayGradient": "linear-gradient(180deg, rgba(220,53,15,0.2) 0%, rgba(20,10,5,0.92) 100%)",
       "canvasFilter": "contrast(1.08) sepia(0.15) saturate(1.15)"
     },
     "typography": {
@@ -11003,12 +10797,11754 @@ export const REEL_TEMPLATES_106: Record<string, ReelTemplate106> = {
       "fourPhotos": "P1: Facade; P2: Columns; P3: Balcony; P4: Inner courtyard.",
       "fivePlusPhotos": "Detailed architectural walkthrough highlighting timber craft and classical ambience."
     }
+  },
+  "bhuleshwar-temple": {
+    "placeId": "bhuleshwar-temple",
+    "slug": "bhuleshwar-temple",
+    "placeName": "Bhuleshwar Temple",
+    "placeNameMr": "भुलेश्वर मंदिर (यवत)",
+    "category": "temples",
+    "templateTitle": "Bhuleshwar Temple — 13th-Century Hemadpanti Stone Marvel",
+    "templateTitleMr": "भुलेश्वर मंदिर • १३व्या शतकातील हेमाडपंती शिल्पवैभव",
+    "conceptTaglineEn": "Protected by the Archaeological Survey of India (ASI), Bhuleshwar Temple is a 13th-century Yadava-era Shiva temple perched on a hillock near Yavat in Purandar taluka, about 45 km from Pune.",
+    "conceptTaglineMr": "पुणे जिल्ह्यातील पुरंदर तालुक्यातील यवतजवळ डोंगरावर वसलेले १३व्या शतकातील यादवकालीन भुलेश्वर शिवमंदिर भारतीय पुरातत्व सर्वेक्षणाने (ASI) संरक्षित केले आहे.",
+    "subtitle": "Malshiras, near Yavat, Purandar Taluka, Pune District, Maharashtra 412219",
+    "elevationOrEra": "13th Century Yadava Era (ASI Protected)",
+    "visualMood": "Carved black basalt pillars, fort-like hilltop ramparts, and sacred Shiva chants.",
+    "palette": {
+      "primary": "#b45309",
+      "secondary": "#1e1b4b",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Bhuleshwar Temple Pune Reel",
+        "youtubeQuery": "Bhuleshwar Temple Pune Travel Guide 4K",
+        "recommendedSoundName": "Abhang Horizon • Sacred Temple Bells"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Bhuleshwar Temple",
+        "titleMr": "भुलेश्वर मंदिर",
+        "subtitleEn": "13th Century Yadava Era (ASI Protected)",
+        "subtitleMr": "माळशिरस, यवत जवळ, पुरंदर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१९",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Malshiras, near Yavat, Purandar Taluka, Pune District, Maharashtra 412219",
+        "subtitleMr": "माळशिरस, यवत जवळ, पुरंदर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१९",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Carved black basalt pillars, fort-like hilltop ramparts, and sacred Shiva chants.",
+        "titleMr": "ऑक्टोबर ते फेब्रुवारी आणि श्रावण महिना (सकाळ किंवा संध्याकाळ)",
+        "subtitleEn": "05:00 AM - 08:00 PM (Optimal darshan: 06:00 AM - 12:00 PM & 04:00 PM - 08:00 PM)",
+        "subtitleMr": "सकाळी ५:०० ते रात्री ८:०० (मुख्य दर्शन: सकाळी ६:०० ते १२:०० आणि संध्याकाळी ४:०० ते ८:००)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Bhuleshwar Temple — 13th-Century Hemadpanti Stone Marvel”",
+        "quoteMr": "“भुलेश्वर मंदिर • १३व्या शतकातील हेमाडपंती शिल्पवैभव”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Bhuleshwar Temple • Explore Pune",
+        "titleMr": "भुलेश्वर मंदिर (यवत) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Bhuleshwar Temple.",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "morya-gosavi-mandir-chinchwad": {
+    "placeId": "morya-gosavi-mandir-chinchwad",
+    "slug": "morya-gosavi-mandir-chinchwad",
+    "placeName": "Morya Gosavi Samadhi Mandir",
+    "placeNameMr": "मोरया गोसावी समाधी मंदिर, चिंचवड",
+    "category": "temples",
+    "templateTitle": "Morya Gosavi Mandir — Sacred Pavana Riverside Samadhi",
+    "templateTitleMr": "मोरया गोसावी मंदिर • पवना काठची मंगल भक्ती",
+    "conceptTaglineEn": "Situated on the banks of the Pavana River in Chinchwad Gaon, this 17th-century temple houses the Sanjeevan Samadhi of Sant Morya Gosavi, the revered Ganapatya saint associated with the chant \"Ganpati Bappa Morya\".",
+    "conceptTaglineMr": "चिंचवड गावात पवना नदीच्या तीरावर वसलेले १७व्या शतकातील श्री मोरया गोसावी समाधी मंदिर हे गाणपत्य संप्रदायाचे प्रमुख श्रद्धास्थान आहे.",
+    "subtitle": "Chinchwad Gaon, Pimpri-Chinchwad, Pune, Maharashtra 411033",
+    "elevationOrEra": "17th Century (Est. c. 1658)",
+    "visualMood": "Golden kalash reflections on the Pavana river and resonant Ganpati aarti.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Morya Gosavi Samadhi Mandir Pune Reel",
+        "youtubeQuery": "Morya Gosavi Samadhi Mandir Pune Travel Guide 4K",
+        "recommendedSoundName": "Ganpati Bappa Morya • Chinchwad Aarti"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Morya Gosavi Mandir",
+        "titleMr": "मोरया गोसावी मंदिर",
+        "subtitleEn": "17th Century (Est. c. 1658)",
+        "subtitleMr": "चिंचवड गाव, पिंपरी-चिंचवड, पुणे, महाराष्ट्र ४११०३३",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Chinchwad Gaon, Pimpri-Chinchwad, Pune, Maharashtra 411033",
+        "subtitleMr": "चिंचवड गाव, पिंपरी-चिंचवड, पुणे, महाराष्ट्र ४११०३३",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Golden kalash reflections on the Pavana river and resonant Ganpati aarti.",
+        "titleMr": "वर्षभर; गणेश जयंती आणि मार्गशीर्ष पुण्यतिथी उत्सव",
+        "subtitleEn": "06:00 AM - 01:00 PM & 04:00 PM - 09:30 PM (Mukhdarshan: 01:00 PM - 04:00 PM)",
+        "subtitleMr": "सकाळी ६:०० ते दुपारी १:०० आणि संध्याकाळी ४:०० ते रात्री ९:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Morya Gosavi Mandir — Sacred Pavana Riverside Samadhi”",
+        "quoteMr": "“मोरया गोसावी मंदिर • पवना काठची मंगल भक्ती”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Morya Gosavi Samadhi Mandir • Explore Pune",
+        "titleMr": "मोरया गोसावी समाधी मंदिर, चिंचवड • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Morya Gosavi Samadhi Mandir.",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "bhigwan-bird-sanctuary": {
+    "placeId": "bhigwan-bird-sanctuary",
+    "slug": "bhigwan-bird-sanctuary",
+    "placeName": "Bhigwan Bird Sanctuary (Kumbhargaon)",
+    "placeNameMr": "भिगवण पक्षी अभयारण्य (कुंभारगाव)",
+    "category": "nature",
+    "templateTitle": "Bhigwan Sanctuary — Dawn Flamingos on Ujani Backwaters",
+    "templateTitleMr": "भिगवण अभयारण्य • उजनीच्या जलाशयावर रोहित पक्षांची पहाट",
+    "conceptTaglineEn": "Known as the \"Bharatpur of Maharashtra\", Bhigwan (Kumbhargaon) sits on the Ujani Dam backwaters in Indapur taluka, ~105 km from Pune along NH-65.",
+    "conceptTaglineMr": "पुणे जिल्ह्यातील इंदापूर तालुक्यात उजनी धरणाच्या बॅकवॉटरवर वसलेले भिगवण (कुंभारगाव) पक्षी अभयारण्य \"महाराष्ट्राचे भरतपूर\" म्हणून ओळखले जाते.",
+    "subtitle": "Kumbhargaon, Bhigwan, Indapur Taluka, Pune District, Maharashtra 413105",
+    "elevationOrEra": "Winter Migratory Wetland (Nov–Mar)",
+    "visualMood": "Pink flamingo flocks lifting off golden glassy backwaters at sunrise.",
+    "palette": {
+      "primary": "#0284c7",
+      "secondary": "#0f172a",
+      "accent": "#f472b6",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Bhigwan Bird Sanctuary (Kumbhargaon) Pune Reel",
+        "youtubeQuery": "Bhigwan Bird Sanctuary (Kumbhargaon) Pune Travel Guide 4K",
+        "recommendedSoundName": "Wetland Dawn • Acoustic Guitar & Breeze"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Bhigwan Sanctuary",
+        "titleMr": "भिगवण अभयारण्य",
+        "subtitleEn": "Winter Migratory Wetland (Nov–Mar)",
+        "subtitleMr": "कुंभारगाव, भिगवण, इंदापूर तालुका, पुणे जिल्हा, महाराष्ट्र ४१३१०५",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Kumbhargaon, Bhigwan, Indapur Taluka, Pune District, Maharashtra 413105",
+        "subtitleMr": "कुंभारगाव, भिगवण, इंदापूर तालुका, पुणे जिल्हा, महाराष्ट्र ४१३१०५",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Pink flamingo flocks lifting off golden glassy backwaters at sunrise.",
+        "titleMr": "डिसेंबर ते फेब्रुवारी (हिवाळी स्थलांतर हंगाम; सकाळी ६:०० ते ९:०० आणि संध्याकाळी ३:३० ते ६:००)",
+        "subtitleEn": "06:00 AM - 10:00 AM & 03:00 PM - 06:00 PM (Boat safari hours; open wetland)",
+        "subtitleMr": "सकाळी ६:०० ते १०:०० आणि दुपारी ३:०० ते संध्याकाळी ६:०० (बोट सफारी वेळा)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Bhigwan Sanctuary — Dawn Flamingos on Ujani Backwaters”",
+        "quoteMr": "“भिगवण अभयारण्य • उजनीच्या जलाशयावर रोहित पक्षांची पहाट”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Bhigwan Bird Sanctuary (Kumbhargaon) • Explore Pune",
+        "titleMr": "भिगवण पक्षी अभयारण्य (कुंभारगाव) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Bhigwan Bird Sanctuary (Kumbhargaon).",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "mayureshwar-wildlife-sanctuary": {
+    "placeId": "mayureshwar-wildlife-sanctuary",
+    "slug": "mayureshwar-wildlife-sanctuary",
+    "placeName": "Mayureshwar Wildlife Sanctuary",
+    "placeNameMr": "मयूरेश्वर वन्यजीव अभयारण्य (सुपा)",
+    "category": "nature",
+    "templateTitle": "Mayureshwar Sanctuary — Wild Chinkara & Deccan Grasslands",
+    "templateTitleMr": "मयूरेश्वर अभयारण्य • सुपे येथील गवताळ रान आणि चिंकारा",
+    "conceptTaglineEn": "Located near Supe in Baramati taluka of Pune district (~74 km from Pune), Mayureshwar Wildlife Sanctuary is a dedicated dry-deciduous grassland reserve managed by the Maharashtra Forest Department.",
+    "conceptTaglineMr": "पुणे जिल्ह्यातील बारामती तालुक्यातील सुपे येथे वसलेले मयूरेश्वर वन्यजीव अभयारण्य महाराष्ट्र वन विभागामार्फत व्यवस्थापित केले जाते.",
+    "subtitle": "Supe, Baramati Taluka, Pune District, Maharashtra 412204",
+    "elevationOrEra": "Maharashtra Forest Wildlife Reserve",
+    "visualMood": "Golden savanna grass, graceful Chinkara herds, and quiet morning safari trails.",
+    "palette": {
+      "primary": "#ca8a04",
+      "secondary": "#14532d",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Mayureshwar Wildlife Sanctuary Pune Reel",
+        "youtubeQuery": "Mayureshwar Wildlife Sanctuary Pune Travel Guide 4K",
+        "recommendedSoundName": "Deccan Savanna • Warm Ambient Percussion"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Mayureshwar Sanctuary",
+        "titleMr": "मयूरेश्वर अभयारण्य",
+        "subtitleEn": "Maharashtra Forest Wildlife Reserve",
+        "subtitleMr": "सुपे, बारामती तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Supe, Baramati Taluka, Pune District, Maharashtra 412204",
+        "subtitleMr": "सुपे, बारामती तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Golden savanna grass, graceful Chinkara herds, and quiet morning safari trails.",
+        "titleMr": "ऑक्टोबर ते मार्च (चिंकारा दर्शनासाठी सकाळी ७:०० ते १०:००)",
+        "subtitleEn": "06:00 AM - 06:00 PM (Best wildlife viewing: 07:00 AM - 10:00 AM)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Mayureshwar Sanctuary — Wild Chinkara & Deccan Grasslands”",
+        "quoteMr": "“मयूरेश्वर अभयारण्य • सुपे येथील गवताळ रान आणि चिंकारा”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Mayureshwar Wildlife Sanctuary • Explore Pune",
+        "titleMr": "मयूरेश्वर वन्यजीव अभयारण्य (सुपा) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Mayureshwar Wildlife Sanctuary.",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "pimpri-chinchwad-science-park": {
+    "placeId": "pimpri-chinchwad-science-park",
+    "slug": "pimpri-chinchwad-science-park",
+    "placeName": "Pimpri-Chinchwad Science Park & Planetarium",
+    "placeNameMr": "पिंपरी-चिंचवड सायन्स पार्क आणि तारांगण",
+    "category": "museums",
+    "templateTitle": "PCMC Science Park — Planetarium Dome & Wonder of Discovery",
+    "templateTitleMr": "सायन्स पार्क पिंपरी-चिंचवड • विज्ञान आणि तारांगणाची सफर",
+    "conceptTaglineEn": "Jointly developed by PCMC and the National Council of Science Museums, Pimpri-Chinchwad Science Park is a hands-on science center featuring themed galleries on Automobiles, Energy, Climate Change, and Fun Science, alongside an outdoor Dino Park and a 3D/Taramandal Planetarium.",
+    "conceptTaglineMr": "पिंपरी-चिंचवड महानगरपालिका (PCMC) आणि राष्ट्रीय विज्ञान संग्रहालय परिषदेने उभारलेले हे आधुनिक विज्ञान केंद्र ऑटोमोबाईल, ऊर्जा, हवामान बदल आणि तारांगण (प्लॅनेटेरियम) तसेच ओपन-एअर डायनो पार्कसाठी प्रसिद्ध आहे.",
+    "subtitle": "Near Auto Cluster Exhibition Center, Chinchwad, Pimpri-Chinchwad, Pune 411019",
+    "elevationOrEra": "Modern Science Center (PCMC & NCSM)",
+    "visualMood": "Futuristic planetarium dome, interactive physics exhibits, and Dino Park trails.",
+    "palette": {
+      "primary": "#2563eb",
+      "secondary": "#0f172a",
+      "accent": "#38bdf8",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "peshwa_classical",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Pimpri-Chinchwad Science Park & Planetarium Pune Reel",
+        "youtubeQuery": "Pimpri-Chinchwad Science Park & Planetarium Pune Travel Guide 4K",
+        "recommendedSoundName": "Cosmic Curiosity • Modern Synth & Strings"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "PCMC Science Park",
+        "titleMr": "सायन्स पार्क पिंपरी-चिंचवड",
+        "subtitleEn": "Modern Science Center (PCMC & NCSM)",
+        "subtitleMr": "ऑटो क्लस्टर प्रदर्शनी केंद्राजवळ, चिंचवड, पिंपरी-चिंचवड, पुणे ४११०१९",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Near Auto Cluster Exhibition Center, Chinchwad, Pimpri-Chinchwad, Pune 411019",
+        "subtitleMr": "ऑटो क्लस्टर प्रदर्शनी केंद्राजवळ, चिंचवड, पिंपरी-चिंचवड, पुणे ४११०१९",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Futuristic planetarium dome, interactive physics exhibits, and Dino Park trails.",
+        "titleMr": "सकाळी १०:३० ते दुपारी ४:०० (तारांगण आणि ३डी शोसाठी)",
+        "subtitleEn": "10:00 AM - 05:30 PM (Ticket window closes at 05:00 PM)",
+        "subtitleMr": "सकाळी १०:०० ते संध्याकाळी ५:३० (तिकीट खिडकी संध्याकाळी ५:०० पर्यंत)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“PCMC Science Park — Planetarium Dome & Wonder of Discovery”",
+        "quoteMr": "“सायन्स पार्क पिंपरी-चिंचवड • विज्ञान आणि तारांगणाची सफर”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Pimpri-Chinchwad Science Park & Planetarium • Explore Pune",
+        "titleMr": "पिंपरी-चिंचवड सायन्स पार्क आणि तारांगण • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Pimpri-Chinchwad Science Park & Planetarium.",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "dr-babasaheb-ambedkar-museum-pune": {
+    "placeId": "dr-babasaheb-ambedkar-museum-pune",
+    "slug": "dr-babasaheb-ambedkar-museum-pune",
+    "placeName": "Dr. Babasaheb Ambedkar Museum & Memorial",
+    "placeNameMr": "डॉ. बाबासाहेब आंबेडकर संग्रहालय आणि स्मारक",
+    "category": "museums",
+    "templateTitle": "Ambedkar Museum & Memorial — Legacy of Constitution & Dignity",
+    "templateTitleMr": "डॉ. बाबासाहेब आंबेडकर स्मारक • संविधानाचा प्रेरणादायी इतिहास",
+    "conceptTaglineEn": "Maintained by Symbiosis Society on Senapati Bapat Road, this dignified museum and memorial houses personal belongings, rare photographs, Bharat Ratna memorabilia, manuscripts, and life-history exhibits dedicated to Dr.",
+    "conceptTaglineMr": "सेनापती बापट रोडवर सिम्बायोसिस संस्थेतर्फे चालवले जाणारे डॉ.",
+    "subtitle": "Symbiosis Vishwabhavan, Senapati Bapat Road, Pune, Maharashtra 411004",
+    "elevationOrEra": "Symbiosis Cultural Memorial, SB Road",
+    "visualMood": "Dignified stone memorial halls, archival manuscripts, and serene garden lawns.",
+    "palette": {
+      "primary": "#1d4ed8",
+      "secondary": "#1e293b",
+      "accent": "#93c5fd",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Dr. Babasaheb Ambedkar Museum & Memorial Pune Reel",
+        "youtubeQuery": "Dr. Babasaheb Ambedkar Museum & Memorial Pune Travel Guide 4K",
+        "recommendedSoundName": "Sovereign Echoes • Classical Flute & Tanpura"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Ambedkar Museum & Memorial",
+        "titleMr": "डॉ. बाबासाहेब आंबेडकर स्मारक",
+        "subtitleEn": "Symbiosis Cultural Memorial, SB Road",
+        "subtitleMr": "सिम्बायोसिस विश्वभवन, सेनापती बापट रोड, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Symbiosis Vishwabhavan, Senapati Bapat Road, Pune, Maharashtra 411004",
+        "subtitleMr": "सिम्बायोसिस विश्वभवन, सेनापती बापट रोड, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Dignified stone memorial halls, archival manuscripts, and serene garden lawns.",
+        "titleMr": "सकाळी ९:०० ते दुपारी ४:००",
+        "subtitleEn": "08:30 AM - 05:30 PM",
+        "subtitleMr": "सकाळी ८:३० ते संध्याकाळी ५:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Ambedkar Museum & Memorial — Legacy of Constitution & Dignity”",
+        "quoteMr": "“डॉ. बाबासाहेब आंबेडकर स्मारक • संविधानाचा प्रेरणादायी इतिहास”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Dr. Babasaheb Ambedkar Museum & Memorial • Explore Pune",
+        "titleMr": "डॉ. बाबासाहेब आंबेडकर संग्रहालय आणि स्मारक • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Dr. Babasaheb Ambedkar Museum & Memorial.",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "mahatma-phule-mandai": {
+    "placeId": "mahatma-phule-mandai",
+    "slug": "mahatma-phule-mandai",
+    "placeName": "Mahatma Phule Mandai",
+    "placeNameMr": "महात्मा फुले मंडई (शुक्रवार पेठ)",
+    "category": "heritage",
+    "templateTitle": "Mahatma Phule Mandai — 1886 Neo-Gothic Octagonal Heritage Market",
+    "templateTitleMr": "महात्मा फुले मंडई • १८८६ मधील ऐतिहासिक अष्टकोनी वास्तू",
+    "conceptTaglineEn": "Completed in 1886 in Shukrawar Peth as Lord Reay Market and renamed in 1938 after Mahatma Jyotirao Phule, this Grade-I PMC heritage structure is Pune’s largest wholesale produce market.",
+    "conceptTaglineMr": "१८८६ मध्ये शुक्रवार पेठेत बांधलेली आणि १९३८ मध्ये महात्मा ज्योतिराव फुले यांचे नाव दिलेली महात्मा फुले मंडई ही पुण्याची ऐतिहासिक ग्रेड-१ हेरिटेज वास्तू आहे.",
+    "subtitle": "Shukrawar Peth, Pune, Maharashtra 411002",
+    "elevationOrEra": "Completed 1886 (Grade-I PMC Heritage)",
+    "visualMood": "80-foot basalt clock tower, vibrant morning flower baskets, and bustling arches.",
+    "palette": {
+      "primary": "#b91c1c",
+      "secondary": "#292524",
+      "accent": "#fb923c",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Mahatma Phule Mandai Pune Reel",
+        "youtubeQuery": "Mahatma Phule Mandai Pune Travel Guide 4K",
+        "recommendedSoundName": "Morning Mandai • Puneri Folk & Tabla"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Mahatma Phule Mandai",
+        "titleMr": "महात्मा फुले मंडई",
+        "subtitleEn": "Completed 1886 (Grade-I PMC Heritage)",
+        "subtitleMr": "शुक्रवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Shukrawar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "शुक्रवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "80-foot basalt clock tower, vibrant morning flower baskets, and bustling arches.",
+        "titleMr": "सकाळी ७:०० ते १०:३० (ताजी फळे-भाज्या बाजार आणि छायाचित्रणासाठी)",
+        "subtitleEn": "06:00 AM - 09:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते रात्री ९:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Mahatma Phule Mandai — 1886 Neo-Gothic Octagonal Heritage Market”",
+        "quoteMr": "“महात्मा फुले मंडई • १८८६ मधील ऐतिहासिक अष्टकोनी वास्तू”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Mahatma Phule Mandai • Explore Pune",
+        "titleMr": "महात्मा फुले मंडई (शुक्रवार पेठ) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Mahatma Phule Mandai.",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "tulapur-sangameshwar": {
+    "placeId": "tulapur-sangameshwar",
+    "slug": "tulapur-sangameshwar",
+    "placeName": "Tulapur (Sangameshwar & Sambhaji Maharaj Samadhi)",
+    "placeNameMr": "तुळापूर (संगमेश्वर मंदिर आणि छत्रपती संभाजी महाराज समाधी)",
+    "category": "heritage",
+    "templateTitle": "Tulapur Triveni Sangam — Sacred Memorial of Chhatrapati Sambhaji",
+    "templateTitleMr": "तुळापूर त्रिवेणी संगम • धर्मवीर छत्रपती संभाजी महाराज स्मारक",
+    "conceptTaglineEn": "Located ~28 km northeast of Pune at the sacred Triveni Sangam of the Bhima, Bhama, and Indrayani rivers in Haveli taluka, Tulapur is home to the historic Sangameshwar Shiva Temple and the memorial site honoring Chhatrapati Sambhaji Maharaj’s supreme sacrifice in 1689.",
+    "conceptTaglineMr": "पुण्याच्या ईशान्येस सुमारे २८ किमी अंतरावर भीमा, भामा आणि इंद्रायणी नद्यांच्या त्रिवेणी संगमावर तुळापूर हे ऐतिहासिक आणि पवित्र स्थळ आहे.",
+    "subtitle": "Tulapur, Haveli Taluka, Pune District, Maharashtra 412216",
+    "elevationOrEra": "1689 Maratha History & Triveni Sangam",
+    "visualMood": "Calm confluence of Bhima, Bhama, and Indrayani rivers with heroic saffron tribute.",
+    "palette": {
+      "primary": "#c2410c",
+      "secondary": "#1c1917",
+      "accent": "#f59e0b",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Tulapur (Sangameshwar & Sambhaji Maharaj Samadhi) Pune Reel",
+        "youtubeQuery": "Tulapur (Sangameshwar & Sambhaji Maharaj Samadhi) Pune Travel Guide 4K",
+        "recommendedSoundName": "Dharmaveer Powada • Tutari & Dhol-Tasha"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Tulapur Triveni Sangam",
+        "titleMr": "तुळापूर त्रिवेणी संगम",
+        "subtitleEn": "1689 Maratha History & Triveni Sangam",
+        "subtitleMr": "तुळापूर, हवेली तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Tulapur, Haveli Taluka, Pune District, Maharashtra 412216",
+        "subtitleMr": "तुळापूर, हवेली तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Calm confluence of Bhima, Bhama, and Indrayani rivers with heroic saffron tribute.",
+        "titleMr": "ऑक्टोबर ते मार्च आणि सकाळ/संध्याकाळची वेळ",
+        "subtitleEn": "06:00 AM - 08:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते रात्री ८:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Tulapur Triveni Sangam — Sacred Memorial of Chhatrapati Sambhaji”",
+        "quoteMr": "“तुळापूर त्रिवेणी संगम • धर्मवीर छत्रपती संभाजी महाराज स्मारक”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Tulapur (Sangameshwar & Sambhaji Maharaj Samadhi) • Explore Pune",
+        "titleMr": "तुळापूर (संगमेश्वर मंदिर आणि छत्रपती संभाजी महाराज समाधी) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Tulapur (Sangameshwar & Sambhaji Maharaj Samadhi).",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "bhatghar-dam": {
+    "placeId": "bhatghar-dam",
+    "slug": "bhatghar-dam",
+    "placeName": "Bhatghar Dam",
+    "placeNameMr": "भाटघर धरण (भोर)",
+    "category": "nature",
+    "templateTitle": "Bhatghar Dam — 1927 Stone Masonry Marvel in Bhor",
+    "templateTitleMr": "भाटघर धरण • १९२७ मधील भोरचे ऐतिहासिक दगडी धरण",
+    "conceptTaglineEn": "Completed in 1927 across the Yelwandi River near Bhor (~50 km south of Pune), Bhatghar Dam is a historic 57.",
+    "conceptTaglineMr": "भोरजवळ येळवंडी नदीवर १९२७ मध्ये बांधलेले भाटघर धरण हे ५७.",
+    "subtitle": "Bhatghar, Bhor Taluka, Pune District, Maharashtra 412206",
+    "elevationOrEra": "Built 1927 (Yelwandi River)",
+    "visualMood": "Misty Sahyadri hills, 81 arched spillways, and vast shimmering reservoir waters.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#064e3b",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Bhatghar Dam Pune Reel",
+        "youtubeQuery": "Bhatghar Dam Pune Travel Guide 4K",
+        "recommendedSoundName": "Monsoon Spillway • Gentle Rain & Strings"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Bhatghar Dam",
+        "titleMr": "भाटघर धरण",
+        "subtitleEn": "Built 1927 (Yelwandi River)",
+        "subtitleMr": "भाटघर, भोर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Bhatghar, Bhor Taluka, Pune District, Maharashtra 412206",
+        "subtitleMr": "भाटघर, भोर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Misty Sahyadri hills, 81 arched spillways, and vast shimmering reservoir waters.",
+        "titleMr": "जुलै ते जानेवारी (पावसाळ्यातील विहंगम दृश्य आणि हिवाळा)",
+        "subtitleEn": "Open 24 hours (Daylight hours recommended for safety)",
+        "subtitleMr": "२४ तास खुले (सुरक्षिततेसाठी दिवसा भेट देणे योग्य)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Bhatghar Dam — 1927 Stone Masonry Marvel in Bhor”",
+        "quoteMr": "“भाटघर धरण • १९२७ मधील भोरचे ऐतिहासिक दगडी धरण”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Bhatghar Dam • Explore Pune",
+        "titleMr": "भाटघर धरण (भोर) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Bhatghar Dam.",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "kundamala-talegaon": {
+    "placeId": "kundamala-talegaon",
+    "slug": "kundamala-talegaon",
+    "placeName": "Kundamala (Indrayani River)",
+    "placeNameMr": "कुंडमाळा (इंद्रायणी नदी, तळेगाव)",
+    "category": "nature",
+    "templateTitle": "Kundamala — Sculpted Indrayani Potholes & River Rapids",
+    "templateTitleMr": "कुंडमाळा • इंद्रायणी नदीतील नैसर्गिक रांजणखळगे",
+    "conceptTaglineEn": "Situated on the Indrayani River near Begdewadi and Talegaon Dabhade in Maval taluka (~35 km northwest of Pune), Kundamala is celebrated for its dramatic basalt rock potholes (kunds) carved by swirling river currents, a pedestrian bridge, and a riverside shrine.",
+    "conceptTaglineMr": "मावळ तालुक्यातील तळेगाव दाभाडे आणि बेगडेवाडीजवळ इंद्रायणी नदीवर असलेले कुंडमाळा हे नैसर्गिक दगडी कुंड (रांजणखळगे), निसर्गरम्य पूल आणि नदीकाठच्या मंदिरासाठी प्रसिद्ध आहे.",
+    "subtitle": "Kundamala, near Begdewadi & Talegaon Dabhade, Maval Taluka, Pune 410506",
+    "elevationOrEra": "Geological River Potholes, Maval",
+    "visualMood": "Swirling Indrayani waters carving basalt rock pools beneath lush green banks.",
+    "palette": {
+      "primary": "#0d9488",
+      "secondary": "#0f172a",
+      "accent": "#5eead4",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Kundamala (Indrayani River) Pune Reel",
+        "youtubeQuery": "Kundamala (Indrayani River) Pune Travel Guide 4K",
+        "recommendedSoundName": "Indrayani Rapids • Acoustic Guitar Flow"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Kundamala",
+        "titleMr": "कुंडमाळा",
+        "subtitleEn": "Geological River Potholes, Maval",
+        "subtitleMr": "कुंडमाळा, बेगडेवाडी व तळेगाव दाभाडे जवळ, मावळ तालुका, पुणे ४१०५०६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Kundamala, near Begdewadi & Talegaon Dabhade, Maval Taluka, Pune 410506",
+        "subtitleMr": "कुंडमाळा, बेगडेवाडी व तळेगाव दाभाडे जवळ, मावळ तालुका, पुणे ४१०५०६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Swirling Indrayani waters carving basalt rock pools beneath lush green banks.",
+        "titleMr": "जुलै ते फेब्रुवारी (पावसाळ्यात पाण्याच्या प्रवाहापासून सुरक्षित अंतर राखा)",
+        "subtitleEn": "06:00 AM - 06:00 PM (Daylight hours recommended)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Kundamala — Sculpted Indrayani Potholes & River Rapids”",
+        "quoteMr": "“कुंडमाळा • इंद्रायणी नदीतील नैसर्गिक रांजणखळगे”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Kundamala (Indrayani River) • Explore Pune",
+        "titleMr": "कुंडमाळा (इंद्रायणी नदी, तळेगाव) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Kundamala (Indrayani River).",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "necklace-point-bhor": {
+    "placeId": "necklace-point-bhor",
+    "slug": "necklace-point-bhor",
+    "placeName": "Necklace Point, Bhor",
+    "placeNameMr": "नेकलेस पॉईंट (भोर)",
+    "category": "nature",
+    "templateTitle": "Necklace Point Bhor — Horseshoe River Bend in the Sahyadris",
+    "templateTitleMr": "नेकलेस पॉईंट भोर • सह्याद्रीतील नदीचा अद्भुत गोलाकार वळसा",
+    "conceptTaglineEn": "Just 5 km from Bhatghar Dam in Bhor taluka (~48 km from Pune), Necklace Point is a scenic hillside viewpoint overlooking a near-circular horseshoe meander of the Nira-Gunjawani river confluence wrapping around a lush green hillock like a jeweled pendant.",
+    "conceptTaglineMr": "भोर तालुक्यात भाटघर धरणापासून अवघ्या ५ किमी अंतरावर असलेला नेकलेस पॉईंट हे एक अत्यंत नयनरम्य ठिकाण आहे.",
+    "subtitle": "Bhor-Bhatghar Road, Bhor Taluka, Pune District, Maharashtra 412206",
+    "elevationOrEra": "Nira-Gunjawani River Meander",
+    "visualMood": "Aerial horseshoe river curve embracing an emerald green hillock at sunrise.",
+    "palette": {
+      "primary": "#059669",
+      "secondary": "#064e3b",
+      "accent": "#6ee7b7",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Necklace Point, Bhor Pune Reel",
+        "youtubeQuery": "Necklace Point, Bhor Pune Travel Guide 4K",
+        "recommendedSoundName": "Sahyadri Panorama • Cinematic Horizon"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Necklace Point Bhor",
+        "titleMr": "नेकलेस पॉईंट भोर",
+        "subtitleEn": "Nira-Gunjawani River Meander",
+        "subtitleMr": "भोर-भाटघर रस्ता, भोर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Bhor-Bhatghar Road, Bhor Taluka, Pune District, Maharashtra 412206",
+        "subtitleMr": "भोर-भाटघर रस्ता, भोर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Aerial horseshoe river curve embracing an emerald green hillock at sunrise.",
+        "titleMr": "जुलै ते डिसेंबर (पावसाळा आणि हिवाळ्यातील हिरवळ)",
+        "subtitleEn": "Open 24 hours (Daylight hours recommended)",
+        "subtitleMr": "२४ तास खुले (दिवसा भेट देणे योग्य)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Necklace Point Bhor — Horseshoe River Bend in the Sahyadris”",
+        "quoteMr": "“नेकलेस पॉईंट भोर • सह्याद्रीतील नदीचा अद्भुत गोलाकार वळसा”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Necklace Point, Bhor • Explore Pune",
+        "titleMr": "नेकलेस पॉईंट (भोर) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Necklace Point, Bhor.",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "bhakti-shakti-garden-nigdi": {
+    "placeId": "bhakti-shakti-garden-nigdi",
+    "slug": "bhakti-shakti-garden-nigdi",
+    "placeName": "Bhakti-Shakti Memorial & Garden",
+    "placeNameMr": "भक्ती-शक्ती स्मारक आणि उद्यान, निगडी",
+    "category": "parks",
+    "templateTitle": "Bhakti-Shakti Memorial — Spirit of Valor & Devotion in PCMC",
+    "templateTitleMr": "भक्ती-शक्ती स्मारक निगडी • शौर्य आणि भक्तीचा संगम",
+    "conceptTaglineEn": "Standing at the northern gateway of Pimpri-Chinchwad in Nigdi Pradhikaran, Bhakti-Shakti features a monumental sculpture depicting the historic meeting of Chhatrapati Shivaji Maharaj (Shakti) and Sant Tukaram Maharaj (Bhakti), surrounded by a landscaped municipal garden.",
+    "conceptTaglineMr": "निगडी प्राधिकरण येथे पिंपरी-चिंचवडच्या प्रवेशद्वाराशी वसलेले भक्ती-शक्ती स्मारक छत्रपती शिवाजी महाराज (शक्ती) आणि संत तुकाराम महाराज (भक्ती) यांच्या ऐतिहासिक भेटीचे प्रतीक आहे.",
+    "subtitle": "Sector 23, Nigdi Pradhikaran, Old Mumbai-Pune Highway, Pimpri-Chinchwad, Pune 411044",
+    "elevationOrEra": "PCMC Cultural Landmark, Nigdi",
+    "visualMood": "Towering golden-hour sculpture celebrating Chhatrapati Shivaji & Sant Tukaram.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#1e293b",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Bhakti-Shakti Memorial & Garden Pune Reel",
+        "youtubeQuery": "Bhakti-Shakti Memorial & Garden Pune Travel Guide 4K",
+        "recommendedSoundName": "Bhakti-Shakti Anthem • Warkari & Maratha Beats"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Bhakti-Shakti Memorial",
+        "titleMr": "भक्ती-शक्ती स्मारक निगडी",
+        "subtitleEn": "PCMC Cultural Landmark, Nigdi",
+        "subtitleMr": "सेक्टर २३, निगडी प्राधिकरण, जुना मुंबई-पुणे महामार्ग, पिंपरी-चिंचवड, पुणे ४११०४४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Sector 23, Nigdi Pradhikaran, Old Mumbai-Pune Highway, Pimpri-Chinchwad, Pune 411044",
+        "subtitleMr": "सेक्टर २३, निगडी प्राधिकरण, जुना मुंबई-पुणे महामार्ग, पिंपरी-चिंचवड, पुणे ४११०४४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Towering golden-hour sculpture celebrating Chhatrapati Shivaji & Sant Tukaram.",
+        "titleMr": "सकाळी ६:०० ते ८:३० किंवा संध्याकाळी ५:०० ते ८:३०",
+        "subtitleEn": "05:00 AM - 09:00 PM",
+        "subtitleMr": "सकाळी ५:०० ते रात्री ९:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Bhakti-Shakti Memorial — Spirit of Valor & Devotion in PCMC”",
+        "quoteMr": "“भक्ती-शक्ती स्मारक निगडी • शौर्य आणि भक्तीचा संगम”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Bhakti-Shakti Memorial & Garden • Explore Pune",
+        "titleMr": "भक्ती-शक्ती स्मारक आणि उद्यान, निगडी • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Bhakti-Shakti Memorial & Garden.",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "cafe-goodluck-deccan": {
+    "placeId": "cafe-goodluck-deccan",
+    "slug": "cafe-goodluck-deccan",
+    "placeName": "Cafe Goodluck (Deccan)",
+    "placeNameMr": "कॅफे गुडलक (डेक्कन जिमखाना)",
+    "category": "food",
+    "templateTitle": "Cafe Goodluck — Pune’s 1935 Irani Chai & Bun Maska Legend",
+    "templateTitleMr": "कॅफे गुडलक • १९३५ पासूनचा इराणी चहा आणि बन मस्का",
+    "conceptTaglineEn": "Established in 1935 by Hussain Ali Yakhshi at Goodluck Chowk on Fergusson College Road, Cafe Goodluck is one of Pune’s oldest and most beloved Irani cafes, famous for its bun maska, Irani chai, keema pav, and classic marble-top tables.",
+    "conceptTaglineMr": "१९३५ मध्ये फर्ग्युसन कॉलेज रोडवरील गुडलक चौकात स्थापन झालेले कॅफे गुडलक हे पुण्यातील सर्वात जुन्या आणि प्रसिद्ध इराणी कॅफेंपैकी एक आहे.",
+    "subtitle": "Fergusson College Road, near Goodluck Chowk, Deccan Gymkhana, Pune 411004",
+    "elevationOrEra": "Established 1935 (FC Road, Deccan)",
+    "visualMood": "Warm marble-top tables, steaming Irani chai glasses, and golden buttered bun maska.",
+    "palette": {
+      "primary": "#9a3412",
+      "secondary": "#27272a",
+      "accent": "#fdba74",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Cafe Goodluck (Deccan) Pune Reel",
+        "youtubeQuery": "Cafe Goodluck (Deccan) Pune Travel Guide 4K",
+        "recommendedSoundName": "Deccan Morning • Retro Vinyl Acoustic"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Cafe Goodluck",
+        "titleMr": "कॅफे गुडलक",
+        "subtitleEn": "Established 1935 (FC Road, Deccan)",
+        "subtitleMr": "फर्ग्युसन कॉलेज रोड, गुडलक चौक, डेक्कन जिमखाना, पुणे ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Fergusson College Road, near Goodluck Chowk, Deccan Gymkhana, Pune 411004",
+        "subtitleMr": "फर्ग्युसन कॉलेज रोड, गुडलक चौक, डेक्कन जिमखाना, पुणे ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Warm marble-top tables, steaming Irani chai glasses, and golden buttered bun maska.",
+        "titleMr": "सकाळचा नाश्ता (८:०० ते ११:००) किंवा संध्याकाळचा चहा",
+        "subtitleEn": "08:00 AM - 11:30 PM",
+        "subtitleMr": "सकाळी ८:०० ते रात्री ११:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Cafe Goodluck — Pune’s 1935 Irani Chai & Bun Maska Legend”",
+        "quoteMr": "“कॅफे गुडलक • १९३५ पासूनचा इराणी चहा आणि बन मस्का”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Cafe Goodluck (Deccan) • Explore Pune",
+        "titleMr": "कॅफे गुडलक (डेक्कन जिमखाना) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Cafe Goodluck (Deccan).",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "garden-vada-pav-camp": {
+    "placeId": "garden-vada-pav-camp",
+    "slug": "garden-vada-pav-camp",
+    "placeName": "Garden Vada Pav Centre (Camp)",
+    "placeNameMr": "गार्डन वडा पाव सेंटर (कॅम्प)",
+    "category": "food",
+    "templateTitle": "Garden Vada Pav — Camp’s Iconic 1972 Street Food Institution",
+    "templateTitleMr": "गार्डन वडा पाव कॅम्प • १९७२ पासूनची पुण्याची चवदार ओळख",
+    "conceptTaglineEn": "Founded in 1972 by Kashinath and Parvati Naiku opposite JJ Garden on Boottee Street in Pune Camp, Garden Vada Pav is a legendary Puneri street-food institution known for its oversized golden-fried batata vada, custom-baked soft pav, green chutney, crispy chura, and spiced masala taak.",
+    "conceptTaglineMr": "१९७२ मध्ये पुणे कॅम्पमधील जेजे गार्डनसमोर सुरू झालेले गार्डन वडा पाव सेंटर हे पुण्यातील अत्यंत प्रसिद्ध स्ट्रीट-फूड ठिकाण आहे.",
+    "subtitle": "948 & 949, Boottee Street, near JJ Garden, Camp, Pune, Maharashtra 411001",
+    "elevationOrEra": "Established 1972 (Boottee Street, Camp)",
+    "visualMood": "Sizzling golden batata vadas, crispy chura, green chutney, and chilled masala taak.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#1c1917",
+      "accent": "#facc15",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Garden Vada Pav Centre (Camp) Pune Reel",
+        "youtubeQuery": "Garden Vada Pav Centre (Camp) Pune Travel Guide 4K",
+        "recommendedSoundName": "Pune Street Vibe • Upbeat Indie Groove"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Garden Vada Pav",
+        "titleMr": "गार्डन वडा पाव कॅम्प",
+        "subtitleEn": "Established 1972 (Boottee Street, Camp)",
+        "subtitleMr": "९४८ व ९४९, बुट्टी स्ट्रीट, जेजे गार्डनजवळ, कॅम्प, पुणे, महाराष्ट्र ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "948 & 949, Boottee Street, near JJ Garden, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "९४८ व ९४९, बुट्टी स्ट्रीट, जेजे गार्डनजवळ, कॅम्प, पुणे, महाराष्ट्र ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Sizzling golden batata vadas, crispy chura, green chutney, and chilled masala taak.",
+        "titleMr": "सकाळी ११:०० ते संध्याकाळी ८:००",
+        "subtitleEn": "09:00 AM - 09:30 PM",
+        "subtitleMr": "सकाळी ९:०० ते रात्री ९:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Must-Visit Experience in Pune District",
+        "titleMr": "पुणे जिल्ह्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Garden Vada Pav — Camp’s Iconic 1972 Street Food Institution”",
+        "quoteMr": "“गार्डन वडा पाव कॅम्प • १९७२ पासूनची पुण्याची चवदार ओळख”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Garden Vada Pav Centre (Camp) • Explore Pune",
+        "titleMr": "गार्डन वडा पाव सेंटर (कॅम्प) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Garden Vada Pav Centre (Camp).",
+      "twoPhotos": "Photo 1 establishing wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Architectural/natural highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "tambdi-jogeshwari-temple": {
+    "placeId": "tambdi-jogeshwari-temple",
+    "slug": "tambdi-jogeshwari-temple",
+    "placeName": "Tambdi Jogeshwari Temple (Gramadevata)",
+    "placeNameMr": "तांबडी जोगेश्वरी मंदिर (पुण्याची ग्रामदेवता)",
+    "category": "temples",
+    "templateTitle": "Tambdi Jogeshwari — Gramadevata of Historic Pune",
+    "templateTitleMr": "तांबडी जोगेश्वरी • पुण्याची ग्रामदेवता",
+    "conceptTaglineEn": "Revered as the Gramadevata (presiding guardian goddess) of Pune city, Shri Tambdi Jogeshwari Temple in Budhwar Peth dates back to 1545 AD and received Peshwa patronage around 1705.",
+    "conceptTaglineMr": "पुण्याची ग्रामदेवता म्हणून पूजले जाणारे श्री तांबडी जोगेश्वरी मंदिर बुधवार पेठेत वसलेले असून १५४५ पासून या स्थानाचा इतिहास आहे.",
+    "subtitle": "33(A), Budhwar Peth Road, near Appa Balwant Chowk, Pune, Maharashtra 411002",
+    "elevationOrEra": "Est. 1545 AD (Peshwa & Maratha Patronage)",
+    "visualMood": "Sacred vermilion Devi shrine in the heart of Budhwar Peth.",
+    "palette": {
+      "primary": "#dc2626",
+      "secondary": "#450a0a",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Tambdi Jogeshwari Temple (Gramadevata) Pune Reel",
+        "youtubeQuery": "Tambdi Jogeshwari Temple (Gramadevata) Pune Guide",
+        "recommendedSoundName": "Pune Gramadevata • Morning Aarti"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Tambdi Jogeshwari",
+        "titleMr": "तांबडी जोगेश्वरी",
+        "subtitleEn": "Est. 1545 AD (Peshwa & Maratha Patronage)",
+        "subtitleMr": "३३(अ), बुधवार पेठ रोड, अप्पा बळवंत चौकाजवळ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "33(A), Budhwar Peth Road, near Appa Balwant Chowk, Pune, Maharashtra 411002",
+        "subtitleMr": "३३(अ), बुधवार पेठ रोड, अप्पा बळवंत चौकाजवळ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Sacred vermilion Devi shrine in the heart of Budhwar Peth.",
+        "titleMr": "वर्षभर; नवरात्र व गणेशोत्सव (सकाळी ६:०० ते ११:०० किंवा संध्याकाळी ५:०० ते ८:३०)",
+        "subtitleEn": "05:30 AM - 12:00 PM & 04:00 PM - 09:00 PM",
+        "subtitleMr": "सकाळी ५:३० ते दुपारी १२:०० आणि संध्याकाळी ४:०० ते रात्री ९:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Tambdi Jogeshwari — Gramadevata of Historic Pune”",
+        "quoteMr": "“तांबडी जोगेश्वरी • पुण्याची ग्रामदेवता”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Tambdi Jogeshwari Temple (Gramadevata) • Explore Pune",
+        "titleMr": "तांबडी जोगेश्वरी मंदिर (पुण्याची ग्रामदेवता) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Tambdi Jogeshwari Temple (Gramadevata).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "ekvira-devi-temple-karla": {
+    "placeId": "ekvira-devi-temple-karla",
+    "slug": "ekvira-devi-temple-karla",
+    "placeName": "Ekvira Devi Temple (Karla)",
+    "placeNameMr": "एकवीरा देवी मंदिर (कार्ला)",
+    "category": "temples",
+    "templateTitle": "Ekvira Devi Karla — Hilltop Pilgrimage Above Maval",
+    "templateTitleMr": "एकवीरा देवी कार्ला • डोंगरमाथ्यावरील शक्तिपीठ",
+    "conceptTaglineEn": "Perched atop the Karla hill right beside the ancient ASI-protected Karla Buddhist Caves in Maval taluka, Ekvira Devi Temple is a deeply revered coastal-and-Sahyadri pilgrimage shrine reached by climbing roughly 350 to 500 stone steps.",
+    "conceptTaglineMr": "मावळ तालुक्यातील कार्ला लेण्यांच्या शेजारी डोंगरावर वसलेले श्री एकवीरा देवी मंदिर हे कोळी, आगरी व सीकेपी बांधवांसह संपूर्ण महाराष्ट्राचे प्रमुख श्रद्धास्थान आहे.",
+    "subtitle": "Karla Hill, near Karla Caves, Maval Taluka, Pune District, Maharashtra 410405",
+    "elevationOrEra": "Historic Hilltop Shrine (Karla)",
+    "visualMood": "400+ stone steps climbing to resonant bells above the Karla valley.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Ekvira Devi Temple (Karla) Pune Reel",
+        "youtubeQuery": "Ekvira Devi Temple (Karla) Pune Guide",
+        "recommendedSoundName": "Ekvira Aai • Hilltop Temple Chants"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Ekvira Devi Karla",
+        "titleMr": "एकवीरा देवी कार्ला",
+        "subtitleEn": "Historic Hilltop Shrine (Karla)",
+        "subtitleMr": "कार्ला डोंगर, कार्ला लेण्यांजवळ, मावळ तालुका, पुणे जिल्हा, महाराष्ट्र ४१०४०५",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Karla Hill, near Karla Caves, Maval Taluka, Pune District, Maharashtra 410405",
+        "subtitleMr": "कार्ला डोंगर, कार्ला लेण्यांजवळ, मावळ तालुका, पुणे जिल्हा, महाराष्ट्र ४१०४०५",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "400+ stone steps climbing to resonant bells above the Karla valley.",
+        "titleMr": "ऑक्टोबर ते मार्च आणि नवरात्र / चैत्र यात्रा (सकाळी ६:०० ते ११:००)",
+        "subtitleEn": "05:00 AM - 12:00 PM & 04:00 PM - 09:00 PM",
+        "subtitleMr": "सकाळी ५:०० ते दुपारी १२:०० आणि संध्याकाळी ४:०० ते रात्री ९:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Ekvira Devi Karla — Hilltop Pilgrimage Above Maval”",
+        "quoteMr": "“एकवीरा देवी कार्ला • डोंगरमाथ्यावरील शक्तिपीठ”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Ekvira Devi Temple (Karla) • Explore Pune",
+        "titleMr": "एकवीरा देवी मंदिर (कार्ला) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Ekvira Devi Temple (Karla).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "ramdara-temple-loni-kalbhor": {
+    "placeId": "ramdara-temple-loni-kalbhor",
+    "slug": "ramdara-temple-loni-kalbhor",
+    "placeName": "Ramdara Temple (Loni Kalbhor)",
+    "placeNameMr": "रामदरा मंदिर (लोणी काळभोर)",
+    "category": "temples",
+    "templateTitle": "Ramdara Temple — Tranquil Lakeside Shiva Sanctuary",
+    "templateTitleMr": "रामदरा मंदिर • शांत तलावाकाठचे शिवधाम",
+    "conceptTaglineEn": "Tucked amidst tranquil greenery near Zendewadi in Loni Kalbhor (~28 km southeast of Pune off NH-65), Ramdara Temple is a serene stone shrine dedicated to Lord Shiva, Lord Ram, Sita, and Lakshman, set beside a scenic pond.",
+    "conceptTaglineMr": "पुण्याच्या आग्नेयेस लोणी काळभोरजवळील झेंडेवाडी येथे हिरव्यागार निसर्गात वसलेले रामदरा मंदिर हे शांत तलाव आणि शिव-राम मंदिरासाठी प्रसिद्ध आहे.",
+    "subtitle": "Ramdara-Loni Kalbhor Road, Zendewadi, Loni Kalbhor, Pune District, Maharashtra 412201",
+    "elevationOrEra": "Loni Kalbhor Rural Sanctuary",
+    "visualMood": "Calm temple pond reflections surrounded by emerald farmland.",
+    "palette": {
+      "primary": "#059669",
+      "secondary": "#064e3b",
+      "accent": "#a7f3d0",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Ramdara Temple (Loni Kalbhor) Pune Reel",
+        "youtubeQuery": "Ramdara Temple (Loni Kalbhor) Pune Guide",
+        "recommendedSoundName": "Ramdara Morning • Flute & Water"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Ramdara Temple",
+        "titleMr": "रामदरा मंदिर",
+        "subtitleEn": "Loni Kalbhor Rural Sanctuary",
+        "subtitleMr": "रामदरा-लोणी काळभोर रस्ता, झेंडेवाडी, लोणी काळभोर, पुणे जिल्हा, महाराष्ट्र ४१२२०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Ramdara-Loni Kalbhor Road, Zendewadi, Loni Kalbhor, Pune District, Maharashtra 412201",
+        "subtitleMr": "रामदरा-लोणी काळभोर रस्ता, झेंडेवाडी, लोणी काळभोर, पुणे जिल्हा, महाराष्ट्र ४१२२०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Calm temple pond reflections surrounded by emerald farmland.",
+        "titleMr": "जुलै ते फेब्रुवारी (सकाळी ७:०० ते १०:३०)",
+        "subtitleEn": "07:00 AM - 05:00 PM",
+        "subtitleMr": "सकाळी ७:०० ते संध्याकाळी ५:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Ramdara Temple — Tranquil Lakeside Shiva Sanctuary”",
+        "quoteMr": "“रामदरा मंदिर • शांत तलावाकाठचे शिवधाम”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Ramdara Temple (Loni Kalbhor) • Explore Pune",
+        "titleMr": "रामदरा मंदिर (लोणी काळभोर) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Ramdara Temple (Loni Kalbhor).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "neelkantheshwar-temple-panshet": {
+    "placeId": "neelkantheshwar-temple-panshet",
+    "slug": "neelkantheshwar-temple-panshet",
+    "placeName": "Neelkantheshwar Temple (Panshet)",
+    "placeNameMr": "नीलकंठेश्वर मंदिर (पानशेत)",
+    "category": "temples",
+    "templateTitle": "Neelkantheshwar — Hilltop Sculptures Over Panshet",
+    "templateTitleMr": "नीलकंठेश्वर • पानशेतच्या कुशीतील टेकडीवरील मंदिर",
+    "conceptTaglineEn": "Perched atop a scenic hill overlooking the Khadakwasla and Panshet backwaters near Kondhur (~45 km southwest of Pune), Neelkantheshwar Temple is reached via a 1.",
+    "conceptTaglineMr": "पानशेत आणि खडकवासला धरणाच्या बॅकवॉटरजवळ कोंढूर टेकडीवर वसलेले नीलकंठेश्वर मंदिर १.",
+    "subtitle": "Near Kondhur / Jambhali Village, Panshet Road, Haveli Taluka, Pune District 411025",
+    "elevationOrEra": "Kondhur Hilltop Shrine, Panshet",
+    "visualMood": "1.5 km ridge walk leading to panoramic backwaters and colorful shrines.",
+    "palette": {
+      "primary": "#0284c7",
+      "secondary": "#0f172a",
+      "accent": "#38bdf8",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Neelkantheshwar Temple (Panshet) Pune Reel",
+        "youtubeQuery": "Neelkantheshwar Temple (Panshet) Pune Guide",
+        "recommendedSoundName": "Panshet Ridge • Acoustic Devotional"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Neelkantheshwar",
+        "titleMr": "नीलकंठेश्वर",
+        "subtitleEn": "Kondhur Hilltop Shrine, Panshet",
+        "subtitleMr": "कोंढूर / जांभळी गावाजवळ, पानशेत रस्ता, हवेली तालुका, पुणे जिल्हा ४११०२५",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Near Kondhur / Jambhali Village, Panshet Road, Haveli Taluka, Pune District 411025",
+        "subtitleMr": "कोंढूर / जांभळी गावाजवळ, पानशेत रस्ता, हवेली तालुका, पुणे जिल्हा ४११०२५",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "1.5 km ridge walk leading to panoramic backwaters and colorful shrines.",
+        "titleMr": "जुलै ते फेब्रुवारी (३०-४५ मिनिटांच्या चढणीसाठी दिवसाची वेळ योग्य)",
+        "subtitleEn": "09:00 AM - 06:00 PM (Daylight trekking hours recommended)",
+        "subtitleMr": "सकाळी ९:०० ते संध्याकाळी ६:०० (ट्रेकसाठी दिवसाची वेळ योग्य)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Neelkantheshwar — Hilltop Sculptures Over Panshet”",
+        "quoteMr": "“नीलकंठेश्वर • पानशेतच्या कुशीतील टेकडीवरील मंदिर”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Neelkantheshwar Temple (Panshet) • Explore Pune",
+        "titleMr": "नीलकंठेश्वर मंदिर (पानशेत) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Neelkantheshwar Temple (Panshet).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "sant-sopandev-samadhi-saswad": {
+    "placeId": "sant-sopandev-samadhi-saswad",
+    "slug": "sant-sopandev-samadhi-saswad",
+    "placeName": "Sant Sopandev Samadhi & Sangameshwar Temple",
+    "placeNameMr": "संत सोपानदेव समाधी आणि संगमेश्वर मंदिर (सासवड)",
+    "category": "temples",
+    "templateTitle": "Sant Sopandev Samadhi — Sacred Karha Sangam in Saswad",
+    "templateTitleMr": "संत सोपानदेव समाधी • सासवडची पावन वारी भूमी",
+    "conceptTaglineEn": "Located at the confluence of the Karha and Chambli rivers in Saswad (Purandar taluka, ~33 km southeast of Pune), this sacred Warkari shrine preserves the Sanjeevan Samadhi of Sant Sopandev, younger brother of Sant Dnyaneshwar Maharaj, alongside Peshwa-era stone architecture.",
+    "conceptTaglineMr": "सासवड येथे कऱ्हा आणि चांबळी नद्यांच्या संगमावर संत ज्ञानेश्वर महाराजांचे बंधू संत सोपानदेव यांची संजीवन समाधी आहे.",
+    "subtitle": "Karha-Chambli Sangam, Saswad, Purandar Taluka, Pune District, Maharashtra 412301",
+    "elevationOrEra": "13th-Century Warkari Heritage (Saswad)",
+    "visualMood": "Black-stone Peshwa mandap echoes along the Karha-Chambli sangam.",
+    "palette": {
+      "primary": "#b45309",
+      "secondary": "#1c1917",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Sant Sopandev Samadhi & Sangameshwar Temple Pune Reel",
+        "youtubeQuery": "Sant Sopandev Samadhi & Sangameshwar Temple Pune Guide",
+        "recommendedSoundName": "Warkari Tal-Mridang • Saswad Bhajan"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Sant Sopandev Samadhi",
+        "titleMr": "संत सोपानदेव समाधी",
+        "subtitleEn": "13th-Century Warkari Heritage (Saswad)",
+        "subtitleMr": "कऱ्हा-चांबळी संगम, सासवड, पुरंदर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२३०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Karha-Chambli Sangam, Saswad, Purandar Taluka, Pune District, Maharashtra 412301",
+        "subtitleMr": "कऱ्हा-चांबळी संगम, सासवड, पुरंदर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२३०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Black-stone Peshwa mandap echoes along the Karha-Chambli sangam.",
+        "titleMr": "वर्षभर; आषाढी पालखी सोहळा आणि एकादशी",
+        "subtitleEn": "06:00 AM - 09:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते रात्री ९:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Sant Sopandev Samadhi — Sacred Karha Sangam in Saswad”",
+        "quoteMr": "“संत सोपानदेव समाधी • सासवडची पावन वारी भूमी”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Sant Sopandev Samadhi & Sangameshwar Temple • Explore Pune",
+        "titleMr": "संत सोपानदेव समाधी आणि संगमेश्वर मंदिर (सासवड) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Sant Sopandev Samadhi & Sangameshwar Temple.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "chakan-fort-sangram-durg": {
+    "placeId": "chakan-fort-sangram-durg",
+    "slug": "chakan-fort-sangram-durg",
+    "placeName": "Chakan Fort (Sangram Durg)",
+    "placeNameMr": "चाकण किल्ला (संग्रामदुर्ग)",
+    "category": "forts",
+    "templateTitle": "Chakan Fort (Sangram Durg) — 56 Days of Maratha Valor",
+    "templateTitleMr": "चाकण किल्ला (संग्रामदुर्ग) • फिरंगोजी नरसाळांचे शौर्य",
+    "conceptTaglineEn": "Renamed Sangram Durg by Chhatrapati Shivaji Maharaj in 1647, Chakan Fort in Khed taluka (~32 km north of Pune) is a rare Maratha land fort (Bhuikot) famed for Killedar Firangoji Narsala’s heroic 56-day defense with 320 warriors against Shaista Khan’s 20,000-strong Mughal army in 1660.",
+    "conceptTaglineMr": "पुण्याच्या उत्तरेस खेड तालुक्यातील चाकण येथे असलेला संग्रामदुर्ग हा दुर्मीळ भुईकोट किल्ला आहे.",
+    "subtitle": "Manik Chowk, Chakan, Khed Taluka, Pune District, Maharashtra 410501",
+    "elevationOrEra": "1647 Maratha Bhuikot Fort",
+    "visualMood": "15-foot stone moat and weathered bastions of Firangoji Narsala.",
+    "palette": {
+      "primary": "#b91c1c",
+      "secondary": "#1c1917",
+      "accent": "#fb923c",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Chakan Fort (Sangram Durg) Pune Reel",
+        "youtubeQuery": "Chakan Fort (Sangram Durg) Pune Guide",
+        "recommendedSoundName": "Sangram Durg Powada • Heroic Dhol"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Chakan Fort (Sangram Durg)",
+        "titleMr": "चाकण किल्ला (संग्रामदुर्ग)",
+        "subtitleEn": "1647 Maratha Bhuikot Fort",
+        "subtitleMr": "माणिक चौक, चाकण, खेड तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Manik Chowk, Chakan, Khed Taluka, Pune District, Maharashtra 410501",
+        "subtitleMr": "माणिक चौक, चाकण, खेड तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "15-foot stone moat and weathered bastions of Firangoji Narsala.",
+        "titleMr": "ऑक्टोबर ते फेब्रुवारी (सकाळ किंवा संध्याकाळ)",
+        "subtitleEn": "09:00 AM - 06:00 PM (Daylight hours recommended)",
+        "subtitleMr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Chakan Fort (Sangram Durg) — 56 Days of Maratha Valor”",
+        "quoteMr": "“चाकण किल्ला (संग्रामदुर्ग) • फिरंगोजी नरसाळांचे शौर्य”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Chakan Fort (Sangram Durg) • Explore Pune",
+        "titleMr": "चाकण किल्ला (संग्रामदुर्ग) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Chakan Fort (Sangram Durg).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "vadhu-budruk-sambhaji-samadhi": {
+    "placeId": "vadhu-budruk-sambhaji-samadhi",
+    "slug": "vadhu-budruk-sambhaji-samadhi",
+    "placeName": "Vadhu Budruk (Sambhaji Maharaj Samadhi)",
+    "placeNameMr": "वढू बुद्रुक (छत्रपती संभाजी महाराज समाधी)",
+    "category": "heritage",
+    "templateTitle": "Vadhu Budruk — Sacred Samadhi of Chhatrapati Sambhaji",
+    "templateTitleMr": "वढू बुद्रुक • धर्मवीर छत्रपती संभाजी महाराज समाधी",
+    "conceptTaglineEn": "Situated in Shirur taluka ~29 km northeast of Pune near the Bhima River, Vadhu Budruk holds the Samadhi of Dharmaveer Chhatrapati Sambhaji Maharaj, where his final rites were performed by loyal local villagers in March 1689.",
+    "conceptTaglineMr": "पुण्याच्या ईशान्येस शिरूर तालुक्यातील वढू बुद्रुक येथे धर्मवीर छत्रपती संभाजी महाराजांचे समाधीस्थळ आहे.",
+    "subtitle": "Vadhu Budruk, Shirur Taluka, Pune District, Maharashtra 412216",
+    "elevationOrEra": "1689 Maratha Legacy, Shirur",
+    "visualMood": "Solemn saffron flags and stone samadhi beside the Bhima river.",
+    "palette": {
+      "primary": "#c2410c",
+      "secondary": "#0f172a",
+      "accent": "#f59e0b",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Vadhu Budruk (Sambhaji Maharaj Samadhi) Pune Reel",
+        "youtubeQuery": "Vadhu Budruk (Sambhaji Maharaj Samadhi) Pune Guide",
+        "recommendedSoundName": "Dharmaveer Tribute • Tutari & Strings"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Vadhu Budruk",
+        "titleMr": "वढू बुद्रुक",
+        "subtitleEn": "1689 Maratha Legacy, Shirur",
+        "subtitleMr": "वढू बुद्रुक, शिरूर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Vadhu Budruk, Shirur Taluka, Pune District, Maharashtra 412216",
+        "subtitleMr": "वढू बुद्रुक, शिरूर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Solemn saffron flags and stone samadhi beside the Bhima river.",
+        "titleMr": "ऑक्टोबर ते मार्च आणि फाल्गुन अमावास्या पुण्यतिथी",
+        "subtitleEn": "06:00 AM - 08:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते रात्री ८:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Vadhu Budruk — Sacred Samadhi of Chhatrapati Sambhaji”",
+        "quoteMr": "“वढू बुद्रुक • धर्मवीर छत्रपती संभाजी महाराज समाधी”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Vadhu Budruk (Sambhaji Maharaj Samadhi) • Explore Pune",
+        "titleMr": "वढू बुद्रुक (छत्रपती संभाजी महाराज समाधी) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Vadhu Budruk (Sambhaji Maharaj Samadhi).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "koregaon-bhima-vijay-stambh": {
+    "placeId": "koregaon-bhima-vijay-stambh",
+    "slug": "koregaon-bhima-vijay-stambh",
+    "placeName": "Koregaon Bhima Vijay Stambh (Perne)",
+    "placeNameMr": "कोरेगाव भीमा विजय स्तंभ (पेरणे)",
+    "category": "heritage",
+    "templateTitle": "Koregaon Bhima Vijay Stambh — Monument of Dignity",
+    "templateTitleMr": "कोरेगाव भीमा विजय स्तंभ • शौर्य आणि स्वाभिमानाचे प्रतीक",
+    "conceptTaglineEn": "Located at Perne along the Pune–Ahilyanagar highway (~30 km northeast of Pune), the Vijay Stambh (Victory Pillar) is an 1821 stone obelisk commemorating the 1818 Battle of Koregaon Bhima, visited by Dr.",
+    "conceptTaglineMr": "पुणे-अहिल्यानगर महामार्गावर पेरणे येथे १८२१ मध्ये उभारलेला कोरेगाव भीमा विजय स्तंभ १ जानेवारी १८१८ च्या लढाईचे स्मरण करतो.",
+    "subtitle": "Perne Phata, near Koregaon Bhima, Haveli Taluka, Pune District 412216",
+    "elevationOrEra": "Erected 1821 (Perne, Pune)",
+    "visualMood": "Tall stone victory obelisk standing proud along the Ahilyanagar road.",
+    "palette": {
+      "primary": "#1d4ed8",
+      "secondary": "#0f172a",
+      "accent": "#93c5fd",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Koregaon Bhima Vijay Stambh (Perne) Pune Reel",
+        "youtubeQuery": "Koregaon Bhima Vijay Stambh (Perne) Pune Guide",
+        "recommendedSoundName": "Perne Obelisk • Dignified Instrumental"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Koregaon Bhima Vijay Stambh",
+        "titleMr": "कोरेगाव भीमा विजय स्तंभ",
+        "subtitleEn": "Erected 1821 (Perne, Pune)",
+        "subtitleMr": "पेरणे फाटा, कोरेगाव भीमा जवळ, हवेली तालुका, पुणे जिल्हा ४१२२१६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Perne Phata, near Koregaon Bhima, Haveli Taluka, Pune District 412216",
+        "subtitleMr": "पेरणे फाटा, कोरेगाव भीमा जवळ, हवेली तालुका, पुणे जिल्हा ४१२२१६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Tall stone victory obelisk standing proud along the Ahilyanagar road.",
+        "titleMr": "सकाळ ते दुपार (१ जानेवारी रोजी मोठ्या संख्येने अनुयायी येतात व वाहतूक बदल असतात)",
+        "subtitleEn": "Open 24 hours (Daylight hours recommended)",
+        "subtitleMr": "२४ तास खुले (दिवसा भेट देणे योग्य)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Koregaon Bhima Vijay Stambh — Monument of Dignity”",
+        "quoteMr": "“कोरेगाव भीमा विजय स्तंभ • शौर्य आणि स्वाभिमानाचे प्रतीक”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Koregaon Bhima Vijay Stambh (Perne) • Explore Pune",
+        "titleMr": "कोरेगाव भीमा विजय स्तंभ (पेरणे) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Koregaon Bhima Vijay Stambh (Perne).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "temghar-dam-mulshi": {
+    "placeId": "temghar-dam-mulshi",
+    "slug": "temghar-dam-mulshi",
+    "placeName": "Temghar Dam (Mulshi)",
+    "placeNameMr": "टेमघर धरण (मुळशी)",
+    "category": "nature",
+    "templateTitle": "Temghar Dam — Misty Mutha Reservoir on Lavasa Road",
+    "templateTitleMr": "टेमघर धरण • मुळशीतील धुक्याचा जलाशय",
+    "conceptTaglineEn": "Built across the Mutha River in Mulshi taluka along the scenic Pune–Lavasa corridor (~40 km west of Pune), Temghar Dam is a 42.",
+    "conceptTaglineMr": "मुळशी तालुक्यात मुठा नदीवर पुणे-लवासा मार्गावर वसलेले टेमघर धरण २०००-२००१ मध्ये पूर्ण झाले.",
+    "subtitle": "Temghar, Lavasa Road, Mulshi Taluka, Pune District, Maharashtra 412108",
+    "elevationOrEra": "Built 2000–2001 (Mulshi Taluka)",
+    "visualMood": "Monsoon clouds sweeping across the 42.5m Mutha valley dam.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#064e3b",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Temghar Dam (Mulshi) Pune Reel",
+        "youtubeQuery": "Temghar Dam (Mulshi) Pune Guide",
+        "recommendedSoundName": "Mulshi Mist • Rain & Acoustic Guitar"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Temghar Dam",
+        "titleMr": "टेमघर धरण",
+        "subtitleEn": "Built 2000–2001 (Mulshi Taluka)",
+        "subtitleMr": "टेमघर, लवासा रस्ता, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४१२१०८",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Temghar, Lavasa Road, Mulshi Taluka, Pune District, Maharashtra 412108",
+        "subtitleMr": "टेमघर, लवासा रस्ता, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४१२१०८",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Monsoon clouds sweeping across the 42.5m Mutha valley dam.",
+        "titleMr": "जुलै ते जानेवारी (पावसाळा आणि हिवाळा)",
+        "subtitleEn": "06:00 AM - 06:00 PM (Daylight viewpoint hours)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Temghar Dam — Misty Mutha Reservoir on Lavasa Road”",
+        "quoteMr": "“टेमघर धरण • मुळशीतील धुक्याचा जलाशय”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Temghar Dam (Mulshi) • Explore Pune",
+        "titleMr": "टेमघर धरण (मुळशी) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Temghar Dam (Mulshi).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "dimbhe-dam-ambegaon": {
+    "placeId": "dimbhe-dam-ambegaon",
+    "slug": "dimbhe-dam-ambegaon",
+    "placeName": "Dimbhe Dam (Ambegaon)",
+    "placeNameMr": "डिंभे धरण (आंबेगाव)",
+    "category": "nature",
+    "templateTitle": "Dimbhe Dam — Ghod River Gateway to Bhimashankar",
+    "templateTitleMr": "डिंभे धरण • आंबेगावमधील निसर्गरम्य जलाशय",
+    "conceptTaglineEn": "Constructed across the Ghod River in Ambegaon taluka en route to Bhimashankar (~95 km north of Pune), Dimbhe Dam is a major 67-meter-high gravity dam completed in 1992–93 as part of the Kukadi Irrigation Project, framed by forested Western Ghats foothills.",
+    "conceptTaglineMr": "आंबेगाव तालुक्यात घोड नदीवर भीमाशंकर मार्गावर असलेले डिंभे धरण १९९२-९३ मध्ये कुकडी प्रकल्पांतर्गत बांधण्यात आले.",
+    "subtitle": "Dimbhe, Ambegaon Taluka, Pune District, Maharashtra 410509",
+    "elevationOrEra": "Built 1992–93 (Ambegaon Taluka)",
+    "visualMood": "Vast green-rimmed Ghod valley waters beneath Western Ghats peaks.",
+    "palette": {
+      "primary": "#0d9488",
+      "secondary": "#0f172a",
+      "accent": "#5eead4",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Dimbhe Dam (Ambegaon) Pune Reel",
+        "youtubeQuery": "Dimbhe Dam (Ambegaon) Pune Guide",
+        "recommendedSoundName": "Ambegaon Valley • Calm Nature Synth"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Dimbhe Dam",
+        "titleMr": "डिंभे धरण",
+        "subtitleEn": "Built 1992–93 (Ambegaon Taluka)",
+        "subtitleMr": "डिंभे, आंबेगाव तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०९",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Dimbhe, Ambegaon Taluka, Pune District, Maharashtra 410509",
+        "subtitleMr": "डिंभे, आंबेगाव तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०९",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Vast green-rimmed Ghod valley waters beneath Western Ghats peaks.",
+        "titleMr": "जुलै ते फेब्रुवारी (भीमाशंकर सहलीसोबत पाहण्याजोगे)",
+        "subtitleEn": "06:00 AM - 06:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Dimbhe Dam — Ghod River Gateway to Bhimashankar”",
+        "quoteMr": "“डिंभे धरण • आंबेगावमधील निसर्गरम्य जलाशय”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Dimbhe Dam (Ambegaon) • Explore Pune",
+        "titleMr": "डिंभे धरण (आंबेगाव) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Dimbhe Dam (Ambegaon).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "kamala-nehru-park-pune": {
+    "placeId": "kamala-nehru-park-pune",
+    "slug": "kamala-nehru-park-pune",
+    "placeName": "Kamala Nehru Park (Erandwane)",
+    "placeNameMr": "कमला नेहरू उद्यान (एरंडवणे)",
+    "category": "parks",
+    "templateTitle": "Kamala Nehru Park — Erandwane’s Canopy & Marut Jet",
+    "templateTitleMr": "कमला नेहरू उद्यान • एरंडवण्यातील हरित विसावा",
+    "conceptTaglineEn": "Located off Bhandarkar Road in Erandwane, Kamala Nehru Park is a beloved Pune Municipal Corporation (PMC) neighborhood park known for its shaded jogging paths, bonsai garden, children’s play zone, and a retired HAL HF-24 Marut fighter aircraft on display.",
+    "conceptTaglineMr": "एरंडवणे येथील भांडारकर रोडजवळ असलेले कमला नेहरू उद्यान हे पुणे मनपाचे प्रसिद्ध उद्यान आहे.",
+    "subtitle": "Dr. Ketkar Road, near Bhandarkar Road, Erandwane, Pune, Maharashtra 411004",
+    "elevationOrEra": "PMC Heritage Park, Erandwane",
+    "visualMood": "Shaded morning walking tracks, bonsai trees, and the HF-24 Marut jet.",
+    "palette": {
+      "primary": "#16a34a",
+      "secondary": "#14532d",
+      "accent": "#86efac",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Kamala Nehru Park (Erandwane) Pune Reel",
+        "youtubeQuery": "Kamala Nehru Park (Erandwane) Pune Guide",
+        "recommendedSoundName": "Erandwane Morning • Birdsong & Lo-Fi"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Kamala Nehru Park",
+        "titleMr": "कमला नेहरू उद्यान",
+        "subtitleEn": "PMC Heritage Park, Erandwane",
+        "subtitleMr": "डॉ. केतकर रोड, भांडारकर रोडजवळ, एरंडवणे, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Dr. Ketkar Road, near Bhandarkar Road, Erandwane, Pune, Maharashtra 411004",
+        "subtitleMr": "डॉ. केतकर रोड, भांडारकर रोडजवळ, एरंडवणे, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Shaded morning walking tracks, bonsai trees, and the HF-24 Marut jet.",
+        "titleMr": "सकाळी ६:०० ते १०:०० किंवा संध्याकाळी ४:३० ते ८:००",
+        "subtitleEn": "06:00 AM - 11:00 AM & 04:00 PM - 08:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते ११:०० आणि संध्याकाळी ४:०० ते रात्री ८:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Kamala Nehru Park — Erandwane’s Canopy & Marut Jet”",
+        "quoteMr": "“कमला नेहरू उद्यान • एरंडवण्यातील हरित विसावा”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Kamala Nehru Park (Erandwane) • Explore Pune",
+        "titleMr": "कमला नेहरू उद्यान (एरंडवणे) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Kamala Nehru Park (Erandwane).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "baner-pashan-biodiversity-park": {
+    "placeId": "baner-pashan-biodiversity-park",
+    "slug": "baner-pashan-biodiversity-park",
+    "placeName": "Baner-Pashan Biodiversity Park (Baner Tekdi)",
+    "placeNameMr": "बाणेर-पाषाण जैवविविधता उद्यान (बाणेर टेकडी)",
+    "category": "parks",
+    "templateTitle": "Baner Tekdi — Western Pune’s Green Ridge Trail",
+    "templateTitleMr": "बाणेर टेकडी • पश्चिम पुण्याचा हिरवा माथा",
+    "conceptTaglineEn": "Separating Baner and Pashan in western Pune, Baner-Pashan Biodiversity Park is a green urban hillock (tekdi) featuring easy ridge walking trails, native plantation zones, birdwatching spots, and a hilltop temple overlooking the city.",
+    "conceptTaglineMr": "बाणेर आणि पाषाण दरम्यान पसरलेली बाणेर टेकडी हे पश्चिम पुण्यातील प्रमुख जैवविविधता उद्यान आहे.",
+    "subtitle": "Pashan Hill Trail, Baner-Pashan Link, Pune, Maharashtra 411021",
+    "elevationOrEra": "Baner-Pashan Biodiversity Park",
+    "visualMood": "Breezy sunrise ridge trails overlooking Pune’s western skyline.",
+    "palette": {
+      "primary": "#15803d",
+      "secondary": "#0f172a",
+      "accent": "#4ade80",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Baner-Pashan Biodiversity Park (Baner Tekdi) Pune Reel",
+        "youtubeQuery": "Baner-Pashan Biodiversity Park (Baner Tekdi) Pune Guide",
+        "recommendedSoundName": "Tekdi Sunrise • Crisp Acoustic Breeze"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Baner Tekdi",
+        "titleMr": "बाणेर टेकडी",
+        "subtitleEn": "Baner-Pashan Biodiversity Park",
+        "subtitleMr": "पाषाण हिल ट्रेल, बाणेर-पाषाण परिसर, पुणे, महाराष्ट्र ४११०२१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Pashan Hill Trail, Baner-Pashan Link, Pune, Maharashtra 411021",
+        "subtitleMr": "पाषाण हिल ट्रेल, बाणेर-पाषाण परिसर, पुणे, महाराष्ट्र ४११०२१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Breezy sunrise ridge trails overlooking Pune’s western skyline.",
+        "titleMr": "सकाळी ५:४५ ते ८:३० किंवा सूर्यास्ताची वेळ",
+        "subtitleEn": "05:30 AM - 06:30 PM",
+        "subtitleMr": "सकाळी ५:३० ते संध्याकाळी ६:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Baner Tekdi — Western Pune’s Green Ridge Trail”",
+        "quoteMr": "“बाणेर टेकडी • पश्चिम पुण्याचा हिरवा माथा”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Baner-Pashan Biodiversity Park (Baner Tekdi) • Explore Pune",
+        "titleMr": "बाणेर-पाषाण जैवविविधता उद्यान (बाणेर टेकडी) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Baner-Pashan Biodiversity Park (Baner Tekdi).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "vaishali-restaurant-fc-road": {
+    "placeId": "vaishali-restaurant-fc-road",
+    "slug": "vaishali-restaurant-fc-road",
+    "placeName": "Vaishali Restaurant (FC Road)",
+    "placeNameMr": "वैशाली रेस्टॉरंट (एफसी रोड)",
+    "category": "food",
+    "templateTitle": "Vaishali FC Road — Pune’s 1954 Dosa & Campus Legend",
+    "templateTitleMr": "वैशाली एफसी रोड • १९५४ पासूनचा पुणेरी अड्डा",
+    "conceptTaglineEn": "Founded in 1954 by Jagannath B.",
+    "conceptTaglineMr": "१९५४ मध्ये फर्ग्युसन कॉलेजसमोर एफसी रोडवर सुरू झालेले वैशाली रेस्टॉरंट हे पुण्याच्या विद्यार्थी आणि सांस्कृतिक जीवनाचा अविभाज्य भाग आहे.",
+    "subtitle": "Survey No. 917/22, Opp. Fergusson College, FC Road, Shivajinagar, Pune 411004",
+    "elevationOrEra": "Established 1954 (FC Road)",
+    "visualMood": "Sizzling Mysore Masala Dosa, filter coffee, and lively college chatter.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Vaishali Restaurant (FC Road) Pune Reel",
+        "youtubeQuery": "Vaishali Restaurant (FC Road) Pune Guide",
+        "recommendedSoundName": "FC Road Buzz • Upbeat Indie Acoustic"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Vaishali FC Road",
+        "titleMr": "वैशाली एफसी रोड",
+        "subtitleEn": "Established 1954 (FC Road)",
+        "subtitleMr": "फर्ग्युसन कॉलेजसमोर, एफसी रोड, शिवाजीनगर, पुणे ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Survey No. 917/22, Opp. Fergusson College, FC Road, Shivajinagar, Pune 411004",
+        "subtitleMr": "फर्ग्युसन कॉलेजसमोर, एफसी रोड, शिवाजीनगर, पुणे ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Sizzling Mysore Masala Dosa, filter coffee, and lively college chatter.",
+        "titleMr": "सकाळचा नाश्ता (७:३० ते १०:३०) किंवा संध्याकाळचा स्नॅक्स",
+        "subtitleEn": "07:00 AM - 11:30 PM",
+        "subtitleMr": "सकाळी ७:०० ते रात्री ११:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Vaishali FC Road — Pune’s 1954 Dosa & Campus Legend”",
+        "quoteMr": "“वैशाली एफसी रोड • १९५४ पासूनचा पुणेरी अड्डा”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Vaishali Restaurant (FC Road) • Explore Pune",
+        "titleMr": "वैशाली रेस्टॉरंट (एफसी रोड) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Vaishali Restaurant (FC Road).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "vohuman-cafe-pune": {
+    "placeId": "vohuman-cafe-pune",
+    "slug": "vohuman-cafe-pune",
+    "placeName": "Vohuman Cafe",
+    "placeNameMr": "वोहुमन कॅफे (ढोले पाटील रोड)",
+    "category": "food",
+    "templateTitle": "Vohuman Cafe — 1978 Irani Breakfast & Cheese Omelette",
+    "templateTitleMr": "वोहुमन कॅफे • १९७८ पासूनचा प्रसिद्ध इराणी नाश्ता",
+    "conceptTaglineEn": "Started on August 15, 1978 by Hormuz Irani near Ruby Hall Clinic off Dhole Patil Road, Vohuman Cafe is an iconic Pune morning-breakfast institution celebrated for its cheese omelette, bun maska, Irani chai, and warm hospitality.",
+    "conceptTaglineMr": "१५ ऑगस्ट १९७८ रोजी होर्मुझ इराणी यांनी ढोले पाटील रोड परिसरात सुरू केलेले वोहुमन कॅफे पुण्यातील प्रसिद्ध सकाळच्या नाश्त्याचे ठिकाण आहे.",
+    "subtitle": "Millenium Star, Chhatrapati Shahu Maharaj Road (Dhole Patil Road), Sangamvadi, Pune 411001",
+    "elevationOrEra": "Established 1978 (Dhole Patil Road)",
+    "visualMood": "Fluffy cheese omelette, warm bun maska, and strong morning Irani chai.",
+    "palette": {
+      "primary": "#9a3412",
+      "secondary": "#1c1917",
+      "accent": "#fdba74",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Vohuman Cafe Pune Reel",
+        "youtubeQuery": "Vohuman Cafe Pune Guide",
+        "recommendedSoundName": "Sangamvadi Dawn • Warm Retro Cafe"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Vohuman Cafe",
+        "titleMr": "वोहुमन कॅफे",
+        "subtitleEn": "Established 1978 (Dhole Patil Road)",
+        "subtitleMr": "मिलेनियम स्टार, छत्रपती शाहू महाराज रोड (ढोले पाटील रोड), संगमवाडी, पुणे ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & History",
+        "titleMr": "प्रमाणित माहिती आणि इतिहास",
+        "subtitleEn": "Millenium Star, Chhatrapati Shahu Maharaj Road (Dhole Patil Road), Sangamvadi, Pune 411001",
+        "subtitleMr": "मिलेनियम स्टार, छत्रपती शाहू महाराज रोड (ढोले पाटील रोड), संगमवाडी, पुणे ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Fluffy cheese omelette, warm bun maska, and strong morning Irani chai.",
+        "titleMr": "सकाळचा नाश्ता (६:३० ते १०:३०)",
+        "subtitleEn": "06:00 AM - 08:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते रात्री ८:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Authentic Pune District Discovery",
+        "titleMr": "पुणे जिल्ह्यातील अस्सल अनुभव",
+        "quoteEn": "“Vohuman Cafe — 1978 Irani Breakfast & Cheese Omelette”",
+        "quoteMr": "“वोहुमन कॅफे • १९७८ पासूनचा प्रसिद्ध इराणी नाश्ता”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Vohuman Cafe • Explore Pune",
+        "titleMr": "वोहुमन कॅफे (ढोले पाटील रोड) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Vohuman Cafe.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "shivsrushti-ambegaon-pune": {
+    "placeId": "shivsrushti-ambegaon-pune",
+    "slug": "shivsrushti-ambegaon-pune",
+    "placeName": "Shivsrushti Historical Theme Park",
+    "placeNameMr": "शिवसृष्टी ऐतिहासिक थीम पार्क (आंबेगाव बुद्रुक)",
+    "category": "museums",
+    "templateTitle": "Shivsrushti — Grand Historical Saga of Chhatrapati Shivaji Maharaj",
+    "templateTitleMr": "शिवसृष्टी • छत्रपती शिवाजी महाराजांचे भव्य ऐतिहासिक दालन",
+    "conceptTaglineEn": "Located at Ambegaon Budruk off the Katraj-Pune Bypass, Shivsrushti is a grand historical theme park conceptualized by Padma Vibhushan Shivshahir Babasaheb Purandare, showcasing the life and era of Chhatrapati Shivaji Maharaj through immersive galleries like Sarkarwada, Durg Vaibhav, and Ranangan.",
+    "conceptTaglineMr": "आंबेगाव बुद्रुक येथे कात्रज-पुणे बायपासजवळ वसलेली शिवसृष्टी ही शिवशाहीर बाबासाहेब पुरंदरे यांच्या संकल्पनेतून साकारलेली भव्य ऐतिहासिक थीम पार्क आहे.",
+    "subtitle": "Bhintade Nagar, Janaki Nagar, Ambegaon Budruk, Katraj-Pune Bypass, Pune 411046",
+    "elevationOrEra": "Ambegaon Budruk Heritage Theme Park",
+    "visualMood": "Monumental Maratha fort facades, Sarkarwada galleries, and heroic 3D storytelling.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#1c1917",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Shivsrushti Historical Theme Park Pune Reel",
+        "youtubeQuery": "Shivsrushti Historical Theme Park Pune Guide",
+        "recommendedSoundName": "Shivgarjana • Heroic Maratha Anthem"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Shivsrushti",
+        "titleMr": "शिवसृष्टी",
+        "subtitleEn": "Ambegaon Budruk Heritage Theme Park",
+        "subtitleMr": "भिंतडे नगर, जानकी नगर, आंबेगाव बुद्रुक, कात्रज-पुणे बायपास, पुणे ४११०४६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Bhintade Nagar, Janaki Nagar, Ambegaon Budruk, Katraj-Pune Bypass, Pune 411046",
+        "subtitleMr": "भिंतडे नगर, जानकी नगर, आंबेगाव बुद्रुक, कात्रज-पुणे बायपास, पुणे ४११०४६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Monumental Maratha fort facades, Sarkarwada galleries, and heroic 3D storytelling.",
+        "titleMr": "सकाळी ९:३० ते दुपारी १:३० (संपूर्ण पाहण्यासाठी ३-४ तास लागतात)",
+        "subtitleEn": "09:30 AM - 05:00 PM (Online pre-booking required)",
+        "subtitleMr": "सकाळी ९:३० ते संध्याकाळी ५:०० (ऑनलाइन आगाऊ बुकिंग आवश्यक)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Shivsrushti — Grand Historical Saga of Chhatrapati Shivaji Maharaj”",
+        "quoteMr": "“शिवसृष्टी • छत्रपती शिवाजी महाराजांचे भव्य ऐतिहासिक दालन”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Shivsrushti Historical Theme Park • Explore Pune",
+        "titleMr": "शिवसृष्टी ऐतिहासिक थीम पार्क (आंबेगाव बुद्रुक) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Shivsrushti Historical Theme Park.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "mahalaxmi-temple-sarasbaug": {
+    "placeId": "mahalaxmi-temple-sarasbaug",
+    "slug": "mahalaxmi-temple-sarasbaug",
+    "placeName": "Mahalaxmi Mandir (Sarasbaug)",
+    "placeNameMr": "महालक्ष्मी मंदिर (सारसबाग)",
+    "category": "temples",
+    "templateTitle": "Mahalaxmi Mandir — White Marble Shakti Shrine at Sarasbaug",
+    "templateTitleMr": "महालक्ष्मी मंदिर सारसबाग • संगमरवरी शक्तीपीठ",
+    "conceptTaglineEn": "Standing opposite Sarasbaug near Swargate, Shri Mahalaxmi Mandir is a pristine white-marble temple sculpted in Dravidian-influenced style, enshrining 6-foot marble idols of Goddess Maha Saraswati, Goddess Mahalaxmi, and Goddess Mahakali.",
+    "conceptTaglineMr": "स्वारगेटजवळ सारसबागेसमोर वसलेले श्री महालक्ष्मी मंदिर हे पांढऱ्या संगमरवरातील भव्य मंदिर आहे.",
+    "subtitle": "Plot No. 38/B, Opp. Sarasbaug, Dadawadi, Shukrawar Peth, Pune 411002",
+    "elevationOrEra": "Swargate Spiritual Landmark",
+    "visualMood": "Glowing white marble pillars enshrining Maha Saraswati, Mahalaxmi, and Mahakali.",
+    "palette": {
+      "primary": "#be123c",
+      "secondary": "#1e1b4b",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Mahalaxmi Mandir (Sarasbaug) Pune Reel",
+        "youtubeQuery": "Mahalaxmi Mandir (Sarasbaug) Pune Guide",
+        "recommendedSoundName": "Mahalaxmi Aarti • Serene Temple Bells"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Mahalaxmi Mandir",
+        "titleMr": "महालक्ष्मी मंदिर सारसबाग",
+        "subtitleEn": "Swargate Spiritual Landmark",
+        "subtitleMr": "प्लॉट क्र. ३८/ब, सारसबागेसमोर, दादावाडी, शुक्रवार पेठ, पुणे ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Plot No. 38/B, Opp. Sarasbaug, Dadawadi, Shukrawar Peth, Pune 411002",
+        "subtitleMr": "प्लॉट क्र. ३८/ब, सारसबागेसमोर, दादावाडी, शुक्रवार पेठ, पुणे ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Glowing white marble pillars enshrining Maha Saraswati, Mahalaxmi, and Mahakali.",
+        "titleMr": "सकाळ-संध्याकाळची आरती (७:१५ वा.) आणि नवरात्रोत्सव",
+        "subtitleEn": "05:00 AM - 09:00 PM",
+        "subtitleMr": "सकाळी ५:०० ते रात्री ९:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Mahalaxmi Mandir — White Marble Shakti Shrine at Sarasbaug”",
+        "quoteMr": "“महालक्ष्मी मंदिर सारसबाग • संगमरवरी शक्तीपीठ”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Mahalaxmi Mandir (Sarasbaug) • Explore Pune",
+        "titleMr": "महालक्ष्मी मंदिर (सारसबाग) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Mahalaxmi Mandir (Sarasbaug).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "dashabhuja-ganpati-temple-pune": {
+    "placeId": "dashabhuja-ganpati-temple-pune",
+    "slug": "dashabhuja-ganpati-temple-pune",
+    "placeName": "Dashabhuja Ganpati Temple (Karve Road)",
+    "placeNameMr": "दशभुजा गणपती मंदिर (कर्वे रोड)",
+    "category": "temples",
+    "templateTitle": "Dashabhuja Ganpati — Rare Ten-Armed Dakshinavarta Shrine",
+    "templateTitleMr": "दशभुजा गणपती • पेशवेकालीन दक्षिणावर्ती गणेशस्थान",
+    "conceptTaglineEn": "Dating back to the 18th-century Peshwa era and managed by Shri Devdeveshwar Sansthan, Dashabhuja Ganpati Temple on Karve Road is revered for its rare ten-armed, right-trunked (Dakshinavarta) Ganesha idol.",
+    "conceptTaglineMr": "कर्वे रोडवर एरंडवण्यात असलेले पेशवेकालीन दशभुजा गणपती मंदिर हे श्री देवदेवेश्वर संस्थानमार्फत व्यवस्थापित केले जाते.",
+    "subtitle": "Karve Road, Pandurang Colony, Erandwane, Pune, Maharashtra 411004",
+    "elevationOrEra": "18th-Century Peshwa Era (Karve Road)",
+    "visualMood": "Quiet black-stone sanctum honoring the sacred ten-armed Ganesha.",
+    "palette": {
+      "primary": "#b45309",
+      "secondary": "#27272a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Dashabhuja Ganpati Temple (Karve Road) Pune Reel",
+        "youtubeQuery": "Dashabhuja Ganpati Temple (Karve Road) Pune Guide",
+        "recommendedSoundName": "Peshwa Ganesh • Morning Chants"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Dashabhuja Ganpati",
+        "titleMr": "दशभुजा गणपती",
+        "subtitleEn": "18th-Century Peshwa Era (Karve Road)",
+        "subtitleMr": "कर्वे रोड, पांडुरंग कॉलनी, एरंडवणे, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Karve Road, Pandurang Colony, Erandwane, Pune, Maharashtra 411004",
+        "subtitleMr": "कर्वे रोड, पांडुरंग कॉलनी, एरंडवणे, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Quiet black-stone sanctum honoring the sacred ten-armed Ganesha.",
+        "titleMr": "सकाळी ६:३० ते ११:०० किंवा संकष्टी चतुर्थी",
+        "subtitleEn": "06:00 AM - 09:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते रात्री ९:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Dashabhuja Ganpati — Rare Ten-Armed Dakshinavarta Shrine”",
+        "quoteMr": "“दशभुजा गणपती • पेशवेकालीन दक्षिणावर्ती गणेशस्थान”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Dashabhuja Ganpati Temple (Karve Road) • Explore Pune",
+        "titleMr": "दशभुजा गणपती मंदिर (कर्वे रोड) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Dashabhuja Ganpati Temple (Karve Road).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "nira-narsingpur-temple": {
+    "placeId": "nira-narsingpur-temple",
+    "slug": "nira-narsingpur-temple",
+    "placeName": "Shri Lakshmi Narasimha Temple (Nira Narsingpur)",
+    "placeNameMr": "श्री लक्ष्मी नरसिंह मंदिर (नीरा नरसिंगपूर)",
+    "category": "temples",
+    "templateTitle": "Nira Narsingpur — 1787 Peshwa Fortress Temple at Bhima-Nira Sangam",
+    "templateTitleMr": "नीरा नरसिंगपूर • भीमा-नीरा संगमावरील पेशवेकालीन मंदिर",
+    "conceptTaglineEn": "Situated at the southeastern tip of Pune district in Indapur taluka where the Nira and Bhima rivers meet, this grand Peshwa-era black-stone temple completed in 1787 houses two rare idols of Lord Narasimha (one sculpted in sand, one in black basalt).",
+    "conceptTaglineMr": "पुणे जिल्ह्याच्या आग्नेय टोकावर इंदापूर तालुक्यात नीरा आणि भीमा नद्यांच्या संगमावर वसलेले श्री लक्ष्मी नरसिंह मंदिर १७८७ मध्ये पेशवेकालीन शैलीत बांधले गेले.",
+    "subtitle": "Nira Narsingpur, Indapur Taluka, Pune District, Maharashtra 413211",
+    "elevationOrEra": "Completed 1787 (Indapur Taluka)",
+    "visualMood": "Fortified 33-step stone gateway overlooking the sacred river confluence.",
+    "palette": {
+      "primary": "#9a3412",
+      "secondary": "#1c1917",
+      "accent": "#fdba74",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Shri Lakshmi Narasimha Temple (Nira Narsingpur) Pune Reel",
+        "youtubeQuery": "Shri Lakshmi Narasimha Temple (Nira Narsingpur) Pune Guide",
+        "recommendedSoundName": "Nira Sangam • Classical Flute & Bells"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Nira Narsingpur",
+        "titleMr": "नीरा नरसिंगपूर",
+        "subtitleEn": "Completed 1787 (Indapur Taluka)",
+        "subtitleMr": "नीरा नरसिंगपूर, इंदापूर तालुका, पुणे जिल्हा, महाराष्ट्र ४१३२११",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Nira Narsingpur, Indapur Taluka, Pune District, Maharashtra 413211",
+        "subtitleMr": "नीरा नरसिंगपूर, इंदापूर तालुका, पुणे जिल्हा, महाराष्ट्र ४१३२११",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Fortified 33-step stone gateway overlooking the sacred river confluence.",
+        "titleMr": "ऑक्टोबर ते मार्च आणि नरसिंह जयंती",
+        "subtitleEn": "06:00 AM - 12:00 PM & 04:00 PM - 08:30 PM",
+        "subtitleMr": "सकाळी ६:०० ते दुपारी १२:०० आणि संध्याकाळी ४:०० ते रात्री ८:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Nira Narsingpur — 1787 Peshwa Fortress Temple at Bhima-Nira Sangam”",
+        "quoteMr": "“नीरा नरसिंगपूर • भीमा-नीरा संगमावरील पेशवेकालीन मंदिर”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Shri Lakshmi Narasimha Temple (Nira Narsingpur) • Explore Pune",
+        "titleMr": "श्री लक्ष्मी नरसिंह मंदिर (नीरा नरसिंगपूर) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Shri Lakshmi Narasimha Temple (Nira Narsingpur).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "morachi-chincholi-peacock-sanctuary": {
+    "placeId": "morachi-chincholi-peacock-sanctuary",
+    "slug": "morachi-chincholi-peacock-sanctuary",
+    "placeName": "Morachi Chincholi (Peacock Village)",
+    "placeNameMr": "मोराची चिंचोली (मोर अभयारण्य व कृषी पर्यटन)",
+    "category": "nature",
+    "templateTitle": "Morachi Chincholi — Pune’s Village of Dancing Peacocks",
+    "templateTitleMr": "मोराची चिंचोली • शेकडो मोरांचे निसर्गरम्य गाव",
+    "conceptTaglineEn": "Located in Shirur taluka ~55 km northeast of Pune off the Ahilyanagar highway, Morachi Chincholi (\"Tamarind Village of Peacocks\") is celebrated for hundreds of free-roaming Indian Peafowl alongside community agri-tourism centers.",
+    "conceptTaglineMr": "पुण्याच्या ईशान्येस शिरूर तालुक्यात वसलेले मोराची चिंचोली हे गाव शेकडो मुक्तपणे फिरणाऱ्या राष्ट्रीय पक्षी मोरांसाठी आणि ग्रामीण कृषी पर्यटनासाठी प्रसिद्ध आहे.",
+    "subtitle": "Morachi Chincholi, Shirur Taluka, Pune District, Maharashtra 412218",
+    "elevationOrEra": "Shirur Rural Eco-Tourism Sanctuary",
+    "visualMood": "Iridescent Indian peafowl strolling beneath ancient tamarind trees at dawn.",
+    "palette": {
+      "primary": "#0284c7",
+      "secondary": "#064e3b",
+      "accent": "#34d399",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Morachi Chincholi (Peacock Village) Pune Reel",
+        "youtubeQuery": "Morachi Chincholi (Peacock Village) Pune Guide",
+        "recommendedSoundName": "Rural Dawn • Acoustic Flute & Birds"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Morachi Chincholi",
+        "titleMr": "मोराची चिंचोली",
+        "subtitleEn": "Shirur Rural Eco-Tourism Sanctuary",
+        "subtitleMr": "मोराची चिंचोली, शिरूर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१८",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Morachi Chincholi, Shirur Taluka, Pune District, Maharashtra 412218",
+        "subtitleMr": "मोराची चिंचोली, शिरूर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१८",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Iridescent Indian peafowl strolling beneath ancient tamarind trees at dawn.",
+        "titleMr": "सकाळी ६:३० ते ९:०० आणि संध्याकाळी मोर दर्शनासाठी उत्तम वेळ",
+        "subtitleEn": "09:00 AM - 06:00 PM (Agri-tourism day packages; village open all day)",
+        "subtitleMr": "सकाळी ९:०० ते संध्याकाळी ६:०० (कृषी पर्यटन पॅकेज वेळा)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Morachi Chincholi — Pune’s Village of Dancing Peacocks”",
+        "quoteMr": "“मोराची चिंचोली • शेकडो मोरांचे निसर्गरम्य गाव”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Morachi Chincholi (Peacock Village) • Explore Pune",
+        "titleMr": "मोराची चिंचोली (मोर अभयारण्य व कृषी पर्यटन) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Morachi Chincholi (Peacock Village).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "hadshi-temple-mulshi": {
+    "placeId": "hadshi-temple-mulshi",
+    "slug": "hadshi-temple-mulshi",
+    "placeName": "Hadshi Temple (Shri Satya Sai Pandurang Kshetra)",
+    "placeNameMr": "हडशी मंदिर (श्री सत्य साई पांडुरंग क्षेत्र, मुळशी)",
+    "category": "temples",
+    "templateTitle": "Hadshi Temple — Peaceful Hilltop Gardens & Om Museum in Mulshi",
+    "templateTitleMr": "हडशी मंदिर मुळशी • शांत उद्यान आणि ॐ संत दर्शन संग्रहालय",
+    "conceptTaglineEn": "Set amidst green hills in Mulshi taluka (~42 km west of Pune), Hadshi Temple (Pandurang Kshetra) combines a tranquil Vitthal-Rukmini and Ganesha sanctuary with terraced gardens and the Om-shaped Sant Darshan Museum.",
+    "conceptTaglineMr": "मुळशी तालुक्यातील हिरव्यागार डोंगरांमध्ये वसलेले हडशी मंदिर (पांडुरंग क्षेत्र) शांत विठ्ठल-रखुमाई मंदिर, निसर्गरम्य उद्यान आणि ॐ आकाराच्या संत दर्शन संग्रहालयासाठी प्रसिद्ध आहे.",
+    "subtitle": "Hadshi, Post Vadgaon Maval, Mulshi Taluka, Pune District, Maharashtra 411014",
+    "elevationOrEra": "Mulshi Valley Sanctuary",
+    "visualMood": "Terraced green lawns and quiet devotional halls in the Mulshi hills.",
+    "palette": {
+      "primary": "#059669",
+      "secondary": "#064e3b",
+      "accent": "#6ee7b7",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Hadshi Temple (Shri Satya Sai Pandurang Kshetra) Pune Reel",
+        "youtubeQuery": "Hadshi Temple (Shri Satya Sai Pandurang Kshetra) Pune Guide",
+        "recommendedSoundName": "Mulshi Bhajan • Calm Devotional"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Hadshi Temple",
+        "titleMr": "हडशी मंदिर मुळशी",
+        "subtitleEn": "Mulshi Valley Sanctuary",
+        "subtitleMr": "हडशी, पोस्ट वडगाव मावळ, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४११०१४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Hadshi, Post Vadgaon Maval, Mulshi Taluka, Pune District, Maharashtra 411014",
+        "subtitleMr": "हडशी, पोस्ट वडगाव मावळ, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४११०१४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Terraced green lawns and quiet devotional halls in the Mulshi hills.",
+        "titleMr": "जुलै ते फेब्रुवारी (सकाळी ९:०० ते संध्याकाळी ६:००)",
+        "subtitleEn": "07:00 AM - 08:00 PM",
+        "subtitleMr": "सकाळी ७:०० ते रात्री ८:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Hadshi Temple — Peaceful Hilltop Gardens & Om Museum in Mulshi”",
+        "quoteMr": "“हडशी मंदिर मुळशी • शांत उद्यान आणि ॐ संत दर्शन संग्रहालय”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Hadshi Temple (Shri Satya Sai Pandurang Kshetra) • Explore Pune",
+        "titleMr": "हडशी मंदिर (श्री सत्य साई पांडुरंग क्षेत्र, मुळशी) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Hadshi Temple (Shri Satya Sai Pandurang Kshetra).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "induri-fort-maval": {
+    "placeId": "induri-fort-maval",
+    "slug": "induri-fort-maval",
+    "placeName": "Induri Fort (Sarsenapati Dabhade Killa)",
+    "placeNameMr": "इंदुरी किल्ला (सरसेनापती दाभाडे भुईकोट)",
+    "category": "forts",
+    "templateTitle": "Induri Fort — 1720 Dabhade Riverbank Fortress on Indrayani",
+    "templateTitleMr": "इंदुरी किल्ला • १७२० मधील सरसेनापती दाभाडेंचा भुईकोट",
+    "conceptTaglineEn": "Constructed in 1720–21 by Sarsenapati Khanderao Dabhade on the banks of the Indrayani River near Talegaon Dabhade in Maval taluka, Induri Fort is a well-preserved Maratha land fort (Bhuikot) with 9 bastions, 30-40 ft stone walls, and the Kadjai Devi temple.",
+    "conceptTaglineMr": "मावळ तालुक्यात तळेगाव दाभाडेजवळ इंद्रायणी नदीकाठी १७२०-२१ मध्ये सरसेनापती खंडेराव दाभाडे यांनी बांधलेला इंदुरी किल्ला हा नऊ बुरुज आणि भक्कम दगडी तटबंदी असलेला ऐतिहासिक भुईकोट किल्ला आहे.",
+    "subtitle": "Induri Village, near Talegaon Dabhade, Maval Taluka, Pune District 410507",
+    "elevationOrEra": "Built 1720–21 (Maval Taluka)",
+    "visualMood": "Nine weathered basalt bastions guarding the Indrayani riverbanks.",
+    "palette": {
+      "primary": "#78350f",
+      "secondary": "#1c1917",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Induri Fort (Sarsenapati Dabhade Killa) Pune Reel",
+        "youtubeQuery": "Induri Fort (Sarsenapati Dabhade Killa) Pune Guide",
+        "recommendedSoundName": "Dabhade Legacy • Maratha Percussion"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Induri Fort",
+        "titleMr": "इंदुरी किल्ला",
+        "subtitleEn": "Built 1720–21 (Maval Taluka)",
+        "subtitleMr": "इंदुरी गाव, तळेगाव दाभाडे जवळ, मावळ तालुका, पुणे जिल्हा ४१०५०७",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Induri Village, near Talegaon Dabhade, Maval Taluka, Pune District 410507",
+        "subtitleMr": "इंदुरी गाव, तळेगाव दाभाडे जवळ, मावळ तालुका, पुणे जिल्हा ४१०५०७",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Nine weathered basalt bastions guarding the Indrayani riverbanks.",
+        "titleMr": "ऑक्टोबर ते फेब्रुवारी (सकाळ किंवा संध्याकाळ)",
+        "subtitleEn": "06:00 AM - 06:00 PM (Daylight hours recommended)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Induri Fort — 1720 Dabhade Riverbank Fortress on Indrayani”",
+        "quoteMr": "“इंदुरी किल्ला • १७२० मधील सरसेनापती दाभाडेंचा भुईकोट”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Induri Fort (Sarsenapati Dabhade Killa) • Explore Pune",
+        "titleMr": "इंदुरी किल्ला (सरसेनापती दाभाडे भुईकोट) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Induri Fort (Sarsenapati Dabhade Killa).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "manikdoh-dam-junnar": {
+    "placeId": "manikdoh-dam-junnar",
+    "slug": "manikdoh-dam-junnar",
+    "placeName": "Manikdoh Dam (Junnar)",
+    "placeNameMr": "माणिकडोह धरण (जुन्नर)",
+    "category": "nature",
+    "templateTitle": "Manikdoh Dam — Kukadi Reservoir Framed by Junnar Peaks",
+    "templateTitleMr": "माणिकडोह धरण • जुन्नरच्या डोंगररांगांमधील जलाशय",
+    "conceptTaglineEn": "Completed in 1984 on the Kukadi River near Junnar (~92 km north of Pune), Manikdoh Dam is a 51.",
+    "conceptTaglineMr": "जुन्नर तालुक्यात कुकडी नदीवर १९८४ मध्ये पूर्ण झालेले माणिकडोह धरण ५१.",
+    "subtitle": "Manikdoh, Junnar Taluka, Pune District, Maharashtra 410502",
+    "elevationOrEra": "Completed 1984 (Junnar Taluka)",
+    "visualMood": "Still mountain waters reflecting Sahyadri ridges near Shivneri.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Manikdoh Dam (Junnar) Pune Reel",
+        "youtubeQuery": "Manikdoh Dam (Junnar) Pune Guide",
+        "recommendedSoundName": "Junnar Mist • Calm Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Manikdoh Dam",
+        "titleMr": "माणिकडोह धरण",
+        "subtitleEn": "Completed 1984 (Junnar Taluka)",
+        "subtitleMr": "माणिकडोह, जुन्नर तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Manikdoh, Junnar Taluka, Pune District, Maharashtra 410502",
+        "subtitleMr": "माणिकडोह, जुन्नर तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Still mountain waters reflecting Sahyadri ridges near Shivneri.",
+        "titleMr": "जुलै ते फेब्रुवारी (दिवसाची वेळ)",
+        "subtitleEn": "06:00 AM - 06:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Manikdoh Dam — Kukadi Reservoir Framed by Junnar Peaks”",
+        "quoteMr": "“माणिकडोह धरण • जुन्नरच्या डोंगररांगांमधील जलाशय”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Manikdoh Dam (Junnar) • Explore Pune",
+        "titleMr": "माणिकडोह धरण (जुन्नर) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Manikdoh Dam (Junnar).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "appu-ghar-nigdi-pune": {
+    "placeId": "appu-ghar-nigdi-pune",
+    "slug": "appu-ghar-nigdi-pune",
+    "placeName": "Appu Ghar (Indira Gandhi Udyan, Nigdi)",
+    "placeNameMr": "अप्पू घर (इंदिरा गांधी उद्यान, निगडी)",
+    "category": "parks",
+    "templateTitle": "Appu Ghar Nigdi — Classic Family Amusement Park & Rides",
+    "templateTitleMr": "अप्पू घर निगडी • कौटुंबिक आनंद आणि राईड्सचे उद्यान",
+    "conceptTaglineEn": "Set at the foothills of Durga Devi Tekdi in Nigdi Pradhikaran, Pimpri-Chinchwad, Appu Ghar is Pune’s classic family amusement park offering joy rides, roller coasters, and landscaped gardens.",
+    "conceptTaglineMr": "निगडी प्राधिकरणातील दुर्गा देवी टेकडीच्या पायथ्याशी वसलेले अप्पू घर हे पिंपरी-चिंचवड आणि पुण्यातील लोकप्रिय कौटुंबिक मनोरंजन व राईड्स उद्यान आहे.",
+    "subtitle": "Sector 23, Indira Gandhi Udyan, near Bhakti-Shakti Chowk, Nigdi, PCMC, Pune 411044",
+    "elevationOrEra": "Indira Gandhi Udyan, PCMC",
+    "visualMood": "Evening Ferris wheel lights and joyful family rides below Durga Tekdi.",
+    "palette": {
+      "primary": "#7c3aed",
+      "secondary": "#1e1b4b",
+      "accent": "#f472b6",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Appu Ghar (Indira Gandhi Udyan, Nigdi) Pune Reel",
+        "youtubeQuery": "Appu Ghar (Indira Gandhi Udyan, Nigdi) Pune Guide",
+        "recommendedSoundName": "Evening Carnival • Upbeat Pop Groove"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Appu Ghar Nigdi",
+        "titleMr": "अप्पू घर निगडी",
+        "subtitleEn": "Indira Gandhi Udyan, PCMC",
+        "subtitleMr": "सेक्टर २३, इंदिरा गांधी उद्यान, भक्ती-शक्ती चौकाजवळ, निगडी, पुणे ४११०४४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Sector 23, Indira Gandhi Udyan, near Bhakti-Shakti Chowk, Nigdi, PCMC, Pune 411044",
+        "subtitleMr": "सेक्टर २३, इंदिरा गांधी उद्यान, भक्ती-शक्ती चौकाजवळ, निगडी, पुणे ४११०४४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Evening Ferris wheel lights and joyful family rides below Durga Tekdi.",
+        "titleMr": "संध्याकाळी ४:०० ते ८:३०",
+        "subtitleEn": "12:00 PM - 08:30 PM (Mon-Fri), 12:00 PM - 09:30 PM (Sat-Sun)",
+        "subtitleMr": "दुपारी १२:०० ते रात्री ८:३० (सोम-शुक्र), रात्री ९:३० पर्यंत (शनि-रवि)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Appu Ghar Nigdi — Classic Family Amusement Park & Rides”",
+        "quoteMr": "“अप्पू घर निगडी • कौटुंबिक आनंद आणि राईड्सचे उद्यान”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Appu Ghar (Indira Gandhi Udyan, Nigdi) • Explore Pune",
+        "titleMr": "अप्पू घर (इंदिरा गांधी उद्यान, निगडी) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Appu Ghar (Indira Gandhi Udyan, Nigdi).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "dorabjee-and-sons-camp": {
+    "placeId": "dorabjee-and-sons-camp",
+    "slug": "dorabjee-and-sons-camp",
+    "placeName": "Dorabjee & Sons (Est. 1878)",
+    "placeNameMr": "दोराबजी अँड सन्स (स्थापना १८७८, कॅम्प)",
+    "category": "food",
+    "templateTitle": "Dorabjee & Sons — Pune’s 1878 Parsi Culinary Heritage",
+    "templateTitleMr": "दोराबजी अँड सन्स • १८७८ पासूनची पुण्याची पारशी चव",
+    "conceptTaglineEn": "Founded in 1878 by Sorabjee Dorabjee in Pune Camp, Dorabjee & Sons is Pune’s oldest surviving Parsi-Irani eatery, celebrated for slow-cooked mutton biryani, dhansak, patra ni machhi, and lagan nu custard.",
+    "conceptTaglineMr": "१८७८ मध्ये सोराबजी दोराबजी यांनी पुणे कॅम्पमध्ये सुरू केलेले दोराबजी अँड सन्स हे पुण्यातील सर्वात जुने पारशी रेस्टॉरंट असून मटण बिर्याणी, धनसाक आणि लगन नु कस्टर्डसाठी जगप्रसिद्ध आहे.",
+    "subtitle": "845/846, Dastur Meher Road, Sarbatwalla Chowk, Camp, Pune 411001",
+    "elevationOrEra": "Established 1878 (Pune Camp)",
+    "visualMood": "Vintage Camp dining room serving slow-cooked mutton biryani and dhansak.",
+    "palette": {
+      "primary": "#92400e",
+      "secondary": "#27272a",
+      "accent": "#fde68a",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Dorabjee & Sons (Est. 1878) Pune Reel",
+        "youtubeQuery": "Dorabjee & Sons (Est. 1878) Pune Guide",
+        "recommendedSoundName": "Old Camp • Nostalgic Jazz Acoustic"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Dorabjee & Sons",
+        "titleMr": "दोराबजी अँड सन्स",
+        "subtitleEn": "Established 1878 (Pune Camp)",
+        "subtitleMr": "८४५/८४६, दस्तूर मेहेर रोड, सरबतवाला चौक, कॅम्प, पुणे ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "845/846, Dastur Meher Road, Sarbatwalla Chowk, Camp, Pune 411001",
+        "subtitleMr": "८४५/८४६, दस्तूर मेहेर रोड, सरबतवाला चौक, कॅम्प, पुणे ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Vintage Camp dining room serving slow-cooked mutton biryani and dhansak.",
+        "titleMr": "दुपारचे जेवण (१२:०० ते ३:३०)",
+        "subtitleEn": "10:00 AM - 07:00 PM",
+        "subtitleMr": "सकाळी १०:०० ते संध्याकाळी ७:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Dorabjee & Sons — Pune’s 1878 Parsi Culinary Heritage”",
+        "quoteMr": "“दोराबजी अँड सन्स • १८७८ पासूनची पुण्याची पारशी चव”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Dorabjee & Sons (Est. 1878) • Explore Pune",
+        "titleMr": "दोराबजी अँड सन्स (स्थापना १८७८, कॅम्प) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Dorabjee & Sons (Est. 1878).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "marz-o-rin-mg-road": {
+    "placeId": "marz-o-rin-mg-road",
+    "slug": "marz-o-rin-mg-road",
+    "placeName": "Marz-O-Rin (MG Road)",
+    "placeNameMr": "मार्झ-ओ-रिन (एमजी रोड, कॅम्प)",
+    "category": "food",
+    "templateTitle": "Marz-O-Rin — 1965 MG Road Balcony & Chutney Sandwiches",
+    "templateTitleMr": "मार्झ-ओ-रिन • १९६५ पासूनची एमजी रोडवरील आयकॉनिक चव",
+    "conceptTaglineEn": "Established in 1965 in a heritage stone building on MG Road in Pune Camp, Marz-O-Rin is a Puneri institution famous for its signature chicken & veg chutney sandwiches, macaroni, cold coffee, and balcony seating.",
+    "conceptTaglineMr": "१९६५ मध्ये एमजी रोडवर सुरू झालेले मार्झ-ओ-रिन हे पुण्यातील प्रसिद्ध कॅफे व बेकरी असून येथील हिरव्या चटणीचे सँडविच, मॅकरोनी आणि कोल्ड कॉफी विशेष लोकप्रिय आहे.",
+    "subtitle": "Bakthiar Plaza, 6, MG Road, Camp, Pune, Maharashtra 411001",
+    "elevationOrEra": "Established 1965 (MG Road, Camp)",
+    "visualMood": "Heritage stone facade, classic green chutney sandwiches, and cold coffee.",
+    "palette": {
+      "primary": "#047857",
+      "secondary": "#1e293b",
+      "accent": "#a7f3d0",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Marz-O-Rin (MG Road) Pune Reel",
+        "youtubeQuery": "Marz-O-Rin (MG Road) Pune Guide",
+        "recommendedSoundName": "MG Road Walk • Retro Indie Acoustic"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Marz-O-Rin",
+        "titleMr": "मार्झ-ओ-रिन",
+        "subtitleEn": "Established 1965 (MG Road, Camp)",
+        "subtitleMr": "बख्तियार प्लाझा, ६, एमजी रोड, कॅम्प, पुणे ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Bakthiar Plaza, 6, MG Road, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "बख्तियार प्लाझा, ६, एमजी रोड, कॅम्प, पुणे ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Heritage stone facade, classic green chutney sandwiches, and cold coffee.",
+        "titleMr": "दुपार किंवा संध्याकाळचा स्नॅक्स (४:०० ते ८:३०)",
+        "subtitleEn": "08:30 AM - 10:00 PM",
+        "subtitleMr": "सकाळी ८:३० ते रात्री १०:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Marz-O-Rin — 1965 MG Road Balcony & Chutney Sandwiches”",
+        "quoteMr": "“मार्झ-ओ-रिन • १९६५ पासूनची एमजी रोडवरील आयकॉनिक चव”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Marz-O-Rin (MG Road) • Explore Pune",
+        "titleMr": "मार्झ-ओ-रिन (एमजी रोड, कॅम्प) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Marz-O-Rin (MG Road).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "durvankur-dining-hall-pune": {
+    "placeId": "durvankur-dining-hall-pune",
+    "slug": "durvankur-dining-hall-pune",
+    "placeName": "Durvankur Dining Hall (Tilak Road)",
+    "placeNameMr": "दुर्वांकुर डायनिंग हॉल (टिळक रोड)",
+    "category": "food",
+    "templateTitle": "Durvankur Dining Hall — Authentic Unlimited Puneri Thali",
+    "templateTitleMr": "दुर्वांकुर डायनिंग हॉल • अस्सल महाराष्ट्रीयन शाकाहारी थाळी",
+    "conceptTaglineEn": "Located near Hatti Ganapati Chowk on Tilak Road in Sadashiv Peth, Durvankur Dining Hall is one of Pune’s most celebrated traditional Maharashtrian vegetarian thali restaurants, famous for unlimited bhakri, puran poli, aamras (seasonal), and farsan.",
+    "conceptTaglineMr": "सदाशिव पेठेत टिळक रोडवरील हत्ती गणपती चौकाजवळ असलेला दुर्वांकुर डायनिंग हॉल अस्सल महाराष्ट्रीयन शाकाहारी थाळी, पुरणपोळी, आमरस आणि कोशिंबिरीसाठी पुणेकरांचे आवडते ठिकाण आहे.",
+    "subtitle": "1166, Ganesh Krupa, Tilak Road, Hatti Ganapati Chowk, Sadashiv Peth, Pune 411030",
+    "elevationOrEra": "Tilak Road Culinary Landmark",
+    "visualMood": "Steaming puran poli, fresh bhakri, and warm traditional Puneri hospitality.",
+    "palette": {
+      "primary": "#ca8a04",
+      "secondary": "#292524",
+      "accent": "#fef08a",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Durvankur Dining Hall (Tilak Road) Pune Reel",
+        "youtubeQuery": "Durvankur Dining Hall (Tilak Road) Pune Guide",
+        "recommendedSoundName": "Puneri Feast • Cheerful Folk Melody"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Durvankur Dining Hall",
+        "titleMr": "दुर्वांकुर डायनिंग हॉल",
+        "subtitleEn": "Tilak Road Culinary Landmark",
+        "subtitleMr": "११६६, गणेश कृपा, टिळक रोड, हत्ती गणपती चौक, सदाशिव पेठ, पुणे ४११०३०",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "1166, Ganesh Krupa, Tilak Road, Hatti Ganapati Chowk, Sadashiv Peth, Pune 411030",
+        "subtitleMr": "११६६, गणेश कृपा, टिळक रोड, हत्ती गणपती चौक, सदाशिव पेठ, पुणे ४११०३०",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Steaming puran poli, fresh bhakri, and warm traditional Puneri hospitality.",
+        "titleMr": "दुपारचे जेवण (१२:०० ते ३:००) किंवा रात्रीचे जेवण (७:३० ते १०:००)",
+        "subtitleEn": "12:00 PM - 03:30 PM & 07:00 PM - 11:00 PM",
+        "subtitleMr": "दुपारी १२:०० ते ३:३० आणि संध्याकाळी ७:०० ते रात्री ११:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Durvankur Dining Hall — Authentic Unlimited Puneri Thali”",
+        "quoteMr": "“दुर्वांकुर डायनिंग हॉल • अस्सल महाराष्ट्रीयन शाकाहारी थाळी”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Durvankur Dining Hall (Tilak Road) • Explore Pune",
+        "titleMr": "दुर्वांकुर डायनिंग हॉल (टिळक रोड) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Durvankur Dining Hall (Tilak Road).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "tulshibaug-heritage-market": {
+    "placeId": "tulshibaug-heritage-market",
+    "slug": "tulshibaug-heritage-market",
+    "placeName": "Tulshibaug Heritage Market",
+    "placeNameMr": "तुळशीबाग पारंपरिक बाजार (बुधवार पेठ)",
+    "category": "heritage",
+    "templateTitle": "Tulshibaug Market — 250-Year-Old Pedestrian Bazaar of Pune",
+    "templateTitleMr": "तुळशीबाग बाजार • पुण्याची ऐतिहासिक पारंपरिक बाजारपेठ",
+    "conceptTaglineEn": "Grown around the 1763–1795 Peshwa-era Tulshibaug Ram Mandir opposite Vishrambaug Wada in Budhwar Peth, Tulshibaug is Pune’s iconic pedestrian street bazaar for traditional brassware, puja items, bangles, apparel, and Puneri street food.",
+    "conceptTaglineMr": "विश्रामबाग वाड्यासमोर १७६३-१७९५ मधील पेशवेकालीन राम मंदिराभोवती वसलेली तुळशीबाग ही पितळी भांडी, पूजा साहित्य, बांगड्या, पारंपरिक वस्त्रे आणि पुणेरी खाद्यसंस्कृतीसाठी प्रसिद्ध ऐतिहासिक बाजारपेठ आहे.",
+    "subtitle": "Tulshibaug, Budhwar Peth, off Laxmi Road, Pune, Maharashtra 411002",
+    "elevationOrEra": "Est. 1763–1795 (Budhwar Peth)",
+    "visualMood": "Vibrant lanes of brassware, bangles, festive lamps, and old-city charm.",
+    "palette": {
+      "primary": "#e11d48",
+      "secondary": "#27272a",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Tulshibaug Heritage Market Pune Reel",
+        "youtubeQuery": "Tulshibaug Heritage Market Pune Guide",
+        "recommendedSoundName": "Peth Bazaar • Vibrant Puneri Dhol"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Tulshibaug Market",
+        "titleMr": "तुळशीबाग बाजार",
+        "subtitleEn": "Est. 1763–1795 (Budhwar Peth)",
+        "subtitleMr": "तुळशीबाग, बुधवार पेठ, लक्ष्मी रोडजवळ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Tulshibaug, Budhwar Peth, off Laxmi Road, Pune, Maharashtra 411002",
+        "subtitleMr": "तुळशीबाग, बुधवार पेठ, लक्ष्मी रोडजवळ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Vibrant lanes of brassware, bangles, festive lamps, and old-city charm.",
+        "titleMr": "सकाळी ११:०० ते रात्री ८:३०",
+        "subtitleEn": "10:00 AM - 09:30 PM (Some shops closed on Mondays)",
+        "subtitleMr": "सकाळी १०:०० ते रात्री ९:३० (काही दुकाने सोमवारी बंद)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Iconic Pune Experience",
+        "titleMr": "पुण्यातील अविस्मरणीय अनुभव",
+        "quoteEn": "“Tulshibaug Market — 250-Year-Old Pedestrian Bazaar of Pune”",
+        "quoteMr": "“तुळशीबाग बाजार • पुण्याची ऐतिहासिक पारंपरिक बाजारपेठ”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Tulshibaug Heritage Market • Explore Pune",
+        "titleMr": "तुळशीबाग पारंपरिक बाजार (बुधवार पेठ) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Tulshibaug Heritage Market.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "khadki-war-cemetery-pune": {
+    "placeId": "khadki-war-cemetery-pune",
+    "slug": "khadki-war-cemetery-pune",
+    "placeName": "Kirkee (Khadki) War Cemetery",
+    "placeNameMr": "खडकी युद्ध स्मारक स्मशानभूमी (CWGC)",
+    "category": "heritage",
+    "templateTitle": "Kirkee War Cemetery — Peaceful CWGC Memorial of Honor",
+    "templateTitleMr": "खडकी युद्ध स्मारक • शांत आणि आदरणीय स्मृतीस्थळ",
+    "conceptTaglineEn": "Maintained by the Commonwealth War Graves Commission (CWGC) on Mula Road in Khadki Cantonment, Kirkee War Cemetery honors nearly 2,300 Commonwealth soldiers from World War I and World War II, alongside the Kirkee Memorials commemorating servicemen across India and Pakistan.",
+    "conceptTaglineMr": "खडकी कॅन्टोन्मेंटमध्ये मुळा रोडवर कॉमनवेल्थ वॉर ग्रेव्ह्ज कमिशनतर्फे (CWGC) जतन केलेली ही शांत युद्ध स्मशानभूमी पहिल्या आणि दुसऱ्या महायुद्धातील सुमारे २,३०० सैनिकांचे स्मरण करते.",
+    "subtitle": "Mula Road, Khadki (Kirkee) Cantonment, near Holkar Bridge, Pune 411003",
+    "elevationOrEra": "CWGC Heritage Grounds, Khadki",
+    "visualMood": "Rows of manicured stone headstones shaded by tall avenues along the Mula river.",
+    "palette": {
+      "primary": "#475569",
+      "secondary": "#0f172a",
+      "accent": "#cbd5e1",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Kirkee (Khadki) War Cemetery Pune Reel",
+        "youtubeQuery": "Kirkee (Khadki) War Cemetery Pune Guide",
+        "recommendedSoundName": "Solemn Tribute • Gentle Strings"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Kirkee War Cemetery",
+        "titleMr": "खडकी युद्ध स्मारक",
+        "subtitleEn": "CWGC Heritage Grounds, Khadki",
+        "subtitleMr": "मुळा रोड, खडकी कॅन्टोन्मेंट, होळकर पुलाजवळ, पुणे ४११००३",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Mula Road, Khadki (Kirkee) Cantonment, near Holkar Bridge, Pune 411003",
+        "subtitleMr": "मुळा रोड, खडकी कॅन्टोन्मेंट, होळकर पुलाजवळ, पुणे ४११००३",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Rows of manicured stone headstones shaded by tall avenues along the Mula river.",
+        "titleMr": "सकाळी ८:३० ते ११:३०",
+        "subtitleEn": "08:00 AM - 04:00 PM",
+        "subtitleMr": "सकाळी ८:०० ते दुपारी ४:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Kirkee War Cemetery — Peaceful CWGC Memorial of Honor”",
+        "quoteMr": "“खडकी युद्ध स्मारक • शांत आणि आदरणीय स्मृतीस्थळ”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Kirkee (Khadki) War Cemetery • Explore Pune",
+        "titleMr": "खडकी युद्ध स्मारक स्मशानभूमी (CWGC) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Kirkee (Khadki) War Cemetery.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "st-patricks-cathedral-pune": {
+    "placeId": "st-patricks-cathedral-pune",
+    "slug": "st-patricks-cathedral-pune",
+    "placeName": "St. Patrick's Cathedral (Camp)",
+    "placeNameMr": "सेंट पॅट्रिक कॅथेड्रल (कॅम्प)",
+    "category": "heritage",
+    "templateTitle": "St. Patrick's Cathedral — 1850 Neo-Gothic Grace in Camp",
+    "templateTitleMr": "सेंट पॅट्रिक कॅथेड्रल • १८५० मधील निओ-गॉथिक वास्तुकला",
+    "conceptTaglineEn": "Located beside Empress Garden on Prince of Wales Drive in Pune Camp, St.",
+    "conceptTaglineMr": "पुणे कॅम्पमध्ये एम्प्रेस गार्डनशेजारी वसलेले सेंट पॅट्रिक कॅथेड्रल १८५० मध्ये सुरू झाले आणि १८८६ मध्ये कॅथेड्रल म्हणून घोषित झाले.",
+    "subtitle": "1B, Prince of Wales Drive, near Empress Garden, Camp, Pune 411001",
+    "elevationOrEra": "Est. 1850 (Camp, Pune)",
+    "visualMood": "Soaring Gothic arches, stained glass light, and quiet prayer beside Empress Garden.",
+    "palette": {
+      "primary": "#1e40af",
+      "secondary": "#1e1b4b",
+      "accent": "#93c5fd",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "St. Patrick's Cathedral (Camp) Pune Reel",
+        "youtubeQuery": "St. Patrick's Cathedral (Camp) Pune Guide",
+        "recommendedSoundName": "Cathedral Dawn • Classical Organ & Strings"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "St. Patrick's Cathedral",
+        "titleMr": "सेंट पॅट्रिक कॅथेड्रल",
+        "subtitleEn": "Est. 1850 (Camp, Pune)",
+        "subtitleMr": "१ब, प्रिन्स ऑफ वेल्स ड्राईव्ह, एम्प्रेस गार्डनजवळ, कॅम्प, पुणे ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "1B, Prince of Wales Drive, near Empress Garden, Camp, Pune 411001",
+        "subtitleMr": "१ब, प्रिन्स ऑफ वेल्स ड्राईव्ह, एम्प्रेस गार्डनजवळ, कॅम्प, पुणे ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Soaring Gothic arches, stained glass light, and quiet prayer beside Empress Garden.",
+        "titleMr": "दिवसाची शांत वेळ किंवा रविवारची प्रार्थना",
+        "subtitleEn": "05:30 AM - 09:30 PM (Adoration Chapel; weekday Masses 06:30 AM & 06:00 PM)",
+        "subtitleMr": "सकाळी ५:३० ते रात्री ९:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“St. Patrick's Cathedral — 1850 Neo-Gothic Grace in Camp”",
+        "quoteMr": "“सेंट पॅट्रिक कॅथेड्रल • १८५० मधील निओ-गॉथिक वास्तुकला”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "St. Patrick's Cathedral (Camp) • Explore Pune",
+        "titleMr": "सेंट पॅट्रिक कॅथेड्रल (कॅम्प) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing St. Patrick's Cathedral (Camp).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "andharban-trek-mulshi": {
+    "placeId": "andharban-trek-mulshi",
+    "slug": "andharban-trek-mulshi",
+    "placeName": "Andharban Dark Forest Trail (Pimpri, Mulshi)",
+    "placeNameMr": "अंधारबन जंगल ट्रेक (पिंपरी, मुळशी)",
+    "category": "nature",
+    "templateTitle": "Andharban Trail — 13 km Through the Misty Dark Forest",
+    "templateTitleMr": "अंधारबन जंगल ट्रेक • ताम्हिणीतील दाट वनराईची सफर",
+    "conceptTaglineEn": "Starting near Pimpri village in Mulshi/Tamhini Ghat (~65 km west of Pune), the 13 km Andharban (\"Dark Forest\") descending trail winds through dense Sahyadri canopy, Tamhini waterfalls, and Kundalika valley ridges down toward Bhira.",
+    "conceptTaglineMr": "मुळशी-ताम्हिणी घाटातील पिंपरी गावापासून सुरू होणारा १३ किमी लांबीचा अंधारबन ट्रेक दाट जंगल, पावसाळी धबधबे आणि कुंडलिका खोऱ्याच्या विहंगम दृश्यांसाठी प्रसिद्ध आहे.",
+    "subtitle": "Pimpri Dam Trailhead, Tamhini Ghat, Mulshi Taluka, Pune District 412108",
+    "elevationOrEra": "Tamhini–Mulshi Wildlife Trail",
+    "visualMood": "Emerald monsoon canopy, roaring valley cascades, and Kundalika ridges.",
+    "palette": {
+      "primary": "#065f46",
+      "secondary": "#022c22",
+      "accent": "#34d399",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Andharban Dark Forest Trail (Pimpri, Mulshi) Pune Reel",
+        "youtubeQuery": "Andharban Dark Forest Trail (Pimpri, Mulshi) Pune Guide",
+        "recommendedSoundName": "Dark Forest • Monsoon Rain & Flute"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Andharban Trail",
+        "titleMr": "अंधारबन जंगल ट्रेक",
+        "subtitleEn": "Tamhini–Mulshi Wildlife Trail",
+        "subtitleMr": "पिंपरी धरण ट्रेलहेड, ताम्हिणी घाट, मुळशी तालुका, पुणे जिल्हा ४१२१०८",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Pimpri Dam Trailhead, Tamhini Ghat, Mulshi Taluka, Pune District 412108",
+        "subtitleMr": "पिंपरी धरण ट्रेलहेड, ताम्हिणी घाट, मुळशी तालुका, पुणे जिल्हा ४१२१०८",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Emerald monsoon canopy, roaring valley cascades, and Kundalika ridges.",
+        "titleMr": "जून ते ऑक्टोबर (पावसाळा) व नोव्हेंबर-जानेवारी; सकाळी ९:०० पूर्वी सुरुवात करावी",
+        "subtitleEn": "06:00 AM - 11:30 AM (Entry window; exit required by 04:30 PM)",
+        "subtitleMr": "सकाळी ६:०० ते ११:३० (प्रवेश वेळ; सायंकाळी ४:३० पूर्वी बाहेर पडणे आवश्यक)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Andharban Trail — 13 km Through the Misty Dark Forest”",
+        "quoteMr": "“अंधारबन जंगल ट्रेक • ताम्हिणीतील दाट वनराईची सफर”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Andharban Dark Forest Trail (Pimpri, Mulshi) • Explore Pune",
+        "titleMr": "अंधारबन जंगल ट्रेक (पिंपरी, मुळशी) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Andharban Dark Forest Trail (Pimpri, Mulshi).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "bird-valley-udyan-chinchwad": {
+    "placeId": "bird-valley-udyan-chinchwad",
+    "slug": "bird-valley-udyan-chinchwad",
+    "placeName": "Bird Valley Udyan (Chinchwad)",
+    "placeNameMr": "बर्ड व्हॅली उद्यान (चिंचवड)",
+    "category": "parks",
+    "templateTitle": "Bird Valley Udyan — Lakeside Walks & Boating in Chinchwad",
+    "templateTitleMr": "बर्ड व्हॅली उद्यान • चिंचवडमधील शांत तलाव आणि बोटिंग",
+    "conceptTaglineEn": "Located near Vidya Nagar in Chinchwad MIDC, Bird Valley Udyan is a popular Pimpri-Chinchwad municipal lakefront park featuring shaded walking tracks, paddle boating, kids play zones, and evening laser fountains.",
+    "conceptTaglineMr": "चिंचवड एमआयडीसीतील विद्यानगरजवळ असलेले बर्ड व्हॅली उद्यान हे तलावाकाठचे सुंदर उद्यान असून येथे चालण्याचा ट्रॅक, बोटिंग आणि मुलांसाठी खेळाचे क्षेत्र आहे.",
+    "subtitle": "Near Maruti Mandir, Vidya Nagar, MIDC, Chinchwad, PCMC, Pune 411019",
+    "elevationOrEra": "PCMC Lakefront Park, Chinchwad",
+    "visualMood": "Calm paddle boats, evening breeze, and laser fountains at dusk.",
+    "palette": {
+      "primary": "#0d9488",
+      "secondary": "#0f172a",
+      "accent": "#5eead4",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Bird Valley Udyan (Chinchwad) Pune Reel",
+        "youtubeQuery": "Bird Valley Udyan (Chinchwad) Pune Guide",
+        "recommendedSoundName": "Evening Breeze • Acoustic Guitar"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Bird Valley Udyan",
+        "titleMr": "बर्ड व्हॅली उद्यान",
+        "subtitleEn": "PCMC Lakefront Park, Chinchwad",
+        "subtitleMr": "मारुती मंदिराजवळ, विद्यानगर, एमआयडीसी, चिंचवड, पुणे ४११०१९",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Near Maruti Mandir, Vidya Nagar, MIDC, Chinchwad, PCMC, Pune 411019",
+        "subtitleMr": "मारुती मंदिराजवळ, विद्यानगर, एमआयडीसी, चिंचवड, पुणे ४११०१९",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Calm paddle boats, evening breeze, and laser fountains at dusk.",
+        "titleMr": "संध्याकाळी ४:३० ते ७:००",
+        "subtitleEn": "12:00 PM - 07:00 PM (Morning walker hours 06:00 AM - 09:00 AM)",
+        "subtitleMr": "दुपारी १२:०० ते संध्याकाळी ७:०० (सकाळी ६:०० ते ९:०० मॉर्निंग वॉक)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Bird Valley Udyan — Lakeside Walks & Boating in Chinchwad”",
+        "quoteMr": "“बर्ड व्हॅली उद्यान • चिंचवडमधील शांत तलाव आणि बोटिंग”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Bird Valley Udyan (Chinchwad) • Explore Pune",
+        "titleMr": "बर्ड व्हॅली उद्यान (चिंचवड) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Bird Valley Udyan (Chinchwad).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "peshwe-energy-park-sarasbaug": {
+    "placeId": "peshwe-energy-park-sarasbaug",
+    "slug": "peshwe-energy-park-sarasbaug",
+    "placeName": "Peshwe Energy Park (Sarasbaug)",
+    "placeNameMr": "पेशवे ऊर्जा उद्यान (सारसबाग)",
+    "category": "parks",
+    "templateTitle": "Peshwe Energy Park — Green Science & Phulrani Nostalgia",
+    "templateTitleMr": "पेशवे ऊर्जा उद्यान • हरित विज्ञान आणि बालपणीच्या आठवणी",
+    "conceptTaglineEn": "Situated beside Sarasbaug at the foot of Parvati Hill, PMC’s Peshwe Energy Park (Peshwe Udyan) is an educational park showcasing solar and wind renewable-energy models, children’s train rides, and shaded gardens.",
+    "conceptTaglineMr": "सारसबागेजवळ पर्वती टेकडीच्या पायथ्याशी असलेले पुणे मनपाचे पेशवे ऊर्जा उद्यान सौर व पवन ऊर्जा प्रकल्पांची माहिती, फुलराणी रेल्वे आणि हिरव्यागार बागेसाठी प्रसिद्ध आहे.",
+    "subtitle": "Sr. No. 138, Sane Guruji Road, near Sarasbaug, Sadashiv Peth, Pune 411030",
+    "elevationOrEra": "PMC Park, Sarasbaug",
+    "visualMood": "Solar demonstrations, shady banyan trees, and joyful family afternoons.",
+    "palette": {
+      "primary": "#16a34a",
+      "secondary": "#14532d",
+      "accent": "#86efac",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Peshwe Energy Park (Sarasbaug) Pune Reel",
+        "youtubeQuery": "Peshwe Energy Park (Sarasbaug) Pune Guide",
+        "recommendedSoundName": "Sunny Park • Cheerful Acoustic"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Peshwe Energy Park",
+        "titleMr": "पेशवे ऊर्जा उद्यान",
+        "subtitleEn": "PMC Park, Sarasbaug",
+        "subtitleMr": "स. क्र. १३८, साने गुरुजी रोड, सारसबागेजवळ, सदाशिव पेठ, पुणे ४११०३०",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Sr. No. 138, Sane Guruji Road, near Sarasbaug, Sadashiv Peth, Pune 411030",
+        "subtitleMr": "स. क्र. १३८, साने गुरुजी रोड, सारसबागेजवळ, सदाशिव पेठ, पुणे ४११०३०",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Solar demonstrations, shady banyan trees, and joyful family afternoons.",
+        "titleMr": "सकाळी १०:०० ते १२:३० किंवा दुपारी ३:०० ते ५:३०",
+        "subtitleEn": "10:00 AM - 01:00 PM & 02:00 PM - 06:00 PM",
+        "subtitleMr": "सकाळी १०:०० ते दुपारी १:०० आणि दुपारी २:०० ते संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Peshwe Energy Park — Green Science & Phulrani Nostalgia”",
+        "quoteMr": "“पेशवे ऊर्जा उद्यान • हरित विज्ञान आणि बालपणीच्या आठवणी”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Peshwe Energy Park (Sarasbaug) • Explore Pune",
+        "titleMr": "पेशवे ऊर्जा उद्यान (सारसबाग) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Peshwe Energy Park (Sarasbaug).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "nira-deoghar-dam-bhor": {
+    "placeId": "nira-deoghar-dam-bhor",
+    "slug": "nira-deoghar-dam-bhor",
+    "placeName": "Nira Deoghar Dam (Bhor)",
+    "placeNameMr": "नीरा देवघर धरण (भोर)",
+    "category": "nature",
+    "templateTitle": "Nira Deoghar Dam — Wild Monsoon Waters of Bhor",
+    "templateTitleMr": "नीरा देवघर धरण • भोरमधील सह्याद्रीच्या कुशीतील जलाशय",
+    "conceptTaglineEn": "Built across the Nira River in Bhor taluka (~65 km southwest of Pune), Nira Deoghar Dam is a 58.",
+    "conceptTaglineMr": "भोर तालुक्यात नीरा नदीवर वसलेले ५८.",
+    "subtitle": "Nira Deoghar, Bhor Taluka, Pune District, Maharashtra 412206",
+    "elevationOrEra": "Bhor Taluka Reservoir",
+    "visualMood": "Deep valley reservoir framed by steep green cliffs and waterfalls.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Nira Deoghar Dam (Bhor) Pune Reel",
+        "youtubeQuery": "Nira Deoghar Dam (Bhor) Pune Guide",
+        "recommendedSoundName": "Bhor Valley • Ambient Rain & Strings"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Nira Deoghar Dam",
+        "titleMr": "नीरा देवघर धरण",
+        "subtitleEn": "Bhor Taluka Reservoir",
+        "subtitleMr": "नीरा देवघर, भोर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Nira Deoghar, Bhor Taluka, Pune District, Maharashtra 412206",
+        "subtitleMr": "नीरा देवघर, भोर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Deep valley reservoir framed by steep green cliffs and waterfalls.",
+        "titleMr": "जुलै ते जानेवारी (दिवसाची वेळ)",
+        "subtitleEn": "06:00 AM - 06:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Nira Deoghar Dam — Wild Monsoon Waters of Bhor”",
+        "quoteMr": "“नीरा देवघर धरण • भोरमधील सह्याद्रीच्या कुशीतील जलाशय”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Nira Deoghar Dam (Bhor) • Explore Pune",
+        "titleMr": "नीरा देवघर धरण (भोर) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Nira Deoghar Dam (Bhor).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "pimpalgaon-joga-dam-junnar": {
+    "placeId": "pimpalgaon-joga-dam-junnar",
+    "slug": "pimpalgaon-joga-dam-junnar",
+    "placeName": "Pimpalgaon Joga Dam (Junnar)",
+    "placeNameMr": "पिंपळगाव जोगा धरण (जुन्नर)",
+    "category": "nature",
+    "templateTitle": "Pimpalgaon Joga Dam — Tranquil Birding Waters Near Malshej",
+    "templateTitleMr": "पिंपळगाव जोगा धरण • जुन्नरमधील शांत पक्षीतीर्थ",
+    "conceptTaglineEn": "Completed in 1999 on the Pushpavati River near Malshej Ghat in Junnar taluka, Pimpalgaon Joga Dam is a tranquil 28.",
+    "conceptTaglineMr": "जुन्नर तालुक्यात माळशेज घाटाजवळ पुष्पावती नदीवर १९९९ मध्ये बांधलेले पिंपळगाव जोगा धरण हिवाळी स्थलांतरित पक्षी आणि शांत सूर्यास्त दृश्यांसाठी प्रसिद्ध आहे.",
+    "subtitle": "Pimpalgaon Joga, Junnar Taluka, Pune District, Maharashtra 412409",
+    "elevationOrEra": "Completed 1999 (Junnar)",
+    "visualMood": "Mirror-still Pushpavati waters reflecting golden sunrise over Malshej.",
+    "palette": {
+      "primary": "#0284c7",
+      "secondary": "#1e293b",
+      "accent": "#bae6fd",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Pimpalgaon Joga Dam (Junnar) Pune Reel",
+        "youtubeQuery": "Pimpalgaon Joga Dam (Junnar) Pune Guide",
+        "recommendedSoundName": "Junnar Dawn • Soft Flute & Water"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Pimpalgaon Joga Dam",
+        "titleMr": "पिंपळगाव जोगा धरण",
+        "subtitleEn": "Completed 1999 (Junnar)",
+        "subtitleMr": "पिंपळगाव जोगा, जुन्नर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२४०९",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Pimpalgaon Joga, Junnar Taluka, Pune District, Maharashtra 412409",
+        "subtitleMr": "पिंपळगाव जोगा, जुन्नर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२४०९",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Mirror-still Pushpavati waters reflecting golden sunrise over Malshej.",
+        "titleMr": "जुलै ते फेब्रुवारी (सूर्योदय व सूर्यास्त)",
+        "subtitleEn": "06:00 AM - 06:00 PM",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Pimpalgaon Joga Dam — Tranquil Birding Waters Near Malshej”",
+        "quoteMr": "“पिंपळगाव जोगा धरण • जुन्नरमधील शांत पक्षीतीर्थ”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Pimpalgaon Joga Dam (Junnar) • Explore Pune",
+        "titleMr": "पिंपळगाव जोगा धरण (जुन्नर) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Pimpalgaon Joga Dam (Junnar).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "kataldhar-waterfall-lonavala": {
+    "placeId": "kataldhar-waterfall-lonavala",
+    "slug": "kataldhar-waterfall-lonavala",
+    "placeName": "Kataldhar Waterfall (Lonavala)",
+    "placeNameMr": "काटलधार धबधबा (लोणावळा)",
+    "category": "nature",
+    "templateTitle": "Kataldhar Falls — Hidden Monsoon Cascade in Ulhas Valley",
+    "templateTitleMr": "काटलधार धबधबा • उल्हास खोऱ्यातील भव्य पावसाळी जलप्रपात",
+    "conceptTaglineEn": "Tucked deep inside the Ulhas Valley near Fanasrai village along the Lonavala–Rajmachi ridge (~70 km from Pune), Kataldhar is a dramatic monsoon cascade reached by a 4–5 hour forest trek.",
+    "conceptTaglineMr": "लोणावळ्याजवळ राजमाची मार्गावरील फणसराई गावापासून उल्हास खोऱ्यात वसलेला काटलधार धबधबा ४-५ तासांच्या जंगल ट्रेकनंतर लागणारा भव्य पावसाळी धबधबा आहे.",
+    "subtitle": "Fanasrai Village / Ulhas Valley, Lonavala, Maval Taluka, Pune 410401",
+    "elevationOrEra": "Lonavala–Rajmachi Monsoon Trail",
+    "visualMood": "Plunging white-water curtain framed by misty emerald basalt cliffs.",
+    "palette": {
+      "primary": "#0f766e",
+      "secondary": "#042f2e",
+      "accent": "#2dd4bf",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Kataldhar Waterfall (Lonavala) Pune Reel",
+        "youtubeQuery": "Kataldhar Waterfall (Lonavala) Pune Guide",
+        "recommendedSoundName": "Canyon Cascade • Cinematic Percussion"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Kataldhar Falls",
+        "titleMr": "काटलधार धबधबा",
+        "subtitleEn": "Lonavala–Rajmachi Monsoon Trail",
+        "subtitleMr": "फणसराई गाव / उल्हास खोरे, लोणावळा, मावळ तालुका, पुणे ४१०४०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Fanasrai Village / Ulhas Valley, Lonavala, Maval Taluka, Pune 410401",
+        "subtitleMr": "फणसराई गाव / उल्हास खोरे, लोणावळा, मावळ तालुका, पुणे ४१०४०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Plunging white-water curtain framed by misty emerald basalt cliffs.",
+        "titleMr": "जून ते ऑक्टोबर (पावसाळा; स्थानिक वाटाड्यासोबत जाऊन सायंकाळी ४:३० पूर्वी परत या)",
+        "subtitleEn": "07:00 AM - 04:30 PM (Seasonal monsoon trek; avoid after dark)",
+        "subtitleMr": "सकाळी ७:०० ते दुपारी ४:३० (केवळ पावसाळी ट्रेक)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Kataldhar Falls — Hidden Monsoon Cascade in Ulhas Valley”",
+        "quoteMr": "“काटलधार धबधबा • उल्हास खोऱ्यातील भव्य पावसाळी जलप्रपात”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Kataldhar Waterfall (Lonavala) • Explore Pune",
+        "titleMr": "काटलधार धबधबा (लोणावळा) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Kataldhar Waterfall (Lonavala).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "wet-n-joy-lonavala": {
+    "placeId": "wet-n-joy-lonavala",
+    "slug": "wet-n-joy-lonavala",
+    "placeName": "Wet'nJoy Water Park & Amusement Park",
+    "placeNameMr": "वेट अँड जॉय वॉटर पार्क (लोणावळा)",
+    "category": "parks",
+    "templateTitle": "Wet'nJoy Lonavala — Thrills, Waves & Summer Splashes",
+    "templateTitleMr": "वेट अँड जॉय लोणावळा • धमाल जलक्रीडा आणि राईड्स",
+    "conceptTaglineEn": "Located off the Old Pune–Mumbai Highway at Mundhaware near Lonavala in Maval taluka, Wet’nJoy is one of Maharashtra’s largest water parks and amusement destinations featuring wave pools and high-thrill water slides.",
+    "conceptTaglineMr": "लोणावळ्याजवळ मुंढवरे येथे जुन्या पुणे-मुंबई महामार्गावर असलेले वेट अँड जॉय वॉटर पार्क आणि अ‍ॅम्युझमेंट पार्क वेव्ह पूल व विविध जलक्रीडांसाठी प्रसिद्ध आहे.",
+    "subtitle": "Old Pune-Mumbai Highway (NH-4), Mundhaware, Post Takve, Lonavala, Pune 410405",
+    "elevationOrEra": "Mundhaware, Lonavala",
+    "visualMood": "Towering water slides, wave pools, and sunny weekend energy.",
+    "palette": {
+      "primary": "#2563eb",
+      "secondary": "#1e1b4b",
+      "accent": "#f472b6",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Wet'nJoy Water Park & Amusement Park Pune Reel",
+        "youtubeQuery": "Wet'nJoy Water Park & Amusement Park Pune Guide",
+        "recommendedSoundName": "Splash Beat • Upbeat Dance Pop"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Wet'nJoy Lonavala",
+        "titleMr": "वेट अँड जॉय लोणावळा",
+        "subtitleEn": "Mundhaware, Lonavala",
+        "subtitleMr": "जुना पुणे-मुंबई महामार्ग, मुंढवरे, पोस्ट टाकवे, लोणावळा, पुणे ४१०४०५",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Old Pune-Mumbai Highway (NH-4), Mundhaware, Post Takve, Lonavala, Pune 410405",
+        "subtitleMr": "जुना पुणे-मुंबई महामार्ग, मुंढवरे, पोस्ट टाकवे, लोणावळा, पुणे ४१०४०५",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Towering water slides, wave pools, and sunny weekend energy.",
+        "titleMr": "सकाळी १०:३० ते संध्याकाळी ५:३०",
+        "subtitleEn": "10:00 AM - 06:00 PM (Slides & rides 11:00 AM - 06:00 PM)",
+        "subtitleMr": "सकाळी १०:०० ते संध्याकाळी ६:०० (राईड्स सकाळी ११:०० ते ६:००)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Wet'nJoy Lonavala — Thrills, Waves & Summer Splashes”",
+        "quoteMr": "“वेट अँड जॉय लोणावळा • धमाल जलक्रीडा आणि राईड्स”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Wet'nJoy Water Park & Amusement Park • Explore Pune",
+        "titleMr": "वेट अँड जॉय वॉटर पार्क (लोणावळा) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Wet'nJoy Water Park & Amusement Park.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "laxmi-road-heritage-street": {
+    "placeId": "laxmi-road-heritage-street",
+    "slug": "laxmi-road-heritage-street",
+    "placeName": "Laxmi Road Heritage Shopping Street",
+    "placeNameMr": "लक्ष्मी रोड ऐतिहासिक बाजारपेठ",
+    "category": "heritage",
+    "templateTitle": "Laxmi Road — Pune’s 4 km Historic Paithani & Bazaar Spine",
+    "templateTitleMr": "लक्ष्मी रोड • पुण्याची ऐतिहासिक पैठणी आणि सराफी बाजारपेठ",
+    "conceptTaglineEn": "Stretching ~4 km from Alka Talkies Chowk to Quarter Gate across Sadashiv, Budhwar, Raviwar, and Nana Peth, Laxmi Road is Pune’s historic commercial spine famed for Paithani sarees, legacy gold jewelers, and festive Ganeshotsav processions.",
+    "conceptTaglineMr": "अलका टॉकीज चौकापासून क्वार्टर गेटपर्यंत सुमारे ४ किमी पसरलेला लक्ष्मी रोड हा पुण्याचा ऐतिहासिक व्यापारी मार्ग पैठणी साड्या, परंपरागत सराफी पेढ्या आणि गणेशोत्सव मिरवणुकांसाठी प्रसिद्ध आहे.",
+    "subtitle": "Laxmi Road (Alka Talkies Chowk to Quarter Gate), Pune, Maharashtra 411030",
+    "elevationOrEra": "Central Pune Peth Corridor",
+    "visualMood": "Silk sarees, glowing jewelry showrooms, and centuries of Puneri commerce.",
+    "palette": {
+      "primary": "#be123c",
+      "secondary": "#27272a",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Laxmi Road Heritage Shopping Street Pune Reel",
+        "youtubeQuery": "Laxmi Road Heritage Shopping Street Pune Guide",
+        "recommendedSoundName": "Festive Laxmi Road • Traditional Shehnai & Dhol"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Laxmi Road",
+        "titleMr": "लक्ष्मी रोड",
+        "subtitleEn": "Central Pune Peth Corridor",
+        "subtitleMr": "लक्ष्मी रोड (अलका चौक ते क्वार्टर गेट), पुणे, महाराष्ट्र ४११०३०",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Laxmi Road (Alka Talkies Chowk to Quarter Gate), Pune, Maharashtra 411030",
+        "subtitleMr": "लक्ष्मी रोड (अलका चौक ते क्वार्टर गेट), पुणे, महाराष्ट्र ४११०३०",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Silk sarees, glowing jewelry showrooms, and centuries of Puneri commerce.",
+        "titleMr": "मंगळवार ते रविवार (सकाळी १०:३० ते रात्री ८:३०; सोमवारी बहुतांश दुकाने बंद)",
+        "subtitleEn": "10:00 AM - 09:30 PM",
+        "subtitleMr": "सकाळी १०:०० ते रात्री ९:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Laxmi Road — Pune’s 4 km Historic Paithani & Bazaar Spine”",
+        "quoteMr": "“लक्ष्मी रोड • पुण्याची ऐतिहासिक पैठणी आणि सराफी बाजारपेठ”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Laxmi Road Heritage Shopping Street • Explore Pune",
+        "titleMr": "लक्ष्मी रोड ऐतिहासिक बाजारपेठ • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Laxmi Road Heritage Shopping Street.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "shabree-restaurant-fc-road": {
+    "placeId": "shabree-restaurant-fc-road",
+    "slug": "shabree-restaurant-fc-road",
+    "placeName": "Shabree Restaurant (FC / Ghole Road)",
+    "placeNameMr": "शबरी रेस्टॉरंट (एफसी / घोले रोड)",
+    "category": "food",
+    "templateTitle": "Shabree Deccan — Classic Unlimited Maharashtrian Feast",
+    "templateTitleMr": "शबरी डेक्कन • अस्सल महाराष्ट्रीयन थाळीचा आस्वाद",
+    "conceptTaglineEn": "Located inside Hotel Parichay at the FC Road–Ghole Road junction near Apte Road in Deccan Gymkhana, Shabree is one of Pune’s signature Maharashtrian thali dining rooms serving unlimited festive and regional delicacies.",
+    "conceptTaglineMr": "डेक्कन जिमखाना परिसरातील एफसी रोड-घोले रोड जंक्शनवर हॉटेल परिचयमध्ये असलेले शबरी रेस्टॉरंट पारंपरिक महाराष्ट्रीयन थाळीसाठी प्रसिद्ध आहे.",
+    "subtitle": "Hotel Parichay, 1199/1A, FC Road / Ghole Road Junction, Deccan Gymkhana, Pune 411004",
+    "elevationOrEra": "FC–Ghole Road Junction",
+    "visualMood": "Brass plates brimming with puran poli, kothimbir vadi, and warm bhakri.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#292524",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Shabree Restaurant (FC / Ghole Road) Pune Reel",
+        "youtubeQuery": "Shabree Restaurant (FC / Ghole Road) Pune Guide",
+        "recommendedSoundName": "Deccan Feast • Warm Traditional Sitar"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Shabree Deccan",
+        "titleMr": "शबरी डेक्कन",
+        "subtitleEn": "FC–Ghole Road Junction",
+        "subtitleMr": "हॉटेल परिचय, ११९९/१अ, एफसी रोड / घोले रोड जंक्शन, डेक्कन जिमखाना, पुणे ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Hotel Parichay, 1199/1A, FC Road / Ghole Road Junction, Deccan Gymkhana, Pune 411004",
+        "subtitleMr": "हॉटेल परिचय, ११९९/१अ, एफसी रोड / घोले रोड जंक्शन, डेक्कन जिमखाना, पुणे ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Brass plates brimming with puran poli, kothimbir vadi, and warm bhakri.",
+        "titleMr": "दुपारचे जेवण (१२:०० ते ३:००) किंवा रात्रीचे जेवण (७:३० ते १०:३०)",
+        "subtitleEn": "11:30 AM - 03:30 PM & 07:00 PM - 11:00 PM",
+        "subtitleMr": "सकाळी ११:३० ते दुपारी ३:३० आणि संध्याकाळी ७:०० ते रात्री ११:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Shabree Deccan — Classic Unlimited Maharashtrian Feast”",
+        "quoteMr": "“शबरी डेक्कन • अस्सल महाराष्ट्रीयन थाळीचा आस्वाद”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Shabree Restaurant (FC / Ghole Road) • Explore Pune",
+        "titleMr": "शबरी रेस्टॉरंट (एफसी / घोले रोड) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Shabree Restaurant (FC / Ghole Road).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "blue-nile-restaurant-camp": {
+    "placeId": "blue-nile-restaurant-camp",
+    "slug": "blue-nile-restaurant-camp",
+    "placeName": "Blue Nile Restaurant (Camp)",
+    "placeNameMr": "ब्लू नाईल रेस्टॉरंट (कॅम्प)",
+    "category": "food",
+    "templateTitle": "Blue Nile Camp — Pune’s Iconic Irani Mutton Dum Biryani",
+    "templateTitleMr": "ब्लू नाईल कॅम्प • पुण्याची सुप्रसिद्ध इराणी मटण बिर्याणी",
+    "conceptTaglineEn": "Operating since the late 1960s opposite Poona Club on Bund Garden Road in Camp, Blue Nile is an iconic Pune heritage restaurant renowned for its fragrant Irani-style mutton dum biryani and kebabs.",
+    "conceptTaglineMr": "पुणे कॅम्पमध्ये बंड गार्डन रोडवर १९६० च्या दशकापासून सुरू असलेले ब्लू नाईल रेस्टॉरंट इराणी शैलीतील मटण दम बिर्याणी आणि कबाबसाठी पुणेकरांमध्ये अत्यंत लोकप्रिय आहे.",
+    "subtitle": "4/102, Bund Garden Road, Opp. Poona Club, Camp, Pune 411001",
+    "elevationOrEra": "Bund Garden Road, Camp",
+    "visualMood": "Aromatic saffron rice, tender dum biryani, and classic Camp hospitality.",
+    "palette": {
+      "primary": "#9a3412",
+      "secondary": "#1c1917",
+      "accent": "#fdba74",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Blue Nile Restaurant (Camp) Pune Reel",
+        "youtubeQuery": "Blue Nile Restaurant (Camp) Pune Guide",
+        "recommendedSoundName": "Camp Evening • Acoustic Tabla & Oud"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Blue Nile Camp",
+        "titleMr": "ब्लू नाईल कॅम्प",
+        "subtitleEn": "Bund Garden Road, Camp",
+        "subtitleMr": "४/१०२, बंड गार्डन रोड, पूना क्लबसमोर, कॅम्प, पुणे ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "4/102, Bund Garden Road, Opp. Poona Club, Camp, Pune 411001",
+        "subtitleMr": "४/१०२, बंड गार्डन रोड, पूना क्लबसमोर, कॅम्प, पुणे ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Aromatic saffron rice, tender dum biryani, and classic Camp hospitality.",
+        "titleMr": "दुपारचे किंवा रात्रीचे जेवण (१२:३० ते १०:३०)",
+        "subtitleEn": "11:30 AM - 11:30 PM",
+        "subtitleMr": "सकाळी ११:३० ते रात्री ११:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Blue Nile Camp — Pune’s Iconic Irani Mutton Dum Biryani”",
+        "quoteMr": "“ब्लू नाईल कॅम्प • पुण्याची सुप्रसिद्ध इराणी मटण बिर्याणी”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Blue Nile Restaurant (Camp) • Explore Pune",
+        "titleMr": "ब्लू नाईल रेस्टॉरंट (कॅम्प) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Blue Nile Restaurant (Camp).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "german-bakery-koregaon-park": {
+    "placeId": "german-bakery-koregaon-park",
+    "slug": "german-bakery-koregaon-park",
+    "placeName": "German Bakery (Koregaon Park)",
+    "placeNameMr": "जर्मन बेकरी (कोरेगाव पार्क)",
+    "category": "food",
+    "templateTitle": "German Bakery KP — 1987 Bohemian Chai & Fresh Bakes",
+    "templateTitleMr": "जर्मन बेकरी कोरेगाव पार्क • १९८७ पासूनचा बहारदार कॅफे",
+    "conceptTaglineEn": "Founded in 1987 on North Main Road near Lane 1 in Koregaon Park, German Bakery is one of Pune’s most famous bohemian cafes, known for fresh European pastries, Shrewsbury-style bakes, chai, and all-day breakfast.",
+    "conceptTaglineMr": "कोरेगाव पार्कमध्ये लेन १ जवळ १९८७ मध्ये सुरू झालेली जर्मन बेकरी ताज्या बेकरी उत्पादने, केक, चहा आणि ऑल-डे ब्रेकफास्टसाठी पुण्यातील प्रसिद्ध कॅफे आहे.",
+    "subtitle": "292, North Main Road, near Lane 1, Koregaon Park, Pune 411001",
+    "elevationOrEra": "Established 1987 (Koregaon Park)",
+    "visualMood": "Shaded tree-lined patio, flaky croissants, and late-evening coffee.",
+    "palette": {
+      "primary": "#b45309",
+      "secondary": "#1e293b",
+      "accent": "#fde68a",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "German Bakery (Koregaon Park) Pune Reel",
+        "youtubeQuery": "German Bakery (Koregaon Park) Pune Guide",
+        "recommendedSoundName": "KP Patio • Chill Lo-Fi Acoustic"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "German Bakery KP",
+        "titleMr": "जर्मन बेकरी कोरेगाव पार्क",
+        "subtitleEn": "Established 1987 (Koregaon Park)",
+        "subtitleMr": "२९२, नॉर्थ मेन रोड, लेन १ जवळ, कोरेगाव पार्क, पुणे ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "292, North Main Road, near Lane 1, Koregaon Park, Pune 411001",
+        "subtitleMr": "२९२, नॉर्थ मेन रोड, लेन १ जवळ, कोरेगाव पार्क, पुणे ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Shaded tree-lined patio, flaky croissants, and late-evening coffee.",
+        "titleMr": "सकाळचा नाश्ता किंवा संध्याकाळची कॉफी (८:३० ते १०:००)",
+        "subtitleEn": "08:00 AM - 12:00 AM",
+        "subtitleMr": "सकाळी ८:०० ते मध्यरात्री १२:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“German Bakery KP — 1987 Bohemian Chai & Fresh Bakes”",
+        "quoteMr": "“जर्मन बेकरी कोरेगाव पार्क • १९८७ पासूनचा बहारदार कॅफे”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "German Bakery (Koregaon Park) • Explore Pune",
+        "titleMr": "जर्मन बेकरी (कोरेगाव पार्क) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing German Bakery (Koregaon Park).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "national-film-archive-pune": {
+    "placeId": "national-film-archive-pune",
+    "slug": "national-film-archive-pune",
+    "placeName": "National Film Archive of India (NFAI)",
+    "placeNameMr": "भारतीय राष्ट्रीय चित्रपट संग्रहालय (NFAI)",
+    "category": "heritage",
+    "templateTitle": "National Film Archive of India (NFAI) — Verified Pune Heritage Landmark",
+    "templateTitleMr": "भारतीय राष्ट्रीय चित्रपट संग्रहालय (NFAI) • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Located on Law College Road in Pune, the National Film Archive of India (NFDC-NFAI) preserves India's cinematic heritage through an extensive collection of films, books, posters, and archival documents.",
+    "conceptTaglineMr": "पुण्यातील लॉ कॉलेज रोडवर स्थित भारतीय राष्ट्रीय चित्रपट संग्रहालय (NFDC-NFAI) चित्रपट, पुस्तके, पोस्टर्स आणि दुर्मिळ दस्तऐवजांच्या माध्यमातून भारताचा चित्रपट वारसा जतन करते.",
+    "subtitle": "Law College Road, Erandwane, Pune, Maharashtra 411004",
+    "elevationOrEra": "Law College Road, Erandwane, Pune, Maharashtra 411004",
+    "visualMood": "Located on Law College Road in Pune, the National Film Archive of India (NFDC-NFAI) preserves India's cinematic heritage through an extensive collection of films, books, posters, and archival documents.",
+    "palette": {
+      "primary": "#be123c",
+      "secondary": "#1e293b",
+      "accent": "#fb923c",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "National Film Archive of India (NFAI) Pune",
+        "youtubeQuery": "National Film Archive of India (NFAI) Pune Guide",
+        "recommendedSoundName": "Explore Pune • National Film Archive of India (NFAI)"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "National Film Archive of India (NFAI)",
+        "titleMr": "भारतीय राष्ट्रीय चित्रपट संग्रहालय (NFAI)",
+        "subtitleEn": "Law College Road, Erandwane, Pune, Maharashtra 411004",
+        "subtitleMr": "लॉ कॉलेज रोड, एरंडवणे, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Law College Road, Erandwane, Pune, Maharashtra 411004",
+        "subtitleMr": "लॉ कॉलेज रोड, एरंडवणे, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Weekdays 10:30 AM – 5:00 PM (with 3-day prior online booking for library) or Saturday 6:00 PM screenings",
+        "titleMr": "आठवड्याचे दिवस सकाळी १०:३० ते संध्याकाळी ५:०० (ग्रंथालयासाठी ३ दिवस आधी ऑनलाइन नोंदणी आवश्यक) किंवा शनिवारी संध्याकाळी ६:०० वाजताचे चित्रपट प्रदर्शन",
+        "subtitleEn": "Mon–Fri: 10:30 AM – 5:00 PM (Library); Sat: 6:00 PM (Screenings)",
+        "subtitleMr": "सोम–शुक्र: सकाळी १०:३० – संध्याकाळी ५:०० (ग्रंथालय); शनि: संध्याकाळी ६:०० (चित्रपट प्रदर्शन)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“National Film Archive of India (NFAI) — Verified Pune Heritage Landmark”",
+        "quoteMr": "“भारतीय राष्ट्रीय चित्रपट संग्रहालय (NFAI) • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "National Film Archive of India (NFAI) • Explore Pune",
+        "titleMr": "भारतीय राष्ट्रीय चित्रपट संग्रहालय (NFAI) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing National Film Archive of India (NFAI).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "deccan-college-archaeology-museum": {
+    "placeId": "deccan-college-archaeology-museum",
+    "slug": "deccan-college-archaeology-museum",
+    "placeName": "Deccan College Archaeology Museum",
+    "placeNameMr": "डेक्कन कॉलेज पुरातत्त्व संग्रहालय",
+    "category": "museums",
+    "templateTitle": "Deccan College Archaeology Museum — Verified Pune Museums Landmark",
+    "templateTitleMr": "डेक्कन कॉलेज पुरातत्त्व संग्रहालय • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Situated within the historic Deccan College Post-Graduate and Research Institute in Yerawada, this archaeology museum displays artifacts spanning prehistoric Stone Age tools, Chalcolithic excavations, and ancient Indian civilizations.",
+    "conceptTaglineMr": "येरवड्यातील ऐतिहासिक डेक्कन कॉलेज पदव्युत्तर व संशोधन संस्थेच्या आवारात असलेले हे पुरातत्त्व संग्रहालय अश्मयुगीन अवजारे, ताम्रपाषाणयुगीन उत्खनन आणि प्राचीन भारतीय संस्कृतीचे अवशेष प्रदर्शित करते.",
+    "subtitle": "Deccan College Road, Yerawada, Pune, Maharashtra 411006",
+    "elevationOrEra": "Deccan College Road, Yerawada, Pune, Maharashtra 411006",
+    "visualMood": "Situated within the historic Deccan College Post-Graduate and Research Institute in Yerawada, this archaeology museum displays artifacts spanning prehistoric Stone Age tools, Chalcolithic excavations, and ancient Indian civilizations.",
+    "palette": {
+      "primary": "#1d4ed8",
+      "secondary": "#0f172a",
+      "accent": "#93c5fd",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "peshwa_classical",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Deccan College Archaeology Museum Pune",
+        "youtubeQuery": "Deccan College Archaeology Museum Pune Guide",
+        "recommendedSoundName": "Explore Pune • Deccan College Archaeology Museum"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Deccan College Archaeology Museum",
+        "titleMr": "डेक्कन कॉलेज पुरातत्त्व संग्रहालय",
+        "subtitleEn": "Deccan College Road, Yerawada, Pune, Maharashtra 411006",
+        "subtitleMr": "डेक्कन कॉलेज रोड, येरवडा, पुणे, महाराष्ट्र ४११००६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Deccan College Road, Yerawada, Pune, Maharashtra 411006",
+        "subtitleMr": "डेक्कन कॉलेज रोड, येरवडा, पुणे, महाराष्ट्र ४११००६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "10:30 AM – 1:30 PM or 2:30 PM – 5:30 PM (avoiding the afternoon lunch break)",
+        "titleMr": "सकाळी १०:३० – दुपारी १:३० किंवा दुपारी २:३० – संध्याकाळी ५:३० (दुपारची जेवणाची वेळ वगळून)",
+        "subtitleEn": "10:30 AM – 5:30 PM (Lunch break approx. 1:30 PM – 2:30 PM)",
+        "subtitleMr": "सकाळी १०:३० – संध्याकाळी ५:३० (दुपारची विश्रांती अंदाजे १:३० – २:३०)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Deccan College Archaeology Museum — Verified Pune Museums Landmark”",
+        "quoteMr": "“डेक्कन कॉलेज पुरातत्त्व संग्रहालय • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Deccan College Archaeology Museum • Explore Pune",
+        "titleMr": "डेक्कन कॉलेज पुरातत्त्व संग्रहालय • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Deccan College Archaeology Museum.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "pune-race-course-rwitc": {
+    "placeId": "pune-race-course-rwitc",
+    "slug": "pune-race-course-rwitc",
+    "placeName": "Pune Race Course (RWITC)",
+    "placeNameMr": "पुणे रेस कोर्स (RWITC)",
+    "category": "heritage",
+    "templateTitle": "Pune Race Course (RWITC) — Verified Pune Heritage Landmark",
+    "templateTitleMr": "पुणे रेस कोर्स (RWITC) • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Managed by the Royal Western India Turf Club (RWITC) in Pune Cantonment, the Pune Race Course is a historic equestrian venue famous for its monsoon racing season from July to October.",
+    "conceptTaglineMr": "पुणे कॅन्टोन्मेंटमधील रॉयल वेस्टर्न इंडिया टर्फ क्लब (RWITC) द्वारे व्यवस्थापित पुणे रेस कोर्स हे जुलै ते ऑक्टोबर या पावसाळी शर्यत हंगामासाठी प्रसिद्ध ऐतिहासिक मैदान आहे.",
+    "subtitle": "Pune Cantonment, Camp, Pune, Maharashtra 411001",
+    "elevationOrEra": "Pune Cantonment, Camp, Pune, Maharashtra 411001",
+    "visualMood": "Managed by the Royal Western India Turf Club (RWITC) in Pune Cantonment, the Pune Race Course is a historic equestrian venue famous for its monsoon racing season from July to October.",
+    "palette": {
+      "primary": "#be123c",
+      "secondary": "#1e293b",
+      "accent": "#fb923c",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Pune Race Course (RWITC) Pune",
+        "youtubeQuery": "Pune Race Course (RWITC) Pune Guide",
+        "recommendedSoundName": "Explore Pune • Pune Race Course (RWITC)"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Pune Race Course (RWITC)",
+        "titleMr": "पुणे रेस कोर्स (RWITC)",
+        "subtitleEn": "Pune Cantonment, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "पुणे कॅन्टोन्मेंट, कॅम्प, पुणे, महाराष्ट्र ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Pune Cantonment, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "पुणे कॅन्टोन्मेंट, कॅम्प, पुणे, महाराष्ट्र ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "5:00 AM – 8:30 AM or 4:30 PM – 7:30 PM for walking; July–October afternoons for live races",
+        "titleMr": "फिरण्यासाठी पहाटे ५:०० – ८:३० किंवा संध्याकाळी ४:३० – ७:३०; शर्यती पाहण्यासाठी जुलै–ऑक्टोबर दुपारची वेळ",
+        "subtitleEn": "Walkers: 5:00 AM – 8:30 AM & 4:30 PM – 7:30 PM; Race Days (Jul–Oct): 12:30 PM onwards",
+        "subtitleMr": "फिरण्यासाठी: पहाटे ५:०० – ८:३० व संध्याकाळी ४:३० – ७:३०; शर्यतीच्या दिवशी (जुलै–ऑक्टो): दुपारी १२:३० नंतर",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Pune Race Course (RWITC) — Verified Pune Heritage Landmark”",
+        "quoteMr": "“पुणे रेस कोर्स (RWITC) • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Pune Race Course (RWITC) • Explore Pune",
+        "titleMr": "पुणे रेस कोर्स (RWITC) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Pune Race Course (RWITC).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "st-xaviers-church-camp": {
+    "placeId": "st-xaviers-church-camp",
+    "slug": "st-xaviers-church-camp",
+    "placeName": "St. Xavier's Church, Camp",
+    "placeNameMr": "सेंट झेवियर्स चर्च, कॅम्प",
+    "category": "heritage",
+    "templateTitle": "St. Xavier's Church, Camp — Verified Pune Heritage Landmark",
+    "templateTitleMr": "सेंट झेवियर्स चर्च, कॅम्प • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Constructed between 1860 and 1864 under the Jesuit Fathers on St.",
+    "conceptTaglineMr": "१८६० ते १८६४ दरम्यान जेसुइट फादर्सच्या मार्गदर्शनाखाली सेंट व्हिन्सेंट स्ट्रीटवर बांधलेले सेंट झेवियर्स चर्च हे पुण्यातील सर्वात जुन्या रोमन कॅथोलिक चर्चपैकी एक आहे.",
+    "subtitle": "St. Vincent Street, near Shivaji Market, Camp, Pune, Maharashtra 411001",
+    "elevationOrEra": "St. Vincent Street, near Shivaji Market, Camp, Pune, Maharashtra 411001",
+    "visualMood": "Constructed between 1860 and 1864 under the Jesuit Fathers on St.",
+    "palette": {
+      "primary": "#be123c",
+      "secondary": "#1e293b",
+      "accent": "#fb923c",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "St. Xavier's Church, Camp Pune",
+        "youtubeQuery": "St. Xavier's Church, Camp Pune Guide",
+        "recommendedSoundName": "Explore Pune • St. Xavier's Church, Camp"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "St. Xavier's Church, Camp",
+        "titleMr": "सेंट झेवियर्स चर्च, कॅम्प",
+        "subtitleEn": "St. Vincent Street, near Shivaji Market, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "सेंट व्हिन्सेंट स्ट्रीट, शिवाजी मार्केटजवळ, कॅम्प, पुणे, महाराष्ट्र ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "St. Vincent Street, near Shivaji Market, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "सेंट व्हिन्सेंट स्ट्रीट, शिवाजी मार्केटजवळ, कॅम्प, पुणे, महाराष्ट्र ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Morning 7:30 AM – 11:30 AM or Evening 5:00 PM – 6:30 PM (quiet hours outside Mass)",
+        "titleMr": "सकाळी ७:३० – ११:३० किंवा संध्याकाळी ५:०० – ६:३० (प्रार्थनेच्या वेळेव्यतिरिक्त शांत वेळेत)",
+        "subtitleEn": "Weekday Masses: 6:00, 6:30, 7:00 AM & 7:00 PM; Sun Masses: 6:30, 7:30, 8:30, 9:30 AM & 5:30 PM; Office: Mon–Sat 10:00 AM – 12:00 PM & 5:00 PM – 6:00 PM",
+        "subtitleMr": "आठवड्याचे दिवस प्रार्थना: सकाळी ६:००, ६:३०, ७:०० व संध्याकाळी ७:००; रविवार: सकाळी ६:३०, ७:३०, ८:३०, ९:३० व संध्याकाळी ५:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“St. Xavier's Church, Camp — Verified Pune Heritage Landmark”",
+        "quoteMr": "“सेंट झेवियर्स चर्च, कॅम्प • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "St. Xavier's Church, Camp • Explore Pune",
+        "titleMr": "सेंट झेवियर्स चर्च, कॅम्प • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing St. Xavier's Church, Camp.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "st-pauls-church-camp": {
+    "placeId": "st-pauls-church-camp",
+    "slug": "st-pauls-church-camp",
+    "placeName": "St. Paul's Church, Camp",
+    "placeNameMr": "सेंट पॉल्स चर्च, कॅम्प",
+    "category": "heritage",
+    "templateTitle": "St. Paul's Church, Camp — Verified Pune Heritage Landmark",
+    "templateTitleMr": "सेंट पॉल्स चर्च, कॅम्प • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Consecrated on March 5, 1867 near the General Post Office in Camp, St.",
+    "conceptTaglineMr": "कॅम्पमधील जनरल पोस्ट ऑफिसजवळ ५ मार्च १८६७ रोजी स्थापन झालेले सेंट पॉल्स चर्च हे पुण्यातील दुसरे अँग्लिकन चर्च आहे.",
+    "subtitle": "Church Road, next to GPO, Camp, Pune, Maharashtra 411001",
+    "elevationOrEra": "Church Road, next to GPO, Camp, Pune, Maharashtra 411001",
+    "visualMood": "Consecrated on March 5, 1867 near the General Post Office in Camp, St.",
+    "palette": {
+      "primary": "#be123c",
+      "secondary": "#1e293b",
+      "accent": "#fb923c",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "St. Paul's Church, Camp Pune",
+        "youtubeQuery": "St. Paul's Church, Camp Pune Guide",
+        "recommendedSoundName": "Explore Pune • St. Paul's Church, Camp"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "St. Paul's Church, Camp",
+        "titleMr": "सेंट पॉल्स चर्च, कॅम्प",
+        "subtitleEn": "Church Road, next to GPO, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "चर्च रोड, जीपीओ (मुख्य टपाल कार्यालय) शेजारी, कॅम्प, पुणे, महाराष्ट्र ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Church Road, next to GPO, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "चर्च रोड, जीपीओ (मुख्य टपाल कार्यालय) शेजारी, कॅम्प, पुणे, महाराष्ट्र ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Sunday mornings or mid-week service days (Wed–Fri mornings)",
+        "titleMr": "रविवार सकाळ किंवा बुधवार–शुक्रवार सकाळच्या प्रार्थना वेळेस",
+        "subtitleEn": "Sun: 8:00 AM & 6:00 PM; Wed & Fri: 7:30 AM; Thu: 8:15 AM (Service timings)",
+        "subtitleMr": "रविवार: सकाळी ८:०० व संध्याकाळी ६:००; बुध व शुक्र: सकाळी ७:३०; गुरू: सकाळी ८:१५ (प्रार्थना वेळा)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“St. Paul's Church, Camp — Verified Pune Heritage Landmark”",
+        "quoteMr": "“सेंट पॉल्स चर्च, कॅम्प • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "St. Paul's Church, Camp • Explore Pune",
+        "titleMr": "सेंट पॉल्स चर्च, कॅम्प • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing St. Paul's Church, Camp.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "gandhi-bhavan-kothrud": {
+    "placeId": "gandhi-bhavan-kothrud",
+    "slug": "gandhi-bhavan-kothrud",
+    "placeName": "Gandhi Bhavan, Kothrud",
+    "placeNameMr": "गांधी भवन, कोथरूड",
+    "category": "heritage",
+    "templateTitle": "Gandhi Bhavan, Kothrud — Verified Pune Heritage Landmark",
+    "templateTitleMr": "गांधी भवन, कोथरूड • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Managed by the Maharashtra Gandhi Smarak Nidhi founded in 1962 by Balasaheb Bharde, Gandhi Bhavan in Kothrud promotes Mahatma Gandhi's teachings and constructive social programs.",
+    "conceptTaglineMr": "१९६२ मध्ये बाळासाहेब भारदे यांनी स्थापन केलेल्या महाराष्ट्र गांधी स्मारक निधीद्वारे व्यवस्थापित कोथरूडमधील गांधी भवन महात्मा गांधींचे विचार आणि रचनात्मक कार्य पुढे नेते.",
+    "subtitle": "Gandhi Bhavan Internal Road, Chaitanya Nagar, Sahajanand Society, Kothrud, Pune, Maharashtra 411038",
+    "elevationOrEra": "Gandhi Bhavan Internal Road, Chaitanya Nagar, Sahajanand Society, Kothrud, Pune, Maharashtra 411038",
+    "visualMood": "Managed by the Maharashtra Gandhi Smarak Nidhi founded in 1962 by Balasaheb Bharde, Gandhi Bhavan in Kothrud promotes Mahatma Gandhi's teachings and constructive social programs.",
+    "palette": {
+      "primary": "#be123c",
+      "secondary": "#1e293b",
+      "accent": "#fb923c",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Gandhi Bhavan, Kothrud Pune",
+        "youtubeQuery": "Gandhi Bhavan, Kothrud Pune Guide",
+        "recommendedSoundName": "Explore Pune • Gandhi Bhavan, Kothrud"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Gandhi Bhavan, Kothrud",
+        "titleMr": "गांधी भवन, कोथरूड",
+        "subtitleEn": "Gandhi Bhavan Internal Road, Chaitanya Nagar, Sahajanand Society, Kothrud, Pune, Maharashtra 411038",
+        "subtitleMr": "गांधी भवन अंतर्गत रस्ता, चैतन्य नगर, सहजानंद सोसायटी, कोथरूड, पुणे, महाराष्ट्र ४११०३८",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Gandhi Bhavan Internal Road, Chaitanya Nagar, Sahajanand Society, Kothrud, Pune, Maharashtra 411038",
+        "subtitleMr": "गांधी भवन अंतर्गत रस्ता, चैतन्य नगर, सहजानंद सोसायटी, कोथरूड, पुणे, महाराष्ट्र ४११०३८",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Monday to Saturday, 10:00 AM – 1:00 PM or 3:00 PM – 5:30 PM",
+        "titleMr": "सोमवार ते शनिवार, सकाळी १०:०० – दुपारी १:०० किंवा दुपारी ३:०० – संध्याकाळी ५:३०",
+        "subtitleEn": "Mon–Sat: 10:00 AM – 6:00 PM",
+        "subtitleMr": "सोम–शनि: सकाळी १०:०० – संध्याकाळी ६:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Gandhi Bhavan, Kothrud — Verified Pune Heritage Landmark”",
+        "quoteMr": "“गांधी भवन, कोथरूड • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Gandhi Bhavan, Kothrud • Explore Pune",
+        "titleMr": "गांधी भवन, कोथरूड • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Gandhi Bhavan, Kothrud.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "nageshwar-temple-somwar-peth": {
+    "placeId": "nageshwar-temple-somwar-peth",
+    "slug": "nageshwar-temple-somwar-peth",
+    "placeName": "Nageshwar Temple, Somwar Peth",
+    "placeNameMr": "नागेश्वर मंदिर, सोमवार पेठ",
+    "category": "temples",
+    "templateTitle": "Nageshwar Temple, Somwar Peth — Verified Pune Temples Landmark",
+    "templateTitleMr": "नागेश्वर मंदिर, सोमवार पेठ • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "One of Pune's oldest surviving Shiva temples located in Somwar Peth near Daruwala Pul and Trishund Ganpati Temple, known for its historic stone architecture and serene atmosphere.",
+    "conceptTaglineMr": "सोमवार पेठेतील दारूवाला पूल आणि त्रिशुंड गणपती मंदिराजवळ स्थित पुण्यातील सर्वात प्राचीन शिवमंदिरांपैकी एक, जे त्याच्या ऐतिहासिक दगडी स्थापत्यकलेसाठी आणि शांत वातावरणासाठी ओळखले जाते.",
+    "subtitle": "Shree Nageshwar Shiva Temple, Nageshwar Temple Road, Somwar Peth, Pune, Maharashtra 411011",
+    "elevationOrEra": "Shree Nageshwar Shiva Temple, Nageshwar Temple Road, Somwar Peth, Pune, Maharashtra 411011",
+    "visualMood": "One of Pune's oldest surviving Shiva temples located in Somwar Peth near Daruwala Pul and Trishund Ganpati Temple, known for its historic stone architecture and serene atmosphere.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Nageshwar Temple, Somwar Peth Pune",
+        "youtubeQuery": "Nageshwar Temple, Somwar Peth Pune Guide",
+        "recommendedSoundName": "Explore Pune • Nageshwar Temple, Somwar Peth"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Nageshwar Temple, Somwar Peth",
+        "titleMr": "नागेश्वर मंदिर, सोमवार पेठ",
+        "subtitleEn": "Shree Nageshwar Shiva Temple, Nageshwar Temple Road, Somwar Peth, Pune, Maharashtra 411011",
+        "subtitleMr": "श्री नागेश्वर शिव मंदिर, नागेश्वर मंदिर रोड, सोमवार पेठ, पुणे, महाराष्ट्र ४११०११",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Shree Nageshwar Shiva Temple, Nageshwar Temple Road, Somwar Peth, Pune, Maharashtra 411011",
+        "subtitleMr": "श्री नागेश्वर शिव मंदिर, नागेश्वर मंदिर रोड, सोमवार पेठ, पुणे, महाराष्ट्र ४११०११",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Early morning or evening aarti; Shravan Mondays and Mahashivratri",
+        "titleMr": "पहाटे किंवा संध्याकाळची आरती; श्रावण सोमवार आणि महाशिवरात्री",
+        "subtitleEn": "6:00 AM - 8:30 PM (approximate)",
+        "subtitleMr": "सकाळी ६:०० - रात्री ८:३० (अंदाजे)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Nageshwar Temple, Somwar Peth — Verified Pune Temples Landmark”",
+        "quoteMr": "“नागेश्वर मंदिर, सोमवार पेठ • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Nageshwar Temple, Somwar Peth • Explore Pune",
+        "titleMr": "नागेश्वर मंदिर, सोमवार पेठ • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Nageshwar Temple, Somwar Peth.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "belbaug-vishnu-temple-pune": {
+    "placeId": "belbaug-vishnu-temple-pune",
+    "slug": "belbaug-vishnu-temple-pune",
+    "placeName": "Belbaug Vishnu Temple",
+    "placeNameMr": "बेलबाग विष्णू मंदिर",
+    "category": "temples",
+    "templateTitle": "Belbaug Vishnu Temple — Verified Pune Temples Landmark",
+    "templateTitleMr": "बेलबाग विष्णू मंदिर • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Historic Peshwa-era Shri Vishnu Sansthan temple on Laxmi Road in Budhwar Peth, built by Nana Phadnis and managed by his descendants, featuring traditional Maratha wooden courtyard architecture.",
+    "conceptTaglineMr": "बुधवार पेठेतील लक्ष्मी रोडवर नाना फडणवीस यांनी बांधलेले ऐतिहासिक पेशवेकालीन श्री विष्णू संस्थान मंदिर, ज्यामध्ये पारंपारिक मराठा लाकडी वाड्याची स्थापत्यशैली पाहायला मिळते.",
+    "subtitle": "Belbaug Chowk, 177/178, Laxmi Road, Budhwar Peth, Pune, Maharashtra 411002",
+    "elevationOrEra": "Belbaug Chowk, 177/178, Laxmi Road, Budhwar Peth, Pune, Maharashtra 411002",
+    "visualMood": "Historic Peshwa-era Shri Vishnu Sansthan temple on Laxmi Road in Budhwar Peth, built by Nana Phadnis and managed by his descendants, featuring traditional Maratha wooden courtyard architecture.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Belbaug Vishnu Temple Pune",
+        "youtubeQuery": "Belbaug Vishnu Temple Pune Guide",
+        "recommendedSoundName": "Explore Pune • Belbaug Vishnu Temple"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Belbaug Vishnu Temple",
+        "titleMr": "बेलबाग विष्णू मंदिर",
+        "subtitleEn": "Belbaug Chowk, 177/178, Laxmi Road, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "बेलबाग चौक, १७७/१७८, लक्ष्मी रोड, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Belbaug Chowk, 177/178, Laxmi Road, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "बेलबाग चौक, १७७/१७८, लक्ष्मी रोड, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Morning (6:00 AM - 12:00 PM) or evening (4:00 PM - 8:30 PM); Ekadashi and Janmashtami",
+        "titleMr": "सकाळी (६:०० - दुपारी १२:००) किंवा संध्याकाळी (४:०० - रात्री ८:३०); एकादशी आणि जन्माष्टमी",
+        "subtitleEn": "6:00 AM - 12:00 PM, 4:00 PM - 8:30 PM (approximate; may vary)",
+        "subtitleMr": "सकाळी ६:०० - दुपारी १२:००, संध्याकाळी ४:०० - रात्री ८:३० (अंदाजे; बदलू शकते)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Belbaug Vishnu Temple — Verified Pune Temples Landmark”",
+        "quoteMr": "“बेलबाग विष्णू मंदिर • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Belbaug Vishnu Temple • Explore Pune",
+        "titleMr": "बेलबाग विष्णू मंदिर • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Belbaug Vishnu Temple.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "amruteshwar-temple-shaniwar-peth": {
+    "placeId": "amruteshwar-temple-shaniwar-peth",
+    "slug": "amruteshwar-temple-shaniwar-peth",
+    "placeName": "Amruteshwar Temple, Shaniwar Peth",
+    "placeNameMr": "अमृतेश्वर मंदिर, शनिवार पेठ",
+    "category": "temples",
+    "templateTitle": "Amruteshwar Temple, Shaniwar Peth — Verified Pune Temples Landmark",
+    "templateTitleMr": "अमृतेश्वर मंदिर, शनिवार पेठ • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Historic 18th-century Peshwa-era Shiva temple situated on the banks of the Mutha River near Apte Ghat in Shaniwar Peth, forming part of the Amruteshwar-Siddheshwar Temple Complex.",
+    "conceptTaglineMr": "शनिवार पेठेतील आपटे घाटाजवळ मुठा नदीच्या काठावर वसलेले १८ व्या शतकातील ऐतिहासिक पेशवेकालीन शिवमंदिर, जे अमृतेश्वर-सिद्धेश्वर मंदिर संकुलाचा भाग आहे.",
+    "subtitle": "Near Apte Ghat, Chandrashekhar Agashe Path, Shaniwar Peth, Pune, Maharashtra 411030",
+    "elevationOrEra": "Near Apte Ghat, Chandrashekhar Agashe Path, Shaniwar Peth, Pune, Maharashtra 411030",
+    "visualMood": "Historic 18th-century Peshwa-era Shiva temple situated on the banks of the Mutha River near Apte Ghat in Shaniwar Peth, forming part of the Amruteshwar-Siddheshwar Temple Complex.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Amruteshwar Temple, Shaniwar Peth Pune",
+        "youtubeQuery": "Amruteshwar Temple, Shaniwar Peth Pune Guide",
+        "recommendedSoundName": "Explore Pune • Amruteshwar Temple, Shaniwar Peth"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Amruteshwar Temple, Shaniwar Peth",
+        "titleMr": "अमृतेश्वर मंदिर, शनिवार पेठ",
+        "subtitleEn": "Near Apte Ghat, Chandrashekhar Agashe Path, Shaniwar Peth, Pune, Maharashtra 411030",
+        "subtitleMr": "आपटे घाटाजवळ, चंद्रशेखर आगाशे पथ, शनिवार पेठ, पुणे, महाराष्ट्र ४११०३०",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Near Apte Ghat, Chandrashekhar Agashe Path, Shaniwar Peth, Pune, Maharashtra 411030",
+        "subtitleMr": "आपटे घाटाजवळ, चंद्रशेखर आगाशे पथ, शनिवार पेठ, पुणे, महाराष्ट्र ४११०३०",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Morning (6:30 AM - 1:00 PM) or evening (4:30 PM - 9:00 PM); Mahashivratri",
+        "titleMr": "सकाळी (६:३० - दुपारी १:००) किंवा संध्याकाळी (४:३० - रात्री ९:००); महाशिवरात्री",
+        "subtitleEn": "6:30 AM - 1:00 PM, 4:30 PM - 9:00 PM",
+        "subtitleMr": "सकाळी ६:३० - दुपारी १:००, संध्याकाळी ४:३० - रात्री ९:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Amruteshwar Temple, Shaniwar Peth — Verified Pune Temples Landmark”",
+        "quoteMr": "“अमृतेश्वर मंदिर, शनिवार पेठ • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Amruteshwar Temple, Shaniwar Peth • Explore Pune",
+        "titleMr": "अमृतेश्वर मंदिर, शनिवार पेठ • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Amruteshwar Temple, Shaniwar Peth.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "prati-balaji-temple-ketkawale": {
+    "placeId": "prati-balaji-temple-ketkawale",
+    "slug": "prati-balaji-temple-ketkawale",
+    "placeName": "Prati Balaji Temple, Ketkawale",
+    "placeNameMr": "प्रति बालाजी मंदिर, केतकवळे",
+    "category": "temples",
+    "templateTitle": "Prati Balaji Temple, Ketkawale — Verified Pune Temples Landmark",
+    "templateTitleMr": "प्रति बालाजी मंदिर, केतकवळे • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "A faithful architectural replica of the Tirumala Tirupati Venkateswara Temple situated in Ketkawale village in Purandar taluka, about 45-50 km south of Pune, offering Tirupati-style rituals and laddoo prasad.",
+    "conceptTaglineMr": "पुण्याच्या दक्षिणेस सुमारे ४५-५० किमी अंतरावर पुरंदर तालुक्यातील केतकवळे येथे स्थित तिरुमला तिरुपती व्यंकटेश्वर मंदिराची हुबेहूब प्रतिकृती, जिथे तिरुपतीप्रमाणेच पूजाविधी आणि लाडू प्रसाद मिळतो.",
+    "subtitle": "Uttara Kshetra, Kapurhol-Narayanpur Road, Ketkawale, Taluka Purandar, Pune, Maharashtra 412205",
+    "elevationOrEra": "Uttara Kshetra, Kapurhol-Narayanpur Road, Ketkawale, Taluka Purandar, Pune, Maharashtra 412205",
+    "visualMood": "A faithful architectural replica of the Tirumala Tirupati Venkateswara Temple situated in Ketkawale village in Purandar taluka, about 45-50 km south of Pune, offering Tirupati-style rituals and laddoo prasad.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Prati Balaji Temple, Ketkawale Pune",
+        "youtubeQuery": "Prati Balaji Temple, Ketkawale Pune Guide",
+        "recommendedSoundName": "Explore Pune • Prati Balaji Temple, Ketkawale"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Prati Balaji Temple, Ketkawale",
+        "titleMr": "प्रति बालाजी मंदिर, केतकवळे",
+        "subtitleEn": "Uttara Kshetra, Kapurhol-Narayanpur Road, Ketkawale, Taluka Purandar, Pune, Maharashtra 412205",
+        "subtitleMr": "उत्तर क्षेत्र, कापूरहोळ-नारायणपूर रोड, केतकवळे, तालुका पुरंदर, पुणे, महाराष्ट्र ४१२२०५",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Uttara Kshetra, Kapurhol-Narayanpur Road, Ketkawale, Taluka Purandar, Pune, Maharashtra 412205",
+        "subtitleMr": "उत्तर क्षेत्र, कापूरहोळ-नारायणपूर रोड, केतकवळे, तालुका पुरंदर, पुणे, महाराष्ट्र ४१२२०५",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Early morning (5:00 AM - 7:30 AM) or weekdays to avoid weekend rush; avoid Naivedyam breaks",
+        "titleMr": "पहाटे (५:०० - ७:३०) किंवा आठवड्याचे दिवस; नैवेद्याच्या वेळा टाळून दर्शन घ्यावे",
+        "subtitleEn": "5:00 AM - 8:00 PM (Darshan pauses during Naivedyam: 7:30-8:15 AM, 10:30-11:15 AM, 6:30-7:15 PM)",
+        "subtitleMr": "पहाटे ५:०० - रात्री ८:०० (नैवेद्यासाठी दर्शन बंद: सकाळी ७:३०-८:१५, १०:३०-११:१५, संध्याकाळी ६:३०-७:१५)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Prati Balaji Temple, Ketkawale — Verified Pune Temples Landmark”",
+        "quoteMr": "“प्रति बालाजी मंदिर, केतकवळे • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Prati Balaji Temple, Ketkawale • Explore Pune",
+        "titleMr": "प्रति बालाजी मंदिर, केतकवळे • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Prati Balaji Temple, Ketkawale.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "prati-shirdi-shirgaon-pune": {
+    "placeId": "prati-shirdi-shirgaon-pune",
+    "slug": "prati-shirdi-shirgaon-pune",
+    "placeName": "Prati Shirdi Sai Baba Temple, Shirgaon",
+    "placeNameMr": "प्रति शिर्डी साईबाबा मंदिर, शिरगाव",
+    "category": "temples",
+    "templateTitle": "Prati Shirdi Sai Baba Temple, Shirgaon — Verified Pune Temples Landmark",
+    "templateTitleMr": "प्रति शिर्डी साईबाबा मंदिर, शिरगाव • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "A renowned replica of the Shirdi Sai Baba temple located at Shirgaon near Somatane Phata off the Old Pune-Mumbai Highway, following the traditional Shirdi aarti schedule.",
+    "conceptTaglineMr": "जुना पुणे-मुंबई महामार्गाजवळ सोमाटणे फाट्याजवळील शिरगाव येथे स्थित शिर्डी साईबाबा मंदिराची प्रसिद्ध प्रतिकृती, जिथे शिर्डीप्रमाणेच दैनंदिन आरतीचे वेळापत्रक पाळले जाते.",
+    "subtitle": "Pratishirdi Shri Saibaba Mandir, Shirgaon, off Old Pune-Mumbai Highway (near Somatane Phata), Taluka Maval, Pune, Maharashtra 410506",
+    "elevationOrEra": "Pratishirdi Shri Saibaba Mandir, Shirgaon, off Old Pune-Mumbai Highway (near Somatane Phata), Taluka Maval, Pune, Maharashtra 410506",
+    "visualMood": "A renowned replica of the Shirdi Sai Baba temple located at Shirgaon near Somatane Phata off the Old Pune-Mumbai Highway, following the traditional Shirdi aarti schedule.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Prati Shirdi Sai Baba Temple, Shirgaon Pune",
+        "youtubeQuery": "Prati Shirdi Sai Baba Temple, Shirgaon Pune Guide",
+        "recommendedSoundName": "Explore Pune • Prati Shirdi Sai Baba Temple, Shirgaon"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Prati Shirdi Sai Baba Temple, Shirgaon",
+        "titleMr": "प्रति शिर्डी साईबाबा मंदिर, शिरगाव",
+        "subtitleEn": "Pratishirdi Shri Saibaba Mandir, Shirgaon, off Old Pune-Mumbai Highway (near Somatane Phata), Taluka Maval, Pune, Maharashtra 410506",
+        "subtitleMr": "प्रतिशिर्डी श्री साईबाबा मंदिर, शिरगाव, जुन्या पुणे-मुंबई महामार्गाजवळ (सोमाटणे फाट्याजवळ), तालुका मावळ, पुणे, महाराष्ट्र ४१०५०६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Pratishirdi Shri Saibaba Mandir, Shirgaon, off Old Pune-Mumbai Highway (near Somatane Phata), Taluka Maval, Pune, Maharashtra 410506",
+        "subtitleMr": "प्रतिशिर्डी श्री साईबाबा मंदिर, शिरगाव, जुन्या पुणे-मुंबई महामार्गाजवळ (सोमाटणे फाट्याजवळ), तालुका मावळ, पुणे, महाराष्ट्र ४१०५०६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Thursdays and during Kakad (5:15 AM) or Dhoop (6:15 PM) Aarti",
+        "titleMr": "गुरुवार आणि काकड आरती (पहाटे ५:१५) किंवा धूप आरती (संध्याकाळी ६:१५)",
+        "subtitleEn": "5:00 AM - 10:30 PM",
+        "subtitleMr": "पहाटे ५:०० - रात्री १०:३०",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Prati Shirdi Sai Baba Temple, Shirgaon — Verified Pune Temples Landmark”",
+        "quoteMr": "“प्रति शिर्डी साईबाबा मंदिर, शिरगाव • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Prati Shirdi Sai Baba Temple, Shirgaon • Explore Pune",
+        "titleMr": "प्रति शिर्डी साईबाबा मंदिर, शिरगाव • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Prati Shirdi Sai Baba Temple, Shirgaon.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "chinmaya-vibhooti-kolwan-mulshi": {
+    "placeId": "chinmaya-vibhooti-kolwan-mulshi",
+    "slug": "chinmaya-vibhooti-kolwan-mulshi",
+    "placeName": "Chinmaya Vibhooti, Kolwan",
+    "placeNameMr": "चिन्मय विभूती, कोळवण",
+    "category": "temples",
+    "templateTitle": "Chinmaya Vibhooti, Kolwan — Verified Pune Temples Landmark",
+    "templateTitleMr": "चिन्मय विभूती, कोळवण • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "A 70-acre spiritual vision and retreat center of Chinmaya Mission nestled in the Sahyadri valley at Kolwan, Mulshi, featuring the Pranav Ganesh Mandir, Maruti Mandir, and residential camps.",
+    "conceptTaglineMr": "मुळशी तालुक्यातील कोळवणच्या सह्याद्री खोऱ्यात ७० एकरांवर पसरलेले चिन्मय मिशनचे आध्यात्मिक आणि साधना केंद्र, जिथे प्रणव गणेश मंदिर, मारुती मंदिर आणि निवासी शिबिरांची सोय आहे.",
+    "subtitle": "Chinmaya Vibhooti, Post Kolwan, Taluka Mulshi, District Pune, Maharashtra 412108",
+    "elevationOrEra": "Chinmaya Vibhooti, Post Kolwan, Taluka Mulshi, District Pune, Maharashtra 412108",
+    "visualMood": "A 70-acre spiritual vision and retreat center of Chinmaya Mission nestled in the Sahyadri valley at Kolwan, Mulshi, featuring the Pranav Ganesh Mandir, Maruti Mandir, and residential camps.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Chinmaya Vibhooti, Kolwan Pune",
+        "youtubeQuery": "Chinmaya Vibhooti, Kolwan Pune Guide",
+        "recommendedSoundName": "Explore Pune • Chinmaya Vibhooti, Kolwan"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Chinmaya Vibhooti, Kolwan",
+        "titleMr": "चिन्मय विभूती, कोळवण",
+        "subtitleEn": "Chinmaya Vibhooti, Post Kolwan, Taluka Mulshi, District Pune, Maharashtra 412108",
+        "subtitleMr": "चिन्मय विभूती, पोस्ट कोळवण, तालुका मुळशी, जिल्हा पुणे, महाराष्ट्र ४१२१०८",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Chinmaya Vibhooti, Post Kolwan, Taluka Mulshi, District Pune, Maharashtra 412108",
+        "subtitleMr": "चिन्मय विभूती, पोस्ट कोळवण, तालुका मुळशी, जिल्हा पुणे, महाराष्ट्र ४१२१०८",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "9:00 AM - 6:00 PM; monsoon and winter for scenic valley views; contact Swagatam desk before casual visits",
+        "titleMr": "सकाळी ९:०० - संध्याकाळी ६:००; पावसाळा आणि हिवाळा; आकस्मिक भेटीपूर्वी स्वागत कक्षाशी संपर्क साधावा",
+        "subtitleEn": "9:00 AM - 6:00 PM (Swagatam Desk; pre-arranged visits recommended outside camps)",
+        "subtitleMr": "सकाळी ९:०० - संध्याकाळी ६:०० (स्वागत कक्ष; शिबिरांव्यतिरिक्त भेटीसाठी पूर्वपरवानगी शिफारसीय)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Chinmaya Vibhooti, Kolwan — Verified Pune Temples Landmark”",
+        "quoteMr": "“चिन्मय विभूती, कोळवण • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Chinmaya Vibhooti, Kolwan • Explore Pune",
+        "titleMr": "चिन्मय विभूती, कोळवण • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Chinmaya Vibhooti, Kolwan.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "kanifnath-temple-bopdev-ghat": {
+    "placeId": "kanifnath-temple-bopdev-ghat",
+    "slug": "kanifnath-temple-bopdev-ghat",
+    "placeName": "Kanifnath Mandir, Bopdev Ghat",
+    "placeNameMr": "कानिफनाथ मंदिर, बोपदेव घाट",
+    "category": "temples",
+    "templateTitle": "Kanifnath Mandir, Bopdev Ghat — Verified Pune Temples Landmark",
+    "templateTitleMr": "कानिफनाथ मंदिर, बोपदेव घाट • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Hilltop shrine dedicated to Saint Kanifnath Maharaj of the Navnath Sampradaya near Bopgaon off Bopdev Ghat and Saswad Road, known for panoramic views and its narrow cave-like inner sanctum.",
+    "conceptTaglineMr": "बोपदेव घाट आणि सासवड रोडजवळील बोपगाव येथील डोंगरावर वसलेले नवनाथ संप्रदायातील श्री कानिफनाथ महाराजांचे मंदिर, जे विहंगम दृश्यांसाठी आणि गुहेसदृश गाभाऱ्यासाठी प्रसिद्ध आहे.",
+    "subtitle": "Om Shri Kshetra Kanifnath Gad, Bopgaon, Taluka Purandar, District Pune, Maharashtra 412301",
+    "elevationOrEra": "Om Shri Kshetra Kanifnath Gad, Bopgaon, Taluka Purandar, District Pune, Maharashtra 412301",
+    "visualMood": "Hilltop shrine dedicated to Saint Kanifnath Maharaj of the Navnath Sampradaya near Bopgaon off Bopdev Ghat and Saswad Road, known for panoramic views and its narrow cave-like inner sanctum.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Kanifnath Mandir, Bopdev Ghat Pune",
+        "youtubeQuery": "Kanifnath Mandir, Bopdev Ghat Pune Guide",
+        "recommendedSoundName": "Explore Pune • Kanifnath Mandir, Bopdev Ghat"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Kanifnath Mandir, Bopdev Ghat",
+        "titleMr": "कानिफनाथ मंदिर, बोपदेव घाट",
+        "subtitleEn": "Om Shri Kshetra Kanifnath Gad, Bopgaon, Taluka Purandar, District Pune, Maharashtra 412301",
+        "subtitleMr": "ओम श्री क्षेत्र कानिफनाथ गड, बोपगाव, तालुका पुरंदर, जिल्हा पुणे, महाराष्ट्र ४१२३०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Om Shri Kshetra Kanifnath Gad, Bopgaon, Taluka Purandar, District Pune, Maharashtra 412301",
+        "subtitleMr": "ओम श्री क्षेत्र कानिफनाथ गड, बोपगाव, तालुका पुरंदर, जिल्हा पुणे, महाराष्ट्र ४१२३०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Early morning or late afternoon for sunset views",
+        "titleMr": "पहाटे किंवा संध्याकाळी सूर्यास्ताच्या वेळी",
+        "subtitleEn": "6:00 AM - 8:00 PM",
+        "subtitleMr": "सकाळी ६:०० - रात्री ८:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Kanifnath Mandir, Bopdev Ghat — Verified Pune Temples Landmark”",
+        "quoteMr": "“कानिफनाथ मंदिर, बोपदेव घाट • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Kanifnath Mandir, Bopdev Ghat • Explore Pune",
+        "titleMr": "कानिफनाथ मंदिर, बोपदेव घाट • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Kanifnath Mandir, Bopdev Ghat.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "padmavati-devi-temple-pune": {
+    "placeId": "padmavati-devi-temple-pune",
+    "slug": "padmavati-devi-temple-pune",
+    "placeName": "Padmavati Devi Temple, Padmavati",
+    "placeNameMr": "पद्मावती देवी मंदिर, पद्मावती",
+    "category": "temples",
+    "templateTitle": "Padmavati Devi Temple, Padmavati — Verified Pune Temples Landmark",
+    "templateTitleMr": "पद्मावती देवी मंदिर, पद्मावती • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Historic temple dedicated to Goddess Padmavati along Pune-Satara Road in the Padmavati / Sahakar Nagar locality, which gave the surrounding neighborhood its name and hosts a prominent annual yatra in the month of Paush and Navratri.",
+    "conceptTaglineMr": "पुणे-सातारा रोडवरील पद्मावती / सहकार नगर परिसरातील प्राचीन पद्मावती देवी मंदिर, ज्याच्या नावावरून या भागाला 'पद्मावती' नाव पडले; येथे पौष महिन्यात आणि नवरात्रीत मोठी यात्रा भरते.",
+    "subtitle": "Padmavati Temple Road, Padmavati Nagar / Sahakar Nagar, near Pune-Satara Road, Pune, Maharashtra 411009",
+    "elevationOrEra": "Padmavati Temple Road, Padmavati Nagar / Sahakar Nagar, near Pune-Satara Road, Pune, Maharashtra 411009",
+    "visualMood": "Historic temple dedicated to Goddess Padmavati along Pune-Satara Road in the Padmavati / Sahakar Nagar locality, which gave the surrounding neighborhood its name and hosts a prominent annual yatra in the month of Paush and Navratri.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Padmavati Devi Temple, Padmavati Pune",
+        "youtubeQuery": "Padmavati Devi Temple, Padmavati Pune Guide",
+        "recommendedSoundName": "Explore Pune • Padmavati Devi Temple, Padmavati"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Padmavati Devi Temple, Padmavati",
+        "titleMr": "पद्मावती देवी मंदिर, पद्मावती",
+        "subtitleEn": "Padmavati Temple Road, Padmavati Nagar / Sahakar Nagar, near Pune-Satara Road, Pune, Maharashtra 411009",
+        "subtitleMr": "पद्मावती मंदिर रोड, पद्मावती नगर / सहकार नगर, पुणे-सातारा रोडजवळ, पुणे, महाराष्ट्र ४११००९",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Padmavati Temple Road, Padmavati Nagar / Sahakar Nagar, near Pune-Satara Road, Pune, Maharashtra 411009",
+        "subtitleMr": "पद्मावती मंदिर रोड, पद्मावती नगर / सहकार नगर, पुणे-सातारा रोडजवळ, पुणे, महाराष्ट्र ४११००९",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Morning or evening; Navratri and Paush month yatra",
+        "titleMr": "सकाळी किंवा संध्याकाळी; नवरात्र आणि पौष महिन्यातील यात्रा",
+        "subtitleEn": "6:00 AM - 8:30 PM (approximate; extended during Navratri & Paush yatra)",
+        "subtitleMr": "सकाळी ६:०० - रात्री ८:३० (अंदाजे; नवरात्र आणि पौष यात्रेत वेळ वाढवली जाते)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Padmavati Devi Temple, Padmavati — Verified Pune Temples Landmark”",
+        "quoteMr": "“पद्मावती देवी मंदिर, पद्मावती • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Padmavati Devi Temple, Padmavati • Explore Pune",
+        "titleMr": "पद्मावती देवी मंदिर, पद्मावती • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Padmavati Devi Temple, Padmavati.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "shrimant-bhausaheb-rangari-ganpati": {
+    "placeId": "shrimant-bhausaheb-rangari-ganpati",
+    "slug": "shrimant-bhausaheb-rangari-ganpati",
+    "placeName": "Shrimant Bhausaheb Rangari Ganpati",
+    "placeNameMr": "श्रीमंत भाऊसाहेब रंगारी गणपती",
+    "category": "temples",
+    "templateTitle": "Shrimant Bhausaheb Rangari Ganpati — Verified Pune Temples Landmark",
+    "templateTitleMr": "श्रीमंत भाऊसाहेब रंगारी गणपती • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Recognized as India's first public (Sarvajanik) Ganeshotsav mandal, established in 1892 in Budhwar Peth near Shaniwar Wada, featuring the historic Bhausaheb Rangari Bhavan.",
+    "conceptTaglineMr": "१८९२ मध्ये स्थापन झालेले भारतातील पहिले सार्वजनिक गणेशोत्सव मंडळ, जे बुधवार पेठेतील शनिवार वाड्याजवळ असून येथे ऐतिहासिक भाऊसाहेब रंगारी भवन देखील आहे.",
+    "subtitle": "Bhau Rangari Road, Budhwar Peth, Pune, Maharashtra 411002",
+    "elevationOrEra": "Bhau Rangari Road, Budhwar Peth, Pune, Maharashtra 411002",
+    "visualMood": "Recognized as India's first public (Sarvajanik) Ganeshotsav mandal, established in 1892 in Budhwar Peth near Shaniwar Wada, featuring the historic Bhausaheb Rangari Bhavan.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Shrimant Bhausaheb Rangari Ganpati Pune",
+        "youtubeQuery": "Shrimant Bhausaheb Rangari Ganpati Pune Guide",
+        "recommendedSoundName": "Explore Pune • Shrimant Bhausaheb Rangari Ganpati"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Shrimant Bhausaheb Rangari Ganpati",
+        "titleMr": "श्रीमंत भाऊसाहेब रंगारी गणपती",
+        "subtitleEn": "Bhau Rangari Road, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "भाऊ रंगारी रोड, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Bhau Rangari Road, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "भाऊ रंगारी रोड, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "During the 10-day Ganeshotsav festival; daytime hours for Bhausaheb Rangari Bhavan",
+        "titleMr": "१० दिवसांच्या गणेशोत्सवात; भाऊसाहेब रंगारी भवनासाठी दिवसाची वेळ",
+        "subtitleEn": "Daytime hours off-season (varies); 5:00 AM - 11:00 PM+ during Ganeshotsav",
+        "subtitleMr": "इतर दिवशी दिवसाचे तास (वेळ बदलू शकते); गणेशोत्सवात पहाटे ५:०० - रात्री ११:००+",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Shrimant Bhausaheb Rangari Ganpati — Verified Pune Temples Landmark”",
+        "quoteMr": "“श्रीमंत भाऊसाहेब रंगारी गणपती • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Shrimant Bhausaheb Rangari Ganpati • Explore Pune",
+        "titleMr": "श्रीमंत भाऊसाहेब रंगारी गणपती • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Shrimant Bhausaheb Rangari Ganpati.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "guruji-talim-ganpati-pune": {
+    "placeId": "guruji-talim-ganpati-pune",
+    "slug": "guruji-talim-ganpati-pune",
+    "placeName": "Guruji Talim Mandal Ganpati",
+    "placeNameMr": "गुरुजी तालीम मंडळ गणपती",
+    "category": "temples",
+    "templateTitle": "Guruji Talim Mandal Ganpati — Verified Pune Temples Landmark",
+    "templateTitleMr": "गुरुजी तालीम मंडळ गणपती • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "The third honored Ganpati of Pune (Manacha Tisra Ganpati) among the Manache Paach Ganpati, located on Laxmi Road near Tulshibaug and historically celebrated as a symbol of Hindu-Muslim unity.",
+    "conceptTaglineMr": "पुण्याच्या मानाच्या पाच गणपतींपैकी 'मानाचा तिसरा गणपती', जो तुळशीबागेजवळ लक्ष्मी रोडवर स्थित असून हिंदू-मुस्लिम ऐक्याचे ऐतिहासिक प्रतीक म्हणून ओळखला जातो.",
+    "subtitle": "Laxmi Road, near Tulshibaug, Budhwar Peth, Pune, Maharashtra 411002",
+    "elevationOrEra": "Laxmi Road, near Tulshibaug, Budhwar Peth, Pune, Maharashtra 411002",
+    "visualMood": "The third honored Ganpati of Pune (Manacha Tisra Ganpati) among the Manache Paach Ganpati, located on Laxmi Road near Tulshibaug and historically celebrated as a symbol of Hindu-Muslim unity.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Guruji Talim Mandal Ganpati Pune",
+        "youtubeQuery": "Guruji Talim Mandal Ganpati Pune Guide",
+        "recommendedSoundName": "Explore Pune • Guruji Talim Mandal Ganpati"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Guruji Talim Mandal Ganpati",
+        "titleMr": "गुरुजी तालीम मंडळ गणपती",
+        "subtitleEn": "Laxmi Road, near Tulshibaug, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "लक्ष्मी रोड, तुळशीबागेजवळ, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Laxmi Road, near Tulshibaug, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "लक्ष्मी रोड, तुळशीबागेजवळ, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "During Ganeshotsav (6:00 AM - 1:30 AM) or morning/evening on regular days",
+        "titleMr": "गणेशोत्सवात (सकाळी ६:०० - मध्यरात्री १:३०) किंवा इतर दिवशी सकाळी/संध्याकाळी",
+        "subtitleEn": "6:00 AM - 8:30 PM (regular days, approx.); 6:00 AM - 1:30 AM (Ganeshotsav)",
+        "subtitleMr": "सकाळी ६:०० - रात्री ८:३० (इतर दिवशी अंदाजे); सकाळी ६:०० - मध्यरात्री १:३० (गणेशोत्सव)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Guruji Talim Mandal Ganpati — Verified Pune Temples Landmark”",
+        "quoteMr": "“गुरुजी तालीम मंडळ गणपती • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Guruji Talim Mandal Ganpati • Explore Pune",
+        "titleMr": "गुरुजी तालीम मंडळ गणपती • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Guruji Talim Mandal Ganpati.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "sant-jagnade-maharaj-samadhi-sudumbare": {
+    "placeId": "sant-jagnade-maharaj-samadhi-sudumbare",
+    "slug": "sant-jagnade-maharaj-samadhi-sudumbare",
+    "placeName": "Sant Jagnade Maharaj Samadhi, Sudumbare",
+    "placeNameMr": "संत संताजी जगनाडे महाराज समाधी मंदिर, सुदुंबरे",
+    "category": "temples",
+    "templateTitle": "Sant Jagnade Maharaj Samadhi, Sudumbare — Verified Pune Temples Landmark",
+    "templateTitleMr": "संत संताजी जगनाडे महाराज समाधी मंदिर, सुदुंबरे • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Sacred samadhi temple of Sant Santaji Jagnade Maharaj (devotee and scribe of Sant Tukaram Maharaj) in Sudumbare village, Maval, near Dehu and Talegaon Dabhade.",
+    "conceptTaglineMr": "संत तुकाराम महाराजांचे शिष्य आणि गाथेचे लेखनिक संत संताजी जगनाडे महाराज यांचे देहू आणि तळेगाव दाभाडेजवळील मावळ तालुक्यातील सुदुंबरे गावातील पवित्र समाधी मंदिर.",
+    "subtitle": "Shri Sant Santaji Maharaj Samadhi Mandir, Village Sudumbare, Taluka Maval, District Pune, Maharashtra 412109",
+    "elevationOrEra": "Shri Sant Santaji Maharaj Samadhi Mandir, Village Sudumbare, Taluka Maval, District Pune, Maharashtra 412109",
+    "visualMood": "Sacred samadhi temple of Sant Santaji Jagnade Maharaj (devotee and scribe of Sant Tukaram Maharaj) in Sudumbare village, Maval, near Dehu and Talegaon Dabhade.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#431407",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Sant Jagnade Maharaj Samadhi, Sudumbare Pune",
+        "youtubeQuery": "Sant Jagnade Maharaj Samadhi, Sudumbare Pune Guide",
+        "recommendedSoundName": "Explore Pune • Sant Jagnade Maharaj Samadhi, Sudumbare"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Sant Jagnade Maharaj Samadhi, Sudumbare",
+        "titleMr": "संत संताजी जगनाडे महाराज समाधी मंदिर, सुदुंबरे",
+        "subtitleEn": "Shri Sant Santaji Maharaj Samadhi Mandir, Village Sudumbare, Taluka Maval, District Pune, Maharashtra 412109",
+        "subtitleMr": "श्री संत संताजी महाराज समाधी मंदिर, गाव सुदुंबरे, तालुका मावळ, जिल्हा पुणे, महाराष्ट्र ४१२१०९",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Shri Sant Santaji Maharaj Samadhi Mandir, Village Sudumbare, Taluka Maval, District Pune, Maharashtra 412109",
+        "subtitleMr": "श्री संत संताजी महाराज समाधी मंदिर, गाव सुदुंबरे, तालुका मावळ, जिल्हा पुणे, महाराष्ट्र ४१२१०९",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Morning (5:30 AM Kakad Aarti) or noon (12:00 PM Mahapooja) or evening (8:00 PM Haripath)",
+        "titleMr": "पहाटे ५:३० (काकड आरती), दुपारी १२:०० (महापूजा) किंवा रात्री ८:०० (हरिपाठ)",
+        "subtitleEn": "5:00 AM - 9:00 PM",
+        "subtitleMr": "पहाटे ५:०० - रात्री ९:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Sant Jagnade Maharaj Samadhi, Sudumbare — Verified Pune Temples Landmark”",
+        "quoteMr": "“संत संताजी जगनाडे महाराज समाधी मंदिर, सुदुंबरे • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Sant Jagnade Maharaj Samadhi, Sudumbare • Explore Pune",
+        "titleMr": "संत संताजी जगनाडे महाराज समाधी मंदिर, सुदुंबरे • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Sant Jagnade Maharaj Samadhi, Sudumbare.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "raireshwar-plateau-bhor": {
+    "placeId": "raireshwar-plateau-bhor",
+    "slug": "raireshwar-plateau-bhor",
+    "placeName": "Raireshwar Plateau & Temple",
+    "placeNameMr": "रायरेश्वर पठार व मंदिर",
+    "category": "nature",
+    "templateTitle": "Raireshwar Plateau & Temple — Verified Pune Forts Landmark",
+    "templateTitleMr": "रायरेश्वर पठार व मंदिर • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Located in Bhor taluka of Pune district at an elevation of ~1,373 m (4,505 ft), Raireshwar Plateau is a historic Sahyadri tableland famous for the ancient Shiva temple where Chhatrapati Shivaji Maharaj took the oath of Hindavi Swarajya in 1645.",
+    "conceptTaglineMr": "पुणे जिल्ह्यातील भोर तालुक्यात सुमारे १,३७३ मीटर (४,५०५ फूट) उंचीवर असलेले रायरेश्वर पठार हे छत्रपती शिवाजी महाराजांनी १६४५ मध्ये हिंदवी स्वराज्याची शपथ घेतलेल्या ऐतिहासिक शिवमंदिरासाठी प्रसिद्ध आहे.",
+    "subtitle": "Raireshwar Plateau, Korle Village, Bhor Taluka, Pune District, Maharashtra 412206",
+    "elevationOrEra": "Raireshwar Plateau, Korle Village, Bhor Taluka, Pune District, Maharashtra 412206",
+    "visualMood": "Located in Bhor taluka of Pune district at an elevation of ~1,373 m (4,505 ft), Raireshwar Plateau is a historic Sahyadri tableland famous for the ancient Shiva temple where Chhatrapati Shivaji Maharaj took the oath of Hindavi Swarajya in 1645.",
+    "palette": {
+      "primary": "#b45309",
+      "secondary": "#1c1917",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Raireshwar Plateau & Temple Pune",
+        "youtubeQuery": "Raireshwar Plateau & Temple Pune Guide",
+        "recommendedSoundName": "Explore Pune • Raireshwar Plateau & Temple"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Raireshwar Plateau & Temple",
+        "titleMr": "रायरेश्वर पठार व मंदिर",
+        "subtitleEn": "Raireshwar Plateau, Korle Village, Bhor Taluka, Pune District, Maharashtra 412206",
+        "subtitleMr": "रायरेश्वर पठार, कोर्ले गाव, भोर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Raireshwar Plateau, Korle Village, Bhor Taluka, Pune District, Maharashtra 412206",
+        "subtitleMr": "रायरेश्वर पठार, कोर्ले गाव, भोर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "June to February (monsoon blooms and pleasant winter trekking)",
+        "titleMr": "जून ते फेब्रुवारी (पावसाळ्यातील रानफुले आणि हिवाळ्यातील आल्हाददायक ट्रेकिंग)",
+        "subtitleEn": "Open 24 hours (Daylight hours 06:00 AM - 06:00 PM recommended for trekking)",
+        "subtitleMr": "२४ तास खुले (ट्रेकिंगसाठी सकाळी ६:०० ते सायंकाळी ६:०० ही दिवसाची वेळ सुरक्षित)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Raireshwar Plateau & Temple — Verified Pune Forts Landmark”",
+        "quoteMr": "“रायरेश्वर पठार व मंदिर • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Raireshwar Plateau & Temple • Explore Pune",
+        "titleMr": "रायरेश्वर पठार व मंदिर • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Raireshwar Plateau & Temple.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "ghangad-fort-mulshi": {
+    "placeId": "ghangad-fort-mulshi",
+    "slug": "ghangad-fort-mulshi",
+    "placeName": "Ghangad Fort",
+    "placeNameMr": "घनगड किल्ला",
+    "category": "forts",
+    "templateTitle": "Ghangad Fort — Verified Pune Forts Landmark",
+    "templateTitleMr": "घनगड किल्ला • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Situated near Ekole village in the Mulshi-Lonavala region of Pune district at roughly 3,000 ft (~900 m) elevation, Ghangad is a compact hill fort historically used as a watchtower over the Tamhini Ghat and Konkan trade routes.",
+    "conceptTaglineMr": "पुणे जिल्ह्यातील मुळशी-लोणावळा भागातील एकोले गावाजवळ सुमारे ३,००० फूट (~९०० मीटर) उंचीवर असलेला घनगड हा ताम्हिणी घाट आणि कोकण मार्गावर लक्ष ठेवण्यासाठी वापरला जाणारा ऐतिहासिक किल्ला आहे.",
+    "subtitle": "Ghangad Fort, Ekole Village, Mulshi Taluka, Pune District, Maharashtra 412108",
+    "elevationOrEra": "Ghangad Fort, Ekole Village, Mulshi Taluka, Pune District, Maharashtra 412108",
+    "visualMood": "Situated near Ekole village in the Mulshi-Lonavala region of Pune district at roughly 3,000 ft (~900 m) elevation, Ghangad is a compact hill fort historically used as a watchtower over the Tamhini Ghat and Konkan trade routes.",
+    "palette": {
+      "primary": "#b45309",
+      "secondary": "#1c1917",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Ghangad Fort Pune",
+        "youtubeQuery": "Ghangad Fort Pune Guide",
+        "recommendedSoundName": "Explore Pune • Ghangad Fort"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Ghangad Fort",
+        "titleMr": "घनगड किल्ला",
+        "subtitleEn": "Ghangad Fort, Ekole Village, Mulshi Taluka, Pune District, Maharashtra 412108",
+        "subtitleMr": "घनगड किल्ला, एकोले गाव, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४१२१०८",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Ghangad Fort, Ekole Village, Mulshi Taluka, Pune District, Maharashtra 412108",
+        "subtitleMr": "घनगड किल्ला, एकोले गाव, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४१२१०८",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "June to February (monsoon mist and winter trekking)",
+        "titleMr": "जून ते फेब्रुवारी (पावसाळ्यातील धुके आणि हिवाळ्यातील ट्रेकिंग)",
+        "subtitleEn": "Open 24 hours (Daylight hours 06:00 AM - 06:00 PM recommended due to iron ladder ascent)",
+        "subtitleMr": "२४ तास खुले (लोखंडी शिडीच्या चढणीमुळे सकाळी ६:०० ते सायंकाळी ६:०० ही दिवसाची वेळ सुरक्षित)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Ghangad Fort — Verified Pune Forts Landmark”",
+        "quoteMr": "“घनगड किल्ला • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Ghangad Fort • Explore Pune",
+        "titleMr": "घनगड किल्ला • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Ghangad Fort.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "tailbaila-fort-mulshi": {
+    "placeId": "tailbaila-fort-mulshi",
+    "slug": "tailbaila-fort-mulshi",
+    "placeName": "Tailbaila Fort",
+    "placeNameMr": "तैलबैला किल्ला",
+    "category": "forts",
+    "templateTitle": "Tailbaila Fort — Verified Pune Forts Landmark",
+    "templateTitleMr": "तैलबैला किल्ला • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Located near Tailbaila village in Mulshi taluka at an elevation of ~3,322 ft (1,012 m), Tailbaila is renowned for its dramatic twin vertical basalt dykes rising above the Sahyadri ridge.",
+    "conceptTaglineMr": "मुळशी तालुक्यातील तैलबैला गावाजवळ सुमारे ३,३२२ फूट (१,०१२ मीटर) उंचीवर असलेला तैलबैला किल्ला आपल्या दोन उंच आणि सलग कातळभिंतींसाठी (बेसाल्ट डाइक्स) प्रसिद्ध आहे.",
+    "subtitle": "Tailbaila Village, Mulshi Taluka, Pune District, Maharashtra 412108",
+    "elevationOrEra": "Tailbaila Village, Mulshi Taluka, Pune District, Maharashtra 412108",
+    "visualMood": "Located near Tailbaila village in Mulshi taluka at an elevation of ~3,322 ft (1,012 m), Tailbaila is renowned for its dramatic twin vertical basalt dykes rising above the Sahyadri ridge.",
+    "palette": {
+      "primary": "#b45309",
+      "secondary": "#1c1917",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Tailbaila Fort Pune",
+        "youtubeQuery": "Tailbaila Fort Pune Guide",
+        "recommendedSoundName": "Explore Pune • Tailbaila Fort"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Tailbaila Fort",
+        "titleMr": "तैलबैला किल्ला",
+        "subtitleEn": "Tailbaila Village, Mulshi Taluka, Pune District, Maharashtra 412108",
+        "subtitleMr": "तैलबैला गाव, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४१२१०८",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Tailbaila Village, Mulshi Taluka, Pune District, Maharashtra 412108",
+        "subtitleMr": "तैलबैला गाव, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४१२१०८",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "June to February (monsoon and winter; rock climbing best in dry winter months)",
+        "titleMr": "जून ते फेब्रुवारी (पावसाळा आणि हिवाळा; रॉक क्लायंबिंगसाठी कोरडा हिवाळा उत्तम)",
+        "subtitleEn": "Open 24 hours (Daylight hours 06:00 AM - 05:00 PM strictly advised for safety)",
+        "subtitleMr": "२४ तास खुले (सुरक्षिततेसाठी केवळ दिवसा सकाळी ६:०० ते सायंकाळी ५:०० दरम्यानच भेट द्यावी)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Tailbaila Fort — Verified Pune Forts Landmark”",
+        "quoteMr": "“तैलबैला किल्ला • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Tailbaila Fort • Explore Pune",
+        "titleMr": "तैलबैला किल्ला • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Tailbaila Fort.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "narayangad-fort-junnar": {
+    "placeId": "narayangad-fort-junnar",
+    "slug": "narayangad-fort-junnar",
+    "placeName": "Narayangad Fort",
+    "placeNameMr": "नारायणगड किल्ला",
+    "category": "forts",
+    "templateTitle": "Narayangad Fort — Verified Pune Forts Landmark",
+    "templateTitleMr": "नारायणगड किल्ला • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Rising as an isolated hill fort near Narayangaon and Khodad in Junnar taluka at ~2,710 ft (826 m), Narayangad features ruined bastions, rock-cut water cisterns, and a summit shrine of Hastabai Devi.",
+    "conceptTaglineMr": "जुन्नर तालुक्यातील नारायणगाव आणि खोडदजवळ सुमारे २,७१० फूट (८२६ मीटर) उंचीवर एकाकी उभा असलेला नारायणगड किल्ला भग्न बुरुज, खडकात कोरलेली पाण्याची टाकी आणि माथ्यावरील हस्ताबाई देवीच्या मंदिरासाठी ओळखला जातो.",
+    "subtitle": "Narayangad Fort, Gadachiwadi / Khodad, Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+    "elevationOrEra": "Narayangad Fort, Gadachiwadi / Khodad, Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+    "visualMood": "Rising as an isolated hill fort near Narayangaon and Khodad in Junnar taluka at ~2,710 ft (826 m), Narayangad features ruined bastions, rock-cut water cisterns, and a summit shrine of Hastabai Devi.",
+    "palette": {
+      "primary": "#b45309",
+      "secondary": "#1c1917",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Narayangad Fort Pune",
+        "youtubeQuery": "Narayangad Fort Pune Guide",
+        "recommendedSoundName": "Explore Pune • Narayangad Fort"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Narayangad Fort",
+        "titleMr": "नारायणगड किल्ला",
+        "subtitleEn": "Narayangad Fort, Gadachiwadi / Khodad, Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+        "subtitleMr": "नारायणगड किल्ला, गडाचीवाडी / खोडद, नारायणगाव, जुन्नर तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Narayangad Fort, Gadachiwadi / Khodad, Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+        "subtitleMr": "नारायणगड किल्ला, गडाचीवाडी / खोडद, नारायणगाव, जुन्नर तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "June to February (monsoon greenery and pleasant winter mornings)",
+        "titleMr": "जून ते फेब्रुवारी (पावसाळी हिरवळ आणि हिवाळ्यातील आल्हाददायक सकाळ)",
+        "subtitleEn": "Open 24 hours (Daylight hours 06:00 AM - 06:00 PM recommended)",
+        "subtitleMr": "२४ तास खुले (दिवसा सकाळी ६:०० ते सायंकाळी ६:०० दरम्यान भेट देणे योग्य)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Narayangad Fort — Verified Pune Forts Landmark”",
+        "quoteMr": "“नारायणगड किल्ला • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Narayangad Fort • Explore Pune",
+        "titleMr": "नारायणगड किल्ला • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Narayangad Fort.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "bhorgiri-fort-bhimashankar": {
+    "placeId": "bhorgiri-fort-bhimashankar",
+    "slug": "bhorgiri-fort-bhimashankar",
+    "placeName": "Bhorgiri Fort",
+    "placeNameMr": "भोरगिरी किल्ला",
+    "category": "forts",
+    "templateTitle": "Bhorgiri Fort — Verified Pune Forts Landmark",
+    "templateTitleMr": "भोरगिरी किल्ला • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Also called Bhorgad, Bhorgiri Fort sits near Bhimashankar in Khed taluka of Pune district at ~2,000–2,510 ft elevation.",
+    "conceptTaglineMr": "भोरगड म्हणूनही ओळखला जाणारा भोरगिरी किल्ला पुणे जिल्ह्यातील खेड तालुक्यात भीमाशंकरजवळ सुमारे २,००० ते २,५१० फूट उंचीवर आहे.",
+    "subtitle": "Bhorgiri Village, Khed Taluka, near Bhimashankar, Pune District, Maharashtra 410509",
+    "elevationOrEra": "Bhorgiri Village, Khed Taluka, near Bhimashankar, Pune District, Maharashtra 410509",
+    "visualMood": "Also called Bhorgad, Bhorgiri Fort sits near Bhimashankar in Khed taluka of Pune district at ~2,000–2,510 ft elevation.",
+    "palette": {
+      "primary": "#b45309",
+      "secondary": "#1c1917",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Bhorgiri Fort Pune",
+        "youtubeQuery": "Bhorgiri Fort Pune Guide",
+        "recommendedSoundName": "Explore Pune • Bhorgiri Fort"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Bhorgiri Fort",
+        "titleMr": "भोरगिरी किल्ला",
+        "subtitleEn": "Bhorgiri Village, Khed Taluka, near Bhimashankar, Pune District, Maharashtra 410509",
+        "subtitleMr": "भोरगिरी गाव, खेड तालुका, भीमाशंकरजवळ, पुणे जिल्हा, महाराष्ट्र ४१०५०९",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Bhorgiri Village, Khed Taluka, near Bhimashankar, Pune District, Maharashtra 410509",
+        "subtitleMr": "भोरगिरी गाव, खेड तालुका, भीमाशंकरजवळ, पुणे जिल्हा, महाराष्ट्र ४१०५०९",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "June to February (lush monsoon waterfalls and winter forest trails)",
+        "titleMr": "जून ते फेब्रुवारी (पावसाळी धबधबे आणि हिवाळ्यातील जंगल ट्रेकिंग)",
+        "subtitleEn": "Open all days (Daylight hours 06:00 AM - 06:00 PM; night entry in sanctuary forest restricted)",
+        "subtitleMr": "दररोज खुले (सकाळी ६:०० ते सायंकाळी ६:००; अभयारण्य जंगलात रात्री प्रवेश प्रतिबंधित)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Bhorgiri Fort — Verified Pune Forts Landmark”",
+        "quoteMr": "“भोरगिरी किल्ला • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Bhorgiri Fort • Explore Pune",
+        "titleMr": "भोरगिरी किल्ला • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Bhorgiri Fort.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "shelarwadi-caves-maval": {
+    "placeId": "shelarwadi-caves-maval",
+    "slug": "shelarwadi-caves-maval",
+    "placeName": "Shelarwadi Buddhist Caves (Ghoradeshwar)",
+    "placeNameMr": "शेलारवाडी बौद्ध लेणी (घोराडेश्वर)",
+    "category": "heritage",
+    "templateTitle": "Shelarwadi Buddhist Caves (Ghoradeshwar) — Verified Pune Heritage Landmark",
+    "templateTitleMr": "शेलारवाडी बौद्ध लेणी (घोराडेश्वर) • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Widely known as Ghoradeshwar or Ghorawadi Caves, the Shelarwadi Caves are rock-cut Buddhist viharas and chaityas dating to the 3rd–4th century CE near Dehu Road in Maval taluka.",
+    "conceptTaglineMr": "घोराडेश्वर किंवा घोरावडी लेणी म्हणूनही ओळखली जाणारी शेलारवाडी लेणी मावळ तालुक्यातील देहू रोडजवळ असून ती इ.",
+    "subtitle": "Shelarwadi / Ghoradeshwar Hill, near Dehu Road, Maval Taluka, Pune District, Maharashtra 412101",
+    "elevationOrEra": "Shelarwadi / Ghoradeshwar Hill, near Dehu Road, Maval Taluka, Pune District, Maharashtra 412101",
+    "visualMood": "Widely known as Ghoradeshwar or Ghorawadi Caves, the Shelarwadi Caves are rock-cut Buddhist viharas and chaityas dating to the 3rd–4th century CE near Dehu Road in Maval taluka.",
+    "palette": {
+      "primary": "#be123c",
+      "secondary": "#1e293b",
+      "accent": "#fb923c",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Shelarwadi Buddhist Caves (Ghoradeshwar) Pune",
+        "youtubeQuery": "Shelarwadi Buddhist Caves (Ghoradeshwar) Pune Guide",
+        "recommendedSoundName": "Explore Pune • Shelarwadi Buddhist Caves (Ghoradeshwar)"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Shelarwadi Buddhist Caves (Ghoradeshwar)",
+        "titleMr": "शेलारवाडी बौद्ध लेणी (घोराडेश्वर)",
+        "subtitleEn": "Shelarwadi / Ghoradeshwar Hill, near Dehu Road, Maval Taluka, Pune District, Maharashtra 412101",
+        "subtitleMr": "शेलारवाडी / घोराडेश्वर डोंगर, देहू रोडजवळ, मावळ तालुका, पुणे जिल्हा, महाराष्ट्र ४१२१०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Shelarwadi / Ghoradeshwar Hill, near Dehu Road, Maval Taluka, Pune District, Maharashtra 412101",
+        "subtitleMr": "शेलारवाडी / घोराडेश्वर डोंगर, देहू रोडजवळ, मावळ तालुका, पुणे जिल्हा, महाराष्ट्र ४१२१०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "June to February (early mornings or late afternoons)",
+        "titleMr": "जून ते फेब्रुवारी (पहाटे किंवा सायंकाळची वेळ उत्तम)",
+        "subtitleEn": "06:00 AM - 05:00 PM Daily",
+        "subtitleMr": "दररोज सकाळी ६:०० ते सायंकाळी ५:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Shelarwadi Buddhist Caves (Ghoradeshwar) — Verified Pune Heritage Landmark”",
+        "quoteMr": "“शेलारवाडी बौद्ध लेणी (घोराडेश्वर) • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Shelarwadi Buddhist Caves (Ghoradeshwar) • Explore Pune",
+        "titleMr": "शेलारवाडी बौद्ध लेणी (घोराडेश्वर) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Shelarwadi Buddhist Caves (Ghoradeshwar).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "bhamchandra-caves-khed": {
+    "placeId": "bhamchandra-caves-khed",
+    "slug": "bhamchandra-caves-khed",
+    "placeName": "Bhamchandra Caves",
+    "placeNameMr": "भामचंद्र लेणी",
+    "category": "heritage",
+    "templateTitle": "Bhamchandra Caves — Verified Pune Heritage Landmark",
+    "templateTitleMr": "भामचंद्र लेणी • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Located on Bhamchandra hill near Bhamboli village and Chakan MIDC in Khed taluka (~11 km from Dehu), these ancient rock-cut caves are deeply revered in the Varkari tradition as a meditation retreat of 17th-century saint Sant Tukaram Maharaj.",
+    "conceptTaglineMr": "खेड तालुक्यातील भांबोली गाव आणि चाकण एमआयडीसीजवळ (देहूपासून सुमारे ११ किमी) भामचंद्र डोंगरावर ही प्राचीन कातळकोरीव लेणी आहेत.",
+    "subtitle": "Bhamchandra Dongar, Bhamboli Village, near Chakan MIDC, Khed Taluka, Pune District, Maharashtra 410501",
+    "elevationOrEra": "Bhamchandra Dongar, Bhamboli Village, near Chakan MIDC, Khed Taluka, Pune District, Maharashtra 410501",
+    "visualMood": "Located on Bhamchandra hill near Bhamboli village and Chakan MIDC in Khed taluka (~11 km from Dehu), these ancient rock-cut caves are deeply revered in the Varkari tradition as a meditation retreat of 17th-century saint Sant Tukaram Maharaj.",
+    "palette": {
+      "primary": "#be123c",
+      "secondary": "#1e293b",
+      "accent": "#fb923c",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-roohani-pune",
+      "culturalGenre": "ghazal_acoustic",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Bhamchandra Caves Pune",
+        "youtubeQuery": "Bhamchandra Caves Pune Guide",
+        "recommendedSoundName": "Explore Pune • Bhamchandra Caves"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Bhamchandra Caves",
+        "titleMr": "भामचंद्र लेणी",
+        "subtitleEn": "Bhamchandra Dongar, Bhamboli Village, near Chakan MIDC, Khed Taluka, Pune District, Maharashtra 410501",
+        "subtitleMr": "भामचंद्र डोंगर, भांबोली गाव, चाकण एमआयडीसीजवळ, खेड तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Bhamchandra Dongar, Bhamboli Village, near Chakan MIDC, Khed Taluka, Pune District, Maharashtra 410501",
+        "subtitleMr": "भामचंद्र डोंगर, भांबोली गाव, चाकण एमआयडीसीजवळ, खेड तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "June to February (monsoon waterfalls and winter mornings)",
+        "titleMr": "जून ते फेब्रुवारी (पावसाळी धबधबे आणि हिवाळ्यातील सकाळ)",
+        "subtitleEn": "Open 24 hours (Daylight hours 06:00 AM - 06:00 PM strongly recommended)",
+        "subtitleMr": "२४ तास खुले (सकाळी ६:०० ते सायंकाळी ६:०० दरम्यान भेट देणे सुरक्षित)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Bhamchandra Caves — Verified Pune Heritage Landmark”",
+        "quoteMr": "“भामचंद्र लेणी • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Bhamchandra Caves • Explore Pune",
+        "titleMr": "भामचंद्र लेणी • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Bhamchandra Caves.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "bhandara-dongar-dehu": {
+    "placeId": "bhandara-dongar-dehu",
+    "slug": "bhandara-dongar-dehu",
+    "placeName": "Bhandara Dongar",
+    "placeNameMr": "भंडारा डोंगर",
+    "category": "temples",
+    "templateTitle": "Bhandara Dongar — Verified Pune Forts Landmark",
+    "templateTitleMr": "भंडारा डोंगर • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Bhandara Dongar (Sant Tukaram Maharaj Tapobhoomi) is a serene hilltop and spiritual plateau near Dehu in Pune district.",
+    "conceptTaglineMr": "पुणे जिल्ह्यातील देहूजवळील भंडारा डोंगर (संत तुकाराम महाराज तपोभूमी) हे एक शांत डोंगरपठार व आध्यात्मिक स्थळ आहे.",
+    "subtitle": "Bhandara Dongar, near Dehu, Haveli / Maval Border, Pune District, Maharashtra 412109",
+    "elevationOrEra": "Bhandara Dongar, near Dehu, Haveli / Maval Border, Pune District, Maharashtra 412109",
+    "visualMood": "Bhandara Dongar (Sant Tukaram Maharaj Tapobhoomi) is a serene hilltop and spiritual plateau near Dehu in Pune district.",
+    "palette": {
+      "primary": "#b45309",
+      "secondary": "#1c1917",
+      "accent": "#fbbf24",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sinhagad-powada",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Bhandara Dongar Pune",
+        "youtubeQuery": "Bhandara Dongar Pune Guide",
+        "recommendedSoundName": "Explore Pune • Bhandara Dongar"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Bhandara Dongar",
+        "titleMr": "भंडारा डोंगर",
+        "subtitleEn": "Bhandara Dongar, near Dehu, Haveli / Maval Border, Pune District, Maharashtra 412109",
+        "subtitleMr": "भंडारा डोंगर, देहूजवळ, पुणे जिल्हा, महाराष्ट्र ४१२१०९",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Bhandara Dongar, near Dehu, Haveli / Maval Border, Pune District, Maharashtra 412109",
+        "subtitleMr": "भंडारा डोंगर, देहूजवळ, पुणे जिल्हा, महाराष्ट्र ४१२१०९",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "June to February (pleasant mornings and monsoon greenery)",
+        "titleMr": "जून ते फेब्रुवारी (आल्हाददायक सकाळ आणि पावसाळी हिरवळ)",
+        "subtitleEn": "06:00 AM - 08:00 PM Daily",
+        "subtitleMr": "दररोज सकाळी ६:०० ते रात्री ८:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Bhandara Dongar — Verified Pune Forts Landmark”",
+        "quoteMr": "“भंडारा डोंगर • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Bhandara Dongar • Explore Pune",
+        "titleMr": "भंडारा डोंगर • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Bhandara Dongar.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "kasarsai-dam-mulshi": {
+    "placeId": "kasarsai-dam-mulshi",
+    "slug": "kasarsai-dam-mulshi",
+    "placeName": "Kasarsai Dam",
+    "placeNameMr": "कासारसाई धरण",
+    "category": "nature",
+    "templateTitle": "Kasarsai Dam — Verified Pune Nature Landmark",
+    "templateTitleMr": "कासारसाई धरण • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "A scenic reservoir near Hinjewadi and Mulshi in Pune district, popular for calm lakeside views, sunsets, birdwatching, and local boating activities.",
+    "conceptTaglineMr": "हिंजवडी आणि मुळशीजवळील निसर्गरम्य कासारसाई धरण शांत जलाशय, सूर्यास्ताचे दृश्य, पक्षी निरीक्षण आणि नौकाविहारासाठी प्रसिद्ध आहे.",
+    "subtitle": "Kasarsai, Mulshi Taluka, near Hinjewadi Phase 2, Pune, Maharashtra 410506",
+    "elevationOrEra": "Kasarsai, Mulshi Taluka, near Hinjewadi Phase 2, Pune, Maharashtra 410506",
+    "visualMood": "A scenic reservoir near Hinjewadi and Mulshi in Pune district, popular for calm lakeside views, sunsets, birdwatching, and local boating activities.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Kasarsai Dam Pune",
+        "youtubeQuery": "Kasarsai Dam Pune Guide",
+        "recommendedSoundName": "Explore Pune • Kasarsai Dam"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Kasarsai Dam",
+        "titleMr": "कासारसाई धरण",
+        "subtitleEn": "Kasarsai, Mulshi Taluka, near Hinjewadi Phase 2, Pune, Maharashtra 410506",
+        "subtitleMr": "कासारसाई, मुळशी तालुका, हिंजवडी फेज २ जवळ, पुणे, महाराष्ट्र ४१०५०६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Kasarsai, Mulshi Taluka, near Hinjewadi Phase 2, Pune, Maharashtra 410506",
+        "subtitleMr": "कासारसाई, मुळशी तालुका, हिंजवडी फेज २ जवळ, पुणे, महाराष्ट्र ४१०५०६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "July to February (early morning or sunset)",
+        "titleMr": "जुलै ते फेब्रुवारी (सकाळी लवकर किंवा सूर्यास्ताच्या वेळी)",
+        "subtitleEn": "Open 24 hours (Boating: 10:00 AM - 5:30 PM)",
+        "subtitleMr": "२४ तास खुले (बोटिंग: सकाळी १०:०० ते संध्याकाळी ५:३०)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Kasarsai Dam — Verified Pune Nature Landmark”",
+        "quoteMr": "“कासारसाई धरण • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Kasarsai Dam • Explore Pune",
+        "titleMr": "कासारसाई धरण • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Kasarsai Dam.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "andhra-dam-maval": {
+    "placeId": "andhra-dam-maval",
+    "slug": "andhra-dam-maval",
+    "placeName": "Andhra Dam (Andhra Valley)",
+    "placeNameMr": "आंध्रा धरण (आंध्रा व्हॅली)",
+    "category": "nature",
+    "templateTitle": "Andhra Dam (Andhra Valley) — Verified Pune Nature Landmark",
+    "templateTitleMr": "आंध्रा धरण (आंध्रा व्हॅली) • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "A tranquil reservoir in the Andhra Valley of Maval taluka surrounded by lush Sahyadri hills, popular for scenic drives, monsoon mist, and lakeside relaxation.",
+    "conceptTaglineMr": "मावळ तालुक्यातील आंध्रा खोऱ्यात सह्याद्रीच्या हिरव्यागार डोंगररांगांनी वेढलेले हे शांत धरण निसर्गरम्य प्रवास आणि पावसाळी पर्यटनासाठी लोकप्रिय आहे.",
+    "subtitle": "Andhra Valley, Maval Taluka, Pune District, Maharashtra 412106",
+    "elevationOrEra": "Andhra Valley, Maval Taluka, Pune District, Maharashtra 412106",
+    "visualMood": "A tranquil reservoir in the Andhra Valley of Maval taluka surrounded by lush Sahyadri hills, popular for scenic drives, monsoon mist, and lakeside relaxation.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Andhra Dam (Andhra Valley) Pune",
+        "youtubeQuery": "Andhra Dam (Andhra Valley) Pune Guide",
+        "recommendedSoundName": "Explore Pune • Andhra Dam (Andhra Valley)"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Andhra Dam (Andhra Valley)",
+        "titleMr": "आंध्रा धरण (आंध्रा व्हॅली)",
+        "subtitleEn": "Andhra Valley, Maval Taluka, Pune District, Maharashtra 412106",
+        "subtitleMr": "आंध्रा व्हॅली, मावळ तालुका, पुणे जिल्हा, महाराष्ट्र ४१२१०६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Andhra Valley, Maval Taluka, Pune District, Maharashtra 412106",
+        "subtitleMr": "आंध्रा व्हॅली, मावळ तालुका, पुणे जिल्हा, महाराष्ट्र ४१२१०६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "June to February (monsoon and winter)",
+        "titleMr": "जून ते फेब्रुवारी (पावसाळा आणि हिवाळा)",
+        "subtitleEn": "6:00 AM - 6:00 PM (recommended daylight hours)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:०० (दिवसा भेट देणे योग्य)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Andhra Dam (Andhra Valley) — Verified Pune Nature Landmark”",
+        "quoteMr": "“आंध्रा धरण (आंध्रा व्हॅली) • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Andhra Dam (Andhra Valley) • Explore Pune",
+        "titleMr": "आंध्रा धरण (आंध्रा व्हॅली) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Andhra Dam (Andhra Valley).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "wadivale-dam-kamshet": {
+    "placeId": "wadivale-dam-kamshet",
+    "slug": "wadivale-dam-kamshet",
+    "placeName": "Vadivale (Uksan) Dam",
+    "placeNameMr": "वडीवळे (उकसान) धरण",
+    "category": "nature",
+    "templateTitle": "Vadivale (Uksan) Dam — Verified Pune Nature Landmark",
+    "templateTitleMr": "वडीवळे (उकसान) धरण • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "An earthfill irrigation dam near Kamshet in Maval taluka set amidst the Western Ghats, known for quiet backwaters, camping spots, and proximity to Kamshet paragliding sites.",
+    "conceptTaglineMr": "मावळ तालुक्यात कामशेतजवळ पश्चिम घाटात वसलेले वडीवळे धरण शांत बॅकवॉटर, कॅम्पिंग आणि पॅराग्लायडिंग केंद्राजवळच्या निसर्गसौंदर्यासाठी प्रसिद्ध आहे.",
+    "subtitle": "Vadivale, near Kamshet, Maval Taluka, Pune District, Maharashtra 410405",
+    "elevationOrEra": "Vadivale, near Kamshet, Maval Taluka, Pune District, Maharashtra 410405",
+    "visualMood": "An earthfill irrigation dam near Kamshet in Maval taluka set amidst the Western Ghats, known for quiet backwaters, camping spots, and proximity to Kamshet paragliding sites.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Vadivale (Uksan) Dam Pune",
+        "youtubeQuery": "Vadivale (Uksan) Dam Pune Guide",
+        "recommendedSoundName": "Explore Pune • Vadivale (Uksan) Dam"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Vadivale (Uksan) Dam",
+        "titleMr": "वडीवळे (उकसान) धरण",
+        "subtitleEn": "Vadivale, near Kamshet, Maval Taluka, Pune District, Maharashtra 410405",
+        "subtitleMr": "वडीवळे, कामशेतजवळ, मावळ तालुका, पुणे जिल्हा, महाराष्ट्र ४१०४०५",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Vadivale, near Kamshet, Maval Taluka, Pune District, Maharashtra 410405",
+        "subtitleMr": "वडीवळे, कामशेतजवळ, मावळ तालुका, पुणे जिल्हा, महाराष्ट्र ४१०४०५",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "July to February",
+        "titleMr": "जुलै ते फेब्रुवारी",
+        "subtitleEn": "6:00 AM - 6:00 PM (recommended daylight hours)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:०० (दिवसा भेट देणे योग्य)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Vadivale (Uksan) Dam — Verified Pune Nature Landmark”",
+        "quoteMr": "“वडीवळे (उकसान) धरण • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Vadivale (Uksan) Dam • Explore Pune",
+        "titleMr": "वडीवळे (उकसान) धरण • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Vadivale (Uksan) Dam.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "yedgaon-dam-junnar": {
+    "placeId": "yedgaon-dam-junnar",
+    "slug": "yedgaon-dam-junnar",
+    "placeName": "Yedgaon Dam",
+    "placeNameMr": "येडगाव धरण",
+    "category": "nature",
+    "templateTitle": "Yedgaon Dam — Verified Pune Nature Landmark",
+    "templateTitleMr": "येडगाव धरण • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "A major earthfill and gravity dam built across the Kukadi River near Narayangaon and Junnar, offering wide reservoir views with the Sahyadri backdrop close to Ozar and Shivneri Fort.",
+    "conceptTaglineMr": "नारायणगाव आणि जुन्नरजवळ कुकडी नदीवर बांधलेले हे मोठे धरण विस्तीर्ण जलाशय, सह्याद्रीची पार्श्वभूमी आणि ओझर-शिवनेरी किल्ल्याजवळील निसर्गासाठी ओळखले जाते.",
+    "subtitle": "Yedgaon, near Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+    "elevationOrEra": "Yedgaon, near Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+    "visualMood": "A major earthfill and gravity dam built across the Kukadi River near Narayangaon and Junnar, offering wide reservoir views with the Sahyadri backdrop close to Ozar and Shivneri Fort.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Yedgaon Dam Pune",
+        "youtubeQuery": "Yedgaon Dam Pune Guide",
+        "recommendedSoundName": "Explore Pune • Yedgaon Dam"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Yedgaon Dam",
+        "titleMr": "येडगाव धरण",
+        "subtitleEn": "Yedgaon, near Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+        "subtitleMr": "येडगाव, नारायणगाव जवळ, जुन्नर तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Yedgaon, near Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+        "subtitleMr": "येडगाव, नारायणगाव जवळ, जुन्नर तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "July to February",
+        "titleMr": "जुलै ते फेब्रुवारी",
+        "subtitleEn": "6:00 AM - 6:00 PM (daylight hours)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:०० (दिवसा)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Yedgaon Dam — Verified Pune Nature Landmark”",
+        "quoteMr": "“येडगाव धरण • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Yedgaon Dam • Explore Pune",
+        "titleMr": "येडगाव धरण • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Yedgaon Dam.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "chas-kaman-dam-khed": {
+    "placeId": "chas-kaman-dam-khed",
+    "slug": "chas-kaman-dam-khed",
+    "placeName": "Chas Kaman Dam",
+    "placeNameMr": "चास कमान धरण",
+    "category": "nature",
+    "templateTitle": "Chas Kaman Dam — Verified Pune Nature Landmark",
+    "templateTitleMr": "चास कमान धरण • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Built across the Bhima River in Khed taluka near Rajgurunagar, Chas Kaman Dam is an irrigation and hydro project surrounded by peaceful backwaters and green Sahyadri slopes en route to Bhimashankar.",
+    "conceptTaglineMr": "राजगुरुनगरजवळ खेड तालुक्यात भीमा नदीवर बांधलेले चास कमान धरण शांत बॅकवॉटर, हिरव्यागार टेकड्या आणि भीमाशंकर मार्गावरील निसर्गरम्य ठिकाण म्हणून प्रसिद्ध आहे.",
+    "subtitle": "Near Bibi Village, Rajgurunagar (Khed Taluka), Pune District, Maharashtra 410507",
+    "elevationOrEra": "Near Bibi Village, Rajgurunagar (Khed Taluka), Pune District, Maharashtra 410507",
+    "visualMood": "Built across the Bhima River in Khed taluka near Rajgurunagar, Chas Kaman Dam is an irrigation and hydro project surrounded by peaceful backwaters and green Sahyadri slopes en route to Bhimashankar.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Chas Kaman Dam Pune",
+        "youtubeQuery": "Chas Kaman Dam Pune Guide",
+        "recommendedSoundName": "Explore Pune • Chas Kaman Dam"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Chas Kaman Dam",
+        "titleMr": "चास कमान धरण",
+        "subtitleEn": "Near Bibi Village, Rajgurunagar (Khed Taluka), Pune District, Maharashtra 410507",
+        "subtitleMr": "बीबी गावाजवळ, राजगुरुनगर (खेड तालुका), पुणे जिल्हा, महाराष्ट्र ४१०५०७",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Near Bibi Village, Rajgurunagar (Khed Taluka), Pune District, Maharashtra 410507",
+        "subtitleMr": "बीबी गावाजवळ, राजगुरुनगर (खेड तालुका), पुणे जिल्हा, महाराष्ट्र ४१०५०७",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "July to February",
+        "titleMr": "जुलै ते फेब्रुवारी",
+        "subtitleEn": "6:00 AM - 6:00 PM (daylight hours)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:०० (दिवसा)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Chas Kaman Dam — Verified Pune Nature Landmark”",
+        "quoteMr": "“चास कमान धरण • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Chas Kaman Dam • Explore Pune",
+        "titleMr": "चास कमान धरण • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Chas Kaman Dam.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "madhe-ghat-waterfall-velhe": {
+    "placeId": "madhe-ghat-waterfall-velhe",
+    "slug": "madhe-ghat-waterfall-velhe",
+    "placeName": "Madhe Ghat Waterfall",
+    "placeNameMr": "मढे घाट धबधबा",
+    "category": "nature",
+    "templateTitle": "Madhe Ghat Waterfall — Verified Pune Nature Landmark",
+    "templateTitleMr": "मढे घाट धबधबा • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Also known as Laxmi Waterfall, Madhe Ghat is a dramatic ~150-foot monsoon waterfall in Velhe taluka overlooking dense Sahyadri valleys, historically linked to the route to Torna and Raigad.",
+    "conceptTaglineMr": "लक्ष्मी धबधबा म्हणूनही ओळखला जाणारा वेल्हे तालुक्यातील मढे घाट धबधबा सुमारे १५० फूट उंचीवरून कोसळतो आणि पावसाळ्यात सह्याद्रीच्या दऱ्यांचे विहंगम दृश्य देतो.",
+    "subtitle": "Kelad Village, Velhe Taluka, Pune District, Maharashtra 412212",
+    "elevationOrEra": "Kelad Village, Velhe Taluka, Pune District, Maharashtra 412212",
+    "visualMood": "Also known as Laxmi Waterfall, Madhe Ghat is a dramatic ~150-foot monsoon waterfall in Velhe taluka overlooking dense Sahyadri valleys, historically linked to the route to Torna and Raigad.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Madhe Ghat Waterfall Pune",
+        "youtubeQuery": "Madhe Ghat Waterfall Pune Guide",
+        "recommendedSoundName": "Explore Pune • Madhe Ghat Waterfall"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Madhe Ghat Waterfall",
+        "titleMr": "मढे घाट धबधबा",
+        "subtitleEn": "Kelad Village, Velhe Taluka, Pune District, Maharashtra 412212",
+        "subtitleMr": "केळद गाव, वेल्हे तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Kelad Village, Velhe Taluka, Pune District, Maharashtra 412212",
+        "subtitleMr": "केळद गाव, वेल्हे तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२१२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "June to October (peak monsoon flow; up to February for valley views)",
+        "titleMr": "जून ते ऑक्टोबर (पावसाळ्यात पूर्ण प्रवाहासाठी; फेब्रुवारीपर्यंत दरीच्या दृश्यासाठी)",
+        "subtitleEn": "6:00 AM - 5:00 PM (avoid after sunset due to fog and slippery terrain)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ५:०० (धुक्यामुळे व निसरड्या वाटांमुळे सूर्यास्तानंतर टाळावे)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Madhe Ghat Waterfall — Verified Pune Nature Landmark”",
+        "quoteMr": "“मढे घाट धबधबा • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Madhe Ghat Waterfall • Explore Pune",
+        "titleMr": "मढे घाट धबधबा • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Madhe Ghat Waterfall.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "bopdev-ghat-viewpoint": {
+    "placeId": "bopdev-ghat-viewpoint",
+    "slug": "bopdev-ghat-viewpoint",
+    "placeName": "Bopdev Ghat Viewpoint",
+    "placeNameMr": "बोपदेव घाट व्ह्यूपॉइंट",
+    "category": "nature",
+    "templateTitle": "Bopdev Ghat Viewpoint — Verified Pune Nature Landmark",
+    "templateTitleMr": "बोपदेव घाट व्ह्यूपॉइंट • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "A popular mountain pass and scenic ridge along the Kondhwa–Saswad Road offering panoramic views of Pune city, sunrise mist, sunset skies, and cycling or motorbike routes.",
+    "conceptTaglineMr": "कोंढवा-सासवड रोडवरील बोपदेव घाट हा पुण्याचे विहंगम दृश्य, सकाळचे धुके, सूर्यास्त आणि सायकलिंग-बाइक राईडसाठी लोकप्रिय डोंगरी घाट मार्ग आहे.",
+    "subtitle": "Kondhwa–Saswad Road, Yewalewadi / Bopdev Ghat, Pune, Maharashtra 411048",
+    "elevationOrEra": "Kondhwa–Saswad Road, Yewalewadi / Bopdev Ghat, Pune, Maharashtra 411048",
+    "visualMood": "A popular mountain pass and scenic ridge along the Kondhwa–Saswad Road offering panoramic views of Pune city, sunrise mist, sunset skies, and cycling or motorbike routes.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Bopdev Ghat Viewpoint Pune",
+        "youtubeQuery": "Bopdev Ghat Viewpoint Pune Guide",
+        "recommendedSoundName": "Explore Pune • Bopdev Ghat Viewpoint"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Bopdev Ghat Viewpoint",
+        "titleMr": "बोपदेव घाट व्ह्यूपॉइंट",
+        "subtitleEn": "Kondhwa–Saswad Road, Yewalewadi / Bopdev Ghat, Pune, Maharashtra 411048",
+        "subtitleMr": "कोंढवा-सासवड रोड, येवलेवाडी / बोपदेव घाट, पुणे, महाराष्ट्र ४११०४८",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Kondhwa–Saswad Road, Yewalewadi / Bopdev Ghat, Pune, Maharashtra 411048",
+        "subtitleMr": "कोंढवा-सासवड रोड, येवलेवाडी / बोपदेव घाट, पुणे, महाराष्ट्र ४११०४८",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "July to February (early morning or sunset)",
+        "titleMr": "जुलै ते फेब्रुवारी (सकाळी लवकर किंवा सूर्यास्ताच्या वेळी)",
+        "subtitleEn": "Open 24 hours (daylight and early evening recommended)",
+        "subtitleMr": "२४ तास खुले (दिवसा किंवा संध्याकाळपर्यंत भेट देणे योग्य)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Bopdev Ghat Viewpoint — Verified Pune Nature Landmark”",
+        "quoteMr": "“बोपदेव घाट व्ह्यूपॉइंट • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Bopdev Ghat Viewpoint • Explore Pune",
+        "titleMr": "बोपदेव घाट व्ह्यूपॉइंट • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Bopdev Ghat Viewpoint.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "dive-ghat-viewpoint": {
+    "placeId": "dive-ghat-viewpoint",
+    "slug": "dive-ghat-viewpoint",
+    "placeName": "Dive Ghat Viewpoint",
+    "placeNameMr": "दिवे घाट व्ह्यूपॉइंट",
+    "category": "nature",
+    "templateTitle": "Dive Ghat Viewpoint — Verified Pune Nature Landmark",
+    "templateTitleMr": "दिवे घाट व्ह्यूपॉइंट • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "A dramatic winding mountain pass on the Pune–Saswad (Pandharpur) Road known for sweeping valley bends, monsoon waterfalls, Mastani Lake views nearby, and the annual Wari pilgrimage route.",
+    "conceptTaglineMr": "पुणे-सासवड (पंढरपूर) महामार्गावरील वळणावळणाचा दिवे घाट पावसाळी धबधबे, दऱ्यांचे विहंगम दृश्य, मस्तानी तलावाचा परिसर आणि आषाढी वारीच्या मार्गासाठी प्रसिद्ध आहे.",
+    "subtitle": "Pune–Saswad Road (Pandharpur Rd), Zendewadi / Dive Ghat, Pune District, Maharashtra 412301",
+    "elevationOrEra": "Pune–Saswad Road (Pandharpur Rd), Zendewadi / Dive Ghat, Pune District, Maharashtra 412301",
+    "visualMood": "A dramatic winding mountain pass on the Pune–Saswad (Pandharpur) Road known for sweeping valley bends, monsoon waterfalls, Mastani Lake views nearby, and the annual Wari pilgrimage route.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Dive Ghat Viewpoint Pune",
+        "youtubeQuery": "Dive Ghat Viewpoint Pune Guide",
+        "recommendedSoundName": "Explore Pune • Dive Ghat Viewpoint"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Dive Ghat Viewpoint",
+        "titleMr": "दिवे घाट व्ह्यूपॉइंट",
+        "subtitleEn": "Pune–Saswad Road (Pandharpur Rd), Zendewadi / Dive Ghat, Pune District, Maharashtra 412301",
+        "subtitleMr": "पुणे-सासवड रोड (पंढरपूर रोड), झेंडेवाडी / दिवे घाट, पुणे जिल्हा, महाराष्ट्र ४१२३०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Pune–Saswad Road (Pandharpur Rd), Zendewadi / Dive Ghat, Pune District, Maharashtra 412301",
+        "subtitleMr": "पुणे-सासवड रोड (पंढरपूर रोड), झेंडेवाडी / दिवे घाट, पुणे जिल्हा, महाराष्ट्र ४१२३०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "July to January (monsoon and winter mornings)",
+        "titleMr": "जुलै ते जानेवारी (पावसाळा आणि हिवाळ्यातील सकाळ)",
+        "subtitleEn": "Open 24 hours (daylight hours recommended)",
+        "subtitleMr": "२४ तास खुले (दिवसा भेट देणे योग्य)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Dive Ghat Viewpoint — Verified Pune Nature Landmark”",
+        "quoteMr": "“दिवे घाट व्ह्यूपॉइंट • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Dive Ghat Viewpoint • Explore Pune",
+        "titleMr": "दिवे घाट व्ह्यूपॉइंट • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Dive Ghat Viewpoint.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "durga-devi-tekdi-nigdi": {
+    "placeId": "durga-devi-tekdi-nigdi",
+    "slug": "durga-devi-tekdi-nigdi",
+    "placeName": "Durga Devi Tekdi",
+    "placeNameMr": "दुर्गा देवी टेकडी",
+    "category": "parks",
+    "templateTitle": "Durga Devi Tekdi — Verified Pune Parks Landmark",
+    "templateTitleMr": "दुर्गा देवी टेकडी • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "A well-maintained urban hillock and ecological park in Nigdi Pradhikaran (PCMC), featuring tree-lined walking trails, a Durga Devi temple at the summit, children's play areas, and panoramic Pimpri-Chinchwad views.",
+    "conceptTaglineMr": "निगडी प्राधिकरण (पिंपरी-चिंचवड) येथील दुर्गा देवी टेकडी हे सुशोभित शहरी उद्यान असून चालण्याचे मार्ग, टेकडीवरील दुर्गा देवी मंदिर आणि शहराचे विहंगम दृश्य यासाठी लोकप्रिय आहे.",
+    "subtitle": "Sector 23, Nigdi Pradhikaran, Pimpri-Chinchwad (PCMC), Pune, Maharashtra 411044",
+    "elevationOrEra": "Sector 23, Nigdi Pradhikaran, Pimpri-Chinchwad (PCMC), Pune, Maharashtra 411044",
+    "visualMood": "A well-maintained urban hillock and ecological park in Nigdi Pradhikaran (PCMC), featuring tree-lined walking trails, a Durga Devi temple at the summit, children's play areas, and panoramic Pimpri-Chinchwad views.",
+    "palette": {
+      "primary": "#15803d",
+      "secondary": "#064e3b",
+      "accent": "#86efac",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Durga Devi Tekdi Pune",
+        "youtubeQuery": "Durga Devi Tekdi Pune Guide",
+        "recommendedSoundName": "Explore Pune • Durga Devi Tekdi"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Durga Devi Tekdi",
+        "titleMr": "दुर्गा देवी टेकडी",
+        "subtitleEn": "Sector 23, Nigdi Pradhikaran, Pimpri-Chinchwad (PCMC), Pune, Maharashtra 411044",
+        "subtitleMr": "सेक्टर २३, निगडी प्राधिकरण, पिंपरी-चिंचवड, पुणे, महाराष्ट्र ४११०४४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Sector 23, Nigdi Pradhikaran, Pimpri-Chinchwad (PCMC), Pune, Maharashtra 411044",
+        "subtitleMr": "सेक्टर २३, निगडी प्राधिकरण, पिंपरी-चिंचवड, पुणे, महाराष्ट्र ४११०४४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Year-round (early mornings and evenings)",
+        "titleMr": "वर्षभर (सकाळी लवकर आणि संध्याकाळी)",
+        "subtitleEn": "6:00 AM - 8:00 PM (extended during Navratri)",
+        "subtitleMr": "सकाळी ६:०० ते रात्री ८:०० (नवरात्रीत वेळ वाढवली जाते)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Durga Devi Tekdi — Verified Pune Parks Landmark”",
+        "quoteMr": "“दुर्गा देवी टेकडी • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Durga Devi Tekdi • Explore Pune",
+        "titleMr": "दुर्गा देवी टेकडी • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Durga Devi Tekdi.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "hanuman-tekdi-sb-road": {
+    "placeId": "hanuman-tekdi-sb-road",
+    "slug": "hanuman-tekdi-sb-road",
+    "placeName": "Hanuman Tekdi",
+    "placeNameMr": "हनुमान टेकडी",
+    "category": "parks",
+    "templateTitle": "Hanuman Tekdi — Verified Pune Parks Landmark",
+    "templateTitleMr": "हनुमान टेकडी • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Part of the central Vetal-ARAI hill range off Senapati Bapat Road, Hanuman Tekdi is a beloved urban green lung in Pune known for morning walks, trail runs, native flora, and a hilltop Hanuman temple.",
+    "conceptTaglineMr": "सेनापती बापट रोडजवळील वेताळ-एआरएआय टेकडी रांगेचा भाग असलेली हनुमान टेकडी सकाळची फेरी, ट्रेल रनिंग, हिरवळ आणि टेकडीवरील हनुमान मंदिरासाठी पुणेकरांमध्ये प्रसिद्ध आहे.",
+    "subtitle": "Off Senapati Bapat Road, near BMCC / Model Colony, Shivajinagar, Pune, Maharashtra 411004",
+    "elevationOrEra": "Off Senapati Bapat Road, near BMCC / Model Colony, Shivajinagar, Pune, Maharashtra 411004",
+    "visualMood": "Part of the central Vetal-ARAI hill range off Senapati Bapat Road, Hanuman Tekdi is a beloved urban green lung in Pune known for morning walks, trail runs, native flora, and a hilltop Hanuman temple.",
+    "palette": {
+      "primary": "#15803d",
+      "secondary": "#064e3b",
+      "accent": "#86efac",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Hanuman Tekdi Pune",
+        "youtubeQuery": "Hanuman Tekdi Pune Guide",
+        "recommendedSoundName": "Explore Pune • Hanuman Tekdi"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Hanuman Tekdi",
+        "titleMr": "हनुमान टेकडी",
+        "subtitleEn": "Off Senapati Bapat Road, near BMCC / Model Colony, Shivajinagar, Pune, Maharashtra 411004",
+        "subtitleMr": "सेनापती बापट रोडजवळ, बीएमसीसी / मॉडेल कॉलनी परिसर, शिवाजीनगर, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Off Senapati Bapat Road, near BMCC / Model Colony, Shivajinagar, Pune, Maharashtra 411004",
+        "subtitleMr": "सेनापती बापट रोडजवळ, बीएमसीसी / मॉडेल कॉलनी परिसर, शिवाजीनगर, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Year-round (5:30 AM - 8:30 AM or sunset)",
+        "titleMr": "वर्षभर (सकाळी ५:३० ते ८:३० किंवा सूर्यास्ताच्या वेळी)",
+        "subtitleEn": "5:00 AM - 8:00 PM",
+        "subtitleMr": "सकाळी ५:०० ते रात्री ८:००",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Hanuman Tekdi — Verified Pune Parks Landmark”",
+        "quoteMr": "“हनुमान टेकडी • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Hanuman Tekdi • Explore Pune",
+        "titleMr": "हनुमान टेकडी • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Hanuman Tekdi.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "jambhulwadi-lake-katraj": {
+    "placeId": "jambhulwadi-lake-katraj",
+    "slug": "jambhulwadi-lake-katraj",
+    "placeName": "Jambhulwadi Lake",
+    "placeNameMr": "जांभुळवाडी तलाव",
+    "category": "nature",
+    "templateTitle": "Jambhulwadi Lake — Verified Pune Nature Landmark",
+    "templateTitleMr": "जांभुळवाडी तलाव • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "A serene reservoir tucked behind the Katraj hills on Pune's southern edge, surrounded by rolling green slopes and popular for peaceful morning walks, photography, and sunset views.",
+    "conceptTaglineMr": "पुण्याच्या दक्षिण टोकाला कात्रज डोंगरांमागे वसलेला शांत जांभुळवाडी तलाव हिरव्यागार टेकड्या, सकाळची भटकंती, छायाचित्रण आणि सूर्यास्ताच्या दृश्यांसाठी ओळखला जातो.",
+    "subtitle": "Jambhulwadi, near Katraj–Ambegaon Bypass, Pune, Maharashtra 411046",
+    "elevationOrEra": "Jambhulwadi, near Katraj–Ambegaon Bypass, Pune, Maharashtra 411046",
+    "visualMood": "A serene reservoir tucked behind the Katraj hills on Pune's southern edge, surrounded by rolling green slopes and popular for peaceful morning walks, photography, and sunset views.",
+    "palette": {
+      "primary": "#0369a1",
+      "secondary": "#0f172a",
+      "accent": "#7dd3fc",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-mist",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Jambhulwadi Lake Pune",
+        "youtubeQuery": "Jambhulwadi Lake Pune Guide",
+        "recommendedSoundName": "Explore Pune • Jambhulwadi Lake"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Jambhulwadi Lake",
+        "titleMr": "जांभुळवाडी तलाव",
+        "subtitleEn": "Jambhulwadi, near Katraj–Ambegaon Bypass, Pune, Maharashtra 411046",
+        "subtitleMr": "जांभुळवाडी, कात्रज-आंबेगाव बायपासजवळ, पुणे, महाराष्ट्र ४११०४६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Jambhulwadi, near Katraj–Ambegaon Bypass, Pune, Maharashtra 411046",
+        "subtitleMr": "जांभुळवाडी, कात्रज-आंबेगाव बायपासजवळ, पुणे, महाराष्ट्र ४११०४६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "July to February (early morning or sunset)",
+        "titleMr": "जुलै ते फेब्रुवारी (सकाळी लवकर किंवा सूर्यास्ताच्या वेळी)",
+        "subtitleEn": "Open 24 hours (daylight hours recommended)",
+        "subtitleMr": "२४ तास खुले (दिवसा भेट देणे योग्य)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Jambhulwadi Lake — Verified Pune Nature Landmark”",
+        "quoteMr": "“जांभुळवाडी तलाव • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Jambhulwadi Lake • Explore Pune",
+        "titleMr": "जांभुळवाडी तलाव • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Jambhulwadi Lake.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "roopali-restaurant-fc-road": {
+    "placeId": "roopali-restaurant-fc-road",
+    "slug": "roopali-restaurant-fc-road",
+    "placeName": "Roopali Restaurant",
+    "placeNameMr": "रूपाली रेस्टॉरंट",
+    "category": "food",
+    "templateTitle": "Roopali Restaurant — Verified Pune Food Landmark",
+    "templateTitleMr": "रूपाली रेस्टॉरंट • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Iconic open-air and indoor South Indian and North Indian vegetarian restaurant on Fergusson College Road, famous for filter coffee, dosas, and student-era nostalgia.",
+    "conceptTaglineMr": "फर्ग्युसन कॉलेज रोडवरील प्रसिद्ध शाकाहारी रेस्टॉरंट, जे फिल्टर कॉफी, दक्षिण भारतीय पदार्थ आणि विद्यार्थी काळातील आठवणींसाठी ओळखले जाते.",
+    "subtitle": "1227, Fergusson College Road, Opposite British Library, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+    "elevationOrEra": "1227, Fergusson College Road, Opposite British Library, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+    "visualMood": "Iconic open-air and indoor South Indian and North Indian vegetarian restaurant on Fergusson College Road, famous for filter coffee, dosas, and student-era nostalgia.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Roopali Restaurant Pune",
+        "youtubeQuery": "Roopali Restaurant Pune Guide",
+        "recommendedSoundName": "Explore Pune • Roopali Restaurant"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Roopali Restaurant",
+        "titleMr": "रूपाली रेस्टॉरंट",
+        "subtitleEn": "1227, Fergusson College Road, Opposite British Library, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+        "subtitleMr": "१२२७, फर्ग्युसन कॉलेज रोड, ब्रिटिश लायब्ररी समोर, डेक्कन जिमखाना, शिवाजीनगर, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "1227, Fergusson College Road, Opposite British Library, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+        "subtitleMr": "१२२७, फर्ग्युसन कॉलेज रोड, ब्रिटिश लायब्ररी समोर, डेक्कन जिमखाना, शिवाजीनगर, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Morning (7:30 AM – 10:30 AM) or Evening (5:00 PM – 8:30 PM)",
+        "titleMr": "सकाळ (७:३० – १०:३०) किंवा संध्याकाळ (५:०० – ८:३०)",
+        "subtitleEn": "7:00 AM – 11:00 PM (Daily)",
+        "subtitleMr": "सकाळी ७:०० – रात्री ११:०० (दररोज)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Roopali Restaurant — Verified Pune Food Landmark”",
+        "quoteMr": "“रूपाली रेस्टॉरंट • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Roopali Restaurant • Explore Pune",
+        "titleMr": "रूपाली रेस्टॉरंट • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Roopali Restaurant.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "hotel-wadeshwar-fc-road": {
+    "placeId": "hotel-wadeshwar-fc-road",
+    "slug": "hotel-wadeshwar-fc-road",
+    "placeName": "Hotel Wadeshwar",
+    "placeNameMr": "हॉटेल वाडेश्वर",
+    "category": "food",
+    "templateTitle": "Hotel Wadeshwar — Verified Pune Food Landmark",
+    "templateTitleMr": "हॉटेल वाडेश्वर • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Beloved pure vegetarian eatery on FC Road known for South Indian breakfast classics, Maharashtrian snacks, idli-sambar, sabudana vada, and filter coffee.",
+    "conceptTaglineMr": "एफसी रोडवरील लोकप्रिय शुद्ध शाकाहारी उपहारगृह, जे दक्षिण भारतीय नाश्ता, इडली-सांबार, साबुदाणा वडा आणि फिल्टर कॉफीसाठी प्रसिद्ध आहे.",
+    "subtitle": "1229/A, Fergusson College Road, Ganeshwadi, Deccan Gymkhana, Pune, Maharashtra 411004",
+    "elevationOrEra": "1229/A, Fergusson College Road, Ganeshwadi, Deccan Gymkhana, Pune, Maharashtra 411004",
+    "visualMood": "Beloved pure vegetarian eatery on FC Road known for South Indian breakfast classics, Maharashtrian snacks, idli-sambar, sabudana vada, and filter coffee.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Hotel Wadeshwar Pune",
+        "youtubeQuery": "Hotel Wadeshwar Pune Guide",
+        "recommendedSoundName": "Explore Pune • Hotel Wadeshwar"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Hotel Wadeshwar",
+        "titleMr": "हॉटेल वाडेश्वर",
+        "subtitleEn": "1229/A, Fergusson College Road, Ganeshwadi, Deccan Gymkhana, Pune, Maharashtra 411004",
+        "subtitleMr": "१२२९/अ, फर्ग्युसन कॉलेज रोड, गणेशवाडी, डेक्कन जिमखाना, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "1229/A, Fergusson College Road, Ganeshwadi, Deccan Gymkhana, Pune, Maharashtra 411004",
+        "subtitleMr": "१२२९/अ, फर्ग्युसन कॉलेज रोड, गणेशवाडी, डेक्कन जिमखाना, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Morning (7:30 AM – 10:30 AM) or Evening (4:30 PM – 7:30 PM)",
+        "titleMr": "सकाळ (७:३० – १०:३०) किंवा संध्याकाळ (४:३० – ७:३०)",
+        "subtitleEn": "7:00 AM – 11:00 PM (Daily)",
+        "subtitleMr": "सकाळी ७:०० – रात्री ११:०० (दररोज)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Hotel Wadeshwar — Verified Pune Food Landmark”",
+        "quoteMr": "“हॉटेल वाडेश्वर • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Hotel Wadeshwar • Explore Pune",
+        "titleMr": "हॉटेल वाडेश्वर • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Hotel Wadeshwar.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "hotel-shreyas-apte-road": {
+    "placeId": "hotel-shreyas-apte-road",
+    "slug": "hotel-shreyas-apte-road",
+    "placeName": "Hotel Shreyas",
+    "placeNameMr": "हॉटेल श्रेयस",
+    "category": "food",
+    "templateTitle": "Hotel Shreyas — Verified Pune Food Landmark",
+    "templateTitleMr": "हॉटेल श्रेयस • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Heritage Maharashtrian dining institution on Apte Road renowned for its authentic unlimited vegetarian Puneri thali featuring puran poli, ukdiche modak, and seasonal specials.",
+    "conceptTaglineMr": "आपटे रोडवरील पारंपारिक महाराष्ट्रीयन भोजनालय, जे अस्सल पुणेरी शाकाहारी थाळी, पुरणपोळी आणि उकडीच्या मोदकांसाठी प्रसिद्ध आहे.",
+    "subtitle": "1242/B, Apte Road, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+    "elevationOrEra": "1242/B, Apte Road, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+    "visualMood": "Heritage Maharashtrian dining institution on Apte Road renowned for its authentic unlimited vegetarian Puneri thali featuring puran poli, ukdiche modak, and seasonal specials.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Hotel Shreyas Pune",
+        "youtubeQuery": "Hotel Shreyas Pune Guide",
+        "recommendedSoundName": "Explore Pune • Hotel Shreyas"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Hotel Shreyas",
+        "titleMr": "हॉटेल श्रेयस",
+        "subtitleEn": "1242/B, Apte Road, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+        "subtitleMr": "१२४२/ब, आपटे रोड, डेक्कन जिमखाना, शिवाजीनगर, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "1242/B, Apte Road, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+        "subtitleMr": "१२४२/ब, आपटे रोड, डेक्कन जिमखाना, शिवाजीनगर, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Lunch (12:00 PM – 2:30 PM) or Dinner (7:30 PM – 9:30 PM)",
+        "titleMr": "दुपारचे जेवण (१२:०० – २:३०) किंवा रात्रीचे जेवण (७:३० – ९:३०)",
+        "subtitleEn": "11:30 AM – 3:00 PM, 7:00 PM – 10:30 PM (Daily)",
+        "subtitleMr": "सकाळी ११:३० – दुपारी ३:००, संध्याकाळी ७:०० – रात्री १०:३० (दररोज)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Hotel Shreyas — Verified Pune Food Landmark”",
+        "quoteMr": "“हॉटेल श्रेयस • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Hotel Shreyas • Explore Pune",
+        "titleMr": "हॉटेल श्रेयस • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Hotel Shreyas.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "gujar-mastani-budhwar-peth": {
+    "placeId": "gujar-mastani-budhwar-peth",
+    "slug": "gujar-mastani-budhwar-peth",
+    "placeName": "Gujar Mastani House",
+    "placeNameMr": "गुजर मस्तानी हाऊस",
+    "category": "food",
+    "templateTitle": "Gujar Mastani House — Verified Pune Food Landmark",
+    "templateTitleMr": "गुजर मस्तानी हाऊस • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Historic dessert parlour in Budhwar Peth credited as the birthplace of Pune's iconic Mango and Dry Fruit Mastani.",
+    "conceptTaglineMr": "बुधवार पेठेतील ऐतिहासिक मस्तानी केंद्र, जे पुण्याच्या प्रसिद्ध आंबा आणि ड्रायफ्रूट मस्तानीचे जन्मस्थान मानले जाते.",
+    "subtitle": "Shop No. 10/55, Behind City Post, Near Datta Mandir, Laxmi Road, Budhwar Peth, Pune, Maharashtra 411002",
+    "elevationOrEra": "Shop No. 10/55, Behind City Post, Near Datta Mandir, Laxmi Road, Budhwar Peth, Pune, Maharashtra 411002",
+    "visualMood": "Historic dessert parlour in Budhwar Peth credited as the birthplace of Pune's iconic Mango and Dry Fruit Mastani.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Gujar Mastani House Pune",
+        "youtubeQuery": "Gujar Mastani House Pune Guide",
+        "recommendedSoundName": "Explore Pune • Gujar Mastani House"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Gujar Mastani House",
+        "titleMr": "गुजर मस्तानी हाऊस",
+        "subtitleEn": "Shop No. 10/55, Behind City Post, Near Datta Mandir, Laxmi Road, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "दुकान क्र. १०/५५, सिटी पोस्ट मागे, दत्त मंदिराजवळ, लक्ष्मी रोड, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Shop No. 10/55, Behind City Post, Near Datta Mandir, Laxmi Road, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "दुकान क्र. १०/५५, सिटी पोस्ट मागे, दत्त मंदिराजवळ, लक्ष्मी रोड, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Afternoon to Night (2:00 PM – 9:30 PM)",
+        "titleMr": "दुपार ते रात्र (२:०० – ९:३०)",
+        "subtitleEn": "10:30 AM – 10:30 PM (Daily; may vary slightly on holidays)",
+        "subtitleMr": "सकाळी १०:३० – रात्री १०:३० (दररोज; सुट्टीच्या दिवशी वेळ बदलू शकते)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Gujar Mastani House — Verified Pune Food Landmark”",
+        "quoteMr": "“गुजर मस्तानी हाऊस • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Gujar Mastani House • Explore Pune",
+        "titleMr": "गुजर मस्तानी हाऊस • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Gujar Mastani House.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "shree-krishna-bhuvan-misal": {
+    "placeId": "shree-krishna-bhuvan-misal",
+    "slug": "shree-krishna-bhuvan-misal",
+    "placeName": "Shree Krishna Bhuvan Misal",
+    "placeNameMr": "श्री कृष्ण भुवन मिसळ",
+    "category": "food",
+    "templateTitle": "Shree Krishna Bhuvan Misal — Verified Pune Food Landmark",
+    "templateTitleMr": "श्री कृष्ण भुवन मिसळ • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Legendary old-Pune eatery near Tulshibaug and Shanipar, celebrated for its classic Puneri Misal Pav topped with farsan, potatoes, and traditional spicy rassa.",
+    "conceptTaglineMr": "तुळशीबाग आणि शनिपारजवळील ऐतिहासिक खाद्यठिकाण, जे अस्सल पुणेरी मिसळ पावसाठी प्रसिद्ध आहे.",
+    "subtitle": "1164, Shanipar Mandai Road, Tulshibaug, Budhwar Peth, Pune, Maharashtra 411002",
+    "elevationOrEra": "1164, Shanipar Mandai Road, Tulshibaug, Budhwar Peth, Pune, Maharashtra 411002",
+    "visualMood": "Legendary old-Pune eatery near Tulshibaug and Shanipar, celebrated for its classic Puneri Misal Pav topped with farsan, potatoes, and traditional spicy rassa.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Shree Krishna Bhuvan Misal Pune",
+        "youtubeQuery": "Shree Krishna Bhuvan Misal Pune Guide",
+        "recommendedSoundName": "Explore Pune • Shree Krishna Bhuvan Misal"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Shree Krishna Bhuvan Misal",
+        "titleMr": "श्री कृष्ण भुवन मिसळ",
+        "subtitleEn": "1164, Shanipar Mandai Road, Tulshibaug, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "११६४, शनिपार मंडई रोड, तुळशीबाग, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "1164, Shanipar Mandai Road, Tulshibaug, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "११६४, शनिपार मंडई रोड, तुळशीबाग, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Morning (8:00 AM – 11:30 AM)",
+        "titleMr": "सकाळ (८:०० – ११:३०)",
+        "subtitleEn": "7:30 AM – 4:00 PM (Tuesday to Sunday)",
+        "subtitleMr": "सकाळी ७:३० – दुपारी ४:०० (मंगळवार ते रविवार)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Shree Krishna Bhuvan Misal — Verified Pune Food Landmark”",
+        "quoteMr": "“श्री कृष्ण भुवन मिसळ • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Shree Krishna Bhuvan Misal • Explore Pune",
+        "titleMr": "श्री कृष्ण भुवन मिसळ • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Shree Krishna Bhuvan Misal.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "prabha-vishranti-gruha-pune": {
+    "placeId": "prabha-vishranti-gruha-pune",
+    "slug": "prabha-vishranti-gruha-pune",
+    "placeName": "Prabha Vishranti Gruha",
+    "placeNameMr": "प्रभा विश्रांती गृह",
+    "category": "food",
+    "templateTitle": "Prabha Vishranti Gruha — Verified Pune Food Landmark",
+    "templateTitleMr": "प्रभा विश्रांती गृह • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Iconic heritage snack house opposite Kesari Wada on Kelkar Road, famous for freshly fried batata vada, sabudana vada, and piyush served in limited daily batches.",
+    "conceptTaglineMr": "केळकर रोडवर केसरी वाड्यासमोर असलेले प्रसिद्ध पारंपारिक उपहारगृह, जे गरमागरम बटाटा वडा, साबुदाणा वडा आणि पीयूषसाठी ओळखले जाते.",
+    "subtitle": "Shop No. 13, 570/71, Diamond Palace, N.C. Kelkar Road, Opposite Kesari Wada, Narayan Peth, Pune, Maharashtra 411030",
+    "elevationOrEra": "Shop No. 13, 570/71, Diamond Palace, N.C. Kelkar Road, Opposite Kesari Wada, Narayan Peth, Pune, Maharashtra 411030",
+    "visualMood": "Iconic heritage snack house opposite Kesari Wada on Kelkar Road, famous for freshly fried batata vada, sabudana vada, and piyush served in limited daily batches.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Prabha Vishranti Gruha Pune",
+        "youtubeQuery": "Prabha Vishranti Gruha Pune Guide",
+        "recommendedSoundName": "Explore Pune • Prabha Vishranti Gruha"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Prabha Vishranti Gruha",
+        "titleMr": "प्रभा विश्रांती गृह",
+        "subtitleEn": "Shop No. 13, 570/71, Diamond Palace, N.C. Kelkar Road, Opposite Kesari Wada, Narayan Peth, Pune, Maharashtra 411030",
+        "subtitleMr": "दुकान क्र. १३, ५७०/७१, डायमंड पॅलेस, एन. सी. केळकर रोड, केसरी वाड्यासमोर, नारायण पेठ, पुणे, महाराष्ट्र ४११०३०",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Shop No. 13, 570/71, Diamond Palace, N.C. Kelkar Road, Opposite Kesari Wada, Narayan Peth, Pune, Maharashtra 411030",
+        "subtitleMr": "दुकान क्र. १३, ५७०/७१, डायमंड पॅलेस, एन. सी. केळकर रोड, केसरी वाड्यासमोर, नारायण पेठ, पुणे, महाराष्ट्र ४११०३०",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Morning (9:00 AM – 11:00 AM) or Evening (5:00 PM – 7:00 PM)",
+        "titleMr": "सकाळ (९:०० – ११:००) किंवा संध्याकाळ (५:०० – ७:००)",
+        "subtitleEn": "8:30 AM – 12:00 PM, 4:30 PM – 8:30 PM (Until stock lasts)",
+        "subtitleMr": "सकाळी ८:३० – दुपारी १२:००, संध्याकाळी ४:३० – रात्री ८:३० (स्टॉक असेपर्यंत)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Prabha Vishranti Gruha — Verified Pune Food Landmark”",
+        "quoteMr": "“प्रभा विश्रांती गृह • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Prabha Vishranti Gruha • Explore Pune",
+        "titleMr": "प्रभा विश्रांती गृह • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Prabha Vishranti Gruha.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "sp-biryani-house-pune": {
+    "placeId": "sp-biryani-house-pune",
+    "slug": "sp-biryani-house-pune",
+    "placeName": "SP's Biryani House",
+    "placeNameMr": "एस. पी. बिर्याणी हाऊस",
+    "category": "food",
+    "templateTitle": "SP's Biryani House — Verified Pune Food Landmark",
+    "templateTitleMr": "एस. पी. बिर्याणी हाऊस • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Long-standing Pune favourite opposite S.",
+    "conceptTaglineMr": "टिळक रोडवर एस.",
+    "subtitle": "1472, Lokmanya Bal Gangadhar Tilak Road, Opposite S.P. College, Sadashiv Peth, Pune, Maharashtra 411030",
+    "elevationOrEra": "1472, Lokmanya Bal Gangadhar Tilak Road, Opposite S.P. College, Sadashiv Peth, Pune, Maharashtra 411030",
+    "visualMood": "Long-standing Pune favourite opposite S.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "SP's Biryani House Pune",
+        "youtubeQuery": "SP's Biryani House Pune Guide",
+        "recommendedSoundName": "Explore Pune • SP's Biryani House"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "SP's Biryani House",
+        "titleMr": "एस. पी. बिर्याणी हाऊस",
+        "subtitleEn": "1472, Lokmanya Bal Gangadhar Tilak Road, Opposite S.P. College, Sadashiv Peth, Pune, Maharashtra 411030",
+        "subtitleMr": "१४७२, लोकमान्य बाळ गंगाधर टिळक रोड, एस. पी. कॉलेज समोर, सदाशिव पेठ, पुणे, महाराष्ट्र ४११०३०",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "1472, Lokmanya Bal Gangadhar Tilak Road, Opposite S.P. College, Sadashiv Peth, Pune, Maharashtra 411030",
+        "subtitleMr": "१४७२, लोकमान्य बाळ गंगाधर टिळक रोड, एस. पी. कॉलेज समोर, सदाशिव पेठ, पुणे, महाराष्ट्र ४११०३०",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Lunch (12:30 PM – 2:30 PM) or Dinner (7:30 PM – 10:00 PM)",
+        "titleMr": "दुपार (१२:३० – २:३०) किंवा रात्र (७:३० – १०:००)",
+        "subtitleEn": "11:00 AM – 3:00 PM, 7:00 PM – 11:00 PM (Daily)",
+        "subtitleMr": "सकाळी ११:०० – दुपारी ३:००, संध्याकाळी ७:०० – रात्री ११:०० (दररोज)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“SP's Biryani House — Verified Pune Food Landmark”",
+        "quoteMr": "“एस. पी. बिर्याणी हाऊस • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "SP's Biryani House • Explore Pune",
+        "titleMr": "एस. पी. बिर्याणी हाऊस • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing SP's Biryani House.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "asha-dining-hall-apte-road": {
+    "placeId": "asha-dining-hall-apte-road",
+    "slug": "asha-dining-hall-apte-road",
+    "placeName": "Asha Dining Hall",
+    "placeNameMr": "आशा डायनिंग हॉल",
+    "category": "food",
+    "templateTitle": "Asha Dining Hall — Verified Pune Food Landmark",
+    "templateTitleMr": "आशा डायनिंग हॉल • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Classic, homely pure-vegetarian Maharashtrian thali dining hall on Apte Road known for simple, satvik, unlimited seasonal meals.",
+    "conceptTaglineMr": "आपटे रोडवरील साधे, घरगुती आणि अस्सल शुद्ध शाकाहारी महाराष्ट्रीयन थाळी भोजनालय.",
+    "subtitle": "1224, Dhanraj Society / Dhanraj Apartment, Apte Road, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+    "elevationOrEra": "1224, Dhanraj Society / Dhanraj Apartment, Apte Road, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+    "visualMood": "Classic, homely pure-vegetarian Maharashtrian thali dining hall on Apte Road known for simple, satvik, unlimited seasonal meals.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Asha Dining Hall Pune",
+        "youtubeQuery": "Asha Dining Hall Pune Guide",
+        "recommendedSoundName": "Explore Pune • Asha Dining Hall"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Asha Dining Hall",
+        "titleMr": "आशा डायनिंग हॉल",
+        "subtitleEn": "1224, Dhanraj Society / Dhanraj Apartment, Apte Road, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+        "subtitleMr": "१२२४, धनराज सोसायटी / अपार्टमेंट, आपटे रोड, डेक्कन जिमखाना, शिवाजीनगर, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "1224, Dhanraj Society / Dhanraj Apartment, Apte Road, Deccan Gymkhana, Shivajinagar, Pune, Maharashtra 411004",
+        "subtitleMr": "१२२४, धनराज सोसायटी / अपार्टमेंट, आपटे रोड, डेक्कन जिमखाना, शिवाजीनगर, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Lunch (12:00 PM – 2:30 PM) or Dinner (7:45 PM – 9:30 PM)",
+        "titleMr": "दुपार (१२:०० – २:३०) किंवा रात्र (७:४५ – ९:३०)",
+        "subtitleEn": "11:30 AM – 3:00 PM, 7:30 PM – 10:00 PM (Daily)",
+        "subtitleMr": "सकाळी ११:३० – दुपारी ३:००, संध्याकाळी ७:३० – रात्री १०:०० (दररोज)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Asha Dining Hall — Verified Pune Food Landmark”",
+        "quoteMr": "“आशा डायनिंग हॉल • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Asha Dining Hall • Explore Pune",
+        "titleMr": "आशा डायनिंग हॉल • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Asha Dining Hall.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "laxminarayan-chiwda-bhavani-peth": {
+    "placeId": "laxminarayan-chiwda-bhavani-peth",
+    "slug": "laxminarayan-chiwda-bhavani-peth",
+    "placeName": "Laxminarayan Chiwda",
+    "placeNameMr": "लक्ष्मीनारायण चिवडा",
+    "category": "food",
+    "templateTitle": "Laxminarayan Chiwda — Verified Pune Food Landmark",
+    "templateTitleMr": "लक्ष्मीनारायण चिवडा • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Iconic Pune heritage snack brand in Bhavani Peth, famous for its signature potato, poha, and cornflakes chiwda varieties.",
+    "conceptTaglineMr": "भवानी पेठेतील पुण्याचा सुप्रसिद्ध आणि पारंपारिक चिवडा ब्रँड, जो बटाटा, पोहे आणि कॉर्नफ्लेक्स चिवड्यासाठी ओळखला जातो.",
+    "subtitle": "374, Bhavani Peth, Opposite Bhavani Mata Mandir, Near Ramoshi Gate Police Station, Pune, Maharashtra 411042",
+    "elevationOrEra": "374, Bhavani Peth, Opposite Bhavani Mata Mandir, Near Ramoshi Gate Police Station, Pune, Maharashtra 411042",
+    "visualMood": "Iconic Pune heritage snack brand in Bhavani Peth, famous for its signature potato, poha, and cornflakes chiwda varieties.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Laxminarayan Chiwda Pune",
+        "youtubeQuery": "Laxminarayan Chiwda Pune Guide",
+        "recommendedSoundName": "Explore Pune • Laxminarayan Chiwda"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Laxminarayan Chiwda",
+        "titleMr": "लक्ष्मीनारायण चिवडा",
+        "subtitleEn": "374, Bhavani Peth, Opposite Bhavani Mata Mandir, Near Ramoshi Gate Police Station, Pune, Maharashtra 411042",
+        "subtitleMr": "३७४, भवानी पेठ, भवानी माता मंदिरासमोर, रामोशी गेट पोलीस चौकीजवळ, पुणे, महाराष्ट्र ४११०४२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "374, Bhavani Peth, Opposite Bhavani Mata Mandir, Near Ramoshi Gate Police Station, Pune, Maharashtra 411042",
+        "subtitleMr": "३७४, भवानी पेठ, भवानी माता मंदिरासमोर, रामोशी गेट पोलीस चौकीजवळ, पुणे, महाराष्ट्र ४११०४२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Morning to Evening (10:00 AM – 7:00 PM)",
+        "titleMr": "सकाळ ते संध्याकाळ (१०:०० – ७:००)",
+        "subtitleEn": "8:30 AM – 8:30 PM (Daily)",
+        "subtitleMr": "सकाळी ८:३० – रात्री ८:३० (दररोज)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Laxminarayan Chiwda — Verified Pune Food Landmark”",
+        "quoteMr": "“लक्ष्मीनारायण चिवडा • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Laxminarayan Chiwda • Explore Pune",
+        "titleMr": "लक्ष्मीनारायण चिवडा • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Laxminarayan Chiwda.",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "camp-burger-east-street": {
+    "placeId": "camp-burger-east-street",
+    "slug": "camp-burger-east-street",
+    "placeName": "Camp Burger (Burger)",
+    "placeNameMr": "कॅम्प बर्गर",
+    "category": "food",
+    "templateTitle": "Camp Burger (Burger) — Verified Pune Food Landmark",
+    "templateTitleMr": "कॅम्प बर्गर • पुणे पर्यटन विशेष",
+    "conceptTaglineEn": "Cult-favourite burger joint on East Street in Camp since 1989, renowned for its jumbo chicken, steak, and veg burgers at pocket-friendly prices.",
+    "conceptTaglineMr": "कॅम्पमधील ईस्ट स्ट्रीटवर १९८९ पासून लोकप्रिय असलेले बर्गर सेंटर, जे जम्बो चिकन, स्टेक आणि व्हेज बर्गरसाठी प्रसिद्ध आहे.",
+    "subtitle": "Survey No. 2394, East Street, Solapur Bazar, Near Pull Gate, Camp, Pune, Maharashtra 411001",
+    "elevationOrEra": "Survey No. 2394, East Street, Solapur Bazar, Near Pull Gate, Camp, Pune, Maharashtra 411001",
+    "visualMood": "Cult-favourite burger joint on East Street in Camp since 1989, renowned for its jumbo chicken, steak, and veg burgers at pocket-friendly prices.",
+    "palette": {
+      "primary": "#d97706",
+      "secondary": "#27272a",
+      "accent": "#fde047",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.14) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-puneri-dhol",
+      "culturalGenre": "folk_celebration",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Camp Burger (Burger) Pune",
+        "youtubeQuery": "Camp Burger (Burger) Pune Guide",
+        "recommendedSoundName": "Explore Pune • Camp Burger (Burger)"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Camp Burger (Burger)",
+        "titleMr": "कॅम्प बर्गर",
+        "subtitleEn": "Survey No. 2394, East Street, Solapur Bazar, Near Pull Gate, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "सर्व्हे नं. २३९४, ईस्ट स्ट्रीट, सोलापूर बाजार, पूल गेटजवळ, कॅम्प, पुणे, महाराष्ट्र ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक संदर्भ",
+        "subtitleEn": "Survey No. 2394, East Street, Solapur Bazar, Near Pull Gate, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "सर्व्हे नं. २३९४, ईस्ट स्ट्रीट, सोलापूर बाजार, पूल गेटजवळ, कॅम्प, पुणे, महाराष्ट्र ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Afternoon (12:30 PM – 4:00 PM) to avoid peak evening queues",
+        "titleMr": "दुपार (१२:३० – ४:००) संध्याकाळची गर्दी टाळण्यासाठी उत्तम",
+        "subtitleEn": "11:00 AM – 11:00 PM (Daily)",
+        "subtitleMr": "सकाळी ११:०० – रात्री ११:०० (दररोज)",
+        "motionPreset": "texture_macro"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 8.5,
+        "titleEn": "Explore Pune District",
+        "titleMr": "पुणे जिल्ह्याचा समृद्ध वारसा",
+        "quoteEn": "“Camp Burger (Burger) — Verified Pune Food Landmark”",
+        "quoteMr": "“कॅम्प बर्गर • पुणे पर्यटन विशेष”",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Camp Burger (Burger) • Explore Pune",
+        "titleMr": "कॅम्प बर्गर • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom showcasing Camp Burger (Burger).",
+      "twoPhotos": "Photo 1 wide view (Acts 1-2); Photo 2 detail close-up (Acts 3-5).",
+      "threePhotos": "P1: Establishing shot; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Landmark; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story across daylight and detail shots."
+    }
+  },
+  "ballaleshwar-ganpati-pali": {
+    "placeId": "ballaleshwar-ganpati-pali",
+    "slug": "ballaleshwar-ganpati-pali",
+    "placeName": "Ballaleshwar Ganpati Mandir, Pali (Ashtavinayak #3)",
+    "placeNameMr": "श्री बल्लाळेश्वर गणपती मंदिर, पाली (अष्टविनायक #३)",
+    "category": "temples",
+    "templateTitle": "Ballaleshwar Ganpati Mandir, Pali (Ashtavinayak #3) — Verified Pune Field Guide",
+    "templateTitleMr": "श्री बल्लाळेश्वर गणपती मंदिर, पाली (अष्टविनायक #३) • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "The third temple of the sacred Ashtavinayak pilgrimage, uniquely named after Ganesha's young devotee Ballal. Nestled between Sarasgad Fort and the Amba River in Pali (Raigad district, outside Pune district), the east-facing Peshwa-era stone sanctum is aligned so morning sun rays illuminate the idol.",
+    "conceptTaglineMr": "अष्टविनायक यात्रेतील तिसरे आणि भक्ताच्या नावाने ओळखले जाणारे एकमेव श्री गणपती मंदिर. रायगड जिल्ह्यातील पाली येथे सरसगड किल्ला आणि अंबा नदीच्या मधोमध वसलेले हे पूर्वाभिमुख पेशवेकालीन दगडी मंदिर पुण्याच्या बाहेरील अष्टविनायक परंपरेचा अविभाज्य भाग आहे.",
+    "subtitle": "Pali, Sudhagad Taluka, Raigad District, Maharashtra 410205 (Raigad District — Outside Pune District)",
+    "elevationOrEra": "Sacred Heritage Shrine",
+    "visualMood": "Traditional stone temple architecture, morning aarti, and peaceful sanctum.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Ballaleshwar Ganpati Mandir, Pali (Ashtavinayak #3) Pune Reel",
+        "youtubeQuery": "Ballaleshwar Ganpati Mandir, Pali (Ashtavinayak #3) Travel Guide",
+        "recommendedSoundName": "Ballaleshwar Ganpati Mandir, Pali (Ashtavinayak #3) Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Ballaleshwar Ganpati Mandir, Pali (Ashtavinayak #3)",
+        "titleMr": "श्री बल्लाळेश्वर गणपती मंदिर, पाली (अष्टविनायक #३)",
+        "subtitleEn": "Pali, Sudhagad Taluka, Raigad District, Maharashtra 410205 (Raigad District — Outside Pune District)",
+        "subtitleMr": "पाली, तालुका सुधागड, जिल्हा रायगड, महाराष्ट्र ४१०२०५ (पुणे जिल्ह्याबाहेर)",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Pali, Sudhagad Taluka, Raigad District, Maharashtra 410205 (Raigad District — Outside Pune District)",
+        "subtitleMr": "पाली, तालुका सुधागड, जिल्हा रायगड, महाराष्ट्र ४१०२०५ (पुणे जिल्ह्याबाहेर)",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "October to March & Ganeshotsav / Maghi Utsav",
+        "subtitleMr": "ऑक्टोबर ते मार्च आणि गणेशोत्सव / माघी उत्सव",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "05:30 AM - 10:00 PM (Daily)",
+        "subtitleMr": "सकाळी ५:३० ते रात्री १०:०० (दररोज)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Ballaleshwar Ganpati Mandir, Pali (Ashtavinayak #3) • Explore Pune",
+        "titleMr": "श्री बल्लाळेश्वर गणपती मंदिर, पाली (अष्टविनायक #३) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "ek-mukhi-datta-mandir-narayanpur": {
+    "placeId": "ek-mukhi-datta-mandir-narayanpur",
+    "slug": "ek-mukhi-datta-mandir-narayanpur",
+    "placeName": "Shree Ek Mukhi Datta Mandir, Narayanpur",
+    "placeNameMr": "श्री एकमुखी दत्त मंदिर, नारायणपूर",
+    "category": "temples",
+    "templateTitle": "Shree Ek Mukhi Datta Mandir, Narayanpur — Verified Pune Field Guide",
+    "templateTitleMr": "श्री एकमुखी दत्त मंदिर, नारायणपूर • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "A revered Datta shrine at the foothills of Purandar Fort in Narayanpur, about 35 km south of Pune. Known for its rare single-faced (Ek Mukhi) Dattatreya idol, serene spiritual complex, and Thursday / Pournima mahaprasad traditions.",
+    "conceptTaglineMr": "पुरंदर किल्ल्याच्या पायथ्याशी नारायणपूर येथे वसलेले प्रसिद्ध श्री एकमुखी दत्त मंदिर. पुण्यापासून सुमारे ३५ किमी अंतरावर असलेले हे तीर्थक्षेत्र गुरुवार, पौर्णिमा आणि दत्त जयंतीनिमित्त भाविकांच्या गर्दीने गजबजलेले असते.",
+    "subtitle": "Shree Kshetra Narayanpur, Purandar Taluka, Pune District, Maharashtra 412301",
+    "elevationOrEra": "Sacred Heritage Shrine",
+    "visualMood": "Traditional stone temple architecture, morning aarti, and peaceful sanctum.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Shree Ek Mukhi Datta Mandir, Narayanpur Pune Reel",
+        "youtubeQuery": "Shree Ek Mukhi Datta Mandir, Narayanpur Travel Guide",
+        "recommendedSoundName": "Shree Ek Mukhi Datta Mandir, Narayanpur Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Shree Ek Mukhi Datta Mandir, Narayanpur",
+        "titleMr": "श्री एकमुखी दत्त मंदिर, नारायणपूर",
+        "subtitleEn": "Shree Kshetra Narayanpur, Purandar Taluka, Pune District, Maharashtra 412301",
+        "subtitleMr": "श्री क्षेत्र नारायणपूर, तालुका पुरंदर, जिल्हा पुणे, महाराष्ट्र ४१२३०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Shree Kshetra Narayanpur, Purandar Taluka, Pune District, Maharashtra 412301",
+        "subtitleMr": "श्री क्षेत्र नारायणपूर, तालुका पुरंदर, जिल्हा पुणे, महाराष्ट्र ४१२३०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "Thursdays, Datta Jayanti (December) & Guru Purnima",
+        "subtitleMr": "गुरुवार, दत्त जयंती (डिसेंबर) आणि गुरुपौर्णिमा",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "04:00 AM - 10:30 PM (Daily)",
+        "subtitleMr": "सकाळी ४:०० ते रात्री १०:३० (दररोज)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Shree Ek Mukhi Datta Mandir, Narayanpur • Explore Pune",
+        "titleMr": "श्री एकमुखी दत्त मंदिर, नारायणपूर • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "malshej-ghat": {
+    "placeId": "malshej-ghat",
+    "slug": "malshej-ghat",
+    "placeName": "Malshej Ghat",
+    "placeNameMr": "माळशेज घाट",
+    "category": "nature",
+    "templateTitle": "Malshej Ghat — Verified Pune Field Guide",
+    "templateTitleMr": "माळशेज घाट • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "A dramatic Western Ghats mountain pass on NH 61 bordering Pune and Thane districts near Junnar. Famous for misty cliffs, cascading roadside monsoon waterfalls, and seasonal migratory flamingos near Pimpalgaon Joga Dam.",
+    "conceptTaglineMr": "जुन्नर जवळ पुणे आणि ठाणे जिल्ह्यांच्या सीमेवरील सह्याद्रीतील निसर्गरम्य माळशेज घाट. पावसाळ्यात कोसळणारे धबधबे, धुके आणि पिंपळगाव जोगा धरणाजवळील फ्लेमिंगो पक्ष्यांसाठी हे ठिकाण प्रसिद्ध आहे.",
+    "subtitle": "NH 61 (Kalyan–Ahmednagar Highway), Junnar Border, Pune District, Maharashtra",
+    "elevationOrEra": "Sahyadri Western Ghats",
+    "visualMood": "Misty Sahyadri cliffs, dramatic valleys, and sweeping Western Ghats vistas.",
+    "palette": {
+      "primary": "#059669",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "breezy",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-monsoon",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Malshej Ghat Pune Reel",
+        "youtubeQuery": "Malshej Ghat Travel Guide",
+        "recommendedSoundName": "Malshej Ghat Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Malshej Ghat",
+        "titleMr": "माळशेज घाट",
+        "subtitleEn": "NH 61 (Kalyan–Ahmednagar Highway), Junnar Border, Pune District, Maharashtra",
+        "subtitleMr": "राष्ट्रीय महामार्ग ६१, जुन्नर सीमा, पुणे जिल्हा, महाराष्ट्र",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "NH 61 (Kalyan–Ahmednagar Highway), Junnar Border, Pune District, Maharashtra",
+        "subtitleMr": "राष्ट्रीय महामार्ग ६१, जुन्नर सीमा, पुणे जिल्हा, महाराष्ट्र",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "June to September (Monsoon) & Winter mornings",
+        "subtitleMr": "जून ते सप्टेंबर (पावसाळा) आणि हिवाळी सकाळ",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "Open 24 hours (Daylight hours 06:00 AM - 06:00 PM advised)",
+        "subtitleMr": "२४ तास खुले (सुरक्षिततेसाठी सकाळी ६:०० ते संध्याकाळी ६:०० योग्य)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Malshej Ghat • Explore Pune",
+        "titleMr": "माळशेज घाट • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "dukes-nose-nagphani-lonavala": {
+    "placeId": "dukes-nose-nagphani-lonavala",
+    "slug": "dukes-nose-nagphani-lonavala",
+    "placeName": "Duke's Nose (Nagphani Peak), Lonavala",
+    "placeNameMr": "ड्यूक्स नोज (नागफणी शिखर), लोणावळा",
+    "category": "nature",
+    "templateTitle": "Duke's Nose (Nagphani Peak), Lonavala — Verified Pune Field Guide",
+    "templateTitleMr": "ड्यूक्स नोज (नागफणी शिखर), लोणावळा • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "An iconic cliff peak between Lonavala and Khandala named after the Duke of Wellington and locally called Nagphani (cobra hood). Accessible via a 1–1.5 hour trail from Kurvande Village or a longer scenic ridge walk from Khandala.",
+    "conceptTaglineMr": "लोणावळा आणि खंडाळा दरम्यानचे नागाच्या फण्यासारखे दिसणारे प्रसिद्ध नागफणी (ड्यूक्स नोज) शिखर. कुरवंडे गावातून १ ते १.५ तासांच्या सोप्या ट्रेकने येथे पोहोचता येते.",
+    "subtitle": "Kurvande Village Trailhead, Lonavala–Khandala, Pune District, Maharashtra 410401",
+    "elevationOrEra": "Sahyadri Western Ghats",
+    "visualMood": "Misty Sahyadri cliffs, dramatic valleys, and sweeping Western Ghats vistas.",
+    "palette": {
+      "primary": "#059669",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "breezy",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-monsoon",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Duke's Nose (Nagphani Peak), Lonavala Pune Reel",
+        "youtubeQuery": "Duke's Nose (Nagphani Peak), Lonavala Travel Guide",
+        "recommendedSoundName": "Duke's Nose (Nagphani Peak), Lonavala Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Duke's Nose (Nagphani Peak), Lonavala",
+        "titleMr": "ड्यूक्स नोज (नागफणी शिखर), लोणावळा",
+        "subtitleEn": "Kurvande Village Trailhead, Lonavala–Khandala, Pune District, Maharashtra 410401",
+        "subtitleMr": "कुरवंडे गाव, लोणावळा-खंडाळा, जिल्हा पुणे, महाराष्ट्र ४१०४०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Kurvande Village Trailhead, Lonavala–Khandala, Pune District, Maharashtra 410401",
+        "subtitleMr": "कुरवंडे गाव, लोणावळा-खंडाळा, जिल्हा पुणे, महाराष्ट्र ४१०४०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "June to February (Early morning 06:00 AM start recommended)",
+        "subtitleMr": "जून ते फेब्रुवारी (सकाळी लवकर ६:०० वाजता सुरुवात उत्तम)",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "06:00 AM - 06:00 PM (Daylight trek advised)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:०० (सूर्यास्तापूर्वी उतरणे सुरक्षित)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Duke's Nose (Nagphani Peak), Lonavala • Explore Pune",
+        "titleMr": "ड्यूक्स नोज (नागफणी शिखर), लोणावळा • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "gmrt-khodad-narayangaon": {
+    "placeId": "gmrt-khodad-narayangaon",
+    "slug": "gmrt-khodad-narayangaon",
+    "placeName": "Giant Metrewave Radio Telescope (GMRT), Khodad",
+    "placeNameMr": "जायंट मीटरवेव्ह रेडिओ टेलिस्कोप (GMRT), खोडद",
+    "category": "museums",
+    "templateTitle": "Giant Metrewave Radio Telescope (GMRT), Khodad — Verified Pune Field Guide",
+    "templateTitleMr": "जायंट मीटरवेव्ह रेडिओ टेलिस्कोप (GMRT), खोडद • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "Operated by NCRA-TIFR near Narayangaon, GMRT is one of the world's largest low-frequency radio telescope arrays featuring 30 fully steerable 45-metre parabolic dishes. Public visits are held strictly on Fridays by prior email registration, plus an open house on National Science Day (Feb 28 & Mar 1).",
+    "conceptTaglineMr": "नारायणगावजवळ खोडद येथे टाटा मूलभूत संशोधन संस्थेचे (NCRA-TIFR) जागतिक दर्जाचे जीएमआरटी रेडिओ दुर्बीण केंद्र. येथे ४५ मीटर व्यासाचे ३० विशाल डिश अँटेना आहेत. पूर्वनोंदणीसह दर शुक्रवारी आणि राष्ट्रीय विज्ञान दिनी (२८ फेब्रुवारी व १ मार्च) जनतेसाठी खुले असते.",
+    "subtitle": "Khodad, near Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+    "elevationOrEra": "NCRA-TIFR Radio Observatory",
+    "visualMood": "Iconic 45m parabolic radio telescope dishes across serene green plains.",
+    "palette": {
+      "primary": "#0284c7",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "peshwa_classical",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Giant Metrewave Radio Telescope (GMRT), Khodad Pune Reel",
+        "youtubeQuery": "Giant Metrewave Radio Telescope (GMRT), Khodad Travel Guide",
+        "recommendedSoundName": "Giant Metrewave Radio Telescope (GMRT), Khodad Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Giant Metrewave Radio Telescope (GMRT), Khodad",
+        "titleMr": "जायंट मीटरवेव्ह रेडिओ टेलिस्कोप (GMRT), खोडद",
+        "subtitleEn": "Khodad, near Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+        "subtitleMr": "खोडद, नारायणगाव जवळ, तालुका जुन्नर, जिल्हा पुणे, महाराष्ट्र ४१०५०४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Khodad, near Narayangaon, Junnar Taluka, Pune District, Maharashtra 410504",
+        "subtitleMr": "खोडद, नारायणगाव जवळ, तालुका जुन्नर, जिल्हा पुणे, महाराष्ट्र ४१०५०४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "Fridays (by prior registration) & National Science Day (Feb 28 – Mar 1)",
+        "subtitleMr": "शुक्रवार (पूर्वनोंदणी आवश्यक) आणि राष्ट्रीय विज्ञान दिन (२८ फेब्रु. - १ मार्च)",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "Fridays: 10:00 AM - 12:00 PM & 02:00 PM - 04:00 PM (Prior registration required; Open Feb 28 & Mar 1)",
+        "subtitleMr": "शुक्रवार: सकाळी १०:००–१२:०० व दुपारी २:००–४:०० (पूर्वनोंदणी आवश्यक; २८ फेब्रु. व १ मार्च रोजी खुले)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Giant Metrewave Radio Telescope (GMRT), Khodad • Explore Pune",
+        "titleMr": "जायंट मीटरवेव्ह रेडिओ टेलिस्कोप (GMRT), खोडद • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "tung-fort": {
+    "placeId": "tung-fort",
+    "slug": "tung-fort",
+    "placeName": "Tung Fort (Kathingad)",
+    "placeNameMr": "तुंग किल्ला (कठीणगड)",
+    "category": "forts",
+    "templateTitle": "Tung Fort (Kathingad) — Verified Pune Field Guide",
+    "templateTitleMr": "तुंग किल्ला (कठीणगड) • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "A sharp conical hill fort (1,075 m) overlooking Pawna Lake in Maval, built before 1600 CE and captured by Chhatrapati Shivaji Maharaj. Known as Kathingad for its steep, narrow ridge climb from Tungwadi base village.",
+    "conceptTaglineMr": "मावळ तालुक्यातील पवना धरणाच्या काठी उभा असलेला सुळक्याच्या आकाराचा अभेद्य तुंग (कठीणगड) किल्ला. तुंगवाडी गावातून १ ते १.५ तासांच्या चढणीनंतर येथून पवना जलाशयाचे विहंगम दृश्य दिसते.",
+    "subtitle": "Tungwadi (Tungi) Village, Maval Taluka, Pune District, Maharashtra 410401",
+    "elevationOrEra": "Sahyadri Hill Fort",
+    "visualMood": "Weathered basalt ramparts overlooking sweeping Sahyadri valleys.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-powada-fort",
+      "culturalGenre": "powada_fort",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Tung Fort (Kathingad) Pune Reel",
+        "youtubeQuery": "Tung Fort (Kathingad) Travel Guide",
+        "recommendedSoundName": "Tung Fort (Kathingad) Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Tung Fort (Kathingad)",
+        "titleMr": "तुंग किल्ला (कठीणगड)",
+        "subtitleEn": "Tungwadi (Tungi) Village, Maval Taluka, Pune District, Maharashtra 410401",
+        "subtitleMr": "तुंगवाडी (तुंगी) गाव, तालुका मावळ, जिल्हा पुणे, महाराष्ट्र ४१०४०१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Tungwadi (Tungi) Village, Maval Taluka, Pune District, Maharashtra 410401",
+        "subtitleMr": "तुंगवाडी (तुंगी) गाव, तालुका मावळ, जिल्हा पुणे, महाराष्ट्र ४१०४०१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "June to February (Daylight hours 06:00 AM - 06:00 PM)",
+        "subtitleMr": "जून ते फेब्रुवारी (सकाळी ६:०० ते संध्याकाळी ६:००)",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "06:00 AM - 06:00 PM (Daylight trek advised)",
+        "subtitleMr": "सकाळी ६:०० ते संध्याकाळी ६:०० (दिवसा ट्रेकिंग योग्य)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Tung Fort (Kathingad) • Explore Pune",
+        "titleMr": "तुंग किल्ला (कठीणगड) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "appa-balwant-chowk-abc": {
+    "placeId": "appa-balwant-chowk-abc",
+    "slug": "appa-balwant-chowk-abc",
+    "placeName": "Appa Balwant Chowk (ABC Book Market)",
+    "placeNameMr": "अप्पा बळवंत चौक (एबीसी पुस्तक बाजार)",
+    "category": "heritage",
+    "templateTitle": "Appa Balwant Chowk (ABC Book Market) — Verified Pune Field Guide",
+    "templateTitleMr": "अप्पा बळवंत चौक (एबीसी पुस्तक बाजार) • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "Pune's iconic century-old literary intersection in Budhwar Peth, famous for dozens of Marathi and English bookstores, academic publishers, and heritage stationery shops.",
+    "conceptTaglineMr": "पुण्याच्या बुधवार पेठेतील शतकभराची परंपरा असलेला प्रसिद्ध अप्पा बळवंत चौक हा मराठी व इंग्रजी पुस्तकांचा ऐतिहासिक बाजार म्हणून ओळखला जातो.",
+    "subtitle": "Appa Balwant Chowk, Budhwar Peth, Pune, Maharashtra 411002",
+    "elevationOrEra": "Pune Heritage & Culture",
+    "visualMood": "Rich cultural atmosphere and verified local heritage.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Appa Balwant Chowk (ABC Book Market) Pune Reel",
+        "youtubeQuery": "Appa Balwant Chowk (ABC Book Market) Travel Guide",
+        "recommendedSoundName": "Appa Balwant Chowk (ABC Book Market) Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Appa Balwant Chowk (ABC Book Market)",
+        "titleMr": "अप्पा बळवंत चौक (एबीसी पुस्तक बाजार)",
+        "subtitleEn": "Appa Balwant Chowk, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "अप्पा बळवंत चौक, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Appa Balwant Chowk, Budhwar Peth, Pune, Maharashtra 411002",
+        "subtitleMr": "अप्पा बळवंत चौक, बुधवार पेठ, पुणे, महाराष्ट्र ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "All year round (10:00 AM - 08:30 PM)",
+        "subtitleMr": "वर्षभर (सकाळी १०:०० ते रात्री ८:३०)",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "10:00 AM - 08:30 PM (Daily; individual shop hours may vary on Sundays)",
+        "subtitleMr": "सकाळी १०:०० ते रात्री ८:३० (दररोज)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Appa Balwant Chowk (ABC Book Market) • Explore Pune",
+        "titleMr": "अप्पा बळवंत चौक (एबीसी पुस्तक बाजार) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "ftii-pune": {
+    "placeId": "ftii-pune",
+    "slug": "ftii-pune",
+    "placeName": "Film & Television Institute of India (FTII)",
+    "placeNameMr": "भारतीय चित्रपट आणि दूरचित्रवाणी संस्था (FTII)",
+    "category": "heritage",
+    "templateTitle": "Film & Television Institute of India (FTII) — Verified Pune Field Guide",
+    "templateTitleMr": "भारतीय चित्रपट आणि दूरचित्रवाणी संस्था (FTII) • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "Founded in 1960 on the historic 1933 Prabhat Film Studio campus on Law College Road, FTII preserves heritage sound stages, the Prabhat Museum, and iconic Indian cinema history.",
+    "conceptTaglineMr": "लॉ कॉलेज रोडवर ऐतिहासिक प्रभात फिल्म स्टुडिओच्या (१९३३) जागेवर १९६० मध्ये स्थापन झालेली जागतिक कीर्तीची चित्रपट प्रशिक्षण संस्था.",
+    "subtitle": "Law College Road, Erandwane, Pune, Maharashtra 411004",
+    "elevationOrEra": "Pune Heritage & Culture",
+    "visualMood": "Rich cultural atmosphere and verified local heritage.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Film & Television Institute of India (FTII) Pune Reel",
+        "youtubeQuery": "Film & Television Institute of India (FTII) Travel Guide",
+        "recommendedSoundName": "Film & Television Institute of India (FTII) Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Film & Television Institute of India (FTII)",
+        "titleMr": "भारतीय चित्रपट आणि दूरचित्रवाणी संस्था (FTII)",
+        "subtitleEn": "Law College Road, Erandwane, Pune, Maharashtra 411004",
+        "subtitleMr": "लॉ कॉलेज रोड, एरंडवणे, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Law College Road, Erandwane, Pune, Maharashtra 411004",
+        "subtitleMr": "लॉ कॉलेज रोड, एरंडवणे, पुणे, महाराष्ट्र ४११००४",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "During scheduled campus tours or film retrospectives",
+        "subtitleMr": "पूर्वपरवानगीने नियोजित कॅम्पस भेटीदरम्यान",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "By prior permission / scheduled guided tours (Academic campus)",
+        "subtitleMr": "पूर्वपरवानगीने व नियोजित सहलीनुसार प्रवेश",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Film & Television Institute of India (FTII) • Explore Pune",
+        "titleMr": "भारतीय चित्रपट आणि दूरचित्रवाणी संस्था (FTII) • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "nda-khadakwasla": {
+    "placeId": "nda-khadakwasla",
+    "slug": "nda-khadakwasla",
+    "placeName": "National Defence Academy (NDA), Khadakwasla",
+    "placeNameMr": "राष्ट्रीय संरक्षण प्रबोधिनी (NDA), खडकवासला",
+    "category": "heritage",
+    "templateTitle": "National Defence Academy (NDA), Khadakwasla — Verified Pune Field Guide",
+    "templateTitleMr": "राष्ट्रीय संरक्षण प्रबोधिनी (NDA), खडकवासला • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "The world-famous joint-services military academy of the Indian Armed Forces overlooking Khadakwasla Dam, anchored by the iconic red sandstone Sudan Block.",
+    "conceptTaglineMr": "खडकवासला धरणाच्या परिसरात वसलेली भारतीय सशस्त्र दलांची सुप्रसिद्ध राष्ट्रीय संरक्षण प्रबोधिनी आणि लाल दगडातील ऐतिहासिक सुदान ब्लॉक.",
+    "subtitle": "Khadakwasla, Pune, Maharashtra 411023",
+    "elevationOrEra": "Pune Heritage & Culture",
+    "visualMood": "Rich cultural atmosphere and verified local heritage.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "National Defence Academy (NDA), Khadakwasla Pune Reel",
+        "youtubeQuery": "National Defence Academy (NDA), Khadakwasla Travel Guide",
+        "recommendedSoundName": "National Defence Academy (NDA), Khadakwasla Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "National Defence Academy (NDA), Khadakwasla",
+        "titleMr": "राष्ट्रीय संरक्षण प्रबोधिनी (NDA), खडकवासला",
+        "subtitleEn": "Khadakwasla, Pune, Maharashtra 411023",
+        "subtitleMr": "खडकवासला, पुणे, महाराष्ट्र ४११०२३",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Khadakwasla, Pune, Maharashtra 411023",
+        "subtitleMr": "खडकवासला, पुणे, महाराष्ट्र ४११०२३",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "Sundays (10:00 AM - 01:00 PM) with prior permission",
+        "subtitleMr": "रविवार (सकाळी १०:०० ते दुपारी १:००) पूर्वपरवानगीने",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "Sundays: 10:00 AM - 01:00 PM (Prior permission mandatory)",
+        "subtitleMr": "रविवार: सकाळी १०:०० ते दुपारी १:०० (पूर्वपरवानगी आवश्यक)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "National Defence Academy (NDA), Khadakwasla • Explore Pune",
+        "titleMr": "राष्ट्रीय संरक्षण प्रबोधिनी (NDA), खडकवासला • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "seven-wonders-dream-park": {
+    "placeId": "seven-wonders-dream-park",
+    "slug": "seven-wonders-dream-park",
+    "placeName": "Seven Wonders Dream Park (Sahakar Nagar)",
+    "placeNameMr": "सेव्हन वंडर्स ड्रीम पार्क, सहकार नगर",
+    "category": "parks",
+    "templateTitle": "Seven Wonders Dream Park (Sahakar Nagar) — Verified Pune Field Guide",
+    "templateTitleMr": "सेव्हन वंडर्स ड्रीम पार्क, सहकार नगर • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "Popular PMC landscaped family park (Late Yashwantrao Chavan Udyan) in Sahakar Nagar featuring scaled architectural replicas of the Seven Wonders of the World.",
+    "conceptTaglineMr": "सहकार नगरमधील पुणे महानगरपालिकेचे लोकप्रिय उद्यान, जिथे जगातील सात आश्चर्यांच्या प्रतिकृती आणि हिरवळ पाहायला मिळते.",
+    "subtitle": "Sahakar Nagar, Parvati Paytha, Pune, Maharashtra 411009",
+    "elevationOrEra": "Pune Nature & Parks",
+    "visualMood": "Rich cultural atmosphere and verified local heritage.",
+    "palette": {
+      "primary": "#059669",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "breezy",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-monsoon",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Seven Wonders Dream Park (Sahakar Nagar) Pune Reel",
+        "youtubeQuery": "Seven Wonders Dream Park (Sahakar Nagar) Travel Guide",
+        "recommendedSoundName": "Seven Wonders Dream Park (Sahakar Nagar) Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Seven Wonders Dream Park (Sahakar Nagar)",
+        "titleMr": "सेव्हन वंडर्स ड्रीम पार्क, सहकार नगर",
+        "subtitleEn": "Sahakar Nagar, Parvati Paytha, Pune, Maharashtra 411009",
+        "subtitleMr": "सहकार नगर, पर्वती पायथा, पुणे, महाराष्ट्र ४११००९",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Sahakar Nagar, Parvati Paytha, Pune, Maharashtra 411009",
+        "subtitleMr": "सहकार नगर, पर्वती पायथा, पुणे, महाराष्ट्र ४११००९",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "All year round (Morning 06:00-11:00 AM & Evening 04:00-09:00 PM)",
+        "subtitleMr": "वर्षभर (सकाळी ६:००–११:०० व संध्याकाळी ४:००–९:००)",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "06:00 AM - 11:00 AM & 04:00 PM - 09:00 PM (Daily)",
+        "subtitleMr": "सकाळी ६:००–११:०० व संध्याकाळी ४:००–९:०० (दररोज)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Seven Wonders Dream Park (Sahakar Nagar) • Explore Pune",
+        "titleMr": "सेव्हन वंडर्स ड्रीम पार्क, सहकार नगर • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "chittaranjan-vatika": {
+    "placeId": "chittaranjan-vatika",
+    "slug": "chittaranjan-vatika",
+    "placeName": "Chittaranjan Vatika (Model Colony)",
+    "placeNameMr": "चित्तरंजन वाटिका, मॉडेल कॉलनी",
+    "category": "parks",
+    "templateTitle": "Chittaranjan Vatika (Model Colony) — Verified Pune Field Guide",
+    "templateTitleMr": "चित्तरंजन वाटिका, मॉडेल कॉलनी • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "A serene PMC neighborhood botanical park in Model Colony favored for shaded stone jogging tracks, mature rain trees, and peaceful morning walks.",
+    "conceptTaglineMr": "मॉडेल कॉलनीतील शांत आणि हिरवेगार पीएमसी उद्यान, सकाळच्या चालण्यासाठी व निसर्गप्रेमींसाठी प्रसिद्ध.",
+    "subtitle": "Model Colony, Shivajinagar, Pune, Maharashtra 411016",
+    "elevationOrEra": "Pune Nature & Parks",
+    "visualMood": "Rich cultural atmosphere and verified local heritage.",
+    "palette": {
+      "primary": "#059669",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "breezy",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-sahyadri-monsoon",
+      "culturalGenre": "nature_ambient",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Chittaranjan Vatika (Model Colony) Pune Reel",
+        "youtubeQuery": "Chittaranjan Vatika (Model Colony) Travel Guide",
+        "recommendedSoundName": "Chittaranjan Vatika (Model Colony) Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Chittaranjan Vatika (Model Colony)",
+        "titleMr": "चित्तरंजन वाटिका, मॉडेल कॉलनी",
+        "subtitleEn": "Model Colony, Shivajinagar, Pune, Maharashtra 411016",
+        "subtitleMr": "मॉडेल कॉलनी, शिवाजीनगर, पुणे, महाराष्ट्र ४११०१६",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Model Colony, Shivajinagar, Pune, Maharashtra 411016",
+        "subtitleMr": "मॉडेल कॉलनी, शिवाजीनगर, पुणे, महाराष्ट्र ४११०१६",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "Morning 06:00-10:00 AM & Evening 04:30-08:30 PM",
+        "subtitleMr": "सकाळी ६:००–१०:०० व संध्याकाळी ४:३०–८:३०",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "06:00 AM - 11:00 AM & 04:00 PM - 09:00 PM (Daily)",
+        "subtitleMr": "सकाळी ६:००–११:०० व संध्याकाळी ४:००–९:०० (दररोज)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Chittaranjan Vatika (Model Colony) • Explore Pune",
+        "titleMr": "चित्तरंजन वाटिका, मॉडेल कॉलनी • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "koregaon-park-lanes-cafes": {
+    "placeId": "koregaon-park-lanes-cafes",
+    "slug": "koregaon-park-lanes-cafes",
+    "placeName": "Koregaon Park Lanes & Boutique Cafes",
+    "placeNameMr": "कोरेगाव पार्क लेन्स आणि कॅफे",
+    "category": "food",
+    "templateTitle": "Koregaon Park Lanes & Boutique Cafes — Verified Pune Field Guide",
+    "templateTitleMr": "कोरेगाव पार्क लेन्स आणि कॅफे • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "Pune's leafy cosmopolitan dining, art, and boutique-cafe district stretching across Lanes 1 to 7 under dense banyan and rain-tree canopies.",
+    "conceptTaglineMr": "हिरव्यागार वृक्षराजीखाली वसलेला पुण्यातील प्रसिद्ध कोरेगाव पार्क परिसर — कॅफे, रेस्टॉरंट्स आणि कला केंद्रांसाठी ओळखला जातो.",
+    "subtitle": "North Main Road & Lanes 1–7, Koregaon Park, Pune, Maharashtra 411001",
+    "elevationOrEra": "Pune Culinary Heritage",
+    "visualMood": "Warm heritage cafe ambiance and authentic Puneri flavors.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Koregaon Park Lanes & Boutique Cafes Pune Reel",
+        "youtubeQuery": "Koregaon Park Lanes & Boutique Cafes Travel Guide",
+        "recommendedSoundName": "Koregaon Park Lanes & Boutique Cafes Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Koregaon Park Lanes & Boutique Cafes",
+        "titleMr": "कोरेगाव पार्क लेन्स आणि कॅफे",
+        "subtitleEn": "North Main Road & Lanes 1–7, Koregaon Park, Pune, Maharashtra 411001",
+        "subtitleMr": "नॉर्थ मेन रोड आणि लेन १ ते ७, कोरेगाव पार्क, पुणे ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "North Main Road & Lanes 1–7, Koregaon Park, Pune, Maharashtra 411001",
+        "subtitleMr": "नॉर्थ मेन रोड आणि लेन १ ते ७, कोरेगाव पार्क, पुणे ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "Evenings & Weekends (08:30 AM - 11:30 PM)",
+        "subtitleMr": "संध्याकाळ आणि आठवड्याचे शेवटचे दिवस (सकाळी ८:३० ते रात्री ११:३०)",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "08:30 AM - 11:30 PM (Daily; cafe hours vary)",
+        "subtitleMr": "सकाळी ८:३० ते रात्री ११:३० (दररोज)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Koregaon Park Lanes & Boutique Cafes • Explore Pune",
+        "titleMr": "कोरेगाव पार्क लेन्स आणि कॅफे • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "cafe-yezdan-camp": {
+    "placeId": "cafe-yezdan-camp",
+    "slug": "cafe-yezdan-camp",
+    "placeName": "Cafe Yezdan (Camp)",
+    "placeNameMr": "कॅफे येझदान, कॅम्प",
+    "category": "food",
+    "templateTitle": "Cafe Yezdan (Camp) — Verified Pune Field Guide",
+    "templateTitleMr": "कॅफे येझदान, कॅम्प • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "Classic heritage Irani cafe at Sharbatwalla Chowk in Camp, beloved for freshly baked bun maska, Irani chai, and old-Camp nostalgia.",
+    "conceptTaglineMr": "कॅम्पमधील शर्बतवाला चौकातील जुना व लोकप्रिय इराणी कॅफे — बन मस्का आणि इराणी चहासाठी प्रसिद्ध.",
+    "subtitle": "623, Sharbatwalla Chowk, Sachapir Street, Camp, Pune, Maharashtra 411001",
+    "elevationOrEra": "Pune Culinary Heritage",
+    "visualMood": "Warm heritage cafe ambiance and authentic Puneri flavors.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Cafe Yezdan (Camp) Pune Reel",
+        "youtubeQuery": "Cafe Yezdan (Camp) Travel Guide",
+        "recommendedSoundName": "Cafe Yezdan (Camp) Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Cafe Yezdan (Camp)",
+        "titleMr": "कॅफे येझदान, कॅम्प",
+        "subtitleEn": "623, Sharbatwalla Chowk, Sachapir Street, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "६२३, शर्बतवाला चौक, सचपीर स्ट्रीट, कॅम्प, पुणे ४११००१",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "623, Sharbatwalla Chowk, Sachapir Street, Camp, Pune, Maharashtra 411001",
+        "subtitleMr": "६२३, शर्बतवाला चौक, सचपीर स्ट्रीट, कॅम्प, पुणे ४११००१",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "Morning breakfast (06:30 AM - 11:00 AM)",
+        "subtitleMr": "सकाळचा नाश्ता (सकाळी ६:३० ते ११:००)",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "06:00 AM - 08:30 PM (Daily)",
+        "subtitleMr": "सकाळी ६:०० ते रात्री ८:३० (दररोज)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Cafe Yezdan (Camp) • Explore Pune",
+        "titleMr": "कॅफे येझदान, कॅम्प • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
+  },
+  "dagdusheth-halwai-datta-mandir": {
+    "placeId": "dagdusheth-halwai-datta-mandir",
+    "slug": "dagdusheth-halwai-datta-mandir",
+    "placeName": "Laxmibai Dagdusheth Halwai Datta Mandir",
+    "placeNameMr": "लक्ष्मीबाई दगडूशेठ हलवाई दत्त मंदिर",
+    "category": "temples",
+    "templateTitle": "Laxmibai Dagdusheth Halwai Datta Mandir — Verified Pune Field Guide",
+    "templateTitleMr": "लक्ष्मीबाई दगडूशेठ हलवाई दत्त मंदिर • प्रमाणित पुणे दर्शन",
+    "conceptTaglineEn": "Historic 1896 Datta temple in Budhwar Peth founded by Shrimant Dagdusheth Halwai and his wife Laxmibai, distinct from the nearby Ganpati temple.",
+    "conceptTaglineMr": "१८९६ मध्ये श्रीमंत दगडूशेठ हलवाई आणि त्यांच्या पत्नी लक्ष्मीबाई यांनी बुधवार पेठेत स्थापन केलेले ऐतिहासिक दत्त मंदिर.",
+    "subtitle": "Budhwar Peth, near Dagdusheth Ganpati Mandir, Pune, Maharashtra 411002",
+    "elevationOrEra": "Pune Heritage & Culture",
+    "visualMood": "Rich cultural atmosphere and verified local heritage.",
+    "palette": {
+      "primary": "#ea580c",
+      "secondary": "#0f172a",
+      "accent": "#fcd34d",
+      "overlayGradient": "linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.92) 100%)",
+      "canvasFilter": "contrast(1.05) saturate(1.12) brightness(0.98)"
+    },
+    "typography": {
+      "headerFont": "Cinzel, Georgia, serif",
+      "bodyFont": "Plus Jakarta Sans, sans-serif",
+      "accentCase": "uppercase"
+    },
+    "motionPresets": {
+      "pacingSpeed": "regal",
+      "kenBurnsScale": 1.14,
+      "transitionEffect": "crossfade",
+      "speedRampFactor": 1.15
+    },
+    "musicMapping": {
+      "primaryTrackId": "song-aarti-sahyadri",
+      "culturalGenre": "abhang_devotional",
+      "bpm": 92,
+      "dropTimestampSec": 12,
+      "socialAudioAttribution": {
+        "instagramQuery": "Laxmibai Dagdusheth Halwai Datta Mandir Pune Reel",
+        "youtubeQuery": "Laxmibai Dagdusheth Halwai Datta Mandir Travel Guide",
+        "recommendedSoundName": "Laxmibai Dagdusheth Halwai Datta Mandir Ambient"
+      },
+      "fallbackTrackId": "pune_ambient"
+    },
+    "acts": [
+      {
+        "actNumber": 1,
+        "actName": "hook",
+        "durationSec": 3.5,
+        "titleEn": "Laxmibai Dagdusheth Halwai Datta Mandir",
+        "titleMr": "लक्ष्मीबाई दगडूशेठ हलवाई दत्त मंदिर",
+        "subtitleEn": "Budhwar Peth, near Dagdusheth Ganpati Mandir, Pune, Maharashtra 411002",
+        "subtitleMr": "बुधवार पेठ, दगडूशेठ गणपती मंदिराजवळ, पुणे ४११००२",
+        "motionPreset": "zoom_punch"
+      },
+      {
+        "actNumber": 2,
+        "actName": "establishing",
+        "durationSec": 5.5,
+        "titleEn": "Verified Coordinates & Local Context",
+        "titleMr": "प्रमाणित माहिती आणि स्थानिक पार्श्वभूमी",
+        "subtitleEn": "Budhwar Peth, near Dagdusheth Ganpati Mandir, Pune, Maharashtra 411002",
+        "subtitleMr": "बुधवार पेठ, दगडूशेठ गणपती मंदिराजवळ, पुणे ४११००२",
+        "motionPreset": "ken_burns_depth"
+      },
+      {
+        "actNumber": 3,
+        "actName": "immersion",
+        "durationSec": 7.5,
+        "titleEn": "Atmosphere & Landmarks",
+        "titleMr": "परिसर आणि वैशिष्ट्ये",
+        "subtitleEn": "Thursdays & Datta Jayanti (06:00 AM - 09:30 PM)",
+        "subtitleMr": "गुरुवार आणि दत्त जयंती (सकाळी ६:०० ते रात्री ९:३०)",
+        "motionPreset": "slow_drift"
+      },
+      {
+        "actNumber": 4,
+        "actName": "climax",
+        "durationSec": 6.5,
+        "titleEn": "Timings & Entry Info",
+        "titleMr": "वेळ आणि प्रवेश माहिती",
+        "subtitleEn": "06:00 AM - 09:30 PM (Daily)",
+        "subtitleMr": "सकाळी ६:०० ते रात्री ९:३० (दररोज)",
+        "motionPreset": "speed_ramp_climax"
+      },
+      {
+        "actNumber": 5,
+        "actName": "heroEnding",
+        "durationSec": 6,
+        "titleEn": "Laxmibai Dagdusheth Halwai Datta Mandir • Explore Pune",
+        "titleMr": "लक्ष्मीबाई दगडूशेठ हलवाई दत्त मंदिर • एक्सप्लोर पुणे",
+        "subtitleEn": "Verified Travel Guide • Explore Pune",
+        "subtitleMr": "प्रमाणित पर्यटन मार्गदर्शक • एक्सप्लोर पुणे",
+        "motionPreset": "cinematic_vignette_fade"
+      }
+    ],
+    "photoFallbackRules": {
+      "onePhoto": "Slow cinematic Ken Burns zoom.",
+      "twoPhotos": "Photo 1 wide establishing; Photo 2 detail.",
+      "threePhotos": "P1: Establishing; P2: Highlight; P3: Atmosphere.",
+      "fourPhotos": "P1: Arrival; P2: Core; P3: Details; P4: Golden hour.",
+      "fivePlusPhotos": "Full 5-act visual story."
+    }
   }
 };
 
 const SLUG_ALIASES: Record<string, string> = {
-  'fc-road': 'fc-road-culinary-trail',
-  'fergusson-college-road': 'fc-road-culinary-trail',
+  'fc-road': 'vaishali-restaurant-fc-road',
+  'fergusson-college-road': 'vaishali-restaurant-fc-road',
   'koregaon-park': 'osho-teerth-park',
   'pu-la-deshpande-garden': 'okayama-friendship-garden',
   'pul-deshpande-garden': 'okayama-friendship-garden',
@@ -11110,7 +22646,7 @@ export function getReelTemplateForPlace(placeIdOrSlug?: string | null): ReelTemp
 }
 
 /**
- * Returns all 106 unique cinematic templates
+ * Returns all 218 unique cinematic templates
  */
 export function getAllReelTemplates106(): ReelTemplate106[] {
   return Object.values(REEL_TEMPLATES_106);
@@ -11127,7 +22663,7 @@ export function getReelTemplatesByCategory(category: string): ReelTemplate106[] 
 }
 
 /**
- * Programmatic Validation Engine for the 106 Reel Templates
+ * Programmatic Validation Engine for the 218 Reel Templates
  */
 export function validateReelTemplates106(): { valid: boolean; errors: string[]; count: number } {
   const errors: string[] = [];
@@ -11135,8 +22671,8 @@ export function validateReelTemplates106(): { valid: boolean; errors: string[]; 
   const titles = new Set<string>();
   const titlesMr = new Set<string>();
 
-  if (entries.length !== 106) {
-    errors.push(`Expected exactly 106 templates, found ${entries.length}`);
+  if (entries.length !== 218) {
+    errors.push(`Expected exactly 218 templates, found ${entries.length}`);
   }
 
   for (const [slug, t] of entries) {

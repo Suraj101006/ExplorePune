@@ -95,7 +95,7 @@ async function searchCommons(query: string, maxResults: number): Promise<PlacePh
         url: imgUrl,
         thumbnail: thumbUrl,
         title: cleanedTitle,
-        caption: desc && desc.length < 120 ? desc : cleanedTitle,
+        caption: desc && desc.length < 220 ? desc : cleanedTitle,
         source: 'Wikimedia Commons',
         license: license,
         attribution: artist || 'Wikimedia Commons Contributor',

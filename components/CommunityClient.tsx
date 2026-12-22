@@ -1282,7 +1282,7 @@ function CommunityContent() {
                           display: 'inline-flex',
                           alignItems: 'center',
                           gap: 6,
-                          background: hasVoted ? 'rgba(4, 120, 87, 0.12)' : 'none',
+                          background: hasVoted ? 'rgba(4, 220, 87, 0.12)' : 'none',
                           color: hasVoted ? '#047857' : 'var(--ink-secondary)',
                           border: hasVoted ? '1px solid #047857' : '1px solid var(--line)',
                           borderRadius: 8,
@@ -1613,7 +1613,7 @@ function CommunityFeedSkeleton() {
 
       {/* Chips Skeleton */}
       <div style={{ display: 'flex', gap: 10, overflowX: 'hidden', marginBottom: 24 }}>
-        {[100, 130, 110, 140, 120].map((w, i) => (
+        {[100, 130, 110, 140, 220].map((w, i) => (
           <div key={i} style={{ width: w, height: 36, borderRadius: 999, background: 'var(--line-light, #f1f5f9)', flexShrink: 0 }} />
         ))}
       </div>

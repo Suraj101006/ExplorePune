@@ -341,7 +341,7 @@ export default function LocationPickerModal({
               style={{
                 position: 'relative',
                 width: '100%',
-                height: 120,
+                height: 220,
                 borderRadius: 10,
                 overflow: 'hidden',
                 border: '1px solid var(--line, #cbd5e1)',

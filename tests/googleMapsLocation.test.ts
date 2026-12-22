@@ -50,7 +50,7 @@ describe('Google Maps Precision Geolocation & Reverse Geocoding', () => {
     });
 
     it('accurately identifies points outside Pune Metropolitan Region', () => {
-      // Mumbai coordinates (~120 km from Pune)
+      // Mumbai coordinates (~220 km from Pune)
       const result = fallbackPuneLocalityMatch(18.922, 72.8347, false);
       expect(result.isOutsidePune).toBe(true);
       expect(result.distanceFromCenterKm).toBeGreaterThan(90);

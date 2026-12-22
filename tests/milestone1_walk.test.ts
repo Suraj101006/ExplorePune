@@ -122,7 +122,7 @@ describe('Milestone 1: Sinhagad Fort Vertical Slice Verification', () => {
   it('6. Verifies collision geometry blocks penetration into Gate 1 bastions', () => {
     const bastionRadius = 3.2;
     const playerRadius = 0.35;
-    const bLeft = { cx: 150 - 4.5 * Math.cos(0.7), cz: -170 - 4.5 * Math.sin(0.7) };
+    const bLeft = { cx: 220 - 4.5 * Math.cos(0.7), cz: -170 - 4.5 * Math.sin(0.7) };
 
     // Point inside left bastion core
     const insideBastion = { x: bLeft.cx, z: bLeft.cz };

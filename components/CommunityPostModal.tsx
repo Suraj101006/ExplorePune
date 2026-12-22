@@ -176,7 +176,7 @@ export default function CommunityPostModal({
         authorName: authorName.trim() || (isMr ? 'पुणे पर्यटक' : 'Pune Explorer'),
         authorAvatar:
           user?.photoURL ||
-          'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
+          'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=220&auto=format&fit=crop&q=80',
         isVerifiedUser: Boolean(user),
         isExplorePuneVerified: false,
         placeId: selectedPlace.id || selectedPlace.slug,
@@ -771,7 +771,7 @@ export default function CommunityPostModal({
                 fontSize: 13.5,
                 fontWeight: 800,
                 borderRadius: 10,
-                boxShadow: '0 4px 14px rgba(4, 120, 87, 0.25)',
+                boxShadow: '0 4px 14px rgba(4, 220, 87, 0.25)',
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: 6,

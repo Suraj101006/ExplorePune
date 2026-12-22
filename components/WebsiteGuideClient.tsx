@@ -65,8 +65,8 @@ export const GUIDE_CHAPTERS: GuideChapterMeta[] = [
     number: '01',
     titleEn: 'Welcome to Explore Pune',
     titleMr: 'एक्सप्लोर पुणे मध्ये आपले स्वागत',
-    subtitleEn: 'The Philosophy, 106-Place Master Registry & Architecture',
-    subtitleMr: 'संकल्पना, १०६ अधिकृत ठिकाणे आणि पुणे वारसा मार्गदर्शक',
+    subtitleEn: 'The Philosophy, 220-Place Master Registry & Architecture',
+    subtitleMr: 'संकल्पना, २२० अधिकृत ठिकाणे आणि पुणे वारसा मार्गदर्शक',
     readTime: '2 min',
     icon: '🏛️',
     badge: 'Foundation',
@@ -143,7 +143,7 @@ export const GUIDE_CHAPTERS: GuideChapterMeta[] = [
     number: '07',
     titleEn: 'My Journey & Cinematic Reels',
     titleMr: 'माझी सफर व सिनेमॅटिक रील्स',
-    subtitleEn: 'Tracking Visits, Logging Memories & 106-Template Video Engine',
+    subtitleEn: 'Tracking Visits, Logging Memories & 220-Template Video Engine',
     subtitleMr: 'भेट दिलेल्या ठिकाणांची नोंद, आठवणी आणि ५-अंकी रील्स',
     readTime: '3 min',
     icon: '🎬',
@@ -832,8 +832,8 @@ export default function WebsiteGuideClient() {
                     </h1>
                     <p style={{ fontSize: 16, color: 'var(--muted)', lineHeight: 1.6, margin: 0, maxWidth: 720 }}>
                       {isMr
-                        ? 'पुण्यनगरीतील १०६ प्रमाणित ऐतिहासिक किल्ले, पेशवेकालीन वाडे, प्रसिद्ध मंदिरे, निसर्ग टेकड्या, सार्वजनिक वाहतूक (मेट्रो व पीएमपीएमएल) आणि एआय सहल नियोजनाचा परिपूर्ण वापर कसा करावा याचे प्रात्यक्षिकांसह मार्गदर्शन.'
-                        : 'Learn how to navigate 106 verified Sahyadri hill forts, Peshwa wadas, ancient rock-cut caves, public transit corridors, and custom AI journey tools with ease.'}
+                        ? 'पुण्यनगरीतील २२० प्रमाणित ऐतिहासिक किल्ले, पेशवेकालीन वाडे, प्रसिद्ध मंदिरे, निसर्ग टेकड्या, सार्वजनिक वाहतूक (मेट्रो व पीएमपीएमएल) आणि एआय सहल नियोजनाचा परिपूर्ण वापर कसा करावा याचे प्रात्यक्षिकांसह मार्गदर्शन.'
+                        : 'Learn how to navigate 220 verified Sahyadri hill forts, Peshwa wadas, ancient rock-cut caves, public transit corridors, and custom AI journey tools with ease.'}
                     </p>
                   </div>
 
@@ -884,7 +884,7 @@ export default function WebsiteGuideClient() {
                     <div style={{ background: 'var(--surface)', padding: 16, borderRadius: 12, border: '1px solid var(--line)' }}>
                       <div style={{ fontSize: 24, marginBottom: 6 }}>🛡️</div>
                       <strong style={{ fontSize: 14, color: 'var(--ink)' }}>
-                        {isMr ? '१०६ अस्सल ठिकाणे' : '106 Master Places'}
+                        {isMr ? '२२० अस्सल ठिकाणे' : '220 Master Places'}
                       </strong>
                       <p style={{ fontSize: 12.5, color: 'var(--muted)', margin: '4px 0 0' }}>
                         {isMr ? 'शून्य अनधिकृत नोंदी; त्रिस्तरीय पडताळणी व अधिकृत संदर्भ.' : '0 placeholder entries; Multi-tier verified archival provenance & physical coordinates.'}
@@ -904,7 +904,7 @@ export default function WebsiteGuideClient() {
                     <div style={{ background: 'var(--surface)', padding: 16, borderRadius: 12, border: '1px solid var(--line)' }}>
                       <div style={{ fontSize: 24, marginBottom: 6 }}>🎬</div>
                       <strong style={{ fontSize: 14, color: 'var(--ink)' }}>
-                        {isMr ? 'सिनेमॅटिक रील्स' : '106 Journey Reels'}
+                        {isMr ? 'सिनेमॅटिक रील्स' : '220 Journey Reels'}
                       </strong>
                       <p style={{ fontSize: 12.5, color: 'var(--muted)', margin: '4px 0 0' }}>
                         {isMr ? 'प्रत्येक ठिकाणासाठी ५-अंकी स्वतंत्र सांस्कृतिक व्हिडिओ रील.' : 'Art-directed 5-act narrative reels mapped with cultural music.'}
@@ -958,7 +958,7 @@ export default function WebsiteGuideClient() {
                         fontSize: 14,
                         fontWeight: 800,
                         borderRadius: 999,
-                        boxShadow: '0 4px 12px rgba(4, 120, 87, 0.25)',
+                        boxShadow: '0 4px 12px rgba(4, 220, 87, 0.25)',
                         cursor: 'pointer',
                         display: 'inline-flex',
                         alignItems: 'center',
@@ -1008,8 +1008,8 @@ export default function WebsiteGuideClient() {
                     </h3>
                     <ul style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 8, fontSize: 14, color: 'var(--ink-secondary)' }}>
                       <li>
-                        <strong>{isMr ? '१०६ मास्टर नोंदणी:' : '106 Master Registry:'}</strong>{' '}
-                        {isMr ? 'सर्व १०६ ठिकाणे प्रत्यक्ष पडताळलेली आहेत. एकही ठिकाण अस्पष्ट किंवा अंदाजे नाही.' : 'Every single landmark is fully mapped with coordinates, ticket fees, operating hours, and historical provenance.'}
+                        <strong>{isMr ? '२२० मास्टर नोंदणी:' : '220 Master Registry:'}</strong>{' '}
+                        {isMr ? 'सर्व २२० ठिकाणे प्रत्यक्ष पडताळलेली आहेत. एकही ठिकाण अस्पष्ट किंवा अंदाजे नाही.' : 'Every single landmark is fully mapped with coordinates, ticket fees, operating hours, and historical provenance.'}
                       </li>
                       <li>
                         <strong>{isMr ? 'थेट सार्वजनिक वाहतूक जोडणी:' : 'Integrated Transit Engine:'}</strong>{' '}
@@ -1057,8 +1057,8 @@ export default function WebsiteGuideClient() {
 
                   <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--ink)', margin: 0 }}>
                     {isMr
-                      ? 'पुण्यातील १०६ ठिकाणे शोधण्यासाठी मुख्य पृष्ठावर अत्याधुनिक द्विभाषिक शोध (Bilingual Search) आणि ७ प्रमुख श्रेणींची गोल स्क्रोलिंग बॅज प्रणाली दिलेली आहे. तुम्ही इंग्रजी किंवा मराठी कोणत्याही भाषेत नाव टाईप करून त्वरित ठिकाण शोधू शकता.'
-                      : 'Browsing across 106 destinations is streamlined through fuzzy bilingual search and a native-scrolling category navigation bar. Whether you search "Sinhagad" in English or "सिंहगड" in Devanagari Marathi, results filter instantly with sub-millisecond edge resolution.'}
+                      ? 'पुण्यातील २२० ठिकाणे शोधण्यासाठी मुख्य पृष्ठावर अत्याधुनिक द्विभाषिक शोध (Bilingual Search) आणि ७ प्रमुख श्रेणींची गोल स्क्रोलिंग बॅज प्रणाली दिलेली आहे. तुम्ही इंग्रजी किंवा मराठी कोणत्याही भाषेत नाव टाईप करून त्वरित ठिकाण शोधू शकता.'
+                      : 'Browsing across 220 destinations is streamlined through fuzzy bilingual search and a native-scrolling category navigation bar. Whether you search "Sinhagad" in English or "सिंहगड" in Devanagari Marathi, results filter instantly with sub-millisecond edge resolution.'}
                   </p>
 
                   {/* Interactive Category Selector Demo */}
@@ -1393,7 +1393,7 @@ export default function WebsiteGuideClient() {
                     </div>
                     <p style={{ fontSize: 13, color: '#78350f', margin: 0, lineHeight: 1.6 }}>
                       {isMr
-                        ? 'पुणे मनपा (PMC) आणि पिंपरी चिंचवड (PCMC) हद्दीत दिवसभरात कितीही बसेस प्रवास करण्यासाठी केवळ ₹७० चा डे पास मिळतो. कोणत्याही बस कंडक्टरकडे किंवा डेपोवर मागू शकता. सिंहगड किंवा ग्रामीण भागासाठी ₹१५० चा पास लागतो.'
+                        ? 'पुणे मनपा (PMC) आणि पिंपरी चिंचवड (PCMC) हद्दीत दिवसभरात कितीही बसेस प्रवास करण्यासाठी केवळ ₹७० चा डे पास मिळतो. कोणत्याही बस कंडक्टरकडे किंवा डेपोवर मागू शकता. सिंहगड किंवा ग्रामीण भागासाठी ₹२२० चा पास लागतो.'
                         : 'Instead of buying single ₹10-₹30 tickets repeatedly, purchase a ₹70 PMPML Day Pass from any bus conductor for unlimited citywide travel across both PMC and PCMC limits until midnight.'}
                     </p>
                   </div>
@@ -1419,7 +1419,7 @@ export default function WebsiteGuideClient() {
 
                   <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--ink)', margin: 0 }}>
                     {isMr
-                      ? 'वेबसाईटच्या उजव्या कोपऱ्यात तळाशी चमकणारा हिरवा आयकॉन हा आमचा इन-बिल्ट एआय ट्रॅव्हल असिस्टंट आहे. हा कोणत्याही खोट्या किंवा आभासी माहितीशिवाय (Strict Anti-Hallucination) थेट १०६ ठिकाणांच्या मास्टर डेटामधून उत्तरे देतो.'
+                      ? 'वेबसाईटच्या उजव्या कोपऱ्यात तळाशी चमकणारा हिरवा आयकॉन हा आमचा इन-बिल्ट एआय ट्रॅव्हल असिस्टंट आहे. हा कोणत्याही खोट्या किंवा आभासी माहितीशिवाय (Strict Anti-Hallucination) थेट २२० ठिकाणांच्या मास्टर डेटामधून उत्तरे देतो.'
                       : 'The floating circular badge in the bottom-right corner activates our on-device AI Travel Assistant. Built on a local semantic classifier and edge knowledge engine, it answers heritage, transit, and ticket queries instantly without external API lag.'}
                   </p>
 
@@ -1499,8 +1499,8 @@ export default function WebsiteGuideClient() {
 
                   <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--ink)', margin: 0 }}>
                     {isMr
-                      ? 'माझी सफर (/journey) हे तुमचे वैयक्तिक पुणे पर्यटन डायरी आहे. येथे तुम्ही भेट दिलेल्या ठिकाणांची नोंद करू शकता, आठवणींचे फोटो जोडू शकता आणि सर्वात वैशिष्ट्यपूर्ण म्हणजे १०६ स्वतंत्र सिनेमॅटिक रील्स तयार करू शकता.'
-                      : 'The My Journey section at /journey is your personal travel log and memories engine. Log visited forts, upload journal photos, and trigger our bespoke 106-template Cinematic Reel generator.'}
+                      ? 'माझी सफर (/journey) हे तुमचे वैयक्तिक पुणे पर्यटन डायरी आहे. येथे तुम्ही भेट दिलेल्या ठिकाणांची नोंद करू शकता, आठवणींचे फोटो जोडू शकता आणि सर्वात वैशिष्ट्यपूर्ण म्हणजे २२० स्वतंत्र सिनेमॅटिक रील्स तयार करू शकता.'
+                      : 'The My Journey section at /journey is your personal travel log and memories engine. Log visited forts, upload journal photos, and trigger our bespoke 220-template Cinematic Reel generator.'}
                   </p>
 
                   {/* 5-Act Narrative Reel Architecture */}
@@ -1589,7 +1589,7 @@ export default function WebsiteGuideClient() {
 
                       <div style={{ textAlign: 'center' }}>
                         <AchievementBadgeMedal
-                          design={{ metal: 'silver', symbol: 'wada', ribbonColor: '#0284c7', accentColor: '#38bdf8', glowColor: 'rgba(14, 165, 233, 0.45)' }}
+                          design={{ metal: 'silver', symbol: 'wada', ribbonColor: '#0284c7', accentColor: '#38bdf8', glowColor: 'rgba(14, 220, 233, 0.45)' }}
                           rarity="rare"
                           size="md"
                         />
@@ -1740,7 +1740,7 @@ export default function WebsiteGuideClient() {
                             gap: 12,
                             padding: '10px 14px',
                             borderRadius: 10,
-                            background: item.checked ? 'rgba(5, 150, 105, 0.06)' : 'var(--card)',
+                            background: item.checked ? 'rgba(5, 220, 105, 0.06)' : 'var(--card)',
                             border: item.checked ? '1px solid #10b981' : '1px solid var(--line)',
                             cursor: 'pointer',
                             textAlign: 'left',

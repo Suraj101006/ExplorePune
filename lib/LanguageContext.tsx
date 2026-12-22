@@ -148,7 +148,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'place.nearestMetro': 'Nearest Pune Metro Station',
     'place.nearestBus': 'Nearest PMPML Bus Stop & Routes',
     'place.bookMetroWhatsApp': 'Book Pune Metro Ticket on WhatsApp',
-    'place.pmpmlPassNote': 'PMPML ₹70 Day Pass (PMC + PCMC) or ₹150 All-Routes Pass gives unlimited rides all day.',
+    'place.pmpmlPassNote': 'PMPML ₹70 Day Pass (PMC + PCMC) or ₹220 All-Routes Pass gives unlimited rides all day.',
   },
   mr: {
     // Navigation
@@ -285,7 +285,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     'place.nearestMetro': 'नजीकचे पुणे मेट्रो स्थानक',
     'place.nearestBus': 'नजीकचा पीएमपीएमएल बस थांबा व बस क्रमांक',
     'place.bookMetroWhatsApp': 'व्हॉट्सअॅपवर मेट्रो तिकीट बुक करा',
-    'place.pmpmlPassNote': 'पीएमपीएमएल ₹७० दैनिक पास (मनपा + पिंपरी) किंवा ₹१५० ऑल-रूट पाससह दिवसभर अमर्याद बस प्रवास करता येतो.',
+    'place.pmpmlPassNote': 'पीएमपीएमएल ₹७० दैनिक पास (मनपा + पिंपरी) किंवा ₹२२० ऑल-रूट पाससह दिवसभर अमर्याद बस प्रवास करता येतो.',
   },
 };
 

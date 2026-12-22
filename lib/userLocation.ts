@@ -416,7 +416,7 @@ export function getProximityToPlace(
   const walkingMinutes = Math.max(1, Math.round(roadKm * 12));
   const drivingMinutes = Math.max(3, Math.round(roadKm * 2.6) + 3);
 
-  const isArrived = meters <= 150;
+  const isArrived = meters <= 220;
   const isNearby = meters <= 400;
 
   let statusTextEn = `${roadKm} km away (~${walkingMinutes} mins walk)`;
@@ -477,7 +477,7 @@ function processGpsPosition(pos: GeolocationPosition): UserSavedLocation {
   const roundedAccuracy = Math.round(accuracy);
   const evalAccuracy = LocationAccuracyService.evaluate(roundedAccuracy);
   const source: 'gps' | 'network' = roundedAccuracy <= 30 ? 'gps' : 'network';
-  const isCoarse = roundedAccuracy > 150;
+  const isCoarse = roundedAccuracy > 220;
 
   const nameEn = isOutside
     ? `Live Position (~${Math.round(distFromCenter)} km from Pune)`

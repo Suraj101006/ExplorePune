@@ -370,7 +370,7 @@ export default function ExperiencePage() {
           subtitle: isProximityDiscovery
             ? `${isMr ? 'प्रत्यक्ष जागेवर शोध' : 'On-Site GPS Discovery'} · ${talukaName || place.category_slug}`
             : `${isMr ? 'अ‍ॅटलस शोध' : 'Atlas Discovery'} · ${talukaName || place.category_slug}`,
-          xp: isProximityDiscovery ? 150 : 50,
+          xp: isProximityDiscovery ? 220 : 50,
           badge: isProximityDiscovery ? 'ON-SITE GPS' : 'NEW DISCOVERY',
         });
       }
@@ -566,7 +566,7 @@ export default function ExperiencePage() {
         const arrival = checkArrivalThreshold(
           { latitude: originLat, longitude: originLng },
           { latitude: targetPlace.latitude, longitude: targetPlace.longitude },
-          150
+          220
         );
 
         if (arrival.hasArrived) {
@@ -577,7 +577,7 @@ export default function ExperiencePage() {
             type: 'destination_discovered',
             title: isMr ? `${targetPlace.name_mr || targetPlace.name} येथे आगमन!` : `Arrived at ${targetPlace.name}!`,
             subtitle: isMr ? 'तुम्ही यशस्वीरीत्या गंतव्यस्थानी पोहोचलात.' : 'You have arrived at your navigation destination.',
-            xp: 150,
+            xp: 220,
             badge: 'ARRIVED',
           });
         } else {
@@ -874,7 +874,7 @@ export default function ExperiencePage() {
     '@context': 'https://schema.org',
     '@type': 'TouristDestination',
     name: isMr ? 'पुणे जिल्हा थेट संवादी नकाशा व GTA ओपन-वर्ल्ड अनुभव' : 'Pune District Open-World 3D Map & GPS Navigation',
-    description: 'Explore live coordinates, 3D terrain, 15 talukas, minimap radar, and all 106 destinations across Pune District.',
+    description: 'Explore live coordinates, 3D terrain, 15 talukas, minimap radar, and all 220 destinations across Pune District.',
     url: 'https://explorepune-guide.vercel.app/experience',
     geo: {
       '@type': 'GeoCoordinates',

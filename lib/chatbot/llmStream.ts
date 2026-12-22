@@ -220,7 +220,7 @@ async function runDeterministicFallback(opts: StreamChatOptions): Promise<Stream
           ? 'मी प्रामुख्याने पुणे आणि सह्याद्री पर्यटनासाठी मदत करतो. पुण्यातील ऐतिहासिक किल्ले, मंदिरे, संग्रहालये किंवा मेट्रो/पीएमपीएमएल प्रवासाबद्दल विचारा!'
           : lang === 'hi'
             ? 'मैं मुख्य रूप से पुणे और सह्याद्री पर्यटन के लिए मदद करता हूँ। आप पुणे के किलों, मंदिरों, संग्रहालयों या मेट्रो/बस मार्गों के बारे में पूछ सकते हैं!'
-            : "That's outside Pune's travel map, so I'll keep it brief—I'm built specifically as your local Pune guide! Ask me about Pune's 106+ forts, temples, museums, food spots, or PMPML & Metro routes.";
+            : "That's outside Pune's travel map, so I'll keep it brief—I'm built specifically as your local Pune guide! Ask me about Pune's 220+ forts, temples, museums, food spots, or PMPML & Metro routes.";
     } else if (isWeather) {
       const weather = await getPuneWeatherSummary();
       const tempText = weather.temperatureC !== null ? `${weather.temperatureC}°C` : 'N/A';

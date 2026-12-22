@@ -5,7 +5,7 @@
 CREATE EXTENSION IF NOT EXISTS pg_trgm;
 CREATE EXTENSION IF NOT EXISTS unaccent;
 
--- 2. Places table (mirrors data/pune_places_106.json)
+-- 2. Places table (mirrors data/pune_places_220.json)
 CREATE TABLE IF NOT EXISTS public.places (
   id text PRIMARY KEY,
   slug text UNIQUE NOT NULL,

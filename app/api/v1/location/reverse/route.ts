@@ -10,8 +10,8 @@ const QuerySchema = z.object({
 });
 
 export async function GET(req: NextRequest) {
-  // Rate limit: 120 requests per 5 minutes per IP
-  if (isLimited(req, 'location-reverse', 120, 300_000)) {
+  // Rate limit: 220 requests per 5 minutes per IP
+  if (isLimited(req, 'location-reverse', 220, 300_000)) {
     return NextResponse.json(
       { success: false, error: { code: 'RATE_LIMITED', message: 'Too many location requests.' } },
       { status: 429, headers: { 'Retry-After': '60' } }

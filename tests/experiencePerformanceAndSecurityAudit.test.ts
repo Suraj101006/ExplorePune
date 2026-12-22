@@ -99,7 +99,7 @@ describe('Explore Pune — Advanced Performance, Security & WebGL Quality Audit'
 
       expect(mapCode).toContain('hardwareConcurrency');
       expect(mapCode).toContain('pixelRatio: adaptivePixelRatio');
-      expect(mapCode).toContain('maxTileCacheSize: isLowPower ? 60 : 150');
+      expect(mapCode).toContain('maxTileCacheSize: isLowPower ? 60 : 220');
     });
 
     it('honors prefers-reduced-motion to protect users with vestibular sensitivities', () => {

@@ -148,7 +148,7 @@ describe('Trip Planner — Correct Output in All Situations', () => {
 
   it('10. prefers places actually open at 8:00 PM over 6:00 PM-closing places', async () => {
     const { status, json } = await callPlanner({
-      availableMinutes: 120,
+      availableMinutes: 220,
       mode: 'driving',
       startMinuteOfDay: 1200, // 8:00 PM
       interests: ['temples'],

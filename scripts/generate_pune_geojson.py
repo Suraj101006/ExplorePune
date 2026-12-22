@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-INPUT_JSON = ROOT / "data/pune_places_106.json"
+INPUT_JSON = ROOT / "data/pune_places_220.json"
 OUTPUT_DIR = ROOT / "public/geo"
 OUTPUT_GEOJSON = OUTPUT_DIR / "pune-destinations.geojson"
 
@@ -63,7 +63,7 @@ def generate_geojson():
     geojson = {
         "type": "FeatureCollection",
         "name": "Explore Pune — Verified Heritage & Tourism Destinations",
-        "description": "Geospatially grounded catalog of 106+ Maratha forts, Peshwa wadas, ancient temples, museums, and natural sanctuaries across Pune District, Maharashtra, India.",
+        "description": "Geospatially grounded catalog of 120+ Maratha forts, Peshwa wadas, ancient temples, museums, and natural sanctuaries across Pune District, Maharashtra, India.",
         "crs": {
             "type": "name",
             "properties": {

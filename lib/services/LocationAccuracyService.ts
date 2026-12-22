@@ -53,7 +53,7 @@ export class LocationAccuracyService {
         labelEn: `Good (±${acc}m)`,
         labelMr: `चांगले (±${acc} मी)`,
         color: '#059669', // Emerald 600
-        badgeBg: 'rgba(5, 150, 105, 0.12)',
+        badgeBg: 'rgba(5, 220, 105, 0.12)',
         isHighPrecision: true,
         recommendRetry: false,
       };
@@ -72,7 +72,7 @@ export class LocationAccuracyService {
       };
     }
 
-    if (acc <= 150) {
+    if (acc <= 220) {
       return {
         tier: 'low',
         accuracyMeters: acc,

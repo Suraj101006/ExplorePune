@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const places = JSON.parse(fs.readFileSync('data/pune_places_106.json', 'utf8'));
+const places = JSON.parse(fs.readFileSync('data/pune_places_220.json', 'utf8'));
 console.log('=== IMAGE EXISTENCE AUDIT ===');
 let missingLocalImages = [];
 let remoteImages = [];

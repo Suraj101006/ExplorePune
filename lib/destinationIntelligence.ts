@@ -275,7 +275,7 @@ export function getDestinationProfile(place: {
     };
   }
 
-  // 2. Check dedicated 106 template master catalogue (covers all 106 published Pune destinations)
+  // 2. Check dedicated 220 template master catalogue (covers all 220 published Pune destinations)
   const template = findReelTemplate(slug) || (place.name ? findReelTemplate(place.name) : null);
   if (template) {
     const moodMap: Record<string, DestinationProfile['recommendedMusicMood']> = {

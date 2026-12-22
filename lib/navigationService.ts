@@ -135,7 +135,7 @@ export function evaluateGpsAccuracy(accuracyMeters?: number | null): {
     };
   }
 
-  if (accuracyMeters > 150) {
+  if (accuracyMeters > 220) {
     return { quality: 'medium', isLow: false };
   }
 

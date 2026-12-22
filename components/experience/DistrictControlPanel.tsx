@@ -153,7 +153,7 @@ function DistrictControlPanel({
       <aside
         style={{ maxHeight: 'calc(100% - 5rem)' }}
         className={`absolute top-16 left-4 bottom-4 z-20 w-[340px] md:w-[390px] max-w-[calc(100vw-32px)] flex flex-col bg-black/95 backdrop-blur-2xl border border-emerald-500/40 rounded-3xl shadow-2xl overflow-hidden transition-all duration-300 text-white select-none ${
-          isCollapsed ? '-translate-x-[120%] opacity-0 pointer-events-none' : 'translate-x-0 opacity-100'
+          isCollapsed ? '-translate-x-[220%] opacity-0 pointer-events-none' : 'translate-x-0 opacity-100'
         }`}
         aria-label="Pune District Landmark Explorer"
       >

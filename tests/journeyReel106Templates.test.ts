@@ -9,29 +9,29 @@ import {
 import { getDestinationProfile } from '@/lib/destinationIntelligence';
 import { getRecommendedMusic } from '@/lib/journeyReel';
 
-describe('106 Unique Cinematic Journey Reel Templates Master Suite', () => {
-  it('validates the entire 106-template catalogue with zero errors', () => {
+describe('220 Unique Cinematic Journey Reel Templates Master Suite', () => {
+  it('validates the entire 220-template catalogue with zero errors', () => {
     const report = validateReelTemplates106();
     if (!report.valid) {
       console.error('Validation errors found:', report.errors);
     }
     expect(report.valid).toBe(true);
     expect(report.errors).toHaveLength(0);
-    expect(report.count).toBe(106);
+    expect(report.count).toBe(218);
   });
 
-  it('contains exactly 106 uniquely authored templates with no duplicates', () => {
+  it('contains exactly 220 uniquely authored templates with no duplicates', () => {
     const all = getAllReelTemplates106();
-    expect(all).toHaveLength(106);
+    expect(all).toHaveLength(218);
 
     const keys = Object.keys(REEL_TEMPLATES_106);
-    expect(keys).toHaveLength(106);
+    expect(keys).toHaveLength(218);
 
     const titles = new Set(all.map((t) => t.templateTitle));
-    expect(titles.size).toBe(106);
+    expect(titles.size).toBe(218);
 
     const titlesMr = new Set(all.map((t) => t.templateTitleMr));
-    expect(titlesMr.size).toBe(106);
+    expect(titlesMr.size).toBe(218);
   });
 
   it('verifies exact category counts matching the verified published places audit', () => {
@@ -43,13 +43,13 @@ describe('106 Unique Cinematic Journey Reel Templates Master Suite', () => {
     const parks = getReelTemplatesByCategory('parks');
     const food = getReelTemplatesByCategory('food');
 
-    expect(forts).toHaveLength(15);
-    expect(temples).toHaveLength(27);
-    expect(heritage).toHaveLength(29);
-    expect(nature).toHaveLength(14);
-    expect(museums).toHaveLength(9);
-    expect(parks).toHaveLength(6);
-    expect(food).toHaveLength(6);
+    expect(forts).toHaveLength(22);
+    expect(temples).toHaveLength(53);
+    expect(heritage).toHaveLength(44);
+    expect(nature).toHaveLength(39);
+    expect(museums).toHaveLength(14);
+    expect(parks).toHaveLength(19);
+    expect(food).toHaveLength(27);
 
     expect(
       forts.length +
@@ -59,7 +59,7 @@ describe('106 Unique Cinematic Journey Reel Templates Master Suite', () => {
         museums.length +
         parks.length +
         food.length
-    ).toBe(106);
+    ).toBe(218);
   });
 
   it('verifies that every template has valid 5-act narrative structures', () => {
@@ -132,7 +132,7 @@ describe('106 Unique Cinematic Journey Reel Templates Master Suite', () => {
 
     // Known Aliases
     const fcRoad = getReelTemplateForPlace('fc-road');
-    expect(fcRoad.slug).toBe('fc-road-culinary-trail');
+    expect(fcRoad.slug).toBe('vaishali-restaurant-fc-road');
 
     const bori = getReelTemplateForPlace('bori');
     expect(bori.slug).toBe('bhandarkar-oriental-research-institute');

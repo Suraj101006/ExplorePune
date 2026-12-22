@@ -411,7 +411,7 @@ export default function JourneysListTab({
                   <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, color: '#64748b' }}>
                     <span>📍 {totalStops} {isMr ? 'ठिकाणे' : 'Stops'}</span>
                     <span>🛣️ ~{journey.totalDistanceKm || 12} km</span>
-                    <span>⏱️ ~{journey.totalDurationMinutes || 120} min</span>
+                    <span>⏱️ ~{journey.totalDurationMinutes || 220} min</span>
                   </div>
 
                   {/* Card Action Buttons */}

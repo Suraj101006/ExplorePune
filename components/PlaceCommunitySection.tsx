@@ -330,7 +330,7 @@ export default function PlaceCommunitySection({
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: 4,
-                        background: hasVoted ? 'rgba(4, 120, 87, 0.1)' : 'transparent',
+                        background: hasVoted ? 'rgba(4, 220, 87, 0.1)' : 'transparent',
                         color: hasVoted ? '#047857' : 'inherit',
                         border: 'none',
                         cursor: 'pointer',

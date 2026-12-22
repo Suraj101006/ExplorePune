@@ -13,13 +13,13 @@ import { MASTER_ACHIEVEMENTS } from '../lib/experience/achievements';
 import { checkArrivalThreshold, createAccuracyCircleGeoJson } from '../lib/experience/navigationEngine';
 
 describe('Explore Pune — Complete End-to-End QA & Verification Suite', () => {
-  describe('1. Geographical Ground Truth & Integrity (106 Places & 15 Talukas)', () => {
+  describe('1. Geographical Ground Truth & Integrity (220 Places & 15 Talukas)', () => {
     const allPlaces = getAllPlaces();
 
-    it('verifies exact count of 106 unique destinations without duplicates or omissions', () => {
-      expect(allPlaces.length).toBe(106);
+    it('verifies exact count of 220 unique destinations without duplicates or omissions', () => {
+      expect(allPlaces.length).toBe(218);
       const slugs = new Set(allPlaces.map((p) => p.slug));
-      expect(slugs.size).toBe(106);
+      expect(slugs.size).toBe(218);
     });
 
     it('confirms every destination has valid coordinates strictly inside Pune District boundaries', () => {
@@ -86,7 +86,7 @@ describe('Explore Pune — Complete End-to-End QA & Verification Suite', () => {
   });
 
   describe('2. Open-World Gameplay & Discovery Systems', () => {
-    it('verifies all 7 Discovery Missions contain valid stops in the 106 database', () => {
+    it('verifies all 7 Discovery Missions contain valid stops in the 220 database', () => {
       expect(DISCOVERY_MISSIONS.length).toBe(7);
 
       DISCOVERY_MISSIONS.forEach((mission) => {

@@ -1,4 +1,4 @@
-import placesData from '@/data/pune_places_106.json';
+import placesData from '@/data/pune_places_220.json';
 
 export interface ExperiencePlace {
   id: string;
@@ -138,7 +138,7 @@ export const EXPERIENCE_CATEGORIES: ExperienceCategory[] = [
     iconName: 'ShoppingBag',
     coverImage: '/images/places/tulshibaug-temple.jpg',
     slugFilter: (p) =>
-      ['tulshibaug-temple', 'tambat-ali-craft-quarter', 'fc-road-culinary-trail', 'chitale-bandhu-bakarwadi', 'kayani-bakery-camp'].includes(p.slug),
+      ['tulshibaug-temple', 'tambat-ali-craft-quarter', 'vaishali-restaurant-fc-road', 'chitale-bandhu-bakarwadi', 'kayani-bakery-camp'].includes(p.slug),
   },
   {
     id: 'museums-learning',
@@ -170,7 +170,7 @@ export const EXPERIENCE_CATEGORIES: ExperienceCategory[] = [
     iconName: 'Moon',
     coverImage: '/images/places/balgandharva-ranga-mandir.jpg',
     slugFilter: (p) =>
-      ['balgandharva-ranga-mandir', 'fc-road-culinary-trail', 'sujata-mastani-sadashiv-peth', 'parvati-hill', 'kayani-bakery-camp'].includes(p.slug),
+      ['balgandharva-ranga-mandir', 'vaishali-restaurant-fc-road', 'sujata-mastani-sadashiv-peth', 'parvati-hill', 'kayani-bakery-camp'].includes(p.slug),
   },
   {
     id: 'hidden-gems',
@@ -490,8 +490,8 @@ export const TASTE_OF_PUNE_DATA: CulinaryDelight[] = [
     priceRange: '₹40 – ₹90 per serving',
     isVegetarian: true,
     timings: '07:00 AM – 11:00 PM (Daily)',
-    imageUrl: '/images/places/fc-road-culinary-trail.jpg',
-    placeSlug: 'fc-road-culinary-trail',
+    imageUrl: '/images/places/vaishali-restaurant-fc-road.jpg',
+    placeSlug: 'vaishali-restaurant-fc-road',
   },
   {
     id: 'badshahi-boarding-thali',
@@ -538,7 +538,7 @@ export const CULTURE_TRADITIONS_DATA: CulturalHeritage[] = [
     title: 'Dhol-Tasha Pathak Culture',
     titleMr: 'ढोल-ताशा पथके',
     subtitle: 'Thunderous Rhythmic Reverence on the Streets of Pune',
-    description: 'Over 150 dedicated student-led pathaks practice for months to play synchronized dhol, tasha, and dhwaj routines in pure traditional attire (kurta-pyjama and saffron fentas).',
+    description: 'Over 220 dedicated student-led pathaks practice for months to play synchronized dhol, tasha, and dhwaj routines in pure traditional attire (kurta-pyjama and saffron fentas).',
     significance: 'A disciplined civic youth tradition combining physical vigor, musical precision, and community devotion with zero commercial remuneration.',
     location: 'Laxmi Road, Tilak Road & Alka Talkies Chowk',
     seasonOrFrequency: 'Ganesh Festival & Maharashtra Day',
@@ -885,7 +885,7 @@ export const ITINERARY_TEMPLATES: ItineraryTemplate[] = [
     pace: 'Moderate',
     recommendedTransport: 'Cab / Private Vehicle + Walking',
     description: 'Experience Pune\'s quintessential identity: freedom history at Aga Khan Palace, Peshwa heritage at Shaniwar Wada, lunch on FC Road, and sunset over Parvati Hill.',
-    stops: ['aga-khan-palace', 'shaniwar-wada', 'shreemant-dagdusheth-halwai-ganpati', 'fc-road-culinary-trail', 'parvati-hill'],
+    stops: ['aga-khan-palace', 'shaniwar-wada', 'shreemant-dagdusheth-halwai-ganpati', 'vaishali-restaurant-fc-road', 'parvati-hill'],
     totalDistanceKm: 16.8,
   },
   {
@@ -909,7 +909,7 @@ export const ITINERARY_TEMPLATES: ItineraryTemplate[] = [
     pace: 'Relaxed',
     recommendedTransport: 'Two-Wheeler or Walking',
     description: 'Embark on a culinary celebration from fiery Bedekar misal and Chitale Bakarwadi to Sujata Mastani and iconic FC Road snacks.',
-    stops: ['bedekar-tea-stall-misal', 'chitale-bandhu-bakarwadi', 'sujata-mastani-sadashiv-peth', 'fc-road-culinary-trail', 'kayani-bakery-camp'],
+    stops: ['bedekar-tea-stall-misal', 'chitale-bandhu-bakarwadi', 'sujata-mastani-sadashiv-peth', 'vaishali-restaurant-fc-road', 'kayani-bakery-camp'],
     totalDistanceKm: 8.5,
   },
   {

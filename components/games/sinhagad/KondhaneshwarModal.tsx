@@ -68,12 +68,12 @@ export const KondhaneshwarModal: React.FC<KondhaneshwarModalProps> = ({
 
             {/* Outer Temple Plinth */}
             <rect x="100" y="70" width="560" height="220" fill="#142c1e" stroke="#10b981" strokeWidth="2.5" />
-            <text x="120" y="95" fill="#6ee7b7" fontSize="11" fontWeight="bold">HEMADPANTHI TEMPLE PLINTH (11.20m x 7.40m)</text>
+            <text x="220" y="95" fill="#6ee7b7" fontSize="11" fontWeight="bold">HEMADPANTHI TEMPLE PLINTH (11.20m x 7.40m)</text>
 
             {/* Garbhagriha (Sanctum) */}
-            <rect x="130" y="110" width="160" height="150" fill="#064e3b" stroke="#34d399" strokeWidth="2" />
-            <text x="145" y="135" fill="#a7f3d0" fontSize="10" fontWeight="bold">GARBHAGRIHA (SANCTUM)</text>
-            <text x="155" y="150" fill="#6ee7b7" fontSize="9">3.80m x 3.80m</text>
+            <rect x="130" y="110" width="160" height="220" fill="#064e3b" stroke="#34d399" strokeWidth="2" />
+            <text x="145" y="220" fill="#a7f3d0" fontSize="10" fontWeight="bold">GARBHAGRIHA (SANCTUM)</text>
+            <text x="155" y="220" fill="#6ee7b7" fontSize="9">3.80m x 3.80m</text>
 
             {/* Shivling & Yoni Peeth */}
             <circle cx="210" cy="190" r="24" fill="#047857" stroke="#10b981" strokeWidth="1.5" />
@@ -90,8 +90,8 @@ export const KondhaneshwarModal: React.FC<KondhaneshwarModalProps> = ({
             <text x="460" y="140" fill="#6ee7b7" fontSize="9">6.50m x 6.50m</text>
 
             {/* Four Central Carved Basalt Columns */}
-            <rect x="420" y="150" width="20" height="20" fill="#047857" stroke="#34d399" strokeWidth="1.5" />
-            <rect x="520" y="150" width="20" height="20" fill="#047857" stroke="#34d399" strokeWidth="1.5" />
+            <rect x="420" y="220" width="20" height="20" fill="#047857" stroke="#34d399" strokeWidth="1.5" />
+            <rect x="520" y="220" width="20" height="20" fill="#047857" stroke="#34d399" strokeWidth="1.5" />
             <rect x="420" y="210" width="20" height="20" fill="#047857" stroke="#34d399" strokeWidth="1.5" />
             <rect x="520" y="210" width="20" height="20" fill="#047857" stroke="#34d399" strokeWidth="1.5" />
             <text x="430" y="190" fill="#d1fae5" fontSize="9">CARVED BASALT COLUMNS</text>

@@ -21,8 +21,8 @@ import { isLimited } from '@/lib/rateLimit';
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: NextRequest) {
-  // Rate limit: 120 queries per minute per IP
-  if (isLimited(req, 'pmpml-api', 120, 60_000)) {
+  // Rate limit: 220 queries per minute per IP
+  if (isLimited(req, 'pmpml-api', 220, 60_000)) {
     return NextResponse.json(
       { success: false, error: 'Too many requests. Please try again later.' },
       { status: 429, headers: { 'Retry-After': '60' } }
@@ -217,7 +217,7 @@ export async function GET(req: NextRequest) {
         const fromLon = parseFloat(searchParams.get('fromLon') || '');
         const toLat = parseFloat(searchParams.get('toLat') || '');
         const toLon = parseFloat(searchParams.get('toLon') || '');
-        const destName = (searchParams.get('destName') || 'Destination').slice(0, 120);
+        const destName = (searchParams.get('destName') || 'Destination').slice(0, 220);
         if ([fromLat, fromLon, toLat, toLon].some((n) => Number.isNaN(n))) {
           return NextResponse.json(
             { success: false, error: 'Valid fromLat, fromLon, toLat, toLon parameters are required.' },

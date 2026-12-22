@@ -596,7 +596,7 @@ export default function TravelTimelineMapView({
                               padding: '2px 8px',
                               borderRadius: 999,
                               border: '1px solid var(--border)',
-                              background: vis === 'public' ? 'rgba(5, 150, 105, 0.14)' : 'rgba(219, 39, 119, 0.12)',
+                              background: vis === 'public' ? 'rgba(5, 220, 105, 0.14)' : 'rgba(219, 39, 119, 0.12)',
                               color: vis === 'public' ? 'var(--success)' : '#db2777',
                               display: 'inline-flex',
                               alignItems: 'center',
@@ -696,8 +696,8 @@ export default function TravelTimelineMapView({
                 </h3>
                 <span style={{ fontSize: 12.5, color: 'var(--muted)' }}>
                   {isMr
-                    ? `१०६ पैकी ${visitedMapPlaces.length} ठिकाणे नकाशावर जोडलेली आहेत`
-                    : `${visitedMapPlaces.length} of 106 Pune landmarks mapped across your exploration trail`}
+                    ? `२२० पैकी ${visitedMapPlaces.length} ठिकाणे नकाशावर जोडलेली आहेत`
+                    : `${visitedMapPlaces.length} of 220 Pune landmarks mapped across your exploration trail`}
                 </span>
               </div>
 

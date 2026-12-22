@@ -99,7 +99,7 @@ export default function HeritageTimeline({
                   borderRadius: '50%',
                   background: isActive ? '#047857' : '#ffffff',
                   border: isActive ? '3.5px solid #ffffff' : '2.5px solid #94a3b8',
-                  boxShadow: isActive ? '0 0 0 3px rgba(4, 120, 87, 0.35)' : 'none',
+                  boxShadow: isActive ? '0 0 0 3px rgba(4, 220, 87, 0.35)' : 'none',
                   display: 'grid',
                   placeItems: 'center',
                 }}

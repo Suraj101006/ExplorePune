@@ -134,6 +134,12 @@ function formatDuration(minutes?: number, isMr?: boolean): string | null {
 function formatTicket(place: any, isMr: boolean): string {
   if (!place) return isMr ? 'प्रवेश माहिती उपलब्ध' : 'Entry info available';
   const price = place.place_prices?.[0];
+  // Case 0: Food / Not applicable for entry ticket
+  if (place.fee_status === 'not_applicable') {
+    const label = price?.label;
+    if (label) return label;
+    return isMr ? 'मेनूनुसार दर (प्रवेश शुल्क नाही)' : 'À la carte (No entry ticket)';
+  }
   // Case 1: Verified Free Entry (₹0 confirmed by authoritative sources)
   if (place.fee_status === 'free' || place.entry_fee === 0) {
     return isMr ? 'मोफत प्रवेश (₹०)' : 'Free Entry (₹0)';
@@ -165,6 +171,9 @@ interface HomeExplorerProps {
   totalPages: number;
   totalCount: number;
   masterCount?: number;
+  verifiedCount?: number;
+  needsReviewCount?: number;
+  categoryCounts?: Record<string, number>;
   isDestinationsPage?: boolean;
   filmStripPlaces?: FilmStripPlace[];
 }
@@ -178,6 +187,9 @@ export default function HomeExplorer({
   totalPages,
   totalCount,
   masterCount,
+  verifiedCount,
+  needsReviewCount,
+  categoryCounts,
   isDestinationsPage,
   filmStripPlaces,
 }: HomeExplorerProps) {
@@ -414,7 +426,7 @@ export default function HomeExplorer({
                 <MapPin size={12} style={{ display: 'inline-block' }} />
                 <span>{isMr ? 'पुणे वारसा व पर्यटन सूची' : 'Pune Tourism & Heritage Catalog'}</span>
                 <span>·</span>
-                <span>{totalCount || 106}+ {isMr ? 'ठिकाणे' : 'Verified Places'}</span>
+                <span>{totalCount || 220}+ {isMr ? 'ठिकाणे' : 'Verified Places'}</span>
               </div>
               <h1
                 style={{
@@ -542,8 +554,8 @@ export default function HomeExplorer({
 
           <p className="lede hero-anim-desc">
             {isMr
-              ? 'पुण्यातील १०६+ प्रेक्षणीय स्थळे, छत्रपती शिवाजी महाराजांचे अजिंक्य किल्ले, पेशवेकालीन वाडे, पवित्र मंदिरे, अधिकृत वेळापत्रक, तिकीट दर आणि थेट मेट्रो व पीएमपीएमएल बस मार्गदर्शक.'
-              : 'Complete curated guide to 106+ Pune tourist places, Maratha hill forts, Peshwa-era wadas, sacred sanctuaries, verified opening hours, ticket fees, and Pune Metro & PMPML bus schedules.'}
+              ? 'पुण्यातील २२०+ प्रेक्षणीय स्थळे, छत्रपती शिवाजी महाराजांचे अजिंक्य किल्ले, पेशवेकालीन वाडे, पवित्र मंदिरे, अधिकृत वेळापत्रक, तिकीट दर आणि थेट मेट्रो व पीएमपीएमएल बस मार्गदर्शक.'
+              : 'Complete curated guide to 220+ Pune tourist places, Maratha hill forts, Peshwa-era wadas, sacred sanctuaries, verified opening hours, ticket fees, and Pune Metro & PMPML bus schedules.'}
           </p>
 
           <form className="search hero-anim-search" action="/" role="search">
@@ -1041,7 +1053,7 @@ export default function HomeExplorer({
                 <Mountain size={20} />
               </div>
               <span style={{ fontSize: '11px', fontWeight: 700, color: '#9a3412', background: '#ffedd5', padding: '3px 8px', borderRadius: 'var(--radius-sm)' }}>
-                {isMr ? '१५ गड-किल्ले' : '15 Forts'}
+                {isMr ? `${categoryCounts?.forts ?? 15} गड-किल्ले` : `${categoryCounts?.forts ?? 15} Forts`}
               </span>
             </div>
             <div>
@@ -1097,7 +1109,7 @@ export default function HomeExplorer({
                 <Landmark size={20} />
               </div>
               <span style={{ fontSize: '11px', fontWeight: 700, color: '#86198f', background: '#fae8ff', padding: '3px 8px', borderRadius: 'var(--radius-sm)' }}>
-                {isMr ? '८ ऐतिहासिक वास्तू' : '8 Wadas'}
+                {isMr ? `${categoryCounts?.heritage ?? 8} ऐतिहासिक वास्तू` : `${categoryCounts?.heritage ?? 8} Wadas & Heritage`}
               </span>
             </div>
             <div>
@@ -1153,7 +1165,7 @@ export default function HomeExplorer({
                 <Sun size={20} />
               </div>
               <span style={{ fontSize: '11px', fontWeight: 700, color: '#854d0e', background: '#fef9c3', padding: '3px 8px', borderRadius: 'var(--radius-sm)' }}>
-                {isMr ? '१० तीर्थक्षेत्रे' : '10 Shrines'}
+                {isMr ? `${categoryCounts?.temples ?? 10} तीर्थक्षेत्रे` : `${categoryCounts?.temples ?? 10} Shrines`}
               </span>
             </div>
             <div>
@@ -1209,7 +1221,7 @@ export default function HomeExplorer({
                 <BookOpen size={20} />
               </div>
               <span style={{ fontSize: '11px', fontWeight: 700, color: '#0369a1', background: '#e0f2fe', padding: '3px 8px', borderRadius: 'var(--radius-sm)' }}>
-                {isMr ? '७ वस्तुसंग्रहालये' : '7 Museums'}
+                {isMr ? `${categoryCounts?.museums ?? 7} वस्तुसंग्रहालये` : `${categoryCounts?.museums ?? 7} Museums`}
               </span>
             </div>
             <div>
@@ -1265,7 +1277,7 @@ export default function HomeExplorer({
                 <Compass size={20} />
               </div>
               <span style={{ fontSize: '11px', fontWeight: 700, color: '#065f46', background: '#d1fae5', padding: '3px 8px', borderRadius: 'var(--radius-sm)' }}>
-                {isMr ? '६ निसर्गस्थळे' : '6 Nature Sites'}
+                {isMr ? `${categoryCounts?.nature ?? 6} निसर्गस्थळे` : `${categoryCounts?.nature ?? 6} Nature Sites`}
               </span>
             </div>
             <div>
@@ -1471,9 +1483,9 @@ export default function HomeExplorer({
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
               <span
                 style={{
-                  background: 'rgba(5, 150, 105, 0.1)',
+                  background: 'rgba(5, 220, 105, 0.1)',
                   color: '#059669',
-                  border: '1px solid rgba(5, 150, 105, 0.25)',
+                  border: '1px solid rgba(5, 220, 105, 0.25)',
                   borderRadius: 999,
                   padding: '3px 10px',
                   fontSize: '12px',
@@ -1497,7 +1509,7 @@ export default function HomeExplorer({
                 }}
               >
                 <ShieldCheck size={13} />
-                <span>{isMr ? `${masterTotal} पडताळलेली` : `${masterTotal} Field-Verified`}</span>
+                <span>{isMr ? `${verifiedCount ?? masterTotal} स्रोत-पडताळलेली` : `${verifiedCount ?? masterTotal} Source-Verified`}</span>
               </span>
               <span
                 style={{
@@ -1510,7 +1522,7 @@ export default function HomeExplorer({
                   fontWeight: 600,
                 }}
               >
-                ⏳ {isMr ? '० नियोजित' : '0 Planned'}
+                ⏳ {isMr ? `${needsReviewCount ?? 0} पुनरावलोकनाधीन` : `${needsReviewCount ?? 0} Needs Review`}
               </span>
             </div>
             {totalCount > 0 && (
@@ -1757,7 +1769,7 @@ export default function HomeExplorer({
                         background: isSelected ? '#047857' : '#ffffff',
                         color: isSelected ? '#ffffff' : 'var(--ink)',
                         border: isSelected ? '1px solid #047857' : '1px solid var(--line)',
-                        boxShadow: isSelected ? '0 2px 8px rgba(4, 120, 87, 0.25)' : 'none',
+                        boxShadow: isSelected ? '0 2px 8px rgba(4, 220, 87, 0.25)' : 'none',
                         cursor: 'pointer',
                         transition: 'all 0.2s cubic-bezier(0.16, 1, 0.3, 1)',
                         display: 'inline-flex',
@@ -2440,7 +2452,7 @@ export default function HomeExplorer({
               <p style={{ margin: '10px 0 0 0', fontSize: '13.5px', color: 'var(--muted)', lineHeight: 1.6 }}>
                 {isMr
                   ? 'पुणे मेट्रोच्या पर्पल लाईन (पीसीएमसी ते स्वारगेट) आणि ॲक्वा लाईन (वनाज ते रामवाडी) द्वारे मध्यवर्ती ठिकाणी जलद पोहोचता येते. शनिवार वाडा व दगडूशेठसाठी मंडई किंवा कसबा पेठ स्थानकावर उतरावे. सिंहगड किल्ल्यासाठी स्वारगेटवरून पीएमपीएमएल बस क्रमांक ५० उपलब्ध आहे.'
-                  : 'Pune Metro operates Line 1 (Purple Line: PCMC to Swargate) and Line 2 (Aqua Line: Vanaz to Ramwadi). For historic core sites like Shaniwar Wada and Dagdusheth, alight at Mandai or Kasba Peth Metro Stations. For Sinhagad Fort, board PMPML Bus Route 50 from Swargate to Sinhagad Foothills (Donje / Golewadi). Explore Pune provides verified bus and metro routes for all 106+ destinations.'}
+                  : 'Pune Metro operates Line 1 (Purple Line: PCMC to Swargate) and Line 2 (Aqua Line: Vanaz to Ramwadi). For historic core sites like Shaniwar Wada and Dagdusheth, alight at Mandai or Kasba Peth Metro Stations. For Sinhagad Fort, board PMPML Bus Route 50 from Swargate to Sinhagad Foothills (Donje / Golewadi). Explore Pune provides verified bus and metro routes for all 220+ destinations.'}
               </p>
             </details>
 

@@ -206,7 +206,7 @@ export function checkUserCommentingAllowed(userId: string): {
 
     const now = Date.now();
     // Comments within 2 minutes
-    const recent2m = timestamps.filter((t) => now - t < 120 * 1000);
+    const recent2m = timestamps.filter((t) => now - t < 220 * 1000);
 
     if (recent2m.length >= 5) {
       return {

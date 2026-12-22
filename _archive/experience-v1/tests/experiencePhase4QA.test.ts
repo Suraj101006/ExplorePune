@@ -181,7 +181,7 @@ describe('Phase 4 Master QA Audit & Verification Suite ("Pune Through Time")', (
   // 3. FACTUAL TRUTH & DATA INTEGRITY (Hard Rule #1)
   // -------------------------------------------------------------
   describe('3. Historical Truth & Single-Source-of-Truth Validation', () => {
-    it('confirms 15 cataloged forts in data/pune_places_106.json and 7 featured adventure forts', () => {
+    it('confirms 15 cataloged forts in data/pune_places_220.json and 7 featured adventure forts', () => {
       const cataloged = getCatalogedForts();
       const featured = getFeaturedForts();
 

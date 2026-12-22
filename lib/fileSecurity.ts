@@ -27,7 +27,7 @@ export function sanitizeFilename(filename: string): string {
     .replace(/[^a-zA-Z0-9._-]/g, '_')
     .replace(/\.{2,}/g, '.')
     .replace(/^\.+/, '');
-  return cleaned.slice(0, 120) || 'upload.jpg';
+  return cleaned.slice(0, 220) || 'upload.jpg';
 }
 
 /**

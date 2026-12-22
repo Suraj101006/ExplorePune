@@ -5,7 +5,7 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://explorepune-guide.v
 export const metadata: Metadata = {
   title: '3D Pune District Experience & Interactive Taluka Atlas',
   description:
-    'Explore Pune district in interactive 3D Copernicus/SRTM DEM terrain. Discover all 15 talukas, Sahyadri forts, rivers, heritage monuments, and 106 verified destinations.',
+    'Explore Pune district in interactive 3D Copernicus/SRTM DEM terrain. Discover all 15 talukas, Sahyadri forts, rivers, heritage monuments, and 220 verified destinations.',
   alternates: {
     canonical: '/experience',
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: '3D Pune District Experience | Explore Pune',
     description:
-      'Explore Pune district talukas, Sahyadri forts, and 106 verified destinations in interactive 3D.',
+      'Explore Pune district talukas, Sahyadri forts, and 220 verified destinations in interactive 3D.',
     images: [`${baseUrl}/images/pune-map-hero.jpg`],
   },
 };

@@ -463,7 +463,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
         bearing: DEFAULT_BEARING,
         attributionControl: false,
         pixelRatio: adaptivePixelRatio,
-        maxTileCacheSize: isLowPower ? 60 : 150,
+        maxTileCacheSize: isLowPower ? 60 : 220,
       });
 
       // Canvas WebGL Context Loss Recovery
@@ -1532,7 +1532,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
       }
     }, [is3d, isMapLoaded]);
 
-    // 7. Render All 106 Location Markers with Level of Detail & Hover Cards
+    // 7. Render All 220 Location Markers with Level of Detail & Hover Cards
     const renderPlaceMarkers = () => {
       const map = mapRef.current;
       if (!map) return;
@@ -2281,7 +2281,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
         const bounds = new maplibregl.LngLatBounds();
         coords.forEach((c) => bounds.extend(c));
         m.fitBounds(bounds, {
-          padding: { top: 90, bottom: 120, left: 60, right: 60 },
+          padding: { top: 90, bottom: 220, left: 60, right: 60 },
           duration: 1400,
           pitch: 50,
           maxZoom: 15.5,
@@ -2321,7 +2321,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
           el.innerHTML = `
             <span class="absolute inline-flex h-12 w-12 rounded-full bg-sky-400/30 animate-ping"></span>
             <span class="absolute inline-flex h-8 w-8 rounded-full bg-sky-500/40 border border-sky-300"></span>
-            <div class="relative w-5 h-5 rounded-full bg-sky-500 border-2 border-white shadow-[0_0_15px_rgba(14,165,233,0.95)] flex items-center justify-center">
+            <div class="relative w-5 h-5 rounded-full bg-sky-500 border-2 border-white shadow-[0_0_15px_rgba(14,220,233,0.95)] flex items-center justify-center">
               <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
             </div>
             <div class="absolute -bottom-5 px-2 py-0.5 rounded bg-black/90 border border-sky-400/60 text-[8px] font-mono font-black text-sky-300 tracking-wider whitespace-nowrap shadow-xl">
@@ -2628,7 +2628,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
           center: [73.8647, 18.5303],
           zoom: 14.6,
           pitch: 62,
-          bearing: 135,
+          bearing: 220,
           duration: 2400,
           essential: true,
         });
@@ -2707,7 +2707,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
         const t1 = setTimeout(() => {
           let startBearing = map.getBearing();
           let steps = 0;
-          const maxSteps = 120;
+          const maxSteps = 220;
           const orbitSweep = () => {
             if (!mapRef.current || !cinematicActiveRef.current) return;
             steps++;
@@ -2823,7 +2823,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
             ticks++;
             curB = (curB + 0.35) % 360;
             mapRef.current.setBearing(curB);
-            if (ticks < 150) {
+            if (ticks < 220) {
               orbitAnimRef.current = requestAnimationFrame(victorySpin);
             } else {
               cinematicActiveRef.current = false;
@@ -2864,8 +2864,8 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
           </h3>
           <p className="text-xs text-white/60 max-w-md mb-6 leading-relaxed">
             {lang === 'mr'
-              ? 'आपल्या ब्राउझर किंवा डिव्हाइसवर हार्डवेअर WebGL सुरू नाही. तरीही आपण सर्व १०६ पुणे गंतव्यस्थाने डायरेक्टरी टेबलद्वारे एक्सप्लोर करू शकता.'
-              : 'Your browser or device does not currently have hardware-accelerated WebGL enabled. You can still explore all 106 Pune landmarks via the directory list.'}
+              ? 'आपल्या ब्राउझर किंवा डिव्हाइसवर हार्डवेअर WebGL सुरू नाही. तरीही आपण सर्व २२० पुणे गंतव्यस्थाने डायरेक्टरी टेबलद्वारे एक्सप्लोर करू शकता.'
+              : 'Your browser or device does not currently have hardware-accelerated WebGL enabled. You can still explore all 220 Pune landmarks via the directory list.'}
           </p>
           <div className="px-4 py-2 rounded-xl bg-white/5 border border-white/10 text-xs font-mono text-emerald-400">
             {lang === 'mr' ? 'टीप: 3D नकाशेसाठी ब्राउझर सेटिंग्जमध्ये हार्डवेअर ॲक्सिलेरेशन सुरू करा.' : 'Tip: Enable hardware acceleration in browser settings to experience the 3D open world.'}

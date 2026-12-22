@@ -339,7 +339,7 @@ export async function render(
 
       ctx.fillStyle = accent;
       ctx.font = `700 28px ${fonts.body}`;
-      ctx.fillText(`🗓️ ${dateText}`, textX, afterTitleY + 106);
+      ctx.fillText(`🗓️ ${dateText}`, textX, afterTitleY + 220);
 
       ctx.fillStyle = tone.muted;
       ctx.font = `italic 26px ${fonts.body}`;
@@ -429,7 +429,7 @@ export async function render(
 
         ctx.fillStyle = tone.ink;
         ctx.font = `700 28px ${fonts.display}`;
-        wrapTextLines(ctx, stop.name, listW - 120, 1).forEach((l) =>
+        wrapTextLines(ctx, stop.name, listW - 220, 1).forEach((l) =>
           ctx.fillText(l, pad + 88, ry + 58)
         );
         ctx.fillStyle = tone.muted;
@@ -575,7 +575,7 @@ export async function render(
     const rows = size === 'portrait' ? 4 : 3;
     const gap = 18;
     const gridTop = 188;
-    const gridBottom = H - 120;
+    const gridBottom = H - 220;
     const cellW = (W - pad * 2 - gap * (cols - 1)) / cols;
     const cellH = (gridBottom - gridTop - gap * (rows - 1)) / rows;
 

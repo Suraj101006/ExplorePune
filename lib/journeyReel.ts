@@ -351,7 +351,7 @@ export function getRecommendedMusic(
     }
   }
 
-  // If a single place or dominant place is present, check its dedicated 106 template music
+  // If a single place or dominant place is present, check its dedicated 220 template music
   if (places && places.length === 1) {
     const targetSlug = places[0].placeSlug || places[0].placeId;
     if (targetSlug) {

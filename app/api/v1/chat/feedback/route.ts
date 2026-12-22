@@ -7,8 +7,8 @@ import { scrubSensitiveOutput } from '@/lib/chatbot/language';
 export const dynamic = 'force-dynamic';
 
 const ChatFeedbackSchema = z.object({
-  chatId: z.string().min(1).max(120),
-  messageId: z.string().min(1).max(120),
+  chatId: z.string().min(1).max(220),
+  messageId: z.string().min(1).max(220),
   rating: z.enum(['up', 'down', 'regenerate']),
   reason: z.string().max(400).optional(),
   query: z.string().max(500).optional(),

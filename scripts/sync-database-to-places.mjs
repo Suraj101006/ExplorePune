@@ -1,7 +1,7 @@
 import fs from 'fs';
 
 const vDb = JSON.parse(fs.readFileSync('./data/destination_verification_database.json', 'utf8'));
-const places106 = JSON.parse(fs.readFileSync('./data/pune_places_106.json', 'utf8'));
+const places106 = JSON.parse(fs.readFileSync('./data/pune_places_220.json', 'utf8'));
 
 const vMap = new Map(vDb.map((v) => [v.destinationId, v]));
 
@@ -48,5 +48,5 @@ const enrichedPlaces = places106.map((p) => {
   };
 });
 
-fs.writeFileSync('./data/pune_places_106.json', JSON.stringify(enrichedPlaces, null, 2), 'utf8');
-console.log(`Successfully enriched ${updatedCount} places in pune_places_106.json.`);
+fs.writeFileSync('./data/pune_places_220.json', JSON.stringify(enrichedPlaces, null, 2), 'utf8');
+console.log(`Successfully enriched ${updatedCount} places in pune_places_220.json.`);

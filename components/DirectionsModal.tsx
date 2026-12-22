@@ -440,7 +440,7 @@ export default function DirectionsModal() {
                     fontWeight: 700,
                     borderRadius: 10,
                     cursor: 'pointer',
-                    boxShadow: '0 4px 14px rgba(4, 120, 87, 0.25)',
+                    boxShadow: '0 4px 14px rgba(4, 220, 87, 0.25)',
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: 8,
@@ -1037,7 +1037,7 @@ export default function DirectionsModal() {
                   justifyContent: 'center',
                   gap: 8,
                   flex: '1 1 auto',
-                  boxShadow: '0 4px 14px rgba(4, 120, 87, 0.28)',
+                  boxShadow: '0 4px 14px rgba(4, 220, 87, 0.28)',
                   transition: 'all 0.2s cubic-bezier(0.22, 1, 0.36, 1)',
                 }}
               >

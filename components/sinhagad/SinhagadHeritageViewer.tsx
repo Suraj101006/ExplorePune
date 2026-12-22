@@ -194,15 +194,15 @@ export default function SinhagadHeritageViewer() {
     scene.add(hemiLight);
 
     const dirLight = new THREE.DirectionalLight(0xfff5e6, 1.4);
-    dirLight.position.set(250, 400, 150);
+    dirLight.position.set(250, 400, 220);
     scene.add(dirLight);
 
     // 3. Collision Hulls for Architecture (Bastions and walls)
     // Pune Darwaza Bastions:
     const pdBastions = [
       // Gate 1 bastions
-      { cx: 150 - 4.5 * Math.cos(0.7), cz: -170 - 4.5 * Math.sin(0.7), radius: 3.5 },
-      { cx: 150 + 4.5 * Math.cos(0.7), cz: -170 + 4.5 * Math.sin(0.7), radius: 3.5 },
+      { cx: 220 - 4.5 * Math.cos(0.7), cz: -170 - 4.5 * Math.sin(0.7), radius: 3.5 },
+      { cx: 220 + 4.5 * Math.cos(0.7), cz: -170 + 4.5 * Math.sin(0.7), radius: 3.5 },
       // Gate 2 bastions
       { cx: 130 - 4.5 * Math.cos(0.7), cz: -145 - 4.5 * Math.sin(0.7), radius: 3.3 },
       { cx: 130 + 4.5 * Math.cos(0.7), cz: -145 + 4.5 * Math.sin(0.7), radius: 3.3 },
@@ -536,7 +536,7 @@ export default function SinhagadHeritageViewer() {
         heading: headingDeg,
       });
 
-      // Proximity check to Pune Darwaza Gate 1 (150, -57.3, -170), Kalyan Darwaza (-243.4, -64.6, 514.5), and Khadakada Rampart (168, -55.5, -145)
+      // Proximity check to Pune Darwaza Gate 1 (220, -57.3, -170), Kalyan Darwaza (-243.4, -64.6, 514.5), and Khadakada Rampart (168, -55.5, -145)
       const distToPD = Math.hypot(stateRef.current.pos.x - 150.0, stateRef.current.pos.z - (-170.0));
       const distToKD = Math.hypot(stateRef.current.pos.x - (-243.4), stateRef.current.pos.z - 514.5);
       const distToFW = Math.hypot(stateRef.current.pos.x - 168.0, stateRef.current.pos.z - (-145.0));
@@ -976,7 +976,7 @@ export default function SinhagadHeritageViewer() {
               display: 'flex',
               alignItems: 'flex-start',
               justifyContent: 'space-between',
-              background: 'linear-gradient(to right, rgba(120, 53, 15, 0.35), rgba(15, 23, 42, 0.95))',
+              background: 'linear-gradient(to right, rgba(220, 53, 15, 0.35), rgba(15, 23, 42, 0.95))',
             }}
           >
             <div>
@@ -1123,7 +1123,7 @@ export default function SinhagadHeritageViewer() {
                 </section>
 
                 {/* Inscription & Historic Dating */}
-                <section style={{ backgroundColor: 'rgba(120, 53, 15, 0.25)', padding: 12, borderRadius: 12, border: '1px solid rgba(245, 158, 11, 0.35)' }}>
+                <section style={{ backgroundColor: 'rgba(220, 53, 15, 0.25)', padding: 12, borderRadius: 12, border: '1px solid rgba(245, 158, 11, 0.35)' }}>
                   <h4 style={{ fontWeight: 600, color: '#fcd34d', marginBottom: 4, fontSize: 13 }}>
                     Nanasaheb Peshwa Inscription (1750 CE)
                   </h4>
@@ -1177,7 +1177,7 @@ export default function SinhagadHeritageViewer() {
                 </section>
 
                 {/* Uncertainty Notice */}
-                <section style={{ padding: 12, borderRadius: 12, backgroundColor: 'rgba(120, 53, 15, 0.25)', border: '1px solid rgba(245, 158, 11, 0.35)', fontSize: 11, color: '#fde68a' }}>
+                <section style={{ padding: 12, borderRadius: 12, backgroundColor: 'rgba(220, 53, 15, 0.25)', border: '1px solid rgba(245, 158, 11, 0.35)', fontSize: 11, color: '#fde68a' }}>
                   <p style={{ fontWeight: 600, color: '#f59e0b', marginBottom: 4, display: 'flex', alignItems: 'center', gap: 4 }}>
                     <Info style={{ width: 14, height: 14 }} />
                     Scientific Honesty Notice:
@@ -1247,7 +1247,7 @@ export default function SinhagadHeritageViewer() {
                 </section>
 
                 {/* Uncertainty Notice */}
-                <section style={{ padding: 12, borderRadius: 12, backgroundColor: 'rgba(120, 53, 15, 0.25)', border: '1px solid rgba(245, 158, 11, 0.35)', fontSize: 11, color: '#fde68a' }}>
+                <section style={{ padding: 12, borderRadius: 12, backgroundColor: 'rgba(220, 53, 15, 0.25)', border: '1px solid rgba(245, 158, 11, 0.35)', fontSize: 11, color: '#fde68a' }}>
                   <p style={{ fontWeight: 600, color: '#f59e0b', marginBottom: 4, display: 'flex', alignItems: 'center', gap: 4 }}>
                     <Info style={{ width: 14, height: 14 }} />
                     Scientific Honesty Notice:
@@ -1302,7 +1302,7 @@ export default function SinhagadHeritageViewer() {
                   </ul>
                 </section>
 
-                <section style={{ padding: 12, borderRadius: 12, backgroundColor: 'rgba(120, 53, 15, 0.25)', border: '1px solid rgba(245, 158, 11, 0.35)', fontSize: 11, color: '#fde68a' }}>
+                <section style={{ padding: 12, borderRadius: 12, backgroundColor: 'rgba(220, 53, 15, 0.25)', border: '1px solid rgba(245, 158, 11, 0.35)', fontSize: 11, color: '#fde68a' }}>
                   <p style={{ fontWeight: 600, color: '#f59e0b', marginBottom: 4, display: 'flex', alignItems: 'center', gap: 4 }}>
                     <Info style={{ width: 14, height: 14 }} />
                     Scientific Honesty Notice:

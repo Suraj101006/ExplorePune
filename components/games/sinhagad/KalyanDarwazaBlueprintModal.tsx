@@ -68,7 +68,7 @@ export const KalyanDarwazaBlueprintModal: React.FC<KalyanDarwazaBlueprintModalPr
 
             {/* Cliff Scarp Contours */}
             <path
-              d="M 40,340 Q 120,290 220,310 T 380,330 T 540,310 T 720,340"
+              d="M 40,340 Q 220,290 220,310 T 380,330 T 540,310 T 720,340"
               fill="none"
               stroke="#544030"
               strokeWidth="4"
@@ -91,7 +91,7 @@ export const KalyanDarwazaBlueprintModal: React.FC<KalyanDarwazaBlueprintModalPr
               <line
                 key={i}
                 x1={290 + i * 22}
-                y1="135"
+                y1="220"
                 x2={290 + i * 22}
                 y2="225"
                 stroke="#0096c7"
@@ -103,7 +103,7 @@ export const KalyanDarwazaBlueprintModal: React.FC<KalyanDarwazaBlueprintModalPr
             {/* Pointed Arch Gateway Portal */}
             <rect x="520" y="110" width="40" height="140" fill="#2c3e50" stroke="#e0a96d" strokeWidth="2.5" />
             <path
-              d="M 520,150 Q 540,120 560,150 L 560,210 L 520,210 Z"
+              d="M 520,220 Q 540,220 560,220 L 560,210 L 520,210 Z"
               fill="#0f172a"
               stroke="#ffd166"
               strokeWidth="2"
@@ -116,7 +116,7 @@ export const KalyanDarwazaBlueprintModal: React.FC<KalyanDarwazaBlueprintModalPr
             <text x="568" y="185" fill="#bae6fd" fontSize="9" transform="rotate(90,568,185)">WALL: 2.80m</text>
 
             {/* Trail arrow */}
-            <path d="M 120,220 L 60,250" stroke="#f59e0b" strokeWidth="2" markerEnd="url(#arrow)" />
+            <path d="M 220,220 L 60,250" stroke="#f59e0b" strokeWidth="2" markerEnd="url(#arrow)" />
             <text x="40" y="275" fill="#f59e0b" fontSize="9">TRAIL TO KALYAN VILLAGE / TORNA</text>
 
             {/* Dimension Lines */}

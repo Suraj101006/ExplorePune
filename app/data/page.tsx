@@ -416,7 +416,7 @@ export default function DataMethodologyPage() {
               <img
                 src="/images/team/suraj-dhok.jpg"
                 alt="Suraj Dhok"
-                style={{ width: 64, height: 64, borderRadius: '50%', objectFit: 'cover', objectPosition: '50% 8%', border: '2.5px solid #a7f3d0', boxShadow: '0 3px 8px rgba(4, 120, 87, 0.18)', imageRendering: '-webkit-optimize-contrast', flexShrink: 0 }}
+                style={{ width: 64, height: 64, borderRadius: '50%', objectFit: 'cover', objectPosition: '50% 8%', border: '2.5px solid #a7f3d0', boxShadow: '0 3px 8px rgba(4, 220, 87, 0.18)', imageRendering: '-webkit-optimize-contrast', flexShrink: 0 }}
               />
               <div>
                 <strong style={{ display: 'block', fontSize: 15.5, color: '#047857' }}>Suraj Dhok</strong>

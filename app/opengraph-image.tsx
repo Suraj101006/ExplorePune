@@ -110,7 +110,7 @@ export default async function Image() {
           <span style={{ color: '#fb923c', fontWeight: 700 }}>
             explorepune-guide.vercel.app
           </span>
-          <span>106 Verified Pune Landmarks</span>
+          <span>220 Verified Pune Landmarks</span>
         </div>
       </div>
     ),

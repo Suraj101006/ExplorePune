@@ -146,7 +146,7 @@ describe('Experience Data Selectors & Consistency Verification', () => {
     expect(allPeths.length).toBe(7);
   });
 
-  it('7. Historical Epochs: Resolves 4 core eras with linked places from pune_places_106.json', () => {
+  it('7. Historical Epochs: Resolves 4 core eras with linked places from pune_places_220.json', () => {
     const epochs = getHistoricalEpochs();
     expect(epochs.length).toBe(4);
 

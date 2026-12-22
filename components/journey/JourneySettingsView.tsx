@@ -209,7 +209,7 @@ export default function JourneySettingsView({
               padding: '14px 16px',
               borderRadius: 14,
               border: defaultVisibility === 'public' ? '2px solid #059669' : '1px solid var(--border)',
-              background: defaultVisibility === 'public' ? 'rgba(5, 150, 105, 0.12)' : 'var(--surface-secondary)',
+              background: defaultVisibility === 'public' ? 'rgba(5, 220, 105, 0.12)' : 'var(--surface-secondary)',
               color: 'var(--ink)',
               textAlign: 'left',
               cursor: 'pointer',

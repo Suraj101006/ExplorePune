@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const placesPath = path.join(__dirname, '..', 'data', 'pune_places_106.json');
+const placesPath = path.join(__dirname, '..', 'data', 'pune_places_220.json');
 const outputPath = path.join(__dirname, '..', 'public', 'llms-full.txt');
 
 const raw = fs.readFileSync(placesPath, 'utf8');

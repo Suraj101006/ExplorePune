@@ -105,7 +105,7 @@ export function calculateMetroFare(distanceKm: number): number {
  * Stage 7 (18 to 22 km): ₹35
  * Stage 8 (22 to 26 km): ₹40
  * Beyond 26 km: ₹45 to ₹55
- * Day Passes: ₹70 Unified Daily Pass (PMC + PCMC limits), ₹150 All-Routes Pass (Entire PMPML network including rural/PMRDA). Senior Citizens: ₹40.
+ * Day Passes: ₹70 Unified Daily Pass (PMC + PCMC limits), ₹220 All-Routes Pass (Entire PMPML network including rural/PMRDA). Senior Citizens: ₹40.
  */
 export function calculatePmpmlFare(distanceKm: number): number {
   if (distanceKm <= 2.0) return 5;
@@ -235,7 +235,7 @@ export const PUNE_COMMUTE_HUBS: CommuteHub[] = [
     popularLocalBuses: [
       'Bus 174 (Viman Nagar / Airport ↔ Pune Railway Station via Yerawada)',
       'Bus 149 (Kharadi / Viman Nagar Bypass ↔ Nigdi via Dapodi)',
-      'Bus 165 (Viman Nagar Corner ↔ Wagholi Kesnand Phata)',
+      'Bus 220 (Viman Nagar Corner ↔ Wagholi Kesnand Phata)',
       'Bus 168 (Viman Nagar ↔ Manapa PMC Bhavan)',
     ],
   },
@@ -251,7 +251,7 @@ export const PUNE_COMMUTE_HUBS: CommuteHub[] = [
     busTerminalMr: 'कल्याणी नगर पूल / नगर रस्ता',
     popularLocalBuses: [
       'Bus 174 (Kalyani Nagar ↔ Pune Railway Station)',
-      'Bus 165 (Kalyani Nagar ↔ Wagholi)',
+      'Bus 220 (Kalyani Nagar ↔ Wagholi)',
     ],
   },
   {
@@ -321,7 +321,7 @@ export const PUNE_COMMUTE_HUBS: CommuteHub[] = [
       'Bus 148 (Pune Station ↔ Pimpri PCMC via Khadki)',
       'Bus 174 (Pune Station ↔ Viman Nagar / Pune Airport)',
       'Bus 144 (Pune Station ↔ NDA Gate / Khadakwasla Dam)',
-      'Bus 165 (Pune Station ↔ Wagholi Kesnand Phata)',
+      'Bus 220 (Pune Station ↔ Wagholi Kesnand Phata)',
     ],
   },
   {
@@ -468,7 +468,7 @@ export const PUNE_COMMUTE_HUBS: CommuteHub[] = [
     busTerminalMr: 'येरवडा गुंजन चौक थांबा',
     popularLocalBuses: [
       'Bus 149 (Yerawada ↔ Hadapsar Gadital & Nigdi)',
-      'Bus 165 (Yerawada ↔ Wagholi Kesnand Phata)',
+      'Bus 220 (Yerawada ↔ Wagholi Kesnand Phata)',
       'Bus 174 (Yerawada ↔ Pune Station)',
     ],
   },
@@ -528,7 +528,7 @@ export const PMPML_OFFICIAL_CORRIDORS = [
   { busNo: '71', routeEn: 'Bus 71 (Swargate ↔ Alandi Devachi via Shivajinagar)', routeMr: 'बस ७१ (स्वारगेट ↔ आळंदी देवाची)' },
   { busNo: '144', routeEn: 'Bus 144 (Pune Station ↔ NDA Khadakwasla Dam via Swargate)', routeMr: 'बस १४४ (पुणे स्टेशन ↔ खडकवासला धरण)' },
   { busNo: '208', routeEn: 'Bus 208 (Hadapsar Gadital ↔ Katraj Bus Depot via Kondhwa)', routeMr: 'बस २०८ (हडपसर ↔ कात्रज डेपो)' },
-  { busNo: '165', routeEn: 'Bus 165 (Pune Station ↔ Wagholi Kesnand Phata)', routeMr: 'बस १६५ (पुणे स्टेशन ↔ वाघोली)' },
+  { busNo: '220', routeEn: 'Bus 220 (Pune Station ↔ Wagholi Kesnand Phata)', routeMr: 'बस २२० (पुणे स्टेशन ↔ वाघोली)' },
   { busNo: '348', routeEn: 'Bus 348 (Nigdi Pradhikaran ↔ Hinjewadi Phase 3 via Wakad)', routeMr: 'बस ३४८ (निगडी ↔ हिंजवडी फेज ३)' },
   { busNo: '9', routeEn: 'Bus 9 (Pune Station ↔ Warje Malwadi via Deccan)', routeMr: 'बस ९ (पुणे स्टेशन ↔ वारजे माळवाडी)' },
 ];
@@ -649,7 +649,7 @@ const PLACE_TRANSIT_RULES: Record<string, PlaceTransitRule> = {
     busOriginMr: 'शिवाजीनगर एसटी बस स्थानक',
     busFrequencyEn: 'Every 30 minutes from 05:30 AM',
     busFrequencyMr: 'दर ३० मिनिटांनी नियमित',
-    busFareInr: 120,
+    busFareInr: 220,
     metroAdvised: true,
     specialTransitEn: 'Metro to Shivajinagar Metro Station → Take direct Junnar ST bus from Shivajinagar ST Depot (approx 2.5 hrs). Auto from Junnar stand to Shivneri fort is 2 km.',
     specialTransitMr: 'मेट्रोने शिवाजीनगर स्थानकावर या → शिवाजीनगर एसटी डेपोतून थेट जुन्नर बस पकडा (२.५ तास). जुन्नर स्थानकावरून रिक्षाने २ किमी अंतरावर शिवनेरी किल्ला आहे.',
@@ -784,7 +784,7 @@ const PLACE_TRANSIT_RULES: Record<string, PlaceTransitRule> = {
   },
   'aga-khan-palace': {
     slug: 'aga-khan-palace',
-    directBuses: ['Bus 132', 'Bus 133', 'Bus 165', 'Bus 167'],
+    directBuses: ['Bus 132', 'Bus 133', 'Bus 220', 'Bus 167'],
     nearestStopEn: 'Aga Khan Palace Stop, Nagar Road',
     nearestStopMr: 'आगा खान पॅलेस थांबा, नगर रोड',
     busOriginEn: 'Pune Station, PMC Bhavan & Swargate',
@@ -1068,7 +1068,7 @@ const PLACE_TRANSIT_RULES: Record<string, PlaceTransitRule> = {
   },
   'tribal-museum': {
     slug: 'tribal-museum',
-    directBuses: ['Bus 132', 'Bus 133', 'Bus 165'],
+    directBuses: ['Bus 132', 'Bus 133', 'Bus 220'],
     nearestStopEn: 'Circuit House / Queens Garden Stop',
     nearestStopMr: 'सर्किट हाऊस / क्वीन्स गार्डन थांबा',
     busOriginEn: 'Pune Station & Yerawada',
@@ -1527,11 +1527,11 @@ export function getPublicTransitRoute(
     estimatedMinutes: estimatedTime,
     estimatedCostInr: estimatedCost,
     ticketInfoEn: isMetroViable
-      ? `Pune Metro fare: ₹${metroFare} (Official slabs: ₹10 - ₹35). WhatsApp QR ticket: text "Hi" to +91 94201 01990. Discounts: 30% off on weekends & students, 10% off with One Pune Card. PMPML Day Pass: ₹70 (PMC + PCMC limits) / ₹150 (all routes & rural network) for unlimited full-day travel!`
-      : `PMPML Bus fare: ₹${estimatedCost}. Conductor accepts UPI QR (PhonePe/GPay) & Cash. Tip: Get the ₹70 PMPML Day Pass (PMC + PCMC limits) or ₹150 All-Routes Pass for unlimited travel all day!`,
+      ? `Pune Metro fare: ₹${metroFare} (Official slabs: ₹10 - ₹35). WhatsApp QR ticket: text "Hi" to +91 94201 01990. Discounts: 30% off on weekends & students, 10% off with One Pune Card. PMPML Day Pass: ₹70 (PMC + PCMC limits) / ₹220 (all routes & rural network) for unlimited full-day travel!`
+      : `PMPML Bus fare: ₹${estimatedCost}. Conductor accepts UPI QR (PhonePe/GPay) & Cash. Tip: Get the ₹70 PMPML Day Pass (PMC + PCMC limits) or ₹220 All-Routes Pass for unlimited travel all day!`,
     ticketInfoMr: isMetroViable
-      ? `पुणे मेट्रो तिकीट: ₹${metroFare} (अधिकृत दर: ₹१० ते ₹३५). व्हॉट्सअॅपवर "Hi" पाठवून तिकीट घ्या: +91 94201 01990. सवलत: शनिवार-रविवार ३०% सूट, विद्यार्थ्यांना ३०% सवलत व वन पुणे कार्डवर १०% सूट. पीएमपीएमएलचा ₹७० चा दैनिक पास (मनपा + पिंपरी) किंवा ₹१५० चा ऑल-रूट पास दिवसभर अमर्याद प्रवासासाठी सर्वोत्तम आहे!`
-      : `पीएमपीएमएल बस तिकीट: ₹${estimatedCost}. कंडक्टरकडे फोनपे/गुगलपे यूपीआय किंवा रोख रक्कम स्वीकारली जाते. टीप: दिवसभर फिरण्यासाठी ₹७० चा पीएमपीएमएल डे पास (PMC + PCMC) किंवा ₹१५० चा संपूर्ण ऑल-रूट पास अत्यंत फायदेशीर आहे!`,
+      ? `पुणे मेट्रो तिकीट: ₹${metroFare} (अधिकृत दर: ₹१० ते ₹३५). व्हॉट्सअॅपवर "Hi" पाठवून तिकीट घ्या: +91 94201 01990. सवलत: शनिवार-रविवार ३०% सूट, विद्यार्थ्यांना ३०% सवलत व वन पुणे कार्डवर १०% सूट. पीएमपीएमएलचा ₹७० चा दैनिक पास (मनपा + पिंपरी) किंवा ₹२२० चा ऑल-रूट पास दिवसभर अमर्याद प्रवासासाठी सर्वोत्तम आहे!`
+      : `पीएमपीएमएल बस तिकीट: ₹${estimatedCost}. कंडक्टरकडे फोनपे/गुगलपे यूपीआय किंवा रोख रक्कम स्वीकारली जाते. टीप: दिवसभर फिरण्यासाठी ₹७० चा पीएमपीएमएल डे पास (PMC + PCMC) किंवा ₹२२० चा संपूर्ण ऑल-रूट पास अत्यंत फायदेशीर आहे!`,
     bookingOptions: {
       metroWhatsApp: 'https://wa.me/919420101990?text=Hi',
       busApp: 'Aapli PMPML (Google Play Store)',

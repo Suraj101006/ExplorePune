@@ -125,7 +125,7 @@ export default function NewBlog() {
               id="t"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              maxLength={150}
+              maxLength={220}
               placeholder="e.g. Sunrise Hike to Sinhagad Fort in the Monsoons"
             />
           </div>

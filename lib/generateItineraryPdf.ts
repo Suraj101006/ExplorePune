@@ -89,7 +89,7 @@ const C_INK_DARK: [number, number, number] = [30, 41, 59];       // #1E293B Slat
 const C_INK_MUTED: [number, number, number] = [71, 85, 105];     // #475569 Muted Slate
 const C_INK_LIGHT: [number, number, number] = [148, 163, 184];   // #94A3B8 Light Slate
 const C_LINE: [number, number, number] = [226, 217, 204];        // #E2D9CC Warm Sand Border
-const C_GREEN: [number, number, number] = [4, 120, 87];          // #047857 Emerald Verified
+const C_GREEN: [number, number, number] = [4, 220, 87];          // #047857 Emerald Verified
 const C_GREEN_BG: [number, number, number] = [240, 253, 244];    // #F0FDF4 Emerald Tint
 const C_ALERT: [number, number, number] = [185, 28, 28];         // #B91C1C Warning Red
 const C_ALERT_BG: [number, number, number] = [254, 242, 242];    // #FEF2F2 Warning Tint
@@ -877,7 +877,7 @@ export function generateItineraryPdf(
 
   y += cardH + 3.5;
 
-  const perPersonEstimate = (data.estimatedCost || 0) + (data.travelMode === 'public_transit' ? 70 : 120);
+  const perPersonEstimate = (data.estimatedCost || 0) + (data.travelMode === 'public_transit' ? 70 : 220);
   const groupEstimate = perPersonEstimate * travelersCount;
 
   const statCardsRow3 = [
@@ -1377,7 +1377,7 @@ export function generateItineraryPdf(
     doc.text(transitShort, rX + 3, factY + 27.5);
 
     const recMins = structPlace?.recommended_duration_minutes || stop.visitMinutes || 60;
-    const durationLabel = recMins >= 120 ? `${Math.round(recMins / 60)} hrs recommended` : `${recMins} mins recommended`;
+    const durationLabel = recMins >= 220 ? `${Math.round(recMins / 60)} hrs recommended` : `${recMins} mins recommended`;
     doc.text(durationLabel, rX + 40, factY + 27.5);
 
     const safetyLabel = isFort ? 'Forest sunset curfew (6PM)' : 'Sanctum etiquette applies';
@@ -1486,7 +1486,7 @@ export function generateItineraryPdf(
 
   // Compute itemized costs
   const entryTotal = data.stops.reduce((acc, s) => acc + (s.entryCost || 0), 0);
-  const transitCostPerPerson = data.travelMode === 'public_transit' ? 70 : 120;
+  const transitCostPerPerson = data.travelMode === 'public_transit' ? 70 : 220;
   const parkingTotal = data.travelMode === 'driving' ? 60 : 0;
   const foodCostMin = 220;
   const foodCostMax = 380;
@@ -1602,7 +1602,7 @@ export function generateItineraryPdf(
     {
       period: 'TRADITIONAL MAHARASHTRIAN LUNCH (12:30 - 02:00 PM)',
       places: [
-        'Summit Village Huts (Sinhagad Fort) — Chulivarchi Pithla Bhakri, Thecha, Kanda Bhaji & Matka Dahi (₹120 - ₹180)',
+        'Summit Village Huts (Sinhagad Fort) — Chulivarchi Pithla Bhakri, Thecha, Kanda Bhaji & Matka Dahi (₹220 - ₹180)',
         'Bedekar Tea Stall (Narayan Peth, Est. 1946) — World-renowned sweet-and-spicy Misal with soft white bread (₹90 - ₹140)',
         'Durvankur Dining Hall (Sadashiv Peth) — Unlimited authentic vegetarian Puneri Thali with seasonal Aamras (₹220 - ₹350)',
       ],
@@ -1611,7 +1611,7 @@ export function generateItineraryPdf(
       period: 'AFTERNOON MASTANI & EVENING SNACKS (04:30 - 06:00 PM)',
       places: [
         'Sujata Mastani (Sadashiv Peth / Bajirao Rd) — Famous thick Mango & Dryfruit Mastani ice cream drink (₹90 - ₹160)',
-        'Kayani Bakery (East Street, Camp, Est. 1955) — Authentic butter Shrewsbury Biscuits and Mawa Cake (₹150 - ₹300)',
+        'Kayani Bakery (East Street, Camp, Est. 1955) — Authentic butter Shrewsbury Biscuits and Mawa Cake (₹220 - ₹300)',
         'Chitale Bandhu Mithaiwale (Bajirao Road) — Freshly rolled crispy Bakarwadi & Mango Barfi (₹100 - ₹250)',
       ],
     },
@@ -1619,7 +1619,7 @@ export function generateItineraryPdf(
       period: 'DINNER & CULINARY WIND-DOWN (08:00 - 09:30 PM)',
       places: [
         'George Restaurant (East Street, Camp) — Traditional Persian Mughlai Biryani & caramel custard (₹250 - ₹450)',
-        'Vaishali (FC Road) — Mysore Masala Dosa, SPDP (Sev Potato Dahi Puri) & garden ambiance (₹120 - ₹220)',
+        'Vaishali (FC Road) — Mysore Masala Dosa, SPDP (Sev Potato Dahi Puri) & garden ambiance (₹220 - ₹220)',
       ],
     },
   ];

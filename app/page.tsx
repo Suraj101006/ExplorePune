@@ -9,14 +9,14 @@ const PAGE = 16;
 export const metadata: Metadata = {
   title: 'Explore Pune — Top Places to Visit, Tourist Attractions, Forts & Trip Planner',
   description:
-    'The complete Pune tourism field guide to 106+ destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
+    'The complete Pune tourism field guide to 220+ destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: 'Explore Pune — Top Places to Visit, Tourist Attractions & Heritage Guide',
     description:
-      'The complete Pune tourism field guide to 106+ destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
+      'The complete Pune tourism field guide to 220+ destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
     url: '/',
     siteName: 'Explore Pune',
     locale: 'en_IN',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Explore Pune — Top Places to Visit, Tourist Attractions & Heritage Guide',
     description:
-      'The complete Pune tourism field guide to 106+ destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
+      'The complete Pune tourism field guide to 220+ destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
     images: ['/images/pune-map-hero.jpg'],
   },
 };
@@ -123,6 +123,18 @@ export default async function HomePage({
       image_url: p.image_url,
     }));
 
+  const categoryCounts: Record<string, number> = {};
+  let verifiedCount = 0;
+  for (const p of rawPlaces) {
+    const catKey = p.category_slug || p.category;
+    if (catKey) categoryCounts[catKey] = (categoryCounts[catKey] || 0) + 1;
+    const hasFieldSource = Boolean(p.field_sources && Object.keys(p.field_sources).length > 0);
+    if (!p.needs_verification && hasFieldSource) {
+      verifiedCount += 1;
+    }
+  }
+  const needsReviewCount = Math.max(0, rawPlaces.length - verifiedCount);
+
   return (
     <main>
       <script
@@ -138,6 +150,9 @@ export default async function HomePage({
         totalPages={pages}
         totalCount={count}
         masterCount={rawPlaces.length}
+        verifiedCount={verifiedCount}
+        needsReviewCount={needsReviewCount}
+        categoryCounts={categoryCounts}
         filmStripPlaces={filmStripPlaces}
       />
     </main>

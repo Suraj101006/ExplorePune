@@ -6,7 +6,7 @@
  *
  * Architecture:
  * 1. PRIMARY: Google Maps Geocoding REST API (reverse & forward search with language support).
- * 2. FALLBACK: Comprehensive Pune spatial locality network (32+ transit hubs & 106+ landmarks).
+ * 2. FALLBACK: Comprehensive Pune spatial locality network (32+ transit hubs & 220+ landmarks).
  * 3. VISUALIZATION: Google Maps Universal Precision Embed & direct Google Maps navigation links.
  */
 

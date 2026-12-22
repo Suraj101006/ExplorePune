@@ -40,7 +40,7 @@ async function main() {
   console.log('🚀 Compiling complete Explore Pune URL list for IndexNow submission...');
   const urlSet = new Set(CORE_STATIC_ROUTES);
 
-  const placesFilePath = path.join(rootDir, 'data', 'pune_places_106.json');
+  const placesFilePath = path.join(rootDir, 'data', 'pune_places_220.json');
   if (fs.existsSync(placesFilePath)) {
     const placesData = JSON.parse(fs.readFileSync(placesFilePath, 'utf8'));
     for (const p of placesData) {

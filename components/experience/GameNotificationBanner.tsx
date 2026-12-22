@@ -90,7 +90,7 @@ export default function GameNotificationBanner({
     waypoint_added: {
       border: 'border-sky-500/50',
       badgeBg: 'bg-sky-950/80 text-sky-300 border-sky-500/40',
-      glow: 'shadow-[0_0_30px_rgba(14,165,233,0.25)]',
+      glow: 'shadow-[0_0_30px_rgba(14,220,233,0.25)]',
       iconBg: 'bg-sky-500/20 text-sky-400 border-sky-500/40',
       defaultIcon: <Navigation size={18} />,
       label: isMr ? 'मार्ग दर्शक बिंदू' : 'WAYPOINT SET',

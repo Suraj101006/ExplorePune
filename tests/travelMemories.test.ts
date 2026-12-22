@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import placesCatalog from '@/data/pune_places_106.json';
+import placesCatalog from '@/data/pune_places_220.json';
 import { ALL_PLACE_THEMES, themeSignature } from '@/lib/memories/placeThemes';
 import {
   groupVisitsByDay,
@@ -24,7 +24,7 @@ describe('My Travel Memories — Comprehensive Verification Suite', () => {
     }
   });
 
-  it('1. generates a unique theme combination for every single destination (106/106)', () => {
+  it('1. generates a unique theme combination for every single destination (220/106)', () => {
     expect(ALL_PLACE_THEMES.length).toBe(placesCatalog.length);
     const signatures = new Set(ALL_PLACE_THEMES.map(themeSignature));
     expect(signatures.size).toBe(ALL_PLACE_THEMES.length);

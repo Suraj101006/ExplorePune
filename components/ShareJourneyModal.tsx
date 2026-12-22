@@ -121,7 +121,7 @@ export default function ShareJourneyModal({
       // Title & Date
       ctx.fillStyle = '#ffffff';
       ctx.font = 'bold 50px sans-serif';
-      ctx.fillText(`${userName}'s Pune Journey`, 60, 165);
+      ctx.fillText(`${userName}'s Pune Journey`, 60, 220);
 
       ctx.fillStyle = '#a7f3d0';
       ctx.font = '28px sans-serif';
@@ -129,7 +129,7 @@ export default function ShareJourneyModal({
 
       // Landmarks cards list
       let listY = 270;
-      const cardRowW = width - 120;
+      const cardRowW = width - 220;
       topPlaces.forEach((p, idx) => {
         ctx.fillStyle = 'rgba(255, 255, 255, 0.11)';
         ctx.beginPath();
@@ -142,7 +142,7 @@ export default function ShareJourneyModal({
 
         ctx.fillStyle = '#ffffff';
         ctx.font = 'bold 26px sans-serif';
-        ctx.fillText(p.placeName || 'Pune Landmark', 135, listY + 40);
+        ctx.fillText(p.placeName || 'Pune Landmark', 220, listY + 40);
         listY += 80;
       });
 
@@ -150,7 +150,7 @@ export default function ShareJourneyModal({
       const statsY = Math.max(listY + 24, height - 210);
       ctx.fillStyle = 'rgba(255, 255, 255, 0.14)';
       ctx.beginPath();
-      ctx.roundRect(60, statsY, Math.min(540, width - 120), 66, 16);
+      ctx.roundRect(60, statsY, Math.min(540, width - 220), 66, 16);
       ctx.fill();
 
       ctx.fillStyle = '#34d399';

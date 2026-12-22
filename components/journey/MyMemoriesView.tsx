@@ -655,7 +655,7 @@ export default function MyMemoriesView({
                       height: 30,
                       padding: '0 9px',
                       borderRadius: 15,
-                      backgroundColor: vis === 'public' ? 'rgba(5, 150, 105, 0.88)' : 'rgba(15, 23, 42, 0.82)',
+                      backgroundColor: vis === 'public' ? 'rgba(5, 220, 105, 0.88)' : 'rgba(15, 23, 42, 0.82)',
                       backdropFilter: 'blur(4px)',
                       border: '1px solid rgba(255,255,255,0.22)',
                       color: '#ffffff',
@@ -1067,7 +1067,7 @@ export default function MyMemoriesView({
                   padding: '9px 10px',
                   borderRadius: 10,
                   border: uploadVisibility === 'public' ? '2px solid #059669' : '1px solid var(--border)',
-                  background: uploadVisibility === 'public' ? 'rgba(5, 150, 105, 0.12)' : 'var(--surface-secondary)',
+                  background: uploadVisibility === 'public' ? 'rgba(5, 220, 105, 0.12)' : 'var(--surface-secondary)',
                   color: uploadVisibility === 'public' ? '#059669' : 'var(--ink)',
                   fontSize: 12.5,
                   fontWeight: 700,
@@ -1174,7 +1174,7 @@ export default function MyMemoriesView({
                 }}
                 style={{
                   border: '1px solid rgba(255, 255, 255, 0.25)',
-                  background: resolveVisibility(activeLightboxItem) === 'public' ? 'rgba(5, 150, 105, 0.7)' : 'rgba(255, 255, 255, 0.1)',
+                  background: resolveVisibility(activeLightboxItem) === 'public' ? 'rgba(5, 220, 105, 0.7)' : 'rgba(255, 255, 255, 0.1)',
                   padding: '6px 12px',
                   borderRadius: 10,
                   color: '#ffffff',

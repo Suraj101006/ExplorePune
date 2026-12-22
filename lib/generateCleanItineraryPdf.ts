@@ -306,7 +306,7 @@ async function generateQrDataUrl(url: string): Promise<string | null> {
 // ============================================================================
 // BROWSER HIGH-DPI TRAVEL-MAGAZINE CANVAS RENDERER (BOTH ENGLISH & MARATHI)
 // ============================================================================
-const PW = 1240; // A4 @ 150 DPI
+const PW = 1240; // A4 @ 220 DPI
 const PH = 1754;
 const M = 68;
 const CW = PW - M * 2;
@@ -566,7 +566,7 @@ async function buildMagazineCanvasPdf(
 
     // Sunset orange & gold editorial accent rule
     ctx.fillStyle = PALETTE.orange;
-    ctx.fillRect(M, 890, 120, 8);
+    ctx.fillRect(M, 890, 220, 8);
     ctx.fillStyle = PALETTE.gold;
     ctx.fillRect(M + 132, 890, 44, 8);
 
@@ -821,8 +821,8 @@ async function buildMagazineCanvasPdf(
             const dx = pts[j].x - pts[i].x;
             const dy = pts[j].y - pts[i].y;
             const d = Math.hypot(dx, dy) || 1;
-            if (d < 120) {
-              const push = (120 - d) * 0.35;
+            if (d < 220) {
+              const push = (220 - d) * 0.35;
               pts[i].x = Math.max(mapX + 60, Math.min(mapX + mapW - 60, pts[i].x - (dx / d) * push));
               pts[i].y = Math.max(mapY + 46, Math.min(mapY + mapPlotH - 46, pts[i].y - (dy / d) * push));
               pts[j].x = Math.max(mapX + 60, Math.min(mapX + mapW - 60, pts[j].x + (dx / d) * push));
@@ -944,7 +944,7 @@ async function buildMagazineCanvasPdf(
         `${s.categoryLabel}  •  ${s.feeText}  •  ${s.transitText}`,
         M + 74,
         ry + 58,
-        CW - 120,
+        CW - 220,
         20,
         1
       );
@@ -1167,7 +1167,7 @@ async function buildMagazineCanvasPdf(
 
       ctx.fillStyle = PALETTE.muted;
       ctx.font = `500 18px ${FONT_STACK}`;
-      drawWrapped(ctx, item.body, bx + 22, by + 106, cw - 44, 25, 3);
+      drawWrapped(ctx, item.body, bx + 22, by + 220, cw - 44, 25, 3);
     });
 
     y += 456;
@@ -1345,7 +1345,7 @@ async function buildMagazineCanvasPdf(
 
       ctx.fillStyle = '#FFFFFF';
       ctx.font = `800 44px ${FONT_STACK}`;
-      ctx.fillText(fs.v, fx + 24, fy + 120);
+      ctx.fillText(fs.v, fx + 24, fy + 220);
     });
 
     // QR Code Card

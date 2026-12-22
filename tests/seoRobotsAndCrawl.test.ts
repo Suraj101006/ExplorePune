@@ -85,7 +85,7 @@ describe('SEO Robots.txt & Crawl Optimization', () => {
 });
 
 describe('IndexNow Instant Crawl & Indexing Pipeline', () => {
-  it('covers all 106+ structured destination places in the indexing submission catalog', async () => {
+  it('covers all 220+ structured destination places in the indexing submission catalog', async () => {
     // Mock global fetch so external IndexNow API is not called during unit test
     const mockFetch = vi.fn().mockResolvedValue({
       status: 200,

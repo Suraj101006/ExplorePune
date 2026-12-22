@@ -1,6 +1,6 @@
 /**
  * Pune Through Time — Experience Platform Data Selectors
- * Grounded in data/pune_places_106.json and verified historical records.
+ * Grounded in data/pune_places_220.json and verified historical records.
  *
  * Rules:
  * - 15 total cataloged forts, 7 featured high-altitude forts
@@ -11,7 +11,7 @@
  * - getTodaysPeth() for day-of-week historic Pune Peth
  */
 
-import placesData from '@/data/pune_places_106.json';
+import placesData from '@/data/pune_places_220.json';
 import {
   ExperiencePlace,
   ITINERARY_TEMPLATES,

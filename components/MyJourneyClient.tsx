@@ -815,7 +815,7 @@ export default function MyJourneyClient() {
                           textDecoration: 'none',
                         }}
                       >
-                        {isMr ? 'ठिकाणे पहा (१०६)' : 'Browse 106 Destinations'}
+                        {isMr ? 'ठिकाणे पहा (२२०)' : 'Browse 220 Destinations'}
                       </Link>
                     </div>
                   </section>
@@ -1081,7 +1081,7 @@ export default function MyJourneyClient() {
                           key={place.id}
                           style={{
                             background: 'var(--card)',
-                            border: isVisited ? '1px solid rgba(4, 120, 87, 0.45)' : '1px solid var(--border)',
+                            border: isVisited ? '1px solid rgba(4, 220, 87, 0.45)' : '1px solid var(--border)',
                             borderRadius: 16,
                             overflow: 'hidden',
                             display: 'flex',
@@ -1184,7 +1184,7 @@ export default function MyJourneyClient() {
                                   style={{
                                     padding: '3px 8px',
                                     borderRadius: 6,
-                                    background: isFree ? 'rgba(4, 120, 87, 0.12)' : 'var(--surface-secondary)',
+                                    background: isFree ? 'rgba(4, 220, 87, 0.12)' : 'var(--surface-secondary)',
                                     color: isFree ? '#047857' : 'var(--ink)',
                                   }}
                                 >

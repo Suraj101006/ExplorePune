@@ -261,14 +261,14 @@ export default function TodayHeroAnimation({
           <div style={{ flex: '1 1 120px', minWidth: 100, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <svg width="100%" height="28" viewBox="0 0 160 28" preserveAspectRatio="none" style={{ overflow: 'visible' }}>
               <path
-                d="M 10 14 Q 80 4 150 14"
+                d="M 10 14 Q 80 4 220 14"
                 fill="none"
                 stroke="rgba(255,255,255,0.2)"
                 strokeWidth="3"
                 strokeDasharray="4 4"
               />
               <path
-                d="M 10 14 Q 80 4 150 14"
+                d="M 10 14 Q 80 4 220 14"
                 fill="none"
                 stroke="#34d399"
                 strokeWidth="4"

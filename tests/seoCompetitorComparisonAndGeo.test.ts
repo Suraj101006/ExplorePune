@@ -26,13 +26,13 @@ describe('Comprehensive SEO, GEO & Competitor Benchmark Verification', () => {
 
       expect(data.type).toBe('FeatureCollection');
       expect(data.features).toBeDefined();
-      expect(data.features.length).toBe(106);
+      expect(data.features.length).toBe(218);
 
       // Verify Bounding Box matches Pune Region
       expect(data.bbox).toBeDefined();
       expect(data.bbox[0]).toBeGreaterThanOrEqual(73.0); // min lng
-      expect(data.bbox[1]).toBeGreaterThanOrEqual(18.0); // min lat
-      expect(data.bbox[2]).toBeLessThanOrEqual(75.0);    // max lng
+      expect(data.bbox[1]).toBeGreaterThanOrEqual(17.9); // min lat (incl. Indapur/Nira Narsingpur)
+      expect(data.bbox[2]).toBeLessThanOrEqual(75.2);    // max lng
       expect(data.bbox[3]).toBeLessThanOrEqual(20.0);    // max lat
 
       // Verify coordinate order [lng, lat]

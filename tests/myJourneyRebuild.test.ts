@@ -196,7 +196,7 @@ describe('My Journey Rebuild: Full-Stack Platform Test Suite', () => {
   });
 
   describe('5. Destination Templates & Music Grounding', () => {
-    it('verifies all 106 structured places map to valid reel templates', () => {
+    it('verifies all 220 structured places map to valid reel templates', () => {
       expect(ALL_STRUCTURED_PLACES.length).toBeGreaterThanOrEqual(100);
 
       // Spot-check iconic destinations

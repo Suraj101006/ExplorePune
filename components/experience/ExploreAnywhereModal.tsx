@@ -185,7 +185,7 @@ export default function ExploreAnywhereModal({
           {/* Quick Filter Categories */}
           <div className="flex items-center gap-1.5 overflow-x-auto py-0.5 custom-scrollbar scrollbar-none text-xs font-mono">
             {[
-              { id: 'all', labelEn: 'All (106)', labelMr: 'सर्व (१०६)' },
+              { id: 'all', labelEn: 'All (220)', labelMr: 'सर्व (२२०)' },
               { id: 'forts', labelEn: 'Forts', labelMr: 'किल्ले' },
               { id: 'temples', labelEn: 'Temples', labelMr: 'मंदिरे' },
               { id: 'heritage', labelEn: 'Heritage', labelMr: 'वारसा' },

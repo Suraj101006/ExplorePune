@@ -72,3 +72,5 @@ video-production/audio/*.mp3
 video-production/scenes/concat-list.txt
 
 !.env.example
+
+explore-pune-chatbot-deployable.zip

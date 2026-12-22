@@ -1417,8 +1417,8 @@ export function getPlaceVisitorGuidelines(place: {
   const basePrice = place.place_prices?.[0]?.amount || (isFree ? 0 : 25);
 
   const durationMins = place.recommended_duration_minutes || 60;
-  const durationTextEn = durationMins >= 120 ? `${Math.round(durationMins / 60)} to ${Math.round(durationMins / 60) + 1} hours` : `${durationMins} minutes`;
-  const durationTextMr = durationMins >= 120 ? `${Math.round(durationMins / 60)} ते ${Math.round(durationMins / 60) + 1} तास` : `${durationMins} मिनिटे`;
+  const durationTextEn = durationMins >= 220 ? `${Math.round(durationMins / 60)} to ${Math.round(durationMins / 60) + 1} hours` : `${durationMins} minutes`;
+  const durationTextMr = durationMins >= 220 ? `${Math.round(durationMins / 60)} ते ${Math.round(durationMins / 60) + 1} तास` : `${durationMins} मिनिटे`;
 
   // 1. Resolve authentic food recommendations specifically for this landmark
   let culinaryEn: string[] = [];

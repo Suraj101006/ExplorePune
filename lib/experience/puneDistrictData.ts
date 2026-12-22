@@ -954,7 +954,7 @@ export const STORY_TRAILS: StoryTrail[] = [
         longitude: 73.9667,
         elevationMeters: 1398,
         significanceEn: 'Birthplace of Chhatrapati Sambhaji Maharaj (1657 CE) and site of the historic 1665 Treaty of Purandar.',
-        significanceMr: 'छत्रपती संभाजी महाराज यांचे जन्मस्थान (१६५७) आणि ऐतिहासिक पुरंदरचा तह स्थळ.',
+        significanceMr: 'छत्रपती संभाजी महाराज यांचे जन्मस्थान (२२०७) आणि ऐतिहासिक पुरंदरचा तह स्थळ.',
       },
     ],
   },

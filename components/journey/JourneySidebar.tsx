@@ -70,7 +70,7 @@ export default function JourneySidebar({
     },
     {
       key: 'places',
-      label: 'My Places (106)',
+      label: 'My Places (220)',
       labelMr: 'माझी ठिकाणे',
       icon: MapPin,
       badge: stats.visitedPlaces,

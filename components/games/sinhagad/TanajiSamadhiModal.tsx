@@ -68,7 +68,7 @@ export const TanajiSamadhiModal: React.FC<TanajiSamadhiModalProps> = ({
 
             {/* Vertical Basalt Cliff Face (Donagiricha Kada) */}
             <path
-              d="M 120,40 L 160,110 L 150,190 L 180,270 L 170,350 L 30,350 L 30,40 Z"
+              d="M 220,40 L 160,110 L 220,190 L 180,270 L 170,350 L 30,350 L 30,40 Z"
               fill="#261b17"
               stroke="#7f1d1d"
               strokeWidth="2.5"
@@ -78,16 +78,16 @@ export const TanajiSamadhiModal: React.FC<TanajiSamadhiModalProps> = ({
             </text>
 
             {/* Night Escalade Rope Ladder */}
-            <line x1="165" y1="110" x2="175" y2="350" stroke="#fbbf24" strokeWidth="2" strokeDasharray="5 3" />
+            <line x1="220" y1="110" x2="175" y2="350" stroke="#fbbf24" strokeWidth="2" strokeDasharray="5 3" />
             <text x="185" y="260" fill="#fde047" fontSize="9">NIGHT ESCALADE (1670)</text>
             <text x="185" y="275" fill="#fca5a5" fontSize="8">Ghorpad Yashwanti & Rope Ladders</text>
 
             {/* Bastion at Cliff Crest */}
-            <rect x="150" y="90" width="90" height="30" fill="#3f2e27" stroke="#ea580c" strokeWidth="2" />
+            <rect x="220" y="90" width="90" height="30" fill="#3f2e27" stroke="#ea580c" strokeWidth="2" />
             <text x="160" y="110" fill="#fed7aa" fontSize="9" fontWeight="bold">KADA BASTION</text>
 
             {/* Plateau Tableland */}
-            <line x1="240" y1="120" x2="720" y2="120" stroke="#78716c" strokeWidth="2" />
+            <line x1="240" y1="220" x2="720" y2="220" stroke="#78716c" strokeWidth="2" />
             <text x="260" y="105" fill="#a8a29e" fontSize="9">PLATEAU INTERIOR TRAIL</text>
 
             {/* Tanaji Malusare Memorial Plinth */}
@@ -110,8 +110,8 @@ export const TanajiSamadhiModal: React.FC<TanajiSamadhiModalProps> = ({
             </text>
 
             {/* Dimension Lines */}
-            <line x1="420" y1="135" x2="580" y2="135" stroke="#f59e0b" strokeWidth="1.5" />
-            <text x="470" y="150" fill="#f59e0b" fontSize="10" fontWeight="bold">6.40m PLINTH</text>
+            <line x1="420" y1="220" x2="580" y2="220" stroke="#f59e0b" strokeWidth="1.5" />
+            <text x="470" y="220" fill="#f59e0b" fontSize="10" fontWeight="bold">6.40m PLINTH</text>
           </svg>
         </div>
 

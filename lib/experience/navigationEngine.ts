@@ -313,7 +313,7 @@ export async function fetchMultiStopRoute({
 export function checkArrivalThreshold(
   userCoords: { latitude: number; longitude: number } | null | undefined,
   targetCoords: { latitude: number; longitude: number } | null | undefined,
-  thresholdMeters: number = 150
+  thresholdMeters: number = 220
 ): { hasArrived: boolean; distanceMeters: number } {
   if (!userCoords || !targetCoords) {
     return { hasArrived: false, distanceMeters: Infinity };

@@ -1,6 +1,6 @@
 /**
  * Verified slug-to-alias dictionary for Explore Pune chatbot retrieval.
- * Maps exact slugs from `data/pune_places_106.json` to common English misspellings,
+ * Maps exact slugs from `data/pune_places_220.json` to common English misspellings,
  * Marathi Devanagari names, Hindi spellings, and Romanized Hinglish transliterations.
  */
 

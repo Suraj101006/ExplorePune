@@ -366,8 +366,8 @@ export const ACHIEVEMENT_DEFINITIONS: AchievementDefinition[] = [
       symbol: 'crown',
     },
     actionLink: '/destinations',
-    actionTextEn: 'View All 106+ Places',
-    actionTextMr: 'सर्व १०६+ ठिकाणे पहा',
+    actionTextEn: 'View All 220+ Places',
+    actionTextMr: 'सर्व २२०+ ठिकाणे पहा',
     shareCaption: (name, count) =>
       `👑 Hail the Ultimate Punekar! I have visited 50 magnificent destinations on Explore Pune. Unlocked the rarest travel medal: https://explorepune-guide.vercel.app/milestones #ExplorePune #UltimatePunekar`,
     evaluate: (ctx) => ({
@@ -613,7 +613,7 @@ export const ACHIEVEMENT_DEFINITIONS: AchievementDefinition[] = [
     medalDesign: {
       metal: 'gold',
       accentColor: '#059669',
-      glowColor: 'rgba(5, 150, 105, 0.45)',
+      glowColor: 'rgba(5, 220, 105, 0.45)',
       ribbonColor: '#047857',
       symbol: 'mountain',
     },
@@ -677,7 +677,7 @@ export const ACHIEVEMENT_DEFINITIONS: AchievementDefinition[] = [
     medalDesign: {
       metal: 'silver',
       accentColor: '#0ea5e9',
-      glowColor: 'rgba(14, 165, 233, 0.4)',
+      glowColor: 'rgba(14, 220, 233, 0.4)',
       ribbonColor: '#0284c7',
       symbol: 'calendar',
     },

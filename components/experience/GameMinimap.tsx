@@ -274,7 +274,7 @@ function GameMinimap({
           <div
             className={`w-0 h-0 border-l-[6px] border-l-transparent border-r-[6px] border-r-transparent border-b-[14px] -translate-y-1 ${
               isRealGpsActive
-                ? 'border-b-sky-400 drop-shadow-[0_0_8px_rgba(14,165,233,0.95)]'
+                ? 'border-b-sky-400 drop-shadow-[0_0_8px_rgba(14,220,233,0.95)]'
                 : 'border-b-emerald-400 drop-shadow-[0_0_6px_rgba(16,185,129,0.9)]'
             }`}
           />

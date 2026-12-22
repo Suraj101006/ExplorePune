@@ -18,7 +18,7 @@ describe('GTA-Inspired Open-World 3D Map & Navigation System', () => {
     resetExplorationProfile();
   });
 
-  it('validates all 7 GTA Discovery Missions have verified stops in the 106 destination database', () => {
+  it('validates all 7 GTA Discovery Missions have verified stops in the 220 destination database', () => {
     expect(DISCOVERY_MISSIONS.length).toBe(7);
 
     const requiredMissionIds = [
@@ -270,9 +270,9 @@ describe('GTA-Inspired Open-World 3D Map & Navigation System', () => {
       expect(f.geometry.type).toBe('Point');
     });
 
-    // 5. All 106 destinations coordinates sanity check
+    // 5. All 220 destinations coordinates sanity check
     const allPlaces = getAllPlaces();
-    expect(allPlaces.length).toBe(106);
+    expect(allPlaces.length).toBe(218);
     allPlaces.forEach((p) => {
       expect(p.latitude, `Place ${p.slug} latitude`).toBeGreaterThan(17.9);
       expect(p.latitude, `Place ${p.slug} latitude`).toBeLessThan(19.4);

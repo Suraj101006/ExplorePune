@@ -5,8 +5,8 @@ import { getCachedPlacesData } from '@/lib/serverPlaces';
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: NextRequest) {
-  // Rate limit: 120 queries per minute per IP to prevent scraper exhaustion
-  if (isLimited(req, 'places-list', 120, 60_000)) {
+  // Rate limit: 220 queries per minute per IP to prevent scraper exhaustion
+  if (isLimited(req, 'places-list', 220, 60_000)) {
     return NextResponse.json(
       { error: 'Too many requests. Please try again later.' },
       { status: 429, headers: { 'Retry-After': '60' } }

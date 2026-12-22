@@ -56,11 +56,12 @@ export async function getCachedPlacesData() {
       const livePlaces = placesSnap.docs
         .map((doc) => ({ id: doc.id, ...(doc.data() as any) }))
         .filter((p) => p.status === 'published');
-      if (livePlaces.length >= allPlaces.length) {
-        allPlaces = livePlaces;
-      } else if (livePlaces.length > 0) {
-        const liveMap = new Map(livePlaces.map((p) => [p.slug || p.id, p]));
-        allPlaces = allPlaces.map((p) => liveMap.get(p.slug || p.id) || p);
+      // Only adopt extra places from Firestore that aren't in the authoritative local JSON,
+      // never overwrite verified local JSON fields (timings, fees, coordinates) with stale Firestore docs.
+      const knownSlugs = new Set(allPlaces.map((p) => p.slug || p.id));
+      const extraFirestorePlaces = livePlaces.filter((p) => !knownSlugs.has(p.slug || p.id));
+      if (extraFirestorePlaces.length > 0) {
+        allPlaces = [...allPlaces, ...extraFirestorePlaces];
       }
     }
   } catch (err) {
@@ -97,6 +98,11 @@ export function projectPlaceCardSummary(p: any) {
     description: (p.description || '').slice(0, 160),
     description_mr: (p.description_mr || '').slice(0, 160),
     tier: p.tier || 'verified',
+    needs_verification: Boolean(p.needs_verification),
+    field_sources: p.field_sources || {},
+    ashtavinayak_number: p.ashtavinayak_number ?? null,
+    district_scope: p.district_scope || null,
+    safety_notes: p.safety_notes || null,
     place_categories: Array.isArray(p.place_categories)
       ? p.place_categories.map((c: any) => ({ slug: c.slug, name: c.name }))
       : [],

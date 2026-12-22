@@ -1647,7 +1647,7 @@ export default function PlannerPage() {
                       display: 'inline-flex',
                       alignItems: 'center',
                       gap: 6,
-                      boxShadow: '0 2px 8px rgba(4, 120, 87, 0.2)',
+                      boxShadow: '0 2px 8px rgba(4, 220, 87, 0.2)',
                       cursor: 'pointer',
                     }}
                   >
@@ -1669,7 +1669,7 @@ export default function PlannerPage() {
                       fontSize: 14,
                       fontWeight: 800,
                       borderRadius: 999,
-                      boxShadow: '0 4px 14px rgba(4, 120, 87, 0.25)',
+                      boxShadow: '0 4px 14px rgba(4, 220, 87, 0.25)',
                     }}
                   >
                     {currStop.isVisited
@@ -2444,7 +2444,7 @@ export default function PlannerPage() {
                       fontSize: 13,
                       fontWeight: 800,
                       borderRadius: 999,
-                      boxShadow: '0 2px 8px rgba(4, 120, 87, 0.25)',
+                      boxShadow: '0 2px 8px rgba(4, 220, 87, 0.25)',
                     }}
                   >
                     {isMr ? 'थेट सहल सुरू करा' : 'Start Journey →'}
@@ -2728,7 +2728,7 @@ export default function PlannerPage() {
                     border: '1.5px solid var(--border)',
                     borderRadius: 12,
                     padding: '16px 20px',
-                    boxShadow: '0 4px 14px rgba(4, 120, 87, 0.08)',
+                    boxShadow: '0 4px 14px rgba(4, 220, 87, 0.08)',
                   }}
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
@@ -2873,7 +2873,7 @@ export default function PlannerPage() {
                             fontWeight: 800,
                             fontSize: 13,
                             flexShrink: 0,
-                            boxShadow: '0 2px 6px rgba(4, 120, 87, 0.25)',
+                            boxShadow: '0 2px 6px rgba(4, 220, 87, 0.25)',
                           }}
                         >
                           {i + 1}
@@ -2994,9 +2994,9 @@ export default function PlannerPage() {
                             style={{
                               marginTop: 10,
                               padding: '8px 12px',
-                              background: 'rgba(5, 150, 105, 0.05)',
+                              background: 'rgba(5, 220, 105, 0.05)',
                               borderRadius: 8,
-                              border: '1px solid rgba(5, 150, 105, 0.2)',
+                              border: '1px solid rgba(5, 220, 105, 0.2)',
                               fontSize: 12,
                               color: 'var(--ink)',
                               display: 'flex',

@@ -1,6 +1,6 @@
 import fs from 'fs';
 
-const p106 = JSON.parse(fs.readFileSync('./data/pune_places_106.json', 'utf8'));
+const p106 = JSON.parse(fs.readFileSync('./data/pune_places_220.json', 'utf8'));
 
 console.log(`Total places: ${p106.length}\n`);
 console.log('Idx | ID | Name | Cat | Lat, Lng | Fee | Verified Sources');

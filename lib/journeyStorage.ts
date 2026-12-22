@@ -78,7 +78,7 @@ export interface JourneyMilestone {
   target: number;
 }
 
-export const TOTAL_PUNE_PLACES_COUNT = 106;
+export const TOTAL_PUNE_PLACES_COUNT = 218;
 
 export interface JourneyActivity {
   id: string;
@@ -704,7 +704,7 @@ export const SEED_JOURNEYS: DayJourney[] = [
         longitude: 73.9015,
         arrivalTime: '10:15 AM',
         departureTime: '12:30 PM',
-        visitDurationMinutes: 135,
+        visitDurationMinutes: 220,
         isVisited: true,
         visitedAt: '2026-10-14T12:20:00Z',
         note: 'Saw the Gandhi memorial samadhis and serene Italian arches.',
@@ -772,7 +772,7 @@ export const SEED_JOURNEYS: DayJourney[] = [
         longitude: 73.8475,
         arrivalTime: '06:45 AM',
         departureTime: '08:45 AM',
-        visitDurationMinutes: 120,
+        visitDurationMinutes: 220,
         isVisited: true,
         visitedAt: '2026-09-28T08:40:00Z',
         note: 'Breathtaking sunrise over Pune city skyline.',

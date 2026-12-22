@@ -344,7 +344,7 @@ function getLandmarkTimelineMilestones(slug: string): TimelineMilestone[] {
     return [
       {
         year: '1650s CE',
-        yearMr: '१६५० चे दशक',
+        yearMr: '२२०० चे दशक',
         era: 'Maratha Swarajya',
         eraMr: 'मराठा स्वराज्य',
         title: 'Strategic fortification of the Sahyadri peak',
@@ -691,7 +691,7 @@ export default function PlaceDetailClient({
         const prox = getProximityToPlace(result.location.lat, result.location.lng, place.latitude, place.longitude);
         setProximity(prox);
 
-        const isCoarse = acc > 150;
+        const isCoarse = acc > 220;
         setOriginNotice(
           isMr
             ? isCoarse
@@ -1006,7 +1006,7 @@ export default function PlaceDetailClient({
                 fontSize: '12.5px',
                 fontWeight: 800,
                 borderRadius: 'var(--radius-sm)',
-                boxShadow: '0 2px 8px rgba(4, 120, 87, 0.25)',
+                boxShadow: '0 2px 8px rgba(4, 220, 87, 0.25)',
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: 6,
@@ -1708,7 +1708,7 @@ export default function PlaceDetailClient({
                   fontSize: '13.5px',
                   fontWeight: 800,
                   borderRadius: 10,
-                  boxShadow: '0 4px 14px rgba(4, 120, 87, 0.25)',
+                  boxShadow: '0 4px 14px rgba(4, 220, 87, 0.25)',
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: 8,
@@ -2471,8 +2471,8 @@ export default function PlaceDetailClient({
               >
                 💡{' '}
                 {isMr
-                  ? 'टीप: पीएमपीएमएलचा ₹७० चा दैनिक पास (PMC + PCMC) किंवा ₹१५० चा ऑल-रूट पास दिवसभर अमर्याद प्रवासासाठी मिळतो.'
-                  : 'Tip: PMPML Day Pass is ₹70 for PMC+PCMC limits, or ₹150 for all routes (rural/PMRDA network).'}
+                  ? 'टीप: पीएमपीएमएलचा ₹७० चा दैनिक पास (PMC + PCMC) किंवा ₹२२० चा ऑल-रूट पास दिवसभर अमर्याद प्रवासासाठी मिळतो.'
+                  : 'Tip: PMPML Day Pass is ₹70 for PMC+PCMC limits, or ₹220 for all routes (rural/PMRDA network).'}
               </div>
             </div>
           </div>
@@ -2999,7 +2999,7 @@ export default function PlaceDetailClient({
                   color: 'var(--clay)',
                 }}
               >
-                <span>{isMr ? 'सर्व १०६ ठिकाणे पहा' : 'View all 106 places'}</span>
+                <span>{isMr ? 'सर्व २२० ठिकाणे पहा' : 'View all 220 places'}</span>
                 <span aria-hidden="true">&rarr;</span>
               </Link>
             </div>

@@ -17,8 +17,8 @@ import {
 describe('Experience Pune — Platform Comprehensive Verification Suite', () => {
   const rootDir = path.resolve(__dirname, '..');
 
-  it('1. All 106 destinations exist in the catalog with valid properties and non-empty images', () => {
-    expect(ALL_106_PLACES.length).toBe(106);
+  it('1. All 220 destinations exist in the catalog with valid properties and non-empty images', () => {
+    expect(ALL_106_PLACES.length).toBe(218);
 
     ALL_106_PLACES.forEach((place) => {
       expect(place.id).toBeDefined();
@@ -26,7 +26,7 @@ describe('Experience Pune — Platform Comprehensive Verification Suite', () => 
       expect(place.name.length).toBeGreaterThan(0);
       expect(place.category_slug).toBeDefined();
       expect(place.category).toBeDefined();
-      expect(place.latitude).toBeGreaterThan(18.0);
+      expect(place.latitude).toBeGreaterThan(17.9);
       expect(place.longitude).toBeGreaterThan(73.0);
 
       // Verify authentic image path
@@ -53,10 +53,10 @@ describe('Experience Pune — Platform Comprehensive Verification Suite', () => 
 
     // Check specific critical categories
     expect(categoryCounts['heritage-history']).toBeGreaterThanOrEqual(15);
-    expect(categoryCounts['forts-adventure']).toBe(15);
-    expect(categoryCounts['spiritual-experiences']).toBe(27);
-    expect(categoryCounts['food-culinary']).toBe(6);
-    expect(categoryCounts['nature-outdoors']).toBe(20);
+    expect(categoryCounts['forts-adventure']).toBe(22);
+    expect(categoryCounts['spiritual-experiences']).toBe(53);
+    expect(categoryCounts['food-culinary']).toBe(27);
+    expect(categoryCounts['nature-outdoors']).toBe(58);
     expect(categoryCounts['hidden-gems']).toBe(6);
   });
 
@@ -89,7 +89,7 @@ describe('Experience Pune — Platform Comprehensive Verification Suite', () => 
       expect(fort.safetyAdvisory.length).toBeGreaterThan(20);
       expect(fort.highlights.length).toBeGreaterThanOrEqual(3);
 
-      // Verify place exists in 106 places
+      // Verify place exists in 220 places
       const p = ALL_106_PLACES.find((x) => x.slug === fort.slug);
       expect(p).toBeDefined();
     });

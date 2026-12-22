@@ -67,7 +67,7 @@ export const DaruKotharBlueprintModal: React.FC<DaruKotharBlueprintModalProps> =
               <rect width="460" height="260" fill="url(#gridPattern)" />
 
               {/* Outer Basalt Wall (8.50m x 3.77m = 340px x 150.8px) */}
-              <rect x="60" y="55" width="340" height="150" fill="#334155" stroke="#64748b" strokeWidth="3" rx="2" />
+              <rect x="60" y="55" width="340" height="220" fill="#334155" stroke="#64748b" strokeWidth="3" rx="2" />
 
               {/* Inner Chamber (6.90m x 2.17m = 276px x 86.8px, Wall thickness = 32px ~ 0.80m) */}
               <rect x="92" y="87" width="276" height="86" fill="#0f172a" stroke="#475569" strokeWidth="1.5" />
@@ -94,7 +94,7 @@ export const DaruKotharBlueprintModal: React.FC<DaruKotharBlueprintModalProps> =
 
               {/* Width 3.77 m */}
               <line x1="420" y1="55" x2="420" y2="205" stroke="#f59e0b" strokeWidth="1.5" />
-              <text x="425" y="135" fill="#fbbf24" fontSize="11" fontFamily="monospace" fontWeight="bold" transform="rotate(90, 425, 135)">3.77 m (Width)</text>
+              <text x="425" y="220" fill="#fbbf24" fontSize="11" fontFamily="monospace" fontWeight="bold" transform="rotate(90, 425, 220)">3.77 m (Width)</text>
 
               {/* Wall Thickness 0.80 m */}
               <text x="96" y="78" fill="#cbd5e1" fontSize="9" fontFamily="monospace">Wall: 0.80 m Basalt</text>

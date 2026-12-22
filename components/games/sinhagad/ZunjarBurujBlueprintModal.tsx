@@ -50,7 +50,7 @@ export const ZunjarBurujBlueprintModal: React.FC<ZunjarBurujBlueprintModalProps>
             <span className="flex items-center gap-1 text-orange-400">
               <Compass className="w-4 h-4" /> ORIENTATION: EAST (95° AZIMUTH)
             </span>
-            <span>SCALE: 1:150</span>
+            <span>SCALE: 1:220</span>
             <span>ELEVATION: 1,280 m MSL</span>
           </div>
 
@@ -72,7 +72,7 @@ export const ZunjarBurujBlueprintModal: React.FC<ZunjarBurujBlueprintModalProps>
 
             {/* Razor Ridge Bottleneck Approach */}
             <path
-              d="M 40,110 L 220,135 L 420,140 L 520,120 L 640,150 L 680,180 L 640,210 L 520,240 L 420,220 L 220,225 L 40,250 Z"
+              d="M 40,110 L 220,220 L 420,140 L 520,220 L 640,220 L 680,180 L 640,210 L 520,240 L 420,220 L 220,225 L 40,250 Z"
               fill="#1b2a3a"
               stroke="#0284c7"
               strokeWidth="2.5"
@@ -83,7 +83,7 @@ export const ZunjarBurujBlueprintModal: React.FC<ZunjarBurujBlueprintModalProps>
               <line
                 key={i}
                 x1={100 + i * 70}
-                y1={120 + i * 4}
+                y1={220 + i * 4}
                 x2={100 + i * 70}
                 y2={240 - i * 4}
                 stroke="#38bdf8"
@@ -95,7 +95,7 @@ export const ZunjarBurujBlueprintModal: React.FC<ZunjarBurujBlueprintModalProps>
 
             {/* Terminal Prow Bastion (Dressed Basalt) */}
             <path
-              d="M 520,120 L 640,145 L 680,180 L 640,215 L 520,240 Z"
+              d="M 520,220 L 640,145 L 680,180 L 640,215 L 520,240 Z"
               fill="#334155"
               stroke="#ea580c"
               strokeWidth="3"
@@ -110,8 +110,8 @@ export const ZunjarBurujBlueprintModal: React.FC<ZunjarBurujBlueprintModalProps>
             <text x="690" y="175" fill="#fde047" fontSize="8">3 Cannon Embrasures</text>
 
             {/* Saffron Flag at Apex */}
-            <line x1="680" y1="180" x2="680" y2="120" stroke="#f97316" strokeWidth="2" />
-            <polygon points="680,120 715,132 680,144" fill="#ea580c" stroke="#f97316" strokeWidth="1" />
+            <line x1="680" y1="180" x2="680" y2="220" stroke="#f97316" strokeWidth="2" />
+            <polygon points="680,220 715,132 680,144" fill="#ea580c" stroke="#f97316" strokeWidth="1" />
             <text x="685" y="115" fill="#fb923c" fontSize="9" fontWeight="bold">BHAGWA JHENDA</text>
 
             {/* Total Length Dimension */}

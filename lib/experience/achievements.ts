@@ -55,7 +55,7 @@ export const MASTER_ACHIEVEMENTS: ExplorationAchievement[] = [
     descriptionEn: 'Inspected your first historic mountain fortress of the Sahyadri.',
     descriptionMr: 'सह्याद्रीतील तुमच्या पहिल्या ऐतिहासिक किल्ल्याचे अन्वेषण केले.',
     icon: '⛰️',
-    xp: 150,
+    xp: 220,
   },
   {
     id: 'first_heritage',
@@ -65,7 +65,7 @@ export const MASTER_ACHIEVEMENTS: ExplorationAchievement[] = [
     descriptionEn: 'Explored your first historic palace, wada, or cultural landmark.',
     descriptionMr: 'पुण्यातील पहिला ऐतिहासिक वाडा, राजवाडा किंवा वारसा स्थळ पाहिले.',
     icon: '🏛️',
-    xp: 150,
+    xp: 220,
   },
   {
     id: 'five_locations',

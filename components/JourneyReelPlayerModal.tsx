@@ -448,7 +448,7 @@ export default function JourneyReelPlayerModal({
                 padding: '3px 8px',
                 borderRadius: 14,
                 backdropFilter: 'blur(8px)',
-                maxWidth: 150,
+                maxWidth: 220,
                 whiteSpace: 'nowrap',
                 overflow: 'hidden',
                 textOverflow: 'ellipsis',

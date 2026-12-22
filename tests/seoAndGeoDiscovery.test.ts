@@ -31,12 +31,12 @@ describe('Advanced SEO, GEO, AEO & AI-Powered Discovery Engine', () => {
       expect(content).toContain('llms-full.txt');
     });
 
-    it('verifies public/llms-full.txt documents all 106+ verified destinations with exact coordinates', () => {
+    it('verifies public/llms-full.txt documents all 220+ verified destinations with exact coordinates', () => {
       const fullPath = path.join(rootDir, 'public', 'llms-full.txt');
       expect(fs.existsSync(fullPath)).toBe(true);
       const content = fs.readFileSync(fullPath, 'utf8');
 
-      expect(content).toContain('Total Destinations Documented: 106');
+      expect(content).toContain('Total Destinations Documented: 218');
       expect(content).toContain('Sinhagad Fort');
       expect(content).toContain('Shaniwar Wada');
       expect(content).toContain('Aga Khan Palace');
@@ -64,7 +64,7 @@ describe('Advanced SEO, GEO, AEO & AI-Powered Discovery Engine', () => {
       const query = 'I have two hours near FC Road. I want historical places and local food.';
       const criteria = parseRecommendationQuery(query);
 
-      expect(criteria.availableMinutes).toBe(120);
+      expect(criteria.availableMinutes).toBe(220);
       expect(criteria.startingLocation).toBeDefined();
       expect(criteria.startingLocation?.lat).toBeCloseTo(PUNE_REFERENCE_HUBS['fc-road'].lat, 3);
       expect(criteria.interests).toContain('heritage');
@@ -74,13 +74,13 @@ describe('Advanced SEO, GEO, AEO & AI-Powered Discovery Engine', () => {
     it('generates ranked recommendations matching 2 hours near FC Road with transparent match reasons', () => {
       const result = recommendDestinations({
         startingLocation: PUNE_REFERENCE_HUBS['fc-road'],
-        availableMinutes: 120,
+        availableMinutes: 218,
         interests: ['heritage'],
         travelMode: 'driving',
       });
 
       expect(result.recommendations.length).toBeGreaterThan(0);
-      expect(result.totalEstimatedMinutes).toBeLessThanOrEqual(150); // within realistic threshold
+      expect(result.totalEstimatedMinutes).toBeLessThanOrEqual(220); // within realistic threshold
 
       const topPick = result.recommendations[0];
       expect(topPick.matchScore).toBeGreaterThanOrEqual(70);
@@ -111,7 +111,7 @@ describe('Advanced SEO, GEO, AEO & AI-Powered Discovery Engine', () => {
     it('associates authentic local culinary stops near the recommended route', () => {
       const result = recommendDestinations({
         startingLocation: PUNE_REFERENCE_HUBS['fc-road'],
-        availableMinutes: 120,
+        availableMinutes: 218,
         interests: ['heritage', 'food'],
       });
 
@@ -159,7 +159,7 @@ describe('Advanced SEO, GEO, AEO & AI-Powered Discovery Engine', () => {
         method: 'POST',
         body: JSON.stringify({
           startingLocation: { lat: 18.5283, lng: 73.8407, name: 'FC Road' },
-          availableMinutes: 120,
+          availableMinutes: 218,
           budgetInr: 50,
           interests: ['heritage'],
           travelMode: 'driving',

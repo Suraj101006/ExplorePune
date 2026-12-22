@@ -8,7 +8,7 @@
 import fs from 'fs';
 import path from 'path';
 
-const rawPlaces = JSON.parse(fs.readFileSync('./data/pune_places_106.json', 'utf8'));
+const rawPlaces = JSON.parse(fs.readFileSync('./data/pune_places_220.json', 'utf8'));
 
 // Authoritative Source Authority Registry
 const AUTHORITIES = {

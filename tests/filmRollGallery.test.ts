@@ -7,7 +7,7 @@ describe('Cinematic 35mm Vintage Film-Roll Destination Gallery', () => {
   const homeExplorerPath = path.join(process.cwd(), 'components/HomeExplorer.tsx');
   const homePagePath = path.join(process.cwd(), 'app/page.tsx');
   const globalsPath = path.join(process.cwd(), 'app/globals.css');
-  const catalogPath = path.join(process.cwd(), 'data/pune_places_106.json');
+  const catalogPath = path.join(process.cwd(), 'data/pune_places_220.json');
 
   const componentSrc = fs.readFileSync(componentPath, 'utf8');
   const homeExplorerSrc = fs.readFileSync(homeExplorerPath, 'utf8');
@@ -20,8 +20,8 @@ describe('Cinematic 35mm Vintage Film-Roll Destination Gallery', () => {
     image_url?: string;
   }>;
 
-  it('includes all 106 verified Explore Pune destinations with valid local photos on disk', () => {
-    expect(placesCatalog.length).toBeGreaterThanOrEqual(106);
+  it('includes all 220 verified Explore Pune destinations with valid local photos on disk', () => {
+    expect(placesCatalog.length).toBeGreaterThanOrEqual(218);
     for (const p of placesCatalog) {
       expect(p.slug || p.id).toBeTruthy();
       expect(p.name).toBeTruthy();

@@ -41,7 +41,7 @@ describe('Professional GPS & Open-World Navigation System', () => {
       expect(tier3.tier).toBe('moderate');
       expect(tier3.isHighPrecision).toBe(false);
 
-      const tier4 = LocationAccuracyService.evaluate(120);
+      const tier4 = LocationAccuracyService.evaluate(220);
       expect(tier4.tier).toBe('low');
 
       const tier5 = LocationAccuracyService.evaluate(450);
@@ -78,13 +78,13 @@ describe('Professional GPS & Open-World Navigation System', () => {
       const userAtShaniwarWada = { latitude: 18.5196, longitude: 73.8553 };
       const shaniwarWada = { latitude: 18.5196, longitude: 73.8553 };
 
-      const arrived = checkArrivalThreshold(userAtShaniwarWada, shaniwarWada, 150);
+      const arrived = checkArrivalThreshold(userAtShaniwarWada, shaniwarWada, 220);
       expect(arrived.hasArrived).toBe(true);
-      expect(arrived.distanceMeters).toBeLessThanOrEqual(150);
+      expect(arrived.distanceMeters).toBeLessThanOrEqual(220);
 
       // Point 5km away
       const sinhagadFort = { latitude: 18.3663, longitude: 73.7558 };
-      const notArrived = checkArrivalThreshold(userAtShaniwarWada, sinhagadFort, 150);
+      const notArrived = checkArrivalThreshold(userAtShaniwarWada, sinhagadFort, 220);
       expect(notArrived.hasArrived).toBe(false);
       expect(notArrived.distanceMeters).toBeGreaterThan(15000);
     });

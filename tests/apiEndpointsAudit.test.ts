@@ -30,7 +30,7 @@ describe('Comprehensive 20-Endpoint Backend API Reliability & Security Audit', (
   });
 
   describe('1. /api/v1/places (GET)', () => {
-    it('returns 106 verified places by default with proper structure', async () => {
+    it('returns 220 verified places by default with proper structure', async () => {
       const req = new NextRequest('http://localhost:3000/api/v1/places');
       const res = await getPlaces(req);
       expect(res.status).toBe(200);

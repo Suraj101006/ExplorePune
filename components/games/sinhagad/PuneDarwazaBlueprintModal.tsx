@@ -69,7 +69,7 @@ export const PuneDarwazaBlueprintModal: React.FC<PuneDarwazaBlueprintModalProps>
 
               {/* Natural Basalt Rock Outcrop Cliffs (Left & Right) */}
               <path d="M 20 20 L 140 20 L 140 180 L 180 180 L 180 260 L 20 260 Z" fill="#0f172a" stroke="#334155" strokeWidth="2" />
-              <path d="M 320 20 L 440 20 L 440 260 L 340 260 L 340 120 L 320 120 Z" fill="#0f172a" stroke="#334155" strokeWidth="2" />
+              <path d="M 320 20 L 440 20 L 440 260 L 340 260 L 340 220 L 320 220 Z" fill="#0f172a" stroke="#334155" strokeWidth="2" />
 
               {/* Gateway 1: Outer North Gate */}
               <rect x="140" y="25" width="180" height="24" fill="#334155" stroke="#64748b" strokeWidth="2" />
@@ -82,7 +82,7 @@ export const PuneDarwazaBlueprintModal: React.FC<PuneDarwazaBlueprintModalProps>
 
               {/* S-Bend / 90° Tactical Defensive Corridor */}
               <path d="M 230 49 L 230 140 L 310 140" fill="none" stroke="#f59e0b" strokeWidth="3" strokeDasharray="5 3" />
-              <polygon points="315,140 305,135 305,145" fill="#f59e0b" />
+              <polygon points="315,140 305,220 305,145" fill="#f59e0b" />
               <text x="155" y="105" fill="#fbbf24" fontSize="9" fontFamily="monospace" fontWeight="bold">90° RIGHT-ANGLE BEND</text>
               <text x="155" y="118" fill="#fde68a" fontSize="8" fontFamily="monospace">(Negates war elephant charges)</text>
 

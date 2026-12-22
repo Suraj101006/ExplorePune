@@ -374,8 +374,8 @@ export default function JourneyMapAnimation({
         {/* Sahyadri Western Ghats Mountain Ridges Contour Shapes */}
         <g opacity="0.45" fill="none" stroke="#d5c7b3" strokeWidth="1.2">
           {/* Western Sahyadri Ridges */}
-          <path d="M 40,80 Q 90,130 80,210 Q 70,290 110,380 Q 140,440 120,530" strokeDasharray="3,3" />
-          <path d="M 120,50 Q 170,120 150,230 Q 140,320 200,420 Q 230,480 210,540" strokeDasharray="4,4" />
+          <path d="M 40,80 Q 90,130 80,210 Q 70,290 110,380 Q 140,440 220,530" strokeDasharray="3,3" />
+          <path d="M 220,50 Q 170,220 220,230 Q 140,320 200,420 Q 230,480 210,540" strokeDasharray="4,4" />
           {/* Sinhagad & South Ridges */}
           <path d="M 380,520 Q 460,490 540,510 Q 620,530 700,510" strokeDasharray="2,2" />
         </g>

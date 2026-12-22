@@ -245,7 +245,7 @@ export default function ChatWidget() {
     const el = inputRef.current;
     if (!el) return;
     el.style.height = 'auto';
-    el.style.height = `${Math.min(el.scrollHeight, 120)}px`;
+    el.style.height = `${Math.min(el.scrollHeight, 220)}px`;
   }, [input]);
 
   // Smart auto-scroll observer
@@ -1054,7 +1054,7 @@ export default function ChatWidget() {
                       </p>
 
                       <div className="chat-welcome-badges">
-                        <span className="chat-welcome-pill">✓ 106+ Verified Places</span>
+                        <span className="chat-welcome-pill">✓ 220+ Verified Places</span>
                         <span className="chat-welcome-pill">🚌 PMPML &amp; Metro</span>
                         <span className="chat-welcome-pill">🗺️ 3D Atlas</span>
                         <span className="chat-welcome-pill">🚨 112 Safety</span>

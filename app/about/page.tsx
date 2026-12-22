@@ -184,7 +184,7 @@ export default function AboutPage() {
                     borderRadius: '50%',
                     overflow: 'hidden',
                     border: '3px solid #047857',
-                    boxShadow: '0 4px 12px rgba(4, 120, 87, 0.22)',
+                    boxShadow: '0 4px 12px rgba(4, 220, 87, 0.22)',
                     position: 'relative',
                     background: 'var(--surface-secondary)',
                     flexShrink: 0,

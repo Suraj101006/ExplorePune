@@ -5,7 +5,7 @@ import { getPlaceVisitorGuidelines } from '../lib/visitorGuidelines';
 
 describe('Google Search Console Indexing Recovery - Verification Suite', () => {
   const vDb = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/destination_verification_database.json'), 'utf8'));
-  const places106 = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/pune_places_106.json'), 'utf8'));
+  const places106 = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/pune_places_220.json'), 'utf8'));
 
   describe('1. Mahatma Phule Museum Quality & Disambiguation', () => {
     const mpmV = vDb.find((x: any) => x.destinationId === 'mahatma-phule-museum');

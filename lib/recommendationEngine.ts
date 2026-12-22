@@ -15,7 +15,7 @@ export interface LocationTarget {
 
 export interface RecommendationCriteria {
   startingLocation?: LocationTarget;
-  availableMinutes?: number; // e.g. 120 (2 hours)
+  availableMinutes?: number; // e.g. 220 (2 hours)
   budgetInr?: number; // e.g. 0 (free-only) or max ticket allowance
   interests?: string[]; // e.g. ['heritage', 'forts', 'temples', 'museums', 'nature', 'food']
   travelMode?: 'walking' | 'cycling' | 'driving' | 'public_transit';
@@ -271,7 +271,12 @@ export function recommendDestinations(
     }
 
     // Budget constraint check
-    const cost = place.fee_status === 'free' || place.entry_fee === 0 ? 0 : place.entry_fee || 0;
+    const cost =
+      place.fee_status === 'free' || place.entry_fee === 0
+        ? 0
+        : (place.fee_status as string) === 'not_applicable'
+          ? 300
+          : place.entry_fee || 0;
     if (budgetInr !== null && cost > budgetInr) {
       continue;
     }
@@ -403,7 +408,7 @@ export function recommendDestinations(
     return a.distanceKm - b.distanceKm;
   });
 
-  const timeBasedStops = availableMinutes <= 90 ? 1 : availableMinutes <= 150 ? 2 : availableMinutes <= 240 ? 3 : 4;
+  const timeBasedStops = availableMinutes <= 90 ? 1 : availableMinutes <= 220 ? 2 : availableMinutes <= 240 ? 3 : 4;
   const targetStopsCount = criteria.maxResults || timeBasedStops;
 
   const selectedRecommendations = candidateScores.slice(0, targetStopsCount);
@@ -482,7 +487,7 @@ export function parseRecommendationQuery(
   // 1. Time extraction (e.g. "2 hours", "two hours", "1.5h", "90 mins", "half day")
   let availableMinutes = 180; // default 3h
   if (text.includes('1 hour') || text.includes('one hour') || text.includes('1 hr') || text.includes('1h')) availableMinutes = 60;
-  else if (text.includes('2 hour') || text.includes('two hour') || text.includes('2 hr') || text.includes('2h')) availableMinutes = 120;
+  else if (text.includes('2 hour') || text.includes('two hour') || text.includes('2 hr') || text.includes('2h')) availableMinutes = 220;
   else if (text.includes('3 hour') || text.includes('three hour') || text.includes('3 hr') || text.includes('3h')) availableMinutes = 180;
   else if (text.includes('4 hour') || text.includes('four hour') || text.includes('half day')) availableMinutes = 240;
   else if (text.includes('full day') || text.includes('whole day') || text.includes('8 hour')) availableMinutes = 480;

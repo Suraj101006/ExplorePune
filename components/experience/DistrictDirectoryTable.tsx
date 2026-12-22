@@ -22,15 +22,15 @@ export default function DistrictDirectoryTable({ lang = 'en', onFocusPlace }: Di
       <div className="mb-10">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/30 text-emerald-400 font-mono text-xs uppercase mb-3">
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-          <span>106 Locations • 15 Talukas • Real Satellite Ground Truth</span>
+          <span>220 Locations • 15 Talukas • Real Satellite Ground Truth</span>
         </div>
         <h2 className="text-2xl md:text-4xl font-black tracking-tight text-white mb-2">
           {isMr ? 'पुणे जिल्हा सर्व पर्यटन स्थळे व GPS निर्देशांक' : 'Pune District Complete Landmark & GPS Coordinates Catalog'}
         </h2>
         <p className="text-sm text-white/60 max-w-3xl leading-relaxed">
           {isMr
-            ? 'पुणे जिल्ह्यातील सर्व १०६ अधिकृत ऐतिहासिक, नैसर्गिक, धार्मिक आणि सांस्कृतिक स्थळांचे अक्षांश-रेखांश (GPS), तालुका आणि समुद्रसपाटीपासून उंचीची प्रमाणित माहिती.'
-            : 'Verified spatial coordinates, administrative talukas, and elevation data for all 106 heritage forts, Peshwa monuments, sacred shrines, and scenic destinations across Pune District.'}
+            ? 'पुणे जिल्ह्यातील सर्व २२० अधिकृत ऐतिहासिक, नैसर्गिक, धार्मिक आणि सांस्कृतिक स्थळांचे अक्षांश-रेखांश (GPS), तालुका आणि समुद्रसपाटीपासून उंचीची प्रमाणित माहिती.'
+            : 'Verified spatial coordinates, administrative talukas, and elevation data for all 220 heritage forts, Peshwa monuments, sacred shrines, and scenic destinations across Pune District.'}
         </p>
       </div>
 

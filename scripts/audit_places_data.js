@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-const places106 = JSON.parse(fs.readFileSync('data/pune_places_106.json', 'utf8'));
+const places106 = JSON.parse(fs.readFileSync('data/pune_places_220.json', 'utf8'));
 const published106 = JSON.parse(fs.readFileSync('data/published_106_places.json', 'utf8'));
 const verifDb = JSON.parse(fs.readFileSync('data/destination_verification_database.json', 'utf8'));
 

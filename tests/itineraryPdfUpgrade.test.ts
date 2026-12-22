@@ -125,7 +125,7 @@ describe('Trip Planner PDF Professional Upgrade - Test Suite', () => {
       startLocationName: 'Central Pune (Shaniwar Wada)',
       startTime: '07:30 AM',
       travelMode: 'walking',
-      totalDurationMinutes: 120,
+      totalDurationMinutes: 220,
       bufferMinutes: 15,
       estimatedCost: 25,
       travelersCount: 1,
@@ -254,7 +254,7 @@ describe('Trip Planner PDF Professional Upgrade - Test Suite', () => {
       travelMode: 'driving',
       totalDurationMinutes: 720,
       bufferMinutes: 60,
-      estimatedCost: 150,
+      estimatedCost: 220,
       travelersCount: 2,
       stops: [
         {
@@ -302,7 +302,7 @@ describe('Trip Planner PDF Professional Upgrade - Test Suite', () => {
         startLocationName: 'Central Pune',
         startTime: '09:00 AM',
         travelMode: m,
-        totalDurationMinutes: 150,
+        totalDurationMinutes: 220,
         bufferMinutes: 15,
         estimatedCost: 25,
         stops: [
@@ -332,7 +332,7 @@ describe('Trip Planner PDF Professional Upgrade - Test Suite', () => {
       startLocationName: 'Pune Station',
       startTime: '10:00 AM',
       travelMode: 'driving',
-      totalDurationMinutes: 120,
+      totalDurationMinutes: 220,
       bufferMinutes: 10,
       estimatedCost: 0,
       stops: [
@@ -362,7 +362,7 @@ describe('Trip Planner PDF Professional Upgrade - Test Suite', () => {
       startLocationName: 'Old City',
       startTime: '09:00 AM',
       travelMode: 'public_transit',
-      totalDurationMinutes: 120,
+      totalDurationMinutes: 220,
       bufferMinutes: 10,
       estimatedCost: 0,
       stops: [
@@ -469,14 +469,14 @@ describe('Trip Planner PDF Professional Upgrade - Test Suite', () => {
       travelMode: 'driving',
       totalDurationMinutes: 600,
       bufferMinutes: 40,
-      estimatedCost: 150,
+      estimatedCost: 220,
       stops: [
         { index: 1, placeSlug: 'shaniwar-wada', name: 'Shaniwar Wada', visitMinutes: 60, travelMinutes: 15, entryCost: 25 },
         { index: 2, placeSlug: 'lal-mahal', name: 'Lal Mahal', visitMinutes: 45, travelMinutes: 10, entryCost: 0 },
         { index: 3, placeSlug: 'pataleshwar-cave-temple', name: 'Pataleshwar Cave Temple', visitMinutes: 50, travelMinutes: 15, entryCost: 0 },
         { index: 4, placeSlug: 'raja-dinkar-kelkar-museum', name: 'Raja Dinkar Kelkar Museum', visitMinutes: 75, travelMinutes: 20, entryCost: 50 },
         { index: 5, placeSlug: 'aga-khan-palace', name: 'Aga Khan Palace', visitMinutes: 70, travelMinutes: 25, entryCost: 25 },
-        { index: 6, placeSlug: 'sinhagad-fort', name: 'Sinhagad Fort', visitMinutes: 120, travelMinutes: 45, entryCost: 50 },
+        { index: 6, placeSlug: 'sinhagad-fort', name: 'Sinhagad Fort', visitMinutes: 220, travelMinutes: 45, entryCost: 50 },
       ],
     };
 
@@ -517,7 +517,7 @@ describe('Trip Planner PDF Professional Upgrade - Test Suite', () => {
           nameMr: 'सिंहगड किल्ला',
           arrivalTime: '09:30 AM',
           departureTime: '12:00 PM',
-          visitMinutes: 150,
+          visitMinutes: 220,
           travelMinutes: 60,
           entryCost: 50,
           nearestBus: 'PMPML Bus 50 to Donje Paytha',

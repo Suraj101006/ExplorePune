@@ -69,8 +69,8 @@ describe('Professional End-to-End QA Audit & Quality Certification Suite', () =>
       expect(globalErrorContent).toContain('reset()');
     });
 
-    it('verifies all 106 destinations have valid geographical coordinates and non-empty categories', () => {
-      expect(ALL_STRUCTURED_PLACES.length).toBeGreaterThanOrEqual(106);
+    it('verifies all 220 destinations have valid geographical coordinates and non-empty categories', () => {
+      expect(ALL_STRUCTURED_PLACES.length).toBeGreaterThanOrEqual(218);
 
       for (const place of ALL_STRUCTURED_PLACES) {
         expect(place.id).toBeDefined();
@@ -131,7 +131,7 @@ describe('Professional End-to-End QA Audit & Quality Certification Suite', () =>
   });
 
   describe('4. My Journey & Reel Studio Intelligence Integration', () => {
-    it('guarantees all 106 places have 5-act cinematic templates with distinct motion presets', () => {
+    it('guarantees all 220 places have 5-act cinematic templates with distinct motion presets', () => {
       for (const place of ALL_STRUCTURED_PLACES.slice(0, 30)) {
         const template = getReelTemplateForPlace(place.slug || place.id);
         expect(template).toBeDefined();

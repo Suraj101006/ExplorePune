@@ -25,7 +25,7 @@ const BASE_STOPS: ItineraryPdfStop[] = [
     nameMr: 'सिंहगड किल्ला',
     arrivalTime: '11:30 AM',
     departureTime: '01:30 PM',
-    visitMinutes: 120,
+    visitMinutes: 220,
     travelMinutes: 60,
     entryCost: 50,
     latitude: 18.3663,

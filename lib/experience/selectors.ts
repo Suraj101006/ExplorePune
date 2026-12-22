@@ -1,9 +1,9 @@
 /**
  * Explore Pune - Experience v2 Selectors & Ground-Truth Data Engine
- * Grounded in data/pune_places_106.json with zero invented facts.
+ * Grounded in data/pune_places_220.json with zero invented facts.
  */
 
-import placesDataRaw from '@/data/pune_places_106.json';
+import placesDataRaw from '@/data/pune_places_220.json';
 import {
   ExperiencePlace,
   ZoneId,
@@ -356,7 +356,7 @@ export function getZoneById(id: ZoneId): ZoneDefinition | undefined {
 
 export function getStatsSummary() {
   return {
-    totalPlaces: ALL_EXPERIENCE_PLACES.length, // 106
+    totalPlaces: ALL_EXPERIENCE_PLACES.length, // 220
     totalCategories: 7,
     totalZones: ZONES_DATA.length, // 5
     totalItineraries: 8,
@@ -413,20 +413,20 @@ export function getFeatureShowcases(): FeatureShowcase[] {
   return [
     {
       id: 'catalog-106',
-      badgeEn: '106 VERIFIED DESTINATIONS',
-      badgeMr: '१०६ पडताळलेली ठिकाणे',
-      titleEn: '106 Verified Places With Live Status',
-      titleMr: '१०६ पडताळलेली ठिकाणे आणि वेळेची माहिती',
+      badgeEn: '220 VERIFIED DESTINATIONS',
+      badgeMr: '२२० पडताळलेली ठिकाणे',
+      titleEn: '220 Verified Places With Live Status',
+      titleMr: '२२० पडताळलेली ठिकाणे आणि वेळेची माहिती',
       subtitleEn: 'Archaeologically authenticated visiting hours, ticket gates, and seasonal tips.',
       subtitleMr: 'पुरातत्व विभाग प्रमाणित वेळा, प्रवेश शुल्क आणि ऋतूनुसार सर्वोत्तम वेळ.',
       descriptionEn: 'Every single destination in Explore Pune has been verified against ASI, Forest Department, and municipal registries. Zero invented hours or missing ticket details.',
       descriptionMr: 'पुण्यातील प्रत्येक स्थळाची माहिती अधिकृत शासकीय व पुरातत्व नोंदींवर आधारित आहे. कोणतीही खोटी माहिती किंवा अंदाज नाही.',
       route: '/destinations',
-      actionTextEn: 'Browse all 106 places',
-      actionTextMr: 'सर्व १०६ ठिकाणे पहा',
+      actionTextEn: 'Browse all 220 places',
+      actionTextMr: 'सर्व २२० ठिकाणे पहा',
       iconName: 'Compass',
       imageUrl: '/images/places/shaniwar-wada.jpg',
-      statNumber: '106',
+      statNumber: '220',
       statLabelEn: 'Published Destinations',
       statLabelMr: 'प्रमाणित ठिकाणे',
     },
@@ -609,7 +609,7 @@ export function getFaqItems(): FaqItem[] {
       questionEn: 'Does Explore Pune support Marathi across all features?',
       questionMr: 'या संपूर्ण वेबसाइटवर मराठी भाषेचा पर्याय उपलब्ध आहे का?',
       answerEn: 'Yes. Every destination, itinerary stop, map pin, safety advisory, and article is fully bilingual in authentic Marathi (Devanagari) and English. Simply toggle the language button in the navigation header.',
-      answerMr: 'होय! सर्व १०६ ठिकाणे, नकाशे, प्रवास नियोजन आणि सुरक्षा सूचना शुद्ध व अस्सल मराठीमध्ये उपलब्ध आहेत. वरील भाषा बटणावर क्लिक करून आपण कधीही भाषा बदलू शकता.',
+      answerMr: 'होय! सर्व २२० ठिकाणे, नकाशे, प्रवास नियोजन आणि सुरक्षा सूचना शुद्ध व अस्सल मराठीमध्ये उपलब्ध आहेत. वरील भाषा बटणावर क्लिक करून आपण कधीही भाषा बदलू शकता.',
       category: 'general',
     },
     {

@@ -87,7 +87,7 @@ export default function LiveDestinationAlertsSection({
                 height: 10,
                 borderRadius: '50%',
                 background: status === 'closed' ? '#e11d48' : status === 'restricted' ? '#d97706' : '#059669',
-                boxShadow: `0 0 0 3px ${status === 'closed' ? 'rgba(225,29,72,0.2)' : status === 'restricted' ? 'rgba(217,119,6,0.2)' : 'rgba(5,150,105,0.2)'}`,
+                boxShadow: `0 0 0 3px ${status === 'closed' ? 'rgba(225,29,72,0.2)' : status === 'restricted' ? 'rgba(217,119,6,0.2)' : 'rgba(5,220,105,0.2)'}`,
               }}
             />
             <h2

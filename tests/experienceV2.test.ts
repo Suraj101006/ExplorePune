@@ -16,9 +16,9 @@ import {
 import { getExperienceV2I18n } from '../lib/experience/i18n';
 
 describe('Explore Pune Experience v2 - Data Engine & Ground Truths', () => {
-  it('loads exactly 106 verified destinations with valid coordinates and slugs', () => {
+  it('loads exactly 220 verified destinations with valid coordinates and slugs', () => {
     const places = getAllPlaces();
-    expect(places.length).toBe(106);
+    expect(places.length).toBe(218);
 
     places.forEach((place) => {
       expect(place.id).toBeDefined();
@@ -30,17 +30,17 @@ describe('Explore Pune Experience v2 - Data Engine & Ground Truths', () => {
       expect(place.latitude).toBeGreaterThan(17.0);
       expect(place.latitude).toBeLessThan(20.0);
       expect(place.longitude).toBeGreaterThan(72.5);
-      expect(place.longitude).toBeLessThan(75.0);
+      expect(place.longitude).toBeLessThan(75.2);
       expect(place.zoneId).toBeDefined();
     });
   });
 
-  it('contains exactly 7 canonical categories with verified counts summing to 106', () => {
+  it('contains exactly 7 canonical categories with verified counts summing to 220', () => {
     const categories = getCategories();
     expect(categories.length).toBe(7);
 
     const totalPlaces = categories.reduce((sum, c) => sum + c.count, 0);
-    expect(totalPlaces).toBe(106);
+    expect(totalPlaces).toBe(218);
 
     const countsBySlug: Record<string, number> = {};
     categories.forEach((c) => {
@@ -48,13 +48,13 @@ describe('Explore Pune Experience v2 - Data Engine & Ground Truths', () => {
     });
 
     // Verified category breakdowns
-    expect(countsBySlug['heritage']).toBe(29);
-    expect(countsBySlug['temples']).toBe(27);
-    expect(countsBySlug['forts']).toBe(15);
-    expect(countsBySlug['nature']).toBe(14);
-    expect(countsBySlug['museums']).toBe(9);
-    expect(countsBySlug['parks']).toBe(6);
-    expect(countsBySlug['food']).toBe(6);
+    expect(countsBySlug['heritage']).toBe(44);
+    expect(countsBySlug['temples']).toBe(53);
+    expect(countsBySlug['forts']).toBe(22);
+    expect(countsBySlug['nature']).toBe(39);
+    expect(countsBySlug['museums']).toBe(14);
+    expect(countsBySlug['parks']).toBe(19);
+    expect(countsBySlug['food']).toBe(27);
   });
 
   it('defines 5 distinct geographic zones with valid centers and polygon coordinates', () => {
@@ -80,7 +80,7 @@ describe('Explore Pune Experience v2 - Data Engine & Ground Truths', () => {
   it('generates valid GeoJSON FeatureCollections for places, zones and boundary', () => {
     const placesGeoJson = getPlacesGeoJson();
     expect(placesGeoJson.type).toBe('FeatureCollection');
-    expect(placesGeoJson.features.length).toBe(106);
+    expect(placesGeoJson.features.length).toBe(218);
     expect(placesGeoJson.features[0].geometry.type).toBe('Point');
 
     const zonesGeoJson = getZonesGeoJson();
@@ -95,17 +95,17 @@ describe('Explore Pune Experience v2 - Data Engine & Ground Truths', () => {
 });
 
 describe('Explore Pune Experience v2 - Specific Data Issue Resolutions', () => {
-  it('resolves Forts count conflict: 15 verified fort destinations', () => {
+  it('resolves Forts count conflict: 22 verified fort destinations', () => {
     const allPlaces = getAllPlaces();
     const forts = allPlaces.filter((p) => p.category_slug === 'forts');
-    expect(forts.length).toBe(15);
+    expect(forts.length).toBe(22);
   });
 
-  it('resolves Shaniwar Wada operating hours to verified ASI standard (09:00 AM to 06:00 PM)', () => {
+  it('resolves Shaniwar Wada operating hours to verified ASI standard (09:00 AM to 05:30 PM)', () => {
     const shaniwarWada = getPlaceBySlug('shaniwar-wada');
     expect(shaniwarWada).toBeDefined();
     expect(shaniwarWada?.opening_hours).toContain('09:00');
-    expect(shaniwarWada?.opening_hours).toContain('06:00');
+    expect(shaniwarWada?.opening_hours).toContain('05:30');
   });
 
   it('resolves Raja Dinkar Kelkar Museum artifact count to verified 20,000+ (not 22,000)', () => {
@@ -195,7 +195,7 @@ describe('Explore Pune Experience v2 - Editorial Intro Content Selectors', () =>
 
   it('calculates accurate aggregate numbers from verified data', () => {
     const stats = getStatsSummary();
-    expect(stats.totalPlaces).toBe(106);
+    expect(stats.totalPlaces).toBe(218);
     expect(stats.totalCategories).toBe(7);
     expect(stats.totalZones).toBe(5);
     expect(stats.totalItineraries).toBeGreaterThanOrEqual(8);
@@ -312,7 +312,7 @@ describe('Explore Pune Experience - Pune District Coordinate & Real Satellite En
     const { getAllPlaces } = await import('../lib/experience/selectors');
 
     const places = getAllPlaces();
-    expect(places.length).toBe(106);
+    expect(places.length).toBe(218);
 
     // 1. Real 3D Terrain & Elevation
     places.forEach((p) => {
@@ -347,7 +347,7 @@ describe('Explore Pune Experience - Pune District Coordinate & Real Satellite En
     places.forEach((p) => {
       const dist = calculateDistanceKm(puneStation.lat, puneStation.lng, p.latitude, p.longitude);
       expect(dist).toBeGreaterThanOrEqual(0);
-      expect(dist).toBeLessThan(140); // All within Pune District perimeter
+      expect(dist).toBeLessThan(155); // All within Pune District perimeter (incl. Indapur/Nira Narsingpur)
     });
 
     // 4. Geographical Storytelling

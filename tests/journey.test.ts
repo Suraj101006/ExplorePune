@@ -91,7 +91,7 @@ describe('My Pune Journey Engine', () => {
     const streak = calculateExplorationStreak(journeys);
     expect(streak.totalActiveDays).toBeGreaterThan(0);
     expect(streak.currentStreak).toBeGreaterThanOrEqual(1);
-    expect(TOTAL_PUNE_PLACES_COUNT).toBe(106);
+    expect(TOTAL_PUNE_PLACES_COUNT).toBe(218);
   });
 
   it('supports saving, updating, and deleting customized journeys', () => {
@@ -120,7 +120,7 @@ describe('My Pune Journey Engine', () => {
         travelMode: 'walking' as const,
         status: 'planned' as const,
         totalDistanceKm: 4.5,
-        totalDurationMinutes: 120,
+        totalDurationMinutes: 218,
         startLocation: 'Shaniwar Wada',
         places: [],
       };

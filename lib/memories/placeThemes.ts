@@ -1,4 +1,4 @@
-import placesCatalog from '@/data/pune_places_106.json';
+import placesCatalog from '@/data/pune_places_220.json';
 import type { LayoutVariant, MotifType, PlaceTheme, TypePairing } from './types';
 
 export const LAYOUT_VARIANTS: LayoutVariant[] = [

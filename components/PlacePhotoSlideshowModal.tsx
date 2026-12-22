@@ -345,7 +345,7 @@ export default function PlacePhotoSlideshowModal({
               type="button"
               onClick={() => setIsPlaying((p) => !p)}
               style={{
-                background: isPlaying ? 'rgba(5, 150, 105, 0.4)' : 'rgba(255, 255, 255, 0.15)',
+                background: isPlaying ? 'rgba(5, 220, 105, 0.4)' : 'rgba(255, 255, 255, 0.15)',
                 border: '1px solid rgba(255, 255, 255, 0.25)',
                 color: '#ffffff',
                 padding: '7px 14px',
