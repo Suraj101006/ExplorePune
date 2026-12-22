@@ -2471,8 +2471,8 @@ export default function PlaceDetailClient({
               >
                 💡{' '}
                 {isMr
-                  ? 'टीप: पीएमपीएमएलचा ₹७० चा दैनिक पास (PMC + PCMC) किंवा ₹२२० चा ऑल-रूट पास दिवसभर अमर्याद प्रवासासाठी मिळतो.'
-                  : 'Tip: PMPML Day Pass is ₹70 for PMC+PCMC limits, or ₹220 for all routes (rural/PMRDA network).'}
+                  ? 'टीप: पीएमपीएमएलचा ₹७० चा दैनिक पास (PMC + PCMC) किंवा ₹१५० चा ऑल-रूट पास दिवसभर अमर्याद प्रवासासाठी मिळतो.'
+                  : 'Tip: PMPML Day Pass is ₹70 for PMC+PCMC limits, or ₹150 for all routes (rural/PMRDA network).'}
               </div>
             </div>
           </div>

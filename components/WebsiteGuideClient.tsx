@@ -1393,7 +1393,7 @@ export default function WebsiteGuideClient() {
                     </div>
                     <p style={{ fontSize: 13, color: '#78350f', margin: 0, lineHeight: 1.6 }}>
                       {isMr
-                        ? 'पुणे मनपा (PMC) आणि पिंपरी चिंचवड (PCMC) हद्दीत दिवसभरात कितीही बसेस प्रवास करण्यासाठी केवळ ₹७० चा डे पास मिळतो. कोणत्याही बस कंडक्टरकडे किंवा डेपोवर मागू शकता. सिंहगड किंवा ग्रामीण भागासाठी ₹२२० चा पास लागतो.'
+                        ? 'पुणे मनपा (PMC) आणि पिंपरी चिंचवड (PCMC) हद्दीत दिवसभरात कितीही बसेस प्रवास करण्यासाठी केवळ ₹७० चा डे पास मिळतो. कोणत्याही बस कंडक्टरकडे किंवा डेपोवर मागू शकता. सिंहगड किंवा ग्रामीण भागासाठी ₹१५० चा पास लागतो.'
                         : 'Instead of buying single ₹10-₹30 tickets repeatedly, purchase a ₹70 PMPML Day Pass from any bus conductor for unlimited citywide travel across both PMC and PCMC limits until midnight.'}
                     </p>
                   </div>

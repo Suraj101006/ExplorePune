@@ -383,7 +383,8 @@ export default function DataMethodologyPage() {
               <li><strong>Bus 24:</strong> Katraj Bus Depot ↔ Pune Railway Station via Swargate & Sarasbaug / Parvati</li>
               <li><strong>Bus 42:</strong> Nigdi Bhakti Shakti ↔ Katraj Bus Depot via Pimpri, Shivajinagar, Swargate & Parvati Payatha</li>
               <li><strong>Pune Metro Line 1 (Purple):</strong> PCMC Station ↔ Swargate (via Shivajinagar & Civil Court)</li>
-              <li><strong>Pune Metro Line 2 (Aqua):</strong> Vanaz (Kothrud) ↔ Ramwadi (via Deccan Gymkhana & District Court)</li>
+              <li><strong>Pune Metro Line 2 (Aqua):</strong> Vanaz (Kothrud) ↔ Ramwadi (via Deccan Gymkhana & Civil Court)</li>
+              <li><strong>Pune Metro Line 3 (Pink / Puneri Metro):</strong> Hinjawadi IT Park ↔ Civil Court (District Court) Interchange</li>
             </ul>
           </div>
         </section>

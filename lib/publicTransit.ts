@@ -105,7 +105,7 @@ export function calculateMetroFare(distanceKm: number): number {
  * Stage 7 (18 to 22 km): ₹35
  * Stage 8 (22 to 26 km): ₹40
  * Beyond 26 km: ₹45 to ₹55
- * Day Passes: ₹70 Unified Daily Pass (PMC + PCMC limits), ₹220 All-Routes Pass (Entire PMPML network including rural/PMRDA). Senior Citizens: ₹40.
+ * Day Passes: ₹70 Unified Daily Pass (PMC + PCMC limits), ₹150 All-Routes Pass (Entire PMPML network including rural/PMRDA). Senior Citizens: ₹35.
  */
 export function calculatePmpmlFare(distanceKm: number): number {
   if (distanceKm <= 2.0) return 5;
@@ -1527,11 +1527,11 @@ export function getPublicTransitRoute(
     estimatedMinutes: estimatedTime,
     estimatedCostInr: estimatedCost,
     ticketInfoEn: isMetroViable
-      ? `Pune Metro fare: ₹${metroFare} (Official slabs: ₹10 - ₹35). WhatsApp QR ticket: text "Hi" to +91 94201 01990. Discounts: 30% off on weekends & students, 10% off with One Pune Card. PMPML Day Pass: ₹70 (PMC + PCMC limits) / ₹220 (all routes & rural network) for unlimited full-day travel!`
-      : `PMPML Bus fare: ₹${estimatedCost}. Conductor accepts UPI QR (PhonePe/GPay) & Cash. Tip: Get the ₹70 PMPML Day Pass (PMC + PCMC limits) or ₹220 All-Routes Pass for unlimited travel all day!`,
+      ? `Pune Metro fare: ₹${metroFare} (Official slabs: ₹10 - ₹50 on Lines 1 & 2; ₹12 - ₹62 on Line 3). WhatsApp QR ticket: text "Hi" to +91 94201 01990. Discounts: 10% off with One Pune Card, plus ₹100 Daily Metro Pass. PMPML Day Pass: ₹70 (PMC + PCMC limits) / ₹150 (all routes & PMRDA network)!`
+      : `PMPML Bus fare: ₹${estimatedCost}. Conductor accepts UPI QR (PhonePe/GPay) & Cash. Tip: Get the ₹70 PMPML Day Pass (PMC + PCMC limits) or ₹150 All-Routes Pass for unlimited travel all day!`,
     ticketInfoMr: isMetroViable
-      ? `पुणे मेट्रो तिकीट: ₹${metroFare} (अधिकृत दर: ₹१० ते ₹३५). व्हॉट्सअॅपवर "Hi" पाठवून तिकीट घ्या: +91 94201 01990. सवलत: शनिवार-रविवार ३०% सूट, विद्यार्थ्यांना ३०% सवलत व वन पुणे कार्डवर १०% सूट. पीएमपीएमएलचा ₹७० चा दैनिक पास (मनपा + पिंपरी) किंवा ₹२२० चा ऑल-रूट पास दिवसभर अमर्याद प्रवासासाठी सर्वोत्तम आहे!`
-      : `पीएमपीएमएल बस तिकीट: ₹${estimatedCost}. कंडक्टरकडे फोनपे/गुगलपे यूपीआय किंवा रोख रक्कम स्वीकारली जाते. टीप: दिवसभर फिरण्यासाठी ₹७० चा पीएमपीएमएल डे पास (PMC + PCMC) किंवा ₹२२० चा संपूर्ण ऑल-रूट पास अत्यंत फायदेशीर आहे!`,
+      ? `पुणे मेट्रो तिकीट: ₹${metroFare} (अधिकृत दर: लाईन १ व २ साठी ₹१० ते ₹५०; लाईन ३ साठी ₹१२ ते ₹६२). व्हॉट्सअॅपवर "Hi" पाठवून तिकीट घ्या: +91 94201 01990. वन पुणे कार्डवर १०% सूट आणि ₹१०० चा दैनिक पास उपलब्ध. पीएमपीएमएलचा ₹७० चा दैनिक पास (मनपा + पिंपरी) किंवा ₹१५० चा ऑल-रूट पास दिवसभर अमर्याद प्रवासासाठी सर्वोत्तम आहे!`
+      : `पीएमपीएमएल बस तिकीट: ₹${estimatedCost}. कंडक्टरकडे फोनपे/गुगलपे यूपीआय किंवा रोख रक्कम स्वीकारली जाते. टीप: दिवसभर फिरण्यासाठी ₹७० चा पीएमपीएमएल डे पास (PMC + PCMC) किंवा ₹१५० चा संपूर्ण ऑल-रूट पास अत्यंत फायदेशीर आहे!`,
     bookingOptions: {
       metroWhatsApp: 'https://wa.me/919420101990?text=Hi',
       busApp: 'Aapli PMPML (Google Play Store)',

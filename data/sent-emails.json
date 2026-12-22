@@ -1,5 +1,38 @@
 [
   {
+    "id": "mail_1797967168315_j1q4t",
+    "timestamp": "2026-12-22T19:19:28.315Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 720773",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 720773\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "720773"
+    }
+  },
+  {
+    "id": "mail_1797967154938_ksmvo",
+    "timestamp": "2026-12-22T19:19:14.938Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 702687",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 702687\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "702687"
+    }
+  },
+  {
+    "id": "mail_1797967154930_xfbki",
+    "timestamp": "2026-12-22T19:19:14.930Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 226416",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 226416\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "226416"
+    }
+  },
+  {
     "id": "mail_1797966949973_2rrs9",
     "timestamp": "2026-12-22T19:15:49.973Z",
     "type": "auth_verification_code",
@@ -1089,44 +1122,6 @@
       "rating": 5,
       "type": "experience",
       "feedbackId": ""
-    }
-  },
-  {
-    "id": "mail_1792654219739_cun7b",
-    "timestamp": "2026-10-22T07:30:19.739Z",
-    "type": "user_feedback_thank_you",
-    "to": "suraj.dhok24@mmit.edu.in",
-    "subject": "Thank You for Using Explore Pune & Your Valuable Feedback! 🙏 | ExplorePune Team",
-    "preview": "\nExplore Pune | एक्सप्लोर पुणे\n==================================================\nThank You for Using Explore Pune! 🙏\n\nDear SURAJ DHOK,\n\nThank you very much for using Explore Pune and sharing your feedback with us.\n\nOur ExplorePune team has received your message and is actively reviewing it. If you reported any issue or suggested a correction, our team is on it and working hard to resolve it as q",
-    "metadata": {
-      "rating": 5,
-      "type": "experience"
-    }
-  },
-  {
-    "id": "mail_1792651524747_vwtvl",
-    "timestamp": "2026-10-22T06:45:24.747Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "suraj.dhok24@mmit.edu.in",
-    "subject": "Your Custom Pune Itinerary & PDF Guide: Plan 1: Royal Peshwa Wadas & Palaces 🗺️ | ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nPlan 1: Royal Peshwa Wadas & Palaces\n\nDear SURAJ DHOK,\n\nThank you for using Explore Pune! Your custom itinerary starting from Central Pune (Shaniwar Wada) at 09:30 has been created.\nTotal Duration: ~2 hrs\nEstimated Entry/Transit Cost: ₹0\n\nStops:\n1. Chitale Bandhu Mithaiwale (Bajirao Road) (09:34 AM - 10:04 AM) - S",
-    "metadata": {
-      "userName": "SURAJ DHOK",
-      "planTitle": "Plan 1: Royal Peshwa Wadas & Palaces",
-      "stopsCount": 3
-    }
-  },
-  {
-    "id": "mail_1792651501819_cj054",
-    "timestamp": "2026-10-22T06:45:01.820Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "suraj.dhok24@mmit.edu.in",
-    "subject": "Your Custom Pune Itinerary & PDF Guide: Plan 1: Royal Peshwa Wadas & Palaces 🗺️ | ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nPlan 1: Royal Peshwa Wadas & Palaces\n\nDear SURAJ DHOK,\n\nThank you for using Explore Pune! Your custom itinerary starting from Central Pune (Shaniwar Wada) at 09:30 has been created.\nTotal Duration: ~2 hrs\nEstimated Entry/Transit Cost: ₹0\n\nStops:\n1. Chitale Bandhu Mithaiwale (Bajirao Road) (09:34 AM - 10:04 AM) - S",
-    "metadata": {
-      "userName": "SURAJ DHOK",
-      "planTitle": "Plan 1: Royal Peshwa Wadas & Palaces",
-      "stopsCount": 3
     }
   }
 ]
