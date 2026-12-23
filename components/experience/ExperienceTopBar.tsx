@@ -131,8 +131,8 @@ export default function ExperienceTopBar({
             </h1>
             <p className="text-xs text-[var(--muted-foreground)] line-clamp-1">
               {isMr
-                ? '१५ तालुक्यांमधील २१४ ऐतिहासिक किल्ले, मंदिरे, लेणी, तलाव व पर्यटन स्थळे अचूक GPS निर्देशक व श्रेणीनुसार नकाशामार्फत एक्सप्लोर करा.'
-                : '214 destinations across 15 talukas with live GPS coordinates, terrain elevation, and distinct category pins.'}
+                ? '१५ तालुक्यांमधील २०० ऐतिहासिक किल्ले, मंदिरे, लेणी, तलाव व पर्यटन स्थळे अचूक GPS निर्देशक व श्रेणीनुसार नकाशामार्फत एक्सप्लोर करा.'
+                : '200 destinations across 15 talukas with live GPS coordinates, terrain elevation, and distinct category pins.'}
             </p>
           </div>
 

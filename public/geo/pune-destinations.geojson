@@ -1497,30 +1497,6 @@
       }
     },
     {
-      "id": "bhide-wada",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8566,
-          18.5173
-        ]
-      },
-      "properties": {
-        "id": "bhide-wada",
-        "slug": "bhide-wada",
-        "name": "Bhide Wada (India's First Girls' School)",
-        "name_mr": "भिडे वाडा (भारतातील मुलींची पहिली ऐतिहासिक शाळा)",
-        "category": "heritage",
-        "address": "Budhwar Peth, Opposite Dagdusheth Ganpati, Pune, Maharashtra 411002",
-        "opening_hours": "Under construction (National Memorial targeted for completion March 2027)",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 95,
-        "url": "https://explorepune-guide.vercel.app/places/bhide-wada"
-      }
-    },
-    {
       "id": "omkareshwar-temple",
       "type": "Feature",
       "geometry": {
@@ -2001,30 +1977,6 @@
       }
     },
     {
-      "id": "bhandarkar-oriental-research-institute",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8317,
-          18.5208
-        ]
-      },
-      "properties": {
-        "id": "bhandarkar-oriental-research-institute",
-        "slug": "bhandarkar-oriental-research-institute",
-        "name": "Bhandarkar Oriental Research Institute (BORI)",
-        "name_mr": "भांडारकर प्राच्यविद्या संशोधन मंदिर (बोरी, पुणे)",
-        "category": "heritage",
-        "address": "812, Shivajinagar, Law College Road, Pune - 411004",
-        "opening_hours": "09:30 AM - 05:30 PM (Mon-Fri), 09:30 AM - 01:00 PM (Sat)",
-        "entry_fee": 20,
-        "fee_status": "paid",
-        "popularity_score": 90,
-        "url": "https://explorepune-guide.vercel.app/places/bhandarkar-oriental-research-institute"
-      }
-    },
-    {
       "id": "sangam-ghat-sangameshwar-temple",
       "type": "Feature",
       "geometry": {
@@ -2046,30 +1998,6 @@
         "fee_status": "free",
         "popularity_score": 87,
         "url": "https://explorepune-guide.vercel.app/places/sangam-ghat-sangameshwar-temple"
-      }
-    },
-    {
-      "id": "bharat-itihas-sanshodhak-mandal",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8519,
-          18.5147
-        ]
-      },
-      "properties": {
-        "id": "bharat-itihas-sanshodhak-mandal",
-        "slug": "bharat-itihas-sanshodhak-mandal",
-        "name": "Bharat Itihas Sanshodhak Mandal (BISM)",
-        "name_mr": "भारत इतिहास संशोधक मंडळ (सदाशिव पेठ, पुणे)",
-        "category": "heritage",
-        "address": "1321 Sadashiv Peth, Near Bharat Natya Mandir, Pune, Maharashtra 411030",
-        "opening_hours": "10:30 AM - 05:30 PM (Mon–Sat)",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 89,
-        "url": "https://explorepune-guide.vercel.app/places/bharat-itihas-sanshodhak-mandal"
       }
     },
     {
@@ -3273,30 +3201,6 @@
       }
     },
     {
-      "id": "appu-ghar-nigdi-pune",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.7667,
-          18.65
-        ]
-      },
-      "properties": {
-        "id": "appu-ghar-nigdi-pune",
-        "slug": "appu-ghar-nigdi-pune",
-        "name": "Appu Ghar (Indira Gandhi Udyan, Nigdi)",
-        "name_mr": "अप्पू घर (इंदिरा गांधी उद्यान, निगडी)",
-        "category": "parks",
-        "address": "Sector 23, Indira Gandhi Udyan, near Bhakti-Shakti Chowk, Nigdi, PCMC, Pune 411044",
-        "opening_hours": "12:00 PM - 08:30 PM (Mon-Fri), 12:00 PM - 09:30 PM (Sat-Sun)",
-        "entry_fee": 100,
-        "fee_status": "paid",
-        "popularity_score": 82,
-        "url": "https://explorepune-guide.vercel.app/places/appu-ghar-nigdi-pune"
-      }
-    },
-    {
       "id": "dorabjee-and-sons-camp",
       "type": "Feature",
       "geometry": {
@@ -3585,30 +3489,6 @@
       }
     },
     {
-      "id": "wet-n-joy-lonavala",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.4023,
-          18.7409
-        ]
-      },
-      "properties": {
-        "id": "wet-n-joy-lonavala",
-        "slug": "wet-n-joy-lonavala",
-        "name": "Wet'nJoy Water Park & Amusement Park",
-        "name_mr": "वेट अँड जॉय वॉटर पार्क (लोणावळा)",
-        "category": "parks",
-        "address": "Old Pune-Mumbai Highway (NH-4), Mundhaware, Post Takve, Lonavala, Pune 410405",
-        "opening_hours": "10:00 AM - 06:00 PM (Slides & rides 11:00 AM - 06:00 PM)",
-        "entry_fee": 1100,
-        "fee_status": "paid",
-        "popularity_score": 86,
-        "url": "https://explorepune-guide.vercel.app/places/wet-n-joy-lonavala"
-      }
-    },
-    {
       "id": "laxmi-road-heritage-street",
       "type": "Feature",
       "geometry": {
@@ -3705,30 +3585,6 @@
       }
     },
     {
-      "id": "national-film-archive-pune",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8294,
-          18.5158
-        ]
-      },
-      "properties": {
-        "id": "national-film-archive-pune",
-        "slug": "national-film-archive-pune",
-        "name": "National Film Archive of India (NFAI)",
-        "name_mr": "भारतीय राष्ट्रीय चित्रपट संग्रहालय (NFAI)",
-        "category": "heritage",
-        "address": "Law College Road, Erandwane, Pune, Maharashtra 411004",
-        "opening_hours": "Mon–Fri: 10:30 AM – 5:00 PM (Library); Sat: 6:00 PM (Screenings)",
-        "entry_fee": 12,
-        "fee_status": "paid",
-        "popularity_score": 82,
-        "url": "https://explorepune-guide.vercel.app/places/national-film-archive-pune"
-      }
-    },
-    {
       "id": "deccan-college-archaeology-museum",
       "type": "Feature",
       "geometry": {
@@ -3750,30 +3606,6 @@
         "fee_status": "paid",
         "popularity_score": 84,
         "url": "https://explorepune-guide.vercel.app/places/deccan-college-archaeology-museum"
-      }
-    },
-    {
-      "id": "pune-race-course-rwitc",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.893,
-          18.5101
-        ]
-      },
-      "properties": {
-        "id": "pune-race-course-rwitc",
-        "slug": "pune-race-course-rwitc",
-        "name": "Pune Race Course (RWITC)",
-        "name_mr": "पुणे रेस कोर्स (RWITC)",
-        "category": "heritage",
-        "address": "Pune Cantonment, Camp, Pune, Maharashtra 411001",
-        "opening_hours": "Walkers: 5:00 AM – 8:30 AM & 4:30 PM – 7:30 PM; Race Days (Jul–Oct): 12:30 PM onwards",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 85,
-        "url": "https://explorepune-guide.vercel.app/places/pune-race-course-rwitc"
       }
     },
     {
@@ -4014,30 +3846,6 @@
         "fee_status": "free",
         "popularity_score": 86,
         "url": "https://explorepune-guide.vercel.app/places/kanifnath-temple-bopdev-ghat"
-      }
-    },
-    {
-      "id": "padmavati-devi-temple-pune",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8581,
-          18.4767
-        ]
-      },
-      "properties": {
-        "id": "padmavati-devi-temple-pune",
-        "slug": "padmavati-devi-temple-pune",
-        "name": "Padmavati Devi Temple, Padmavati",
-        "name_mr": "पद्मावती देवी मंदिर, पद्मावती",
-        "category": "temples",
-        "address": "Padmavati Temple Road, Padmavati Nagar / Sahakar Nagar, near Pune-Satara Road, Pune, Maharashtra 411009",
-        "opening_hours": "6:00 AM - 8:30 PM (approximate; extended during Navratri & Paush yatra)",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 83,
-        "url": "https://explorepune-guide.vercel.app/places/padmavati-devi-temple-pune"
       }
     },
     {
@@ -4302,30 +4110,6 @@
         "fee_status": "free",
         "popularity_score": 87,
         "url": "https://explorepune-guide.vercel.app/places/bhandara-dongar-dehu"
-      }
-    },
-    {
-      "id": "kasarsai-dam-mulshi",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.6656,
-          18.6228
-        ]
-      },
-      "properties": {
-        "id": "kasarsai-dam-mulshi",
-        "slug": "kasarsai-dam-mulshi",
-        "name": "Kasarsai Dam",
-        "name_mr": "कासारसाई धरण",
-        "category": "nature",
-        "address": "Kasarsai, Mulshi Taluka, near Hinjewadi Phase 2, Pune, Maharashtra 410506",
-        "opening_hours": "Open 24 hours (Boating: 10:00 AM - 5:30 PM)",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 84,
-        "url": "https://explorepune-guide.vercel.app/places/kasarsai-dam-mulshi"
       }
     },
     {
@@ -4713,30 +4497,6 @@
       }
     },
     {
-      "id": "sp-biryani-house-pune",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8525,
-          18.5085
-        ]
-      },
-      "properties": {
-        "id": "sp-biryani-house-pune",
-        "slug": "sp-biryani-house-pune",
-        "name": "SP's Biryani House",
-        "name_mr": "एस. पी. बिर्याणी हाऊस",
-        "category": "food",
-        "address": "1472, Lokmanya Bal Gangadhar Tilak Road, Opposite S.P. College, Sadashiv Peth, Pune, Maharashtra 411030",
-        "opening_hours": "11:00 AM – 3:00 PM, 7:00 PM – 11:00 PM (Daily)",
-        "entry_fee": null,
-        "fee_status": "not_applicable",
-        "popularity_score": 89,
-        "url": "https://explorepune-guide.vercel.app/places/sp-biryani-house-pune"
-      }
-    },
-    {
       "id": "asha-dining-hall-apte-road",
       "type": "Feature",
       "geometry": {
@@ -4782,30 +4542,6 @@
         "fee_status": "not_applicable",
         "popularity_score": 86,
         "url": "https://explorepune-guide.vercel.app/places/laxminarayan-chiwda-bhavani-peth"
-      }
-    },
-    {
-      "id": "camp-burger-east-street",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.886,
-          18.5122
-        ]
-      },
-      "properties": {
-        "id": "camp-burger-east-street",
-        "slug": "camp-burger-east-street",
-        "name": "Camp Burger (Burger)",
-        "name_mr": "कॅम्प बर्गर",
-        "category": "food",
-        "address": "Survey No. 2394, East Street, Solapur Bazar, Near Pull Gate, Camp, Pune, Maharashtra 411001",
-        "opening_hours": "11:00 AM – 11:00 PM (Daily)",
-        "entry_fee": null,
-        "fee_status": "not_applicable",
-        "popularity_score": 91,
-        "url": "https://explorepune-guide.vercel.app/places/camp-burger-east-street"
       }
     },
     {
@@ -4977,54 +4713,6 @@
       }
     },
     {
-      "id": "ftii-pune",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.834,
-          18.515
-        ]
-      },
-      "properties": {
-        "id": "ftii-pune",
-        "slug": "ftii-pune",
-        "name": "Film & Television Institute of India (FTII)",
-        "name_mr": "भारतीय चित्रपट आणि दूरचित्रवाणी संस्था (FTII)",
-        "category": "heritage",
-        "address": "Law College Road, Erandwane, Pune, Maharashtra 411004",
-        "opening_hours": "By prior permission / scheduled guided tours (Academic campus)",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 84,
-        "url": "https://explorepune-guide.vercel.app/places/ftii-pune"
-      }
-    },
-    {
-      "id": "nda-khadakwasla",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.7748,
-          18.4559
-        ]
-      },
-      "properties": {
-        "id": "nda-khadakwasla",
-        "slug": "nda-khadakwasla",
-        "name": "National Defence Academy (NDA), Khadakwasla",
-        "name_mr": "राष्ट्रीय संरक्षण प्रबोधिनी (NDA), खडकवासला",
-        "category": "heritage",
-        "address": "Khadakwasla, Pune, Maharashtra 411023",
-        "opening_hours": "Sundays: 10:00 AM - 01:00 PM (Prior permission mandatory)",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 89,
-        "url": "https://explorepune-guide.vercel.app/places/nda-khadakwasla"
-      }
-    },
-    {
       "id": "seven-wonders-dream-park",
       "type": "Feature",
       "geometry": {
@@ -5070,30 +4758,6 @@
         "fee_status": "free",
         "popularity_score": 80,
         "url": "https://explorepune-guide.vercel.app/places/chittaranjan-vatika"
-      }
-    },
-    {
-      "id": "koregaon-park-lanes-cafes",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.894,
-          18.5362
-        ]
-      },
-      "properties": {
-        "id": "koregaon-park-lanes-cafes",
-        "slug": "koregaon-park-lanes-cafes",
-        "name": "Koregaon Park Lanes & Boutique Cafes",
-        "name_mr": "कोरेगाव पार्क लेन्स आणि कॅफे",
-        "category": "food",
-        "address": "North Main Road & Lanes 1–7, Koregaon Park, Pune, Maharashtra 411001",
-        "opening_hours": "08:30 AM - 11:30 PM (Daily; cafe hours vary)",
-        "entry_fee": null,
-        "fee_status": "not_applicable",
-        "popularity_score": 89,
-        "url": "https://explorepune-guide.vercel.app/places/koregaon-park-lanes-cafes"
       }
     },
     {

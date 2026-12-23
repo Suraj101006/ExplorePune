@@ -1,5 +1,38 @@
 [
   {
+    "id": "mail_1798033980440_edft3",
+    "timestamp": "2026-12-23T13:53:00.440Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 996197",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 996197\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "996197"
+    }
+  },
+  {
+    "id": "mail_1798033972829_5dl5y",
+    "timestamp": "2026-12-23T13:52:52.829Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 574285",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 574285\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "574285"
+    }
+  },
+  {
+    "id": "mail_1798033972820_bi6iz",
+    "timestamp": "2026-12-23T13:52:52.820Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 881679",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 881679\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "881679"
+    }
+  },
+  {
     "id": "mail_1798033562617_jysik",
     "timestamp": "2026-12-23T13:46:02.617Z",
     "type": "auth_verification_code",
@@ -1070,45 +1103,6 @@
       "userName": "Suraj Dhok",
       "planTitle": "Pune Heritage and Fort Circuit",
       "stopsCount": 2
-    }
-  },
-  {
-    "id": "mail_1792678974911_qx5e7",
-    "timestamp": "2026-10-22T14:22:54.911Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "surajdhok1010@gmail.com",
-    "subject": "Your Custom Pune Itinerary & PDF Guide: Plan 1: Sacred Shrines & Ancient Temples 🗺️ | ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nPlan 1: Sacred Shrines & Ancient Temples\n\nDear surajdhok1010,\n\nThank you for using Explore Pune! Your custom itinerary starting from My Live GPS at 09:30 has been created.\nTotal Duration: ~2 hrs\nEstimated Entry/Transit Cost: ₹0\n\nStops:\n1. Kasba Ganpati Mandir (Gramdaivat of Pune) (10:30 AM - 11:15 AM) - Stay: 45m\n",
-    "metadata": {
-      "userName": "surajdhok1010",
-      "planTitle": "Plan 1: Sacred Shrines & Ancient Temples",
-      "stopsCount": 1
-    }
-  },
-  {
-    "id": "mail_1792655779364_iogb1",
-    "timestamp": "2026-10-22T07:56:19.364Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "surajdhok1010@gmail.com",
-    "subject": "Your Custom Pune Itinerary & PDF Guide: Plan 1: Royal Peshwa Wadas & Palaces 🗺️ | ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nPlan 1: Royal Peshwa Wadas & Palaces\n\nDear surajdhok1010,\n\nThank you for using Explore Pune! Your custom itinerary starting from My Live GPS at 09:30 has been created.\nTotal Duration: ~4 hrs\nEstimated Entry/Transit Cost: ₹0\n\nStops:\n1. Kayani Bakery (Iconic Shrewsbury Biscuits, Camp) (10:26 AM - 10:56 AM) - Stay: 3",
-    "metadata": {
-      "userName": "surajdhok1010",
-      "planTitle": "Plan 1: Royal Peshwa Wadas & Palaces",
-      "stopsCount": 4
-    }
-  },
-  {
-    "id": "mail_1792655730271_1sua4",
-    "timestamp": "2026-10-22T07:55:30.271Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "surajdhok10@gmail.com",
-    "subject": "Your Custom Pune Itinerary & PDF Guide: Plan 1: Royal Peshwa Wadas & Palaces 🗺️ | ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nPlan 1: Royal Peshwa Wadas & Palaces\n\nDear surajdhok10,\n\nThank you for using Explore Pune! Your custom itinerary starting from My Live GPS at 09:30 has been created.\nTotal Duration: ~4 hrs\nEstimated Entry/Transit Cost: ₹0\n\nStops:\n1. Kayani Bakery (Iconic Shrewsbury Biscuits, Camp) (10:26 AM - 10:56 AM) - Stay: 30m",
-    "metadata": {
-      "userName": "surajdhok10",
-      "planTitle": "Plan 1: Royal Peshwa Wadas & Palaces",
-      "stopsCount": 4
     }
   }
 ]

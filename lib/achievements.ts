@@ -367,7 +367,7 @@ export const ACHIEVEMENT_DEFINITIONS: AchievementDefinition[] = [
     },
     actionLink: '/destinations',
     actionTextEn: 'View All 220+ Places',
-    actionTextMr: 'सर्व २१४ ठिकाणे पहा',
+    actionTextMr: 'सर्व २०० ठिकाणे पहा',
     shareCaption: (name, count) =>
       `👑 Hail the Ultimate Punekar! I have visited 50 magnificent destinations on Explore Pune. Unlocked the rarest travel medal: https://explorepune-guide.vercel.app/milestones #ExplorePune #UltimatePunekar`,
     evaluate: (ctx) => ({

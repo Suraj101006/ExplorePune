@@ -181,7 +181,7 @@ export const EXPERIENCE_CATEGORIES: ExperienceCategory[] = [
     iconName: 'Compass',
     coverImage: '/images/places/trishund-ganpati-temple.jpg',
     slugFilter: (p) =>
-      ['trishund-ganpati-temple', 'someshwar-temple-pashan', 'joshi-miniature-railway', 'vikram-pendse-cycles-museum', 'bhide-wada', 'bhor-rajwada-palace'].includes(p.slug),
+      ['trishund-ganpati-temple', 'someshwar-temple-pashan', 'joshi-miniature-railway', 'vikram-pendse-cycles-museum', 'lal-mahal', 'bhor-rajwada-palace'].includes(p.slug),
   },
   {
     id: 'family-experiences',
@@ -267,7 +267,7 @@ export const PUNE_HERITAGE_TIMELINE: HeritageEra[] = [
     century: '19th & 20th Century CE',
     title: 'The Crucible of Social Transformation & Freedom',
     summary: 'Mahatma Jyotirao and Savitribai Phule championed universal education, Lokmanya Tilak forged national unity at Kesari Wada, and Mahatma Gandhi was interned at the Aga Khan Palace during the 1942 Quit India struggle.',
-    keyPlaces: ['aga-khan-palace', 'kesari-wada', 'mahatma-phule-wada', 'bhide-wada'],
+    keyPlaces: ['aga-khan-palace', 'kesari-wada', 'mahatma-phule-wada', 'lal-mahal'],
   },
 ];
 
@@ -716,14 +716,14 @@ export const HIDDEN_GEMS_DATA: HiddenGem[] = [
     imageUrl: '/images/places/vikram-pendse-cycles-museum.jpg',
   },
   {
-    slug: 'bhide-wada',
+    slug: 'mahatma-phule-wada',
     name: 'Bhide Wada Heritage Memorial',
     nameMr: 'भिडे वाडा',
     tagline: 'The Birthplace of India\'s First Girls\' School (1848)',
     description: 'Located in Budhwar Peth, this wada is where social reformers Savitribai Phule and Jyotirao Phule established India\'s first indigenous school for girls in January 1848.',
     whyItsUnique: 'A hallowed milestone in human rights and women\'s emancipation in India, preserved in the dense commercial heart of Pune.',
     locality: 'Budhwar Peth',
-    imageUrl: '/images/places/bhide-wada.jpg',
+    imageUrl: '/images/places/mahatma-phule-wada.jpg',
   },
   {
     slug: 'bhor-rajwada-palace',
@@ -994,7 +994,7 @@ export const EXPERIENCE_STORIES_DATA: ExperienceStory[] = [
       <p>In Kasba Peth, the ancient Kasba Ganpati temple stands quietly amidst winding lanes where the rhythmic clanging of copper hammers leads you to Tambat Ali. Here, generational artisans continue the 400-year-old matharkaam technique, turning glowing metal into intricate vessels.</p>
       <p>Turn the corner into Budhwar Peth and you encounter Bhide Wada, where Savitribai and Jyotirao Phule revolutionized society by opening India's first school for girls. Every cobblestone here carries a story of resistance, reform, and cultural pride that continues to define modern Pune.</p>
     `,
-    featuredSlugs: ['shaniwar-wada', 'kasba-ganpati', 'tambat-ali-craft-quarter', 'bhide-wada'],
+    featuredSlugs: ['shaniwar-wada', 'kasba-ganpati', 'tambat-ali-craft-quarter', 'lal-mahal'],
   },
   {
     id: 'footsteps-of-peshwas',

@@ -65,7 +65,7 @@ const plannerSchemas = {
           name: 'How does the Explore Pune Trip Planner work?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The planner uses geospatial routing algorithms combined with verified operating hours, ticket costs, and travel times between 214 Pune heritage locations. It generates a personalized, time-optimized daily schedule based on your selected interests and pace.',
+            text: 'The planner uses geospatial routing algorithms combined with verified operating hours, ticket costs, and travel times between 200 Pune heritage locations. It generates a personalized, time-optimized daily schedule based on your selected interests and pace.',
           },
         },
         {

@@ -7,10 +7,10 @@ import { calculateRoadDistanceKm } from '@/lib/userLocation';
 const DirectionsSchema = z.object({
   originLat: z.number().min(-90).max(90),
   originLng: z.number().min(-180).max(180),
-  originName: z.string().max(214).optional(),
+  originName: z.string().max(200).optional(),
   destLat: z.number().min(-90).max(90),
   destLng: z.number().min(-180).max(180),
-  destName: z.string().max(214).optional(),
+  destName: z.string().max(200).optional(),
   destAddress: z.string().max(250).optional(),
   travelMode: z.enum(['driving', 'transit', 'walking', 'bicycling']).default('driving'),
   lang: z.enum(['en', 'mr']).default('en').optional(),

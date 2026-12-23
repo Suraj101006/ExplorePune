@@ -815,7 +815,7 @@ export default function MyJourneyClient() {
                           textDecoration: 'none',
                         }}
                       >
-                        {isMr ? 'ठिकाणे पहा (२१४)' : 'Browse 214 Destinations'}
+                        {isMr ? 'ठिकाणे पहा (२००)' : 'Browse 200 Destinations'}
                       </Link>
                     </div>
                   </section>

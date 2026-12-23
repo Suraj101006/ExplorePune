@@ -34,7 +34,7 @@ const ChatRequestSchema = z.object({
     .optional(),
   apiKey: z.string().max(200).optional(),
   currentPath: z.string().max(300).optional(),
-  sessionId: z.string().max(214).optional(),
+  sessionId: z.string().max(200).optional(),
   stream: z.boolean().optional(),
 });
 

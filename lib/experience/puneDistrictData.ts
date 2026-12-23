@@ -931,7 +931,7 @@ export const STORY_TRAILS: StoryTrail[] = [
         nameEn: 'Torna Fort (Prachandagad)',
         nameMr: 'तोरणा किल्ला (प्रचंडगड)',
         latitude: 18.2761,
-        longitude: 73.6214,
+        longitude: 73.6200,
         elevationMeters: 1403,
         significanceEn: 'Highest fort in Pune district, first fort captured by Shivaji Maharaj in 1646 at age 16.',
         significanceMr: 'पुणे जिल्ह्यातील सर्वोच्च किल्ला (१,४०३ मी.), वयाच्या अवघ्या १६व्या वर्षी शिवरायांनी स्वराज्याची पहिली गुढी उभारली.',

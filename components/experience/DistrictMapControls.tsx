@@ -163,7 +163,7 @@ export default function DistrictMapControls({
             <label className="flex items-center justify-between px-2.5 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] cursor-pointer transition-colors">
               <span className="flex items-center gap-2 text-xs font-mono">
                 <MapPin size={14} className="text-rose-400" />
-                <span>{isMr ? '२१४ स्थळ निर्देशक' : '214 Landmark Pins'}</span>
+                <span>{isMr ? '२०० स्थळ निर्देशक' : '200 Landmark Pins'}</span>
               </span>
               <input
                 type="checkbox"

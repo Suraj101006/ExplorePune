@@ -119,13 +119,13 @@ export interface ExperienceV2Dictionary {
 const enDictionary: ExperienceV2Dictionary = {
   meta: {
     title: 'Experience Pune — Bold Discovery & Full-Screen 3D Map',
-    description: 'Explore 214 verified destinations in Pune. A cinematic scroll intro meeting a full-screen interactive MapLibre vector map with animated flight trails and 5 geographic zones.',
+    description: 'Explore 200 verified destinations in Pune. A cinematic scroll intro meeting a full-screen interactive MapLibre vector map with animated flight trails and 5 geographic zones.',
     tagline: 'Discover More. Experience Pune.',
   },
   intro: {
     preloader: {
       title: 'Mapping Pune',
-      subtitle: 'Calibrating 214 verified destinations and 5 geographic zones...',
+      subtitle: 'Calibrating 200 verified destinations and 5 geographic zones...',
       skip: 'Skip to Experience',
       progressLabel: 'Loading assets',
     },
@@ -185,7 +185,7 @@ const enDictionary: ExperienceV2Dictionary = {
     },
   },
   map: {
-    searchPlaceholder: 'Search 214 verified destinations by name or street...',
+    searchPlaceholder: 'Search 200 verified destinations by name or street...',
     allCategories: 'All Categories',
     allZones: 'All Zones (Pune & Ghats)',
     flyTrailBtn: 'Fly the Trail',
@@ -222,7 +222,7 @@ const enDictionary: ExperienceV2Dictionary = {
     ctrlTilt3d: 'Switch to 3D Tilted View',
     attributionPrefix: 'Basemap © OpenFreeMap • Data © OpenStreetMap contributors (ODbL)',
     directoryHeading: 'Browse Destinations by Category',
-    directorySubtext: 'The complete crawlable and accessible directory of all 214 verified places.',
+    directorySubtext: 'The complete crawlable and accessible directory of all 200 verified places.',
     showOnMap: 'Show on Map',
     noWebGlNotice: 'WebGL is disabled or unsupported in your browser. You can explore all destinations through the verified directory below.',
     closeDrawer: 'Close place details',
@@ -232,13 +232,13 @@ const enDictionary: ExperienceV2Dictionary = {
 const mrDictionary: ExperienceV2Dictionary = {
   meta: {
     title: 'पुणे अनुभव — नवीन दृष्टिकोन आणि ३डी नकाशा',
-    description: 'पुण्यातील २१४ पडताळलेली ठिकाणे. सिनेमॅटिक स्क्रोल प्रस्तावना आणि संपूर्ण स्क्रीनवर फिरणारा परस्परसंवादी मॅपलिबरे नकाशा.',
+    description: 'पुण्यातील २०० पडताळलेली ठिकाणे. सिनेमॅटिक स्क्रोल प्रस्तावना आणि संपूर्ण स्क्रीनवर फिरणारा परस्परसंवादी मॅपलिबरे नकाशा.',
     tagline: 'अधिक शोधा. पुणे अनुभवा.',
   },
   intro: {
     preloader: {
       title: 'पुणे नकाशा सज्ज होत आहे',
-      subtitle: '२१४ ठिकाणे आणि ५ भौगोलिक विभागांची मांडणी सुरू आहे...',
+      subtitle: '२०० ठिकाणे आणि ५ भौगोलिक विभागांची मांडणी सुरू आहे...',
       skip: 'थेट सुरू करा',
       progressLabel: 'माहिती लोड होत आहे',
     },
@@ -250,7 +250,7 @@ const mrDictionary: ExperienceV2Dictionary = {
       ctaFly: 'पुण्याची हवाई सफर',
       ctaBrowse: 'वैशिष्ट्ये पहा',
       scrollHint: 'खाली स्क्रोल करा',
-      verifiedTag: '२१४ ठिकाणे • १००% पडताळणी',
+      verifiedTag: '२०० ठिकाणे • १००% पडताळणी',
     },
     marquee: {
       liveUpdateBadge: 'थेट माहिती',
@@ -298,7 +298,7 @@ const mrDictionary: ExperienceV2Dictionary = {
     },
   },
   map: {
-    searchPlaceholder: '२१४ ठिकाणांमधून नाव किंवा पत्ता शोधा...',
+    searchPlaceholder: '२०० ठिकाणांमधून नाव किंवा पत्ता शोधा...',
     allCategories: 'सर्व श्रेणी',
     allZones: 'सर्व विभाग (पुणे व घाट)',
     flyTrailBtn: 'हवाई सफर सुरू करा',
@@ -335,7 +335,7 @@ const mrDictionary: ExperienceV2Dictionary = {
     ctrlTilt3d: '३डी तिरपे दृश्य',
     attributionPrefix: 'नकाशा © OpenFreeMap • माहिती © OpenStreetMap contributors (ODbL)',
     directoryHeading: 'श्रेणीनुसार सर्व ठिकाणे',
-    directorySubtext: 'सर्व २१४ प्रमाणित पर्यटन स्थळांची सुलभ व वाचनक्षम यादी.',
+    directorySubtext: 'सर्व २०० प्रमाणित पर्यटन स्थळांची सुलभ व वाचनक्षम यादी.',
     showOnMap: 'नकाशावर दाखवा',
     noWebGlNotice: 'आपल्या ब्राऊझरमध्ये WebGL उपलब्ध नाही. आपण खालील यादीतून सर्व ठिकाणे पाहू शकता.',
     closeDrawer: 'माहिती बंद करा',

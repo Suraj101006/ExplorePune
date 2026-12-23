@@ -1149,7 +1149,7 @@ async function buildMagazineCanvasPdf(
       const col = idx % 2;
       const row = Math.floor(idx / 2);
       const bx = M + col * (cw + 32);
-      const by = y + row * 214;
+      const by = y + row * 200;
 
       ctx.fillStyle = PALETTE.card;
       roundedRectPath(ctx, bx, by, cw, 192, 18);

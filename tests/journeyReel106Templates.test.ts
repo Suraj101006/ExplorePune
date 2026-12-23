@@ -17,21 +17,21 @@ describe('220 Unique Cinematic Journey Reel Templates Master Suite', () => {
     }
     expect(report.valid).toBe(true);
     expect(report.errors).toHaveLength(0);
-    expect(report.count).toBe(214);
+    expect(report.count).toBe(200);
   });
 
   it('contains exactly 220 uniquely authored templates with no duplicates', () => {
     const all = getAllReelTemplates106();
-    expect(all).toHaveLength(214);
+    expect(all).toHaveLength(200);
 
     const keys = Object.keys(REEL_TEMPLATES_106);
-    expect(keys).toHaveLength(214);
+    expect(keys).toHaveLength(200);
 
     const titles = new Set(all.map((t) => t.templateTitle));
-    expect(titles.size).toBe(214);
+    expect(titles.size).toBe(200);
 
     const titlesMr = new Set(all.map((t) => t.templateTitleMr));
-    expect(titlesMr.size).toBe(214);
+    expect(titlesMr.size).toBe(200);
   });
 
   it('verifies exact category counts matching the verified published places audit', () => {
@@ -44,12 +44,12 @@ describe('220 Unique Cinematic Journey Reel Templates Master Suite', () => {
     const food = getReelTemplatesByCategory('food');
 
     expect(forts).toHaveLength(22);
-    expect(temples).toHaveLength(52);
-    expect(heritage).toHaveLength(44);
-    expect(nature).toHaveLength(37);
+    expect(temples).toHaveLength(51);
+    expect(heritage).toHaveLength(37);
+    expect(nature).toHaveLength(36);
     expect(museums).toHaveLength(13);
-    expect(parks).toHaveLength(19);
-    expect(food).toHaveLength(27);
+    expect(parks).toHaveLength(17);
+    expect(food).toHaveLength(24);
 
     expect(
       forts.length +
@@ -59,7 +59,7 @@ describe('220 Unique Cinematic Journey Reel Templates Master Suite', () => {
         museums.length +
         parks.length +
         food.length
-    ).toBe(214);
+    ).toBe(200);
   });
 
   it('verifies that every template has valid 5-act narrative structures', () => {
@@ -134,11 +134,11 @@ describe('220 Unique Cinematic Journey Reel Templates Master Suite', () => {
     const fcRoad = getReelTemplateForPlace('fc-road');
     expect(fcRoad.slug).toBe('vaishali-restaurant-fc-road');
 
-    const bori = getReelTemplateForPlace('bori');
-    expect(bori.slug).toBe('bhandarkar-oriental-research-institute');
+    const shaniwar = getReelTemplateForPlace('shaniwar-wada');
+    expect(shaniwar.slug).toBe('shaniwar-wada');
 
-    const bism = getReelTemplateForPlace('bism');
-    expect(bism.slug).toBe('bharat-itihas-sanshodhak-mandal');
+    const agaKhan = getReelTemplateForPlace('aga-khan-palace');
+    expect(agaKhan.slug).toBe('aga-khan-palace');
 
     const blades = getReelTemplateForPlace('blades-of-glory');
     expect(blades.slug).toBe('blades-of-glory-cricket-museum');

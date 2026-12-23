@@ -78,7 +78,7 @@ export interface JourneyMilestone {
   target: number;
 }
 
-export const TOTAL_PUNE_PLACES_COUNT = 214;
+export const TOTAL_PUNE_PLACES_COUNT = 200;
 
 export interface JourneyActivity {
   id: string;

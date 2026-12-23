@@ -697,7 +697,7 @@ export default function TravelTimelineMapView({
                 <span style={{ fontSize: 12.5, color: 'var(--muted)' }}>
                   {isMr
                     ? `२२० पैकी ${visitedMapPlaces.length} ठिकाणे नकाशावर जोडलेली आहेत`
-                    : `${visitedMapPlaces.length} of 214 Pune landmarks mapped across your exploration trail`}
+                    : `${visitedMapPlaces.length} of 200 Pune landmarks mapped across your exploration trail`}
                 </span>
               </div>
 

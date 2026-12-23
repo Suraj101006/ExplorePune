@@ -30,7 +30,7 @@ export default function DistrictDirectoryTable({ lang = 'en', onFocusPlace }: Di
         <p className="text-sm text-white/60 max-w-3xl leading-relaxed">
           {isMr
             ? 'पुणे जिल्ह्यातील सर्व २२० अधिकृत ऐतिहासिक, नैसर्गिक, धार्मिक आणि सांस्कृतिक स्थळांचे अक्षांश-रेखांश (GPS), तालुका आणि समुद्रसपाटीपासून उंचीची प्रमाणित माहिती.'
-            : 'Verified spatial coordinates, administrative talukas, and elevation data for all 214 heritage forts, Peshwa monuments, sacred shrines, and scenic destinations across Pune District.'}
+            : 'Verified spatial coordinates, administrative talukas, and elevation data for all 200 heritage forts, Peshwa monuments, sacred shrines, and scenic destinations across Pune District.'}
         </p>
       </div>
 
