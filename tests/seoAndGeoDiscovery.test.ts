@@ -36,7 +36,7 @@ describe('Advanced SEO, GEO, AEO & AI-Powered Discovery Engine', () => {
       expect(fs.existsSync(fullPath)).toBe(true);
       const content = fs.readFileSync(fullPath, 'utf8');
 
-      expect(content).toContain('Total Destinations Documented: 200');
+      expect(content).toContain('Total Destinations Documented: 192');
       expect(content).toContain('Sinhagad Fort');
       expect(content).toContain('Shaniwar Wada');
       expect(content).toContain('Aga Khan Palace');

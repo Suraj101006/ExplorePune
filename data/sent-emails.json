@@ -1,5 +1,71 @@
 [
   {
+    "id": "mail_1798034456378_4esmz",
+    "timestamp": "2026-12-23T14:00:56.378Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 195246",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 195246\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "195246"
+    }
+  },
+  {
+    "id": "mail_1798034435874_iz8w9",
+    "timestamp": "2026-12-23T14:00:35.874Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 435336",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 435336\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "435336"
+    }
+  },
+  {
+    "id": "mail_1798034435808_v2mrj",
+    "timestamp": "2026-12-23T14:00:35.808Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 519696",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 519696\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "519696"
+    }
+  },
+  {
+    "id": "mail_1798034355400_w5216",
+    "timestamp": "2026-12-23T13:59:15.400Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 318600",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 318600\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "318600"
+    }
+  },
+  {
+    "id": "mail_1798034341193_2ig5t",
+    "timestamp": "2026-12-23T13:59:01.193Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 918936",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 918936\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "918936"
+    }
+  },
+  {
+    "id": "mail_1798034340996_0y8ch",
+    "timestamp": "2026-12-23T13:59:00.996Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 871078",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 871078\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "871078"
+    }
+  },
+  {
     "id": "mail_1798033980440_edft3",
     "timestamp": "2026-12-23T13:53:00.440Z",
     "type": "auth_verification_code",
@@ -1031,78 +1097,6 @@
     "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 868051\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
     "metadata": {
       "code": "868051"
-    }
-  },
-  {
-    "id": "mail_1794998729814_36v9k",
-    "timestamp": "2026-11-18T10:45:29.814Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 968278",
-    "preview": "Hello Tanmay! 👋\n\nYour 6-digit verification code to sign in to Explore Pune is:\n\n👉 968278\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "968278"
-    }
-  },
-  {
-    "id": "mail_1794753862978_b4enk",
-    "timestamp": "2026-11-15T14:44:22.978Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 410980",
-    "preview": "Hello Tanmay! 👋\n\nYour 6-digit verification code to sign in to Explore Pune is:\n\n👉 410980\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "410980"
-    }
-  },
-  {
-    "id": "mail_1794690076175_f11d5",
-    "timestamp": "2026-11-14T21:01:16.175Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 559597",
-    "preview": "Hello Tanmay! 👋\n\nYour 6-digit verification code to sign in to Explore Pune is:\n\n👉 559597\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "559597"
-    }
-  },
-  {
-    "id": "mail_1792691813986_9f3ks",
-    "timestamp": "2026-10-22T17:56:53.986Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "surajdhok1010@gmail.com",
-    "subject": "Your Custom Pune Itinerary: Plan 1: Classic Heritage & Peshwa History 🗺️ | Prepared for Sahil by ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nPlan 1: Classic Heritage & Peshwa History\n\nDear Sahil,\n\nThank you for using Explore Pune! Your custom itinerary starting from My Live GPS at 09:30 has been created.\nTotal Duration: ~2 hrs\nEstimated Entry/Transit Cost: ₹0\n\nStops:\n1. Kayani Bakery (Iconic Shrewsbury Biscuits, Camp) (10:20 AM - 10:50 AM) - Stay: 30m\n",
-    "metadata": {
-      "userName": "Sahil",
-      "planTitle": "Plan 1: Classic Heritage & Peshwa History",
-      "stopsCount": 2
-    }
-  },
-  {
-    "id": "mail_1792691543101_gnpan",
-    "timestamp": "2026-10-22T17:52:23.101Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "surajdhok1010@gmail.com",
-    "subject": "Your Custom Pune Itinerary: Plan 1: Classic Heritage & Peshwa History 🗺️ | Prepared for Sahil by ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nPlan 1: Classic Heritage & Peshwa History\n\nDear Sahil,\n\nThank you for using Explore Pune! Your custom itinerary starting from My Live GPS at 09:30 has been created.\nTotal Duration: ~2 hrs\nEstimated Entry/Transit Cost: ₹0\n\nStops:\n1. Kayani Bakery (Iconic Shrewsbury Biscuits, Camp) (10:20 AM - 10:50 AM) - Stay: 30m\n",
-    "metadata": {
-      "userName": "Sahil",
-      "planTitle": "Plan 1: Classic Heritage & Peshwa History",
-      "stopsCount": 2
-    }
-  },
-  {
-    "id": "mail_1792684090139_086zm",
-    "timestamp": "2026-10-22T15:48:10.139Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "explorepune232@gmail.com",
-    "subject": "Your Custom Pune Itinerary: Pune Heritage and Fort Circuit 🗺️ | Prepared for Suraj Dhok by ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nPune Heritage and Fort Circuit\n\nDear Suraj Dhok,\n\nThank you for using Explore Pune! Your custom itinerary starting from Shaniwar Wada at 09:00 AM has been created.\nTotal Duration: ~3 hrs\nEstimated Entry/Transit Cost: ₹120\n\nStops:\n1. Shaniwar Wada (09:00 AM - 10:30 AM) - Stay: 90m\n2. Lal Mahal (10:45 AM - 11:45 AM)",
-    "metadata": {
-      "userName": "Suraj Dhok",
-      "planTitle": "Pune Heritage and Fort Circuit",
-      "stopsCount": 2
     }
   }
 ]

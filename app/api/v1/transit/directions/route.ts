@@ -10,13 +10,13 @@ const RequestSchema = z.object({
   destLng: z.number().min(-180).max(180),
   destPlace: z.object({
     id: z.string().max(80),
-    name: z.string().max(200),
-    name_mr: z.string().max(200).optional(),
+    name: z.string().max(192),
+    name_mr: z.string().max(192).optional(),
     latitude: z.number().min(-90).max(90),
     longitude: z.number().min(-180).max(180),
     slug: z.string().max(100).optional(),
   }),
-  originName: z.string().max(200).optional(),
+  originName: z.string().max(192).optional(),
   lang: z.enum(['en', 'mr']).default('en').optional(),
 });
 

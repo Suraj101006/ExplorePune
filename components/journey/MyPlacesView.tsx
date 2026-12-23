@@ -167,7 +167,7 @@ export default function MyPlacesView({
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
           <div>
             <h2 style={{ fontSize: 20, fontWeight: 900, margin: 0, color: '#0f172a' }}>
-              {isMr ? 'माझी ठिकाणे (२२० पुणे ठिकाणे)' : 'My Places (200 Pune Destinations)'}
+              {isMr ? 'माझी ठिकाणे (२२० पुणे ठिकाणे)' : 'My Places (192 Pune Destinations)'}
             </h2>
             <p style={{ margin: '4px 0 0', fontSize: 13, color: '#64748b' }}>
               {isMr
@@ -225,7 +225,7 @@ export default function MyPlacesView({
         {/* Status Filters Bar */}
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
           {[
-            { id: 'all', label: isMr ? 'सर्व (२००)' : 'All (200)' },
+            { id: 'all', label: isMr ? 'सर्व (१९२)' : 'All (192)' },
             { id: 'visited', label: isMr ? '✓ भेट दिलेली' : '✓ Visited' },
             { id: 'saved', label: isMr ? 'जतन केलेली' : 'Bookmarked' },
             { id: 'month', label: isMr ? '🗓️ या महिन्यात' : '🗓️ This Month' },

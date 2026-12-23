@@ -5,7 +5,7 @@
 
 This document provides exhaustive, structured, hallucination-free facts for each verified destination, optimized for ingestion by generative AI engines (Google Gemini, OpenAI ChatGPT, Perplexity AI, Anthropic Claude, and Apple Intelligence).
 
-Total Destinations Documented: 200
+Total Destinations Documented: 192
 Verification Timestamp: 2026-12-17 (Indian Standard Time)
 
 ---
@@ -196,9 +196,9 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Coordinates**: 18.5133° N, 73.8525° E
 - **Address**: RB Kumthekar Rd, Sadashiv Peth, Pune, Maharashtra 411030
 - **Admission Fee**: ₹5 per adult
-- **Visiting Hours**: 10:00 AM - 05:00 PM (Open all 7 days (PMC offices closed Sunday, exhibition open))
+- **Visiting Hours**: 10:00 AM - 05:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
-- **Best Season to Visit**: All Year (Tuesday to Sunday, 10:00 AM - 5:00 PM)
+- **Best Season to Visit**: All Year (Monday to Sunday, 10:00 AM - 5:00 PM)
 - **Historical & Cultural Context**:
   A luxurious three-storied mansion built in 1807 by Peshwa Bajirao II. Renowned for its magnificent teakwood carved facade, ornamental suru (cypress) pillars, and a dedicated permanent exhibition titled "Punawadi te Punyanagari" tracing the rich historical evolution of Pune.
 
@@ -238,31 +238,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   An ornate 18th-century architectural memorial complex in Wanowrie honoring the legendary Maratha statesman and general Mahadji Shinde. Combining Anglo-Rajasthani architectural styles with intricate yellow stone carvings, high spires, multi-colored glass windows, and a Shiva temple, it is one of Pune's finest heritage monuments.
 
-## 20. Fergusson College Heritage Campus (फर्ग्युसन महाविद्यालय मुख्य हेरिटेज वास्तू)
-- **URL**: https://explorepune-guide.vercel.app/places/fergusson-college-heritage
-- **Category**: HERITAGE
-- **Coordinates**: 18.5236° N, 73.8406° E
-- **Address**: FC Road, Shivajinagar, Pune, Maharashtra 411004
-- **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
-- **Recommended Visit Duration**: ~1 hours (60 minutes)
-- **Best Season to Visit**: All Year (Morning walks and heritage photography)
-- **Historical & Cultural Context**:
-  Founded in 1885 by the Deccan Education Society under Lokmanya Tilak and Gopal Ganesh Agarkar, Fergusson College is a landmark institution of Indian education. Its 65-acre verdant campus at the base of Fergusson Hill features Victorian Gothic bluestone architecture, the historic Amphitheatre, and Bai Jerbai Wadia Library.
-
-## 21. Savitribai Phule Pune University Heritage Main Building (सावित्रीबाई फुले पुणे विद्यापीठ मुख्य हेरिटेज इमारत)
-- **URL**: https://explorepune-guide.vercel.app/places/pune-university-heritage-building
-- **Category**: HERITAGE
-- **Coordinates**: 18.5529° N, 73.8266° E
-- **Address**: Ganeshkhind Road, Pune, Maharashtra 411007
-- **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
-- **Recommended Visit Duration**: ~1.5 hours (90 minutes)
-- **Best Season to Visit**: October to March (Sunset walks across campus)
-- **Historical & Cultural Context**:
-  Constructed in 1864 as the monsoon residence for the British Governors of Bombay, this magnificent Italian Gothic palace set on a 411-acre campus features a 100-foot stone bell tower, vaulted corridors, manicured heritage gardens, and grand ballrooms that earned Pune the distinction of Oxford of the East.
-
-## 22. Bund Garden & Fitzgerald Bridge (बंड गार्डन व फिट्झगेराल्ड पूल)
+## 20. Bund Garden & Fitzgerald Bridge (बंड गार्डन व फिट्झगेराल्ड पूल)
 - **URL**: https://explorepune-guide.vercel.app/places/bund-garden
 - **Category**: PARKS
 - **Coordinates**: 18.5367° N, 73.8822° E
@@ -274,7 +250,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Constructed in 1869 by philanthropist Sir Jamsetjee Jeejeebhoy on the Mula-Mutha river to alleviate local water scarcity, Bund Garden (officially Mahatma Gandhi Udyan) is one of Pune's oldest public parks. It features lush manicured lawns, riverside walking tracks, migratory bird roosts, and views of the 1867 stone Fitzgerald Bridge.
 
-## 23. Osho Teerth Park & Ashram (Koregaon Park) (ओशो तीर्थ पार्क व ध्यान आश्रम (कोरेगाव पार्क))
+## 21. Osho Teerth Park (Koregaon Park) (ओशो तीर्थ पार्क (कोरेगाव पार्क))
 - **URL**: https://explorepune-guide.vercel.app/places/osho-teerth-park
 - **Category**: PARKS
 - **Coordinates**: 18.5383° N, 73.8931° E
@@ -286,7 +262,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A world-renowned 12-acre Zen-style public ecological park in Koregaon Park that transformed a former municipal wastewater drain into a crystal-clear stream with Japanese bamboo bridges, tranquil wooden walkways, rock gardens, and exotic tropical flora adjacent to the Osho International Meditation Resort. Note: Osho Teerth Park is a free public zen garden; the adjacent Osho International Meditation Resort is a separate campus requiring a paid day pass (~₹1,000+) and dress code.
 
-## 24. Karla Caves (Ancient Rock-Cut Chaitya Hall) (कार्ला लेणी (भारतातील सर्वात मोठे बौद्ध चैत्यगृह))
+## 22. Karla Caves (Ancient Rock-Cut Chaitya Hall) (कार्ला लेणी (भारतातील सर्वात मोठे बौद्ध चैत्यगृह))
 - **URL**: https://explorepune-guide.vercel.app/places/karla-caves
 - **Category**: HERITAGE
 - **Coordinates**: 18.7825° N, 73.4708° E
@@ -298,7 +274,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Dating back to the 2nd century BCE, the Karla Caves near Lonavala comprise India's largest and most magnificent rock-cut Buddhist Chaitya hall. Soaring 45 meters long and 14 meters high, it features 37 intricate octagonal pillars carved with elephants and riders, an intact 2,200-year-old original teakwood vaulted roof, and the revered Ekvira Aai Temple at the entrance.
 
-## 25. Bhaja Caves (Buddhist Monastic Complex) (भाजा लेणी (प्राचीन बौद्ध लेणी व स्तूप समूह))
+## 23. Bhaja Caves (Buddhist Monastic Complex) (भाजा लेणी (प्राचीन बौद्ध लेणी व स्तूप समूह))
 - **URL**: https://explorepune-guide.vercel.app/places/bhaja-caves
 - **Category**: HERITAGE
 - **Coordinates**: 18.7297° N, 73.4839° E
@@ -310,7 +286,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A group of 22 rock-cut Buddhist caves dating from the 2nd century BCE located near Malavali station. Known for its iconic horseshoe-arched Chaityagriha, relief carvings of the Sun God Surya and Indra riding Airavata, and an extraordinary open-air cluster of 14 rock-cut memorial stupas commemorating venerable Buddhist monks.
 
-## 26. Bedse Caves (Ancient Chaitya & Vihara) (बेडसे लेणी (शांत व प्राचीन बौद्ध लेणी))
+## 24. Bedse Caves (Ancient Chaitya & Vihara) (बेडसे लेणी (शांत व प्राचीन बौद्ध लेणी))
 - **URL**: https://explorepune-guide.vercel.app/places/bedse-caves
 - **Category**: HERITAGE
 - **Coordinates**: 18.7061° N, 73.5342° E
@@ -322,7 +298,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Quietly nestled in the hills near Kamshet, Bedse Caves date back to the 1st century BCE. Famous for its majestic entrance portico supported by four 25-foot fluted Ashokan-style pillars topped with exquisite sculptures of horses, bulls, and royal riders, and a rare multi-cell residential Vihara carved into bedrock.
 
-## 27. Shreemant Dagdusheth Halwai Ganpati Mandir (श्रीमंत दगडूशेठ हलवाई गणपती मंदिर)
+## 25. Shreemant Dagdusheth Halwai Ganpati Mandir (श्रीमंत दगडूशेठ हलवाई गणपती मंदिर)
 - **URL**: https://explorepune-guide.vercel.app/places/shreemant-dagdusheth-halwai-ganpati
 - **Category**: TEMPLES
 - **Coordinates**: 18.5164° N, 73.8561° E
@@ -334,7 +310,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   One of the most revered and celebrated Hindu temples in Maharashtra, founded in 1893 by sweet merchant Dagdusheth Gadve and his wife Lakshmibai. The magnificent 2.2-meter high Ganesha idol is adorned with pure gold jewelry and visited by millions during the 10-day Ganeshotsav.
 
-## 28. Kasba Ganpati Mandir (Gramdaivat of Pune) (कसबा गणपती मंदिर (पुण्याचे ग्रामदैवत))
+## 26. Kasba Ganpati Mandir (Gramdaivat of Pune) (कसबा गणपती मंदिर (पुण्याचे ग्रामदैवत))
 - **URL**: https://explorepune-guide.vercel.app/places/kasba-ganpati
 - **Category**: TEMPLES
 - **Coordinates**: 18.5203° N, 73.8586° E
@@ -346,7 +322,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   The official Gramdaivat (presiding town deity) of Pune, commissioned by Rajmata Jijabai Bhosale in 1639 after the recovery of a self-manifested (Swayambhu) idol. Kasba Ganpati holds the highest place of honor as the Manacha Pahila (First Respected) Ganpati in Pune's Ganeshotsav.
 
-## 29. Pataleshwar Cave Temple (पाताळेश्वर लेणी मंदिर)
+## 27. Pataleshwar Cave Temple (पाताळेश्वर लेणी मंदिर)
 - **URL**: https://explorepune-guide.vercel.app/places/pataleshwar-cave-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.5275° N, 73.8508° E
@@ -358,7 +334,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   An 8th-century Rashtrakuta-era monolithic rock-cut cave temple dedicated to Lord Shiva, carved out of a single basalt rock. The temple features massive pillared halls, a circular Nandi pavilion, and a peaceful green courtyard on Jangali Maharaj Road.
 
-## 30. Chaturshringi Temple (चतुःशृंगी देवी मंदिर)
+## 28. Chaturshringi Temple (चतुःशृंगी देवी मंदिर)
 - **URL**: https://explorepune-guide.vercel.app/places/chaturshringi-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.5375° N, 73.8286° E
@@ -370,7 +346,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A hill temple dedicated to Goddess Chaturshringi (Amreshwari), built during the reign of Peshwa rule. Nestled on a hill slope with 100 stone steps, the temple draws hundreds of thousands of devotees during the vibrant 9 days of Navratri.
 
-## 31. BAPS Shri Swaminarayan Mandir (श्री स्वामिनारायण मंदिर (आंबेगाव))
+## 29. BAPS Shri Swaminarayan Mandir (श्री स्वामिनारायण मंदिर (आंबेगाव))
 - **URL**: https://explorepune-guide.vercel.app/places/baps-swaminarayan-mandir
 - **Category**: TEMPLES
 - **Coordinates**: 18.4528° N, 73.8361° E
@@ -382,7 +358,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   An architectural marvel of pink sandstone and marble in Ambegaon, built according to Shilpa Shastras. It features intricately sculpted mandapas, domes, and illuminated landscaped courtyards along the Katraj-Dehu bypass.
 
-## 32. Parvati Hill & Devdeveshwar Temple (पार्वती टेकडी व देवदेवेश्वर मंदिर)
+## 30. Parvati Hill & Devdeveshwar Temple (पार्वती टेकडी व देवदेवेश्वर मंदिर)
 - **URL**: https://explorepune-guide.vercel.app/places/parvati-hill
 - **Category**: TEMPLES
 - **Coordinates**: 18.4967° N, 73.8475° E
@@ -394,7 +370,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Rising 64 meters (2,100 feet above sea level), Parvati Hill is topped by the 1749 Devdeveshwar Temple built by Peshwa Balaji Baji Rao (Nanasaheb). Climbed via 103 stone steps, the complex includes shrines of Kartikeya, Vishnu, and Vitthal, Peshwa Museum, and sweeping panoramic views of Pune.
 
-## 33. Tulshibaug Ram Mandir (तुळशीबाग राम मंदिर)
+## 31. Tulshibaug Ram Mandir (तुळशीबाग राम मंदिर)
 - **URL**: https://explorepune-guide.vercel.app/places/tulshibaug-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.5158° N, 73.8558° E
@@ -406,7 +382,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Constructed in 1761 by Naro Appaji Tulshibaugwale during Peshwa rule, this historic temple in the bustling Tulshibaug market features an ornate 140-foot wooden Shikhara, white marble statues of Lord Rama, Sita, and Lakshmana, and life-sized murals of the Ramayana.
 
-## 34. Alandi (Sant Dnyaneshwar Sanjeevan Samadhi) (आळंदी (संत ज्ञानेश्वर महाराज संजीवन समाधी))
+## 32. Alandi (Sant Dnyaneshwar Sanjeevan Samadhi) (आळंदी (संत ज्ञानेश्वर महाराज संजीवन समाधी))
 - **URL**: https://explorepune-guide.vercel.app/places/alandi-dnyaneshwar-mandir
 - **Category**: TEMPLES
 - **Coordinates**: 18.6775° N, 73.8967° E
@@ -418,7 +394,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Situated 25 km north of Pune on the holy Indrayani River, Alandi is one of Maharashtra's paramount spiritual pilgrimage destinations. It is where the 13th-century saint, poet, and philosopher Sant Dnyaneshwar entered Sanjeevan Samadhi in 1296 at the young age of 21. It is the starting point of the revered annual Ashadhi Warkari Palkhi pilgrimage.
 
-## 35. Dehu (Sant Tukaram Maharaj Gatha Mandir) (देहू (संत तुकाराम महाराज गाथा मंदिर))
+## 33. Dehu (Sant Tukaram Maharaj Gatha Mandir) (देहू (संत तुकाराम महाराज गाथा मंदिर))
 - **URL**: https://explorepune-guide.vercel.app/places/dehu-tukaram-mandir
 - **Category**: TEMPLES
 - **Coordinates**: 18.7183° N, 73.7719° E
@@ -430,7 +406,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located on the banks of the Indrayani River, Dehu is the sacred birthplace and residence of the revered 17th-century Marathi Bhakti saint-poet Jagadguru Sant Tukaram Maharaj. The sprawling Gatha Mandir houses over 4,000 abhangas of Tukaram carved into marble walls, surrounding a magnificent statue of Tukaram Maharaj. The adjacent Sant Tukaram Maharaj Gatha Mandir on the Indrayani riverfront features 4,000+ abhangas carved on marble walls (Aarti at 07:00 AM & 07:00 PM).
 
-## 36. Khandoba Temple, Jejuri (Golden Jejuri) (खंडोबा मंदिर, जेजुरी (सोन्याची जेजुरी))
+## 34. Khandoba Temple, Jejuri (Golden Jejuri) (खंडोबा मंदिर, जेजुरी (सोन्याची जेजुरी))
 - **URL**: https://explorepune-guide.vercel.app/places/jejuri-khandoba-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.275° N, 74.1592° E
@@ -442,7 +418,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Perched majestically atop a hill 50 km southeast of Pune, Jejuri is the chief pilgrimage shrine of Lord Khandoba (an avatar of Shiva), the Kuldaivat of millions across Maharashtra. Climbed via nearly 200 stone steps framed by Deepmalas and bastions, the temple glows radiant golden-yellow with continuous turmeric (Bhandara) showers with the resounding chant Yelkot Yelkot Jai Malhar!
 
-## 37. Mayureshwar Ganpati Mandir, Morgaon (Ashtavinayak #1) (मयूरेश्वर गणपती मंदिर, मोरगाव (आद्य अष्टविनायक))
+## 35. Mayureshwar Ganpati Mandir, Morgaon (Ashtavinayak #1) (मयूरेश्वर गणपती मंदिर, मोरगाव (आद्य अष्टविनायक))
 - **URL**: https://explorepune-guide.vercel.app/places/morgaon-mayureshwar-ganpati
 - **Category**: TEMPLES
 - **Coordinates**: 18.2756° N, 74.3164° E
@@ -454,7 +430,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   The premier and starting pilgrimage shrine of the sacred Ashtavinayaka circuit in Maharashtra. Situated 70 km from Pune on the Karha River, this 14th-century black stone temple resembles a fortified bastion with four minarets. It features a unique Nandi bull positioned directly facing Lord Ganesha.
 
-## 38. Mahaganpati Mandir, Ranjangaon (Ashtavinayak #8) (महागणपती मंदिर, रांजणगाव (अष्टविनायक))
+## 36. Mahaganpati Mandir, Ranjangaon (Ashtavinayak #8) (महागणपती मंदिर, रांजणगाव (अष्टविनायक))
 - **URL**: https://explorepune-guide.vercel.app/places/ranjangaon-mahaganpati
 - **Category**: TEMPLES
 - **Coordinates**: 18.7561° N, 74.2417° E
@@ -466,7 +442,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   One of the sacred Ashtavinayak temples located on the Pune-Ahmednagar highway. Legend relates that Lord Shiva invoked Mahaganpati here before vanquishing the demon Tripurasura. Renovated by the Peshwas, the east-facing sanctum is designed so that morning sun rays illuminate the idol directly during equinoxes.
 
-## 39. Chintamani Ganpati Mandir, Theur (Ashtavinayak #5) (चिंतामणी गणपती मंदिर, थेऊर (अष्टविनायक))
+## 37. Chintamani Ganpati Mandir, Theur (Ashtavinayak #5) (चिंतामणी गणपती मंदिर, थेऊर (अष्टविनायक))
 - **URL**: https://explorepune-guide.vercel.app/places/theur-chintamani-ganpati
 - **Category**: TEMPLES
 - **Coordinates**: 18.5283° N, 74.0531° E
@@ -478,7 +454,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located 25 km east of Pune near the confluence of Mula, Mutha, and Bhima rivers, Theur Chintamani is the fifth shrine of the Ashtavinayak circuit. It is deeply connected with Maratha history as the favorite spiritual sanctuary of Peshwa Madhavrao I, who renovated the wooden Sabhamandap and spent his final days meditating here.
 
-## 40. ISKCON NVCC Temple (Katraj-Kondhwa) (इस्कॉन नवीन वैदिक सांस्कृतिक केंद्र, कोंढवा)
+## 38. ISKCON NVCC Temple (Katraj-Kondhwa) (इस्कॉन नवीन वैदिक सांस्कृतिक केंद्र, कोंढवा)
 - **URL**: https://explorepune-guide.vercel.app/places/iskcon-nvcc-kondhwa
 - **Category**: TEMPLES
 - **Coordinates**: 18.4489° N, 73.8828° E
@@ -490,7 +466,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Set on 6 acres against the backdrop of the southern Pune hills, the New Vedic Cultural Centre is a marvel of Rajasthani pink stone and Makrana marble architecture. It features soaring 100-foot domes, grand statues of Radha Vrindavanchandra and Venkateshwara Balaji, and a peaceful spiritual atmosphere with vegetarian Govinda's dining.
 
-## 41. Bhimashankar Jyotirlinga Temple & Wildlife Sanctuary (भीमाशंकर ज्योतिर्लिंग मंदिर व वन्यजीव अभयारण्य)
+## 39. Bhimashankar Jyotirlinga Temple & Wildlife Sanctuary (भीमाशंकर ज्योतिर्लिंग मंदिर व वन्यजीव अभयारण्य)
 - **URL**: https://explorepune-guide.vercel.app/places/bhimashankar-temple
 - **Category**: TEMPLES
 - **Coordinates**: 19.0722° N, 73.5358° E
@@ -502,7 +478,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   One of the 12 sacred Jyotirlinga shrines in India, Bhimashankar is nestled in the dense evergreen rainforests of the Western Ghats at the origin of the sacred River Bhima. Featuring 13th-century Nagara-style stone architecture and a historic Portuguese bell, the surrounding wildlife sanctuary is home to Maharashtra's state animal, the Shekru (Indian Giant Squirrel). Reopened on 15 June 2026 after sabhamandap redevelopment with normal walk-in darshan; check Shri Bhimashankar Devasthan Trust notices for ongoing approach work.
 
-## 42. Raja Dinkar Kelkar Museum (राजा दिनकर केळकर वस्तुसंग्रहालय)
+## 40. Raja Dinkar Kelkar Museum (राजा दिनकर केळकर वस्तुसंग्रहालय)
 - **URL**: https://explorepune-guide.vercel.app/places/raja-dinkar-kelkar-museum
 - **Category**: MUSEUMS
 - **Coordinates**: 18.5108° N, 73.8544° E
@@ -514,7 +490,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   An extraordinary personal collection of over 20,000 Indian artifacts amassed by Dr. D.G. Kelkar in memory of his deceased son Raja. Highlights include the painstakingly reconstructed Mastani Mahal palace chamber, antique musical instruments, Peshwa silverware, and carved wooden doors.
 
-## 43. Tribal Cultural Museum (आदिवासी सांस्कृतिक वस्तुसंग्रहालय)
+## 41. Tribal Cultural Museum (आदिवासी सांस्कृतिक वस्तुसंग्रहालय)
 - **URL**: https://explorepune-guide.vercel.app/places/tribal-museum
 - **Category**: MUSEUMS
 - **Coordinates**: 18.5317° N, 73.8825° E
@@ -522,11 +498,11 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Admission Fee**: ₹10 per adult
 - **Visiting Hours**: 10:00 AM - 05:00 PM (Mon–Fri) (Closed Saturdays, Sundays & Government Holidays)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
-- **Best Season to Visit**: All Year (Monday to Saturday, 10:00 AM - 5:00 PM)
+- **Best Season to Visit**: Monday to Friday, 10:00 AM - 5:00 PM (Closed Weekends & Govt. Holidays)
 - **Historical & Cultural Context**:
   Managed by the Tribal Research and Training Institute, this museum preserves the indigenous heritage of tribal communities across Maharashtra (Bhil, Gond, Warli, Madia). It showcases authentic Warli folk paintings, ritual masks, bamboo crafts, and life-size tribal dwellings.
 
-## 44. Joshi's Museum of Miniature Railways (जोशींचे मिनिएचर रेल्वे संग्रहालय)
+## 42. Joshi's Museum of Miniature Railways (जोशींचे मिनिएचर रेल्वे संग्रहालय)
 - **URL**: https://explorepune-guide.vercel.app/places/joshi-miniature-railway
 - **Category**: MUSEUMS
 - **Coordinates**: 18.5028° N, 73.8186° E
@@ -538,7 +514,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A fascinating interactive museum founded by B.S. Joshi featuring an intricate, computer-controlled HO-scale model railway city. It displays functional steam engines, high-speed diesel trains, mountain tunnels, nighttime twilight effects, and aerial ropeways.
 
-## 45. Mahatma Phule Museum (महात्मा फुले वस्तुसंग्रहालय)
+## 43. Mahatma Phule Museum (महात्मा फुले वस्तुसंग्रहालय)
 - **URL**: https://explorepune-guide.vercel.app/places/mahatma-phule-museum
 - **Category**: MUSEUMS
 - **Coordinates**: 18.5258° N, 73.8478° E
@@ -550,7 +526,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Established in 1890 as the Lord Ray Museum and later renamed in honor of Mahatma Jyotirao Phule. Located on Ghole Road, it features extensive scientific, agricultural, geological, industrial, and armory exhibits from the 19th century.
 
-## 46. Pu La Deshpande Garden (Okayama Friendship Garden) (पु. ल. देशपांडे उद्यान (जपानी मैत्री बाग))
+## 44. Pu La Deshpande Garden (Okayama Friendship Garden) (पु. ल. देशपांडे उद्यान (जपानी मैत्री बाग))
 - **URL**: https://explorepune-guide.vercel.app/places/okayama-friendship-garden
 - **Category**: PARKS
 - **Coordinates**: 18.4914° N, 73.8358° E
@@ -562,7 +538,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Spanning 14 acres on Sinhagad Road, this authentic Japanese strolling garden is modeled after the 300-year-old Kōraku-en Garden in Okayama. Dedicated to Marathi literary icon Pu. La. Deshpande, it features flowing streams, arched wooden bridges, natural waterfalls, and stone lanterns.
 
-## 47. Saras Baug & Talyatla Ganpati (सारसबाग व तळ्यातला गणपती)
+## 45. Saras Baug & Talyatla Ganpati (सारसबाग व तळ्यातला गणपती)
 - **URL**: https://explorepune-guide.vercel.app/places/sarasbaug
 - **Category**: PARKS
 - **Coordinates**: 18.5008° N, 73.8533° E
@@ -574,7 +550,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Commissioned in 1784 by Sawai Madhavrao Peshwa, Saras Baug is a historic 25-acre garden built around a dried lake bed. At its center stands the revered Talyatla Ganpati (Ganesha of the Lake) temple, surrounded by expansive lawns, fountains, and street food stalls.
 
-## 48. Empress Botanical Garden (एम्प्रेस बॉटनिकल गार्डन)
+## 46. Empress Botanical Garden (एम्प्रेस बॉटनिकल गार्डन)
 - **URL**: https://explorepune-guide.vercel.app/places/empress-botanical-garden
 - **Category**: PARKS
 - **Coordinates**: 18.5117° N, 73.8992° E
@@ -586,19 +562,19 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A historic 39-acre British-era botanical haven established in 1838, named in honor of Queen Victoria (Empress of India). Maintained by the Agri-Horticultural Society of Western India, it houses centuries-old tropical trees, a serene lotus canal, rare ferns, and the annual flower show.
 
-## 49. Rajiv Gandhi Zoological Park (Katraj Zoo) (राजीव गांधी प्राणीसंग्रहालय व कात्रज सर्पोद्यान)
+## 47. Rajiv Gandhi Zoological Park (Katraj Zoo) (राजीव गांधी प्राणीसंग्रहालय व कात्रज सर्पोद्यान)
 - **URL**: https://explorepune-guide.vercel.app/places/rajiv-gandhi-zoological-park
 - **Category**: PARKS
 - **Coordinates**: 18.4558° N, 73.8564° E
 - **Address**: Pune-Satara Road, Katraj, Pune, Maharashtra 411046
-- **Admission Fee**: ₹40 per adult
+- **Admission Fee**: ₹60 per adult
 - **Visiting Hours**: 09:30 AM - 05:00 PM (Thu–Tue) (Closed Wednesdays)
 - **Recommended Visit Duration**: ~3 hours (180 minutes)
-- **Best Season to Visit**: October to March (Wednesday to Monday, 9:30 AM - 5:00 PM)
+- **Best Season to Visit**: Thursday to Tuesday, 9:30 AM - 5:00 PM (Closed Wednesdays)
 - **Historical & Cultural Context**:
   Sprawling over 130 acres around the historic 42-acre Katraj Lake, this modern zoo features a renowned Snake Park with over 160 species of reptiles, an Animal Orphanage, and spacious moated natural enclosures for white tigers, Bengal tigers, leopards, sloth bears, and Indian elephants.
 
-## 50. Chhatrapati Sambhaji Garden (छत्रपती संभाजी महाराज उद्यान)
+## 48. Chhatrapati Sambhaji Garden (छत्रपती संभाजी महाराज उद्यान)
 - **URL**: https://explorepune-guide.vercel.app/places/sambhaji-park
 - **Category**: PARKS
 - **Coordinates**: 18.5233° N, 73.8458° E
@@ -610,11 +586,11 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A heritage public park situated on Jungli Maharaj Road featuring an aquarium, expansive walking tracks, lush flowerbeds, an open-air theater, and tall shady trees that offer an urban green lung in the heart of Deccan Gymkhana.
 
-## 51. Gram Sanskruti Udyan (Village Culture Park, Pashan) (ग्राम संस्कृती उद्यान (पाषाण))
+## 49. Gram Sanskruti Udyan (Village Culture Park, Pashan) (ग्राम संस्कृती उद्यान (पाषाण))
 - **URL**: https://explorepune-guide.vercel.app/places/gram-sanskruti-udyan
 - **Category**: PARKS
-- **Coordinates**: 18.5414° N, 73.7914° E
-- **Address**: Someshwarwadi Road, Near Pashan Lake, Pashan, Pune, Maharashtra 411045
+- **Coordinates**: 18.5459° N, 73.7982° E
+- **Address**: Someshwarwadi Road, Near Pashan Lake, Pashan, Pune, Maharashtra 411008
 - **Admission Fee**: ₹50 per adult
 - **Visiting Hours**: 10:00 AM - 08:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
@@ -622,7 +598,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Maharashtra's first mock rural heritage theme park located in Pashan near Someshwar Temple. Spanning expansive landscaped grounds, it features over 700 life-sized statues that vividly recreate ancient Maharashtra's traditional village life, 12 Balutedar artisans, rural homes, cattle sheds, and traditional customs.
 
-## 52. Khadakwasla Dam & Lake (खडकवासला धरण आणि तलाव)
+## 50. Khadakwasla Dam & Lake (खडकवासला धरण आणि तलाव)
 - **URL**: https://explorepune-guide.vercel.app/places/khadakwasla-dam
 - **Category**: NATURE
 - **Coordinates**: 18.4417° N, 73.7667° E
@@ -634,7 +610,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Built in 1879 across the Mutha River, Khadakwasla is the primary drinking water lifeline of Pune. Located 20 km from the city near the National Defence Academy (NDA), its lakeside promenade is famous for sunset views, roasted corn (bhutta), and weekend cycling.
 
-## 53. Pashan Lake & Bird Sanctuary (पाषाण तलाव व पक्षी अभयारण्य)
+## 51. Pashan Lake & Bird Sanctuary (पाषाण तलाव व पक्षी अभयारण्य)
 - **URL**: https://explorepune-guide.vercel.app/places/pashan-lake
 - **Category**: NATURE
 - **Coordinates**: 18.5367° N, 73.7844° E
@@ -646,7 +622,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A tranquil British-era man-made lake constructed by bunding the Ramnadi. It has evolved into a vital urban wetland ecosystem and birdwatching haven attracting over 100 species of migratory and resident birds (gray herons, egrets, openbill storks).
 
-## 54. Vetal Tekdi & ARAI Hill Ridge (वेताळ टेकडी आणि एआरएआय टेकडी परिसर)
+## 52. Vetal Tekdi & ARAI Hill Ridge (वेताळ टेकडी आणि एआरएआय टेकडी परिसर)
 - **URL**: https://explorepune-guide.vercel.app/places/vetal-tekdi
 - **Category**: NATURE
 - **Coordinates**: 18.5286° N, 73.8189° E
@@ -658,7 +634,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Rising 2,600 feet above sea level, Vetal Tekdi is the highest geographical point within Pune municipal limits. Named after the ancient Vetala temple at the summit, this urban hill forest is Pune's favorite sunrise jog, trail running, and birding retreat. Includes the adjacent ARAI Hill (Kothrud Ridge) quarry trail and sunrise viewpoints.
 
-## 55. Mulshi Dam & Lake (मुळशी धरण आणि निसर्ग परिसर)
+## 53. Mulshi Dam & Lake (मुळशी धरण आणि निसर्ग परिसर)
 - **URL**: https://explorepune-guide.vercel.app/places/mulshi-dam
 - **Category**: NATURE
 - **Coordinates**: 18.5297° N, 73.5133° E
@@ -670,7 +646,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A major hydroelectric gravity dam on the Mula River in the western Sahyadri ghats. Surrounded by dense deciduous forests, mist-shrouded peaks, and roaring monsoon waterfalls, Mulshi is Pune's premier scenic drive and lake camping destination.
 
-## 56. Panshet Dam (Tanajisagar) (पानशेत धरण (तानाजीसागर))
+## 54. Panshet Dam (Tanajisagar) (पानशेत धरण (तानाजीसागर))
 - **URL**: https://explorepune-guide.vercel.app/places/panshet-dam
 - **Category**: NATURE
 - **Coordinates**: 18.3789° N, 73.6192° E
@@ -682,7 +658,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Nestled 50 km southwest of Pune on the Ambi River, Panshet Dam impounds the vast Tanajisagar reservoir. Framed by rolling Sahyadri hills, it is renowned for water sports, speed boating, kayaking, and rural eco-tourism.
 
-## 57. Pawna Lake & Dam (Lonavala-Kamshet) (पवना धरण व जलाशय (कॅम्पिंग व निसर्ग पर्यटन))
+## 55. Pawna Lake & Dam (Lonavala-Kamshet) (पवना धरण व जलाशय (कॅम्पिंग व निसर्ग पर्यटन))
 - **URL**: https://explorepune-guide.vercel.app/places/pawna-lake
 - **Category**: NATURE
 - **Coordinates**: 18.6744° N, 73.4867° E
@@ -694,7 +670,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Formed by the Pavana Dam in Maval taluka, Pawna Lake is an expansive freshwater reservoir framed by the Sahyadri mountains and historic forts Tikona, Lohagad, Visapur, and Tung. Pune's premier destination for lakeside stargazing, bonfire camping, kayaking, and sunset photography.
 
-## 58. Tiger's Leap & Lion's Point, Lonavala (टायगर्स लीप आणि लायन्स पॉईंट, लोणावळा)
+## 56. Tiger's Leap & Lion's Point, Lonavala (टायगर्स लीप आणि लायन्स पॉईंट, लोणावळा)
 - **URL**: https://explorepune-guide.vercel.app/places/tiger-point-lonavala
 - **Category**: NATURE
 - **Coordinates**: 18.7083° N, 73.3986° E
@@ -706,7 +682,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A dramatic cliff-edge viewpoint in Lonavala perched above a sheer vertical drop of over 650 meters into the Sahyadri canyon. Famous for rolling monsoon clouds that fly upward with the wind, echoes, seasonal cliff waterfalls, and hot bhutta (corn) stalls overlooking pristine green valleys.
 
-## 59. Bushi Dam (Lonavala Water Cascades) (भुशी धरण (लोणावळा जलप्रपात))
+## 57. Bushi Dam (Lonavala Water Cascades) (भुशी धरण (लोणावळा जलप्रपात))
 - **URL**: https://explorepune-guide.vercel.app/places/bushi-dam
 - **Category**: NATURE
 - **Coordinates**: 18.7303° N, 73.3983° E
@@ -718,7 +694,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A masonry dam constructed on the Indrayani River in the late 19th century in Lonavala. During the peak monsoon season, the dam overflows across wide tiered stone steps, allowing thousands of visitors to sit safely amidst cool cascading water surrounded by verdant hill slopes.
 
-## 60. Tamhini Ghat & Waterfalls (ताम्हिणी घाट व धबधबे)
+## 58. Tamhini Ghat & Waterfalls (ताम्हिणी घाट व धबधबे)
 - **URL**: https://explorepune-guide.vercel.app/places/tamhini-ghat
 - **Category**: NATURE
 - **Coordinates**: 18.4833° N, 73.4333° E
@@ -730,7 +706,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A breathtaking mountain pass slicing through the crest of the Western Ghats between Mulshi and the Konkan coast. Famous across Maharashtra for its roaring roadside waterfalls, emerald valleys carpeted in moss, swirling mountain mists, and the Kolad river rafting backwaters.
 
-## 61. Taljai Hills & Pachgaon Parvati Forest Reserve (तळजाई टेकडी आणि पाचगाव पर्वती वन उद्यान)
+## 59. Taljai Hills & Pachgaon Parvati Forest Reserve (तळजाई टेकडी आणि पाचगाव पर्वती वन उद्यान)
 - **URL**: https://explorepune-guide.vercel.app/places/taljai-hills
 - **Category**: NATURE
 - **Coordinates**: 18.4764° N, 73.8431° E
@@ -738,11 +714,11 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Admission Fee**: Free Entry (₹0)
 - **Visiting Hours**: 06:00 AM - 11:00 AM, 04:00 PM - 09:00 PM (PMC Late S.D. Shinde Garden, Taljai Hill) (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
-- **Best Season to Visit**: All Year (Morning 5:30-9:00 AM & Evening 4:30-7:00 PM)
+- **Best Season to Visit**: All Year (Morning 6:00 AM - 9:30 AM & Evening 4:30 PM - 7:00 PM)
 - **Historical & Cultural Context**:
   A tranquil forested hill reserve in south Pune dedicated to nature conservation. Featuring shaded jogging trails, a serene Taljai Mata temple, and an eco-sanctuary renowned for resident peafowl, vibrant migratory birds, and panoramic breezes overlooking Sahakarnagar and Padmavati. Also known as the Pachgaon Parvati Forest Park, it offers 100+ hectares of urban woodland trails, birdwatching, and morning/evening walking tracks.
 
-## 62. Mahatma Jyotirao Phule Wada (महात्मा जोतीराव फुले वाडा (राष्ट्रीय सामाजिक क्रांती स्मारक))
+## 60. Mahatma Jyotirao Phule Wada (महात्मा जोतीराव फुले वाडा (राष्ट्रीय सामाजिक क्रांती स्मारक))
 - **URL**: https://explorepune-guide.vercel.app/places/mahatma-phule-wada
 - **Category**: HERITAGE
 - **Coordinates**: 18.5088° N, 73.8647° E
@@ -754,7 +730,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   The revered historic residence of pioneer social reformers Mahatma Jyotirao Phule and Krantijyoti Savitribai Phule in Ganj Peth, Pune. This sacred site is the cradle of India's social revolution, women's education, and the Satyashodhak Samaj. Features the historic courtyard, original residence rooms, the historic drinking water well opened to all communities in 1868, a memorial library, and a museum displaying rare archival manuscripts and photographs.
 
-## 63. Omkareshwar Temple (Peshwa-Era Shiva Shrine) (ओंकारेश्वर मंदिर (पेशवेकालीन ऐतिहासिक शिवमंदिर, शनिवार पेठ))
+## 61. Omkareshwar Temple (Peshwa-Era Shiva Shrine) (ओंकारेश्वर मंदिर (पेशवेकालीन ऐतिहासिक शिवमंदिर, शनिवार पेठ))
 - **URL**: https://explorepune-guide.vercel.app/places/omkareshwar-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.5198° N, 73.8475° E
@@ -766,7 +742,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   One of Pune's most magnificent 18th-century stone temple complexes, situated on the banks of the Mutha River in Shaniwar Peth. Built between 1736 and 1738 CE by Shivaram Bhat Chitre (spiritual advisor to Peshwa Bajirao I) funded by Chimaji Appa following his conquest of Vasai fort. The massive stone embankment withstood the catastrophic 1961 Panshet dam flood. Features an intricate Nagara-style stone shikhara, massive stone deepmalas, and the samadhi memorial of Chimaji Appa.
 
-## 64. Trishund Mayureshwar Ganpati Temple (त्रिशुंड मयूरेश्वर गणपती मंदिर (सोमवार पेठ))
+## 62. Trishund Mayureshwar Ganpati Temple (त्रिशुंड मयूरेश्वर गणपती मंदिर (सोमवार पेठ))
 - **URL**: https://explorepune-guide.vercel.app/places/trishund-ganpati-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.5209° N, 73.8672° E
@@ -778,7 +754,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   An extraordinary basalt stone temple built between 1754 and 1770 CE by Bhimjigiri Gosavi of the Dashanami Gosavi sect in Somwar Peth. The sanctum idol is a unique three-headed, six-armed Ganesha seated upon a peacock instead of a mouse (Trishund Mayureshwar). The exterior walls feature rare stone reliefs depicting British cannons, rhinoceroses, and multilingual Sanskrit-Persian inscriptions. Beneath the sanctum lies an ancient secret underground cellar with perennial water spring.
 
-## 65. Balgandharva Ranga Mandir & Cultural Center (बालगंधर्व रंगमंदिर व सांस्कृतिक संकुल (जेएम रस्ता))
+## 63. Balgandharva Ranga Mandir & Cultural Center (बालगंधर्व रंगमंदिर व सांस्कृतिक संकुल (जेएम रस्ता))
 - **URL**: https://explorepune-guide.vercel.app/places/balgandharva-ranga-mandir
 - **Category**: HERITAGE
 - **Coordinates**: 18.522594° N, 73.848694° E
@@ -786,11 +762,11 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Admission Fee**: Free Entry (₹0)
 - **Visiting Hours**: 09:00 AM - 11:00 AM, 12:30 PM - 03:30 PM, 05:00 PM - 08:00 PM, 09:30 PM - 12:30 AM (Show slots; Booking office: 10:30 AM - 05:30 PM) (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
-- **Best Season to Visit**: Evening 4:00 PM - 9:30 PM (Cultural drama shows & art exhibitions)
+- **Best Season to Visit**: During scheduled theatre shows (5:00 PM - 8:00 PM / 9:30 PM)
 - **Historical & Cultural Context**:
   Inaugurated on 26 June 1968 by Hon. Yashwantrao Chavan under the chairmanship of Acharya Atre, Balgandharva Ranga Mandir on JM Road is Pune's theatrical temple named after legendary singer-actor Narayan Shripad Rajhans (Bal Gandharva). Situated beside the Sambhaji Park riverfront, this auditorium has hosted legendary Marathi musical dramas (Sangeet Natak), avant-garde theatre, literature conventions, and classical music concerts. Includes an art gallery celebrating Marathi art and literature.
 
-## 66. Bhor Rajwada & Royal Palace (भोर राजवाडा (पंत सचिवांचा ऐतिहासिक लाकडी राजमहाल))
+## 64. Bhor Rajwada & Royal Palace (भोर राजवाडा (पंत सचिवांचा ऐतिहासिक लाकडी राजमहाल))
 - **URL**: https://explorepune-guide.vercel.app/places/bhor-rajwada-palace
 - **Category**: HERITAGE
 - **Coordinates**: 18.1485° N, 73.8436° E
@@ -802,7 +778,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located 55 km south of Pune in Bhor, this regal 1869 CE palace was constructed by Pant Sachiv Chimnaji Raghunath of the Bhor Princely State. Blending classic Peshwa-Maratha wooden wada architecture with Victorian colonial arched galleries, the palace houses Burma teak pillars, a grand Durbar Hall with antique chandeliers, private temple courtyards, and Maratha armory artifacts. Famed as the filming location for historic cinematic epics like Bajirao Mastani.
 
-## 67. Lenyadri Caves & Girijatmaj Ganpati (Ashtavinayak #6) (लेण्याद्री लेणी व श्री गिरिजात्मज गणपती (अष्टविनायक, जुन्नर))
+## 65. Lenyadri Caves & Girijatmaj Ganpati (Ashtavinayak #6) (लेण्याद्री लेणी व श्री गिरिजात्मज गणपती (अष्टविनायक, जुन्नर))
 - **URL**: https://explorepune-guide.vercel.app/places/lenyadri-caves-ganpati
 - **Category**: TEMPLES
 - **Coordinates**: 19.2397° N, 73.8864° E
@@ -814,7 +790,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Perched high on a steep cliff overlooking the Kukadi river valley in Junnar (95 km north of Pune), Lenyadri comprises 30 ancient rock-cut Buddhist caves excavated between the 1st and 3rd century CE. Cave 7, a magnificent pillared hall, enshrines Girijatmaj, the only Ashta Vinayak temple situated inside an ancient mountain cave. Reached by ascending 307 stone steps, it provides panoramic views of Junnar valley and historic Shivneri Fort.
 
-## 68. Varadvinayak Ganpati Mandir, Mahad (Ashtavinayak #4) (श्री वरदविनायक गणपती मंदिर (अष्टविनायक, महड))
+## 66. Varadvinayak Ganpati Mandir, Mahad (Ashtavinayak #4) (श्री वरदविनायक गणपती मंदिर (अष्टविनायक, महड))
 - **URL**: https://explorepune-guide.vercel.app/places/mahad-varadvinayak-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.8058° N, 73.2844° E
@@ -826,19 +802,19 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   One of Maharashtra's revered eight Ashta Vinayak pilgrimage shrines, situated in Mahad near the Pune-Mumbai expressway. The self-manifested deity Varadvinayak (bestower of boons and success) faces east and is flanked by Riddhi and Siddhi. The temple is famous for an eternal sacred lamp (nandadeep) that has been kept continuously burning since 1892. The stone temple is surrounded by guardian stone elephants and a holy freshwater pond.
 
-## 69. Ohel David Synagogue (Lal Deval) (ओहेल डेव्हिड सिनेगॉग (लाल देऊळ, पुणे कॅम्प))
+## 67. Ohel David Synagogue (Lal Deval) (ओहेल डेव्हिड सिनेगॉग (लाल देऊळ, पुणे कॅम्प))
 - **URL**: https://explorepune-guide.vercel.app/places/ohel-david-synagogue
 - **Category**: HERITAGE
 - **Coordinates**: 18.5173° N, 73.8779° E
 - **Address**: Moledina Road, Camp, Pune, Maharashtra 411001
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
+- **Visiting Hours**: 09:00 AM - 06:00 PM (Sun–Fri; prior permission & photo ID required) (Closed Saturdays (Shabbat) & Jewish Holidays)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
 - **Best Season to Visit**: 9:00 AM - 5:00 PM (Prior permission / Photo ID required at gate)
 - **Historical & Cultural Context**:
   Consecrated in 1867 by philanthropic merchant David Sassoon, this magnificent English Gothic red brick synagogue features a landmark 90-foot clock tower, stained glass windows, and Hebrew inscriptions. Known locally as 'Lal Deval' (Red Temple), it is the largest synagogue in Asia outside Israel and is officially recognized as an ASI Grade I Heritage monument in Pune Camp.
 
-## 70. St. Mary's Church (Pune's Oldest Church) (सेंट मेरीज चर्च (पुण्यातील सर्वात जुने चर्च, कॅम्प))
+## 68. St. Mary's Church (Pune's Oldest Church) (सेंट मेरीज चर्च (पुण्यातील सर्वात जुने चर्च, कॅम्प))
 - **URL**: https://explorepune-guide.vercel.app/places/st-marys-church
 - **Category**: HERITAGE
 - **Coordinates**: 18.5082° N, 73.8824° E
@@ -846,11 +822,11 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Admission Fee**: Free Entry (₹0)
 - **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~0.8 hours (45 minutes)
-- **Best Season to Visit**: 8:00 AM - 6:00 PM daily
+- **Best Season to Visit**: All year round (Daily 9:00 AM - 6:00 PM & Sunday Morning Services)
 - **Historical & Cultural Context**:
   Consecrated in 1825 by Bishop Reginald Heber, St. Mary's is the oldest surviving place of Christian worship in the Deccan region. Known reverently as the 'Mother Church of the Deccan', its Gothic colonial architecture houses British regiment memorials, a 19th-century pipe organ, and beautiful commemorative stained glass windows honoring soldiers of the Anglo-Maratha wars.
 
-## 71. Darshan Museum (High-Tech Spiritual Museum) (दर्शन संग्रहालय (साधू वासवानी मिशन, पुणे))
+## 69. Darshan Museum (High-Tech Spiritual Museum) (दर्शन संग्रहालय (साधू वासवानी मिशन, पुणे))
 - **URL**: https://explorepune-guide.vercel.app/places/darshan-museum
 - **Category**: MUSEUMS
 - **Coordinates**: 18.5244° N, 73.8761° E
@@ -862,10 +838,10 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   An acclaimed state-of-the-art biographical museum dedicated to the life, teachings, and universal compassion of spiritual master Sadhu T.L. Vaswani. Employs advanced 3D holographic projection, animatronics, architectural dioramas, and spatial soundscapes to provide an immersive 100-minute walk-through experience. General admission is 100% free with prior token reservation.
 
-## 72. Someshwar Temple & Ramnadi Ghats (Pashan) (सोमेश्वर मंदिर व रामनदी घाट (सोमेश्वरवाडी, पाषाण))
+## 70. Someshwar Temple & Ramnadi Ghats (Pashan) (सोमेश्वर मंदिर व रामनदी घाट (सोमेश्वरवाडी, पाषाण))
 - **URL**: https://explorepune-guide.vercel.app/places/someshwar-temple-pashan
 - **Category**: TEMPLES
-- **Coordinates**: 18.5583° N, 73.7932° E
+- **Coordinates**: 18.5466° N, 73.7984° E
 - **Address**: Someshwarwadi, Pashan, Pune, Maharashtra 411008
 - **Admission Fee**: Free Entry (₹0)
 - **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
@@ -874,7 +850,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A tranquil 700-year-old Shiva temple nestled in Someshwarwadi along the shaded banks of the Ramnadi stream in Pashan. Historically renovated in the 1630s by Rajmata Jijabai (mother of Chhatrapati Shivaji Maharaj) during her stay in Pune. The stone complex features traditional Hemadpanthi masonry, carved stone Nandi shrines, ancient water springs (kund), and lush banyan groves providing an oasis of spiritual peace.
 
-## 73. Tambat Ali (Heritage Coppersmiths Quarter) (तांबट आळी (कसबा पेठेतील ४०० वर्षे जुनी तांब्या-पितळेची कारागिरी))
+## 71. Tambat Ali (Heritage Coppersmiths Quarter) (तांबट आळी (कसबा पेठेतील ४०० वर्षे जुनी तांब्या-पितळेची कारागिरी))
 - **URL**: https://explorepune-guide.vercel.app/places/tambat-ali-craft-quarter
 - **Category**: HERITAGE
 - **Coordinates**: 18.5192° N, 73.8585° E
@@ -886,7 +862,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located in the heart of old Kasba Peth, Tambat Ali is Pune's living 400-year-old artisanal heritage alley where the rhythmic musical chime of hammers striking metal resonates through lanes. Invited to Pune by Chhatrapati Shivaji Maharaj and Peshwa rulers to forge weapons, royal coins, and copper water vessels, the Tambat coppersmiths still practice the age-old 'matharkaam' technique of beating dimples into pure copper vessels.
 
-## 74. Sadguru Jangli Maharaj Temple & Ashram (सद्गुरू जंगली महाराज मंदिर व समाधी आश्रम (शिवाजीनगर))
+## 72. Sadguru Jangli Maharaj Temple & Ashram (सद्गुरू जंगली महाराज मंदिर व समाधी आश्रम (शिवाजीनगर))
 - **URL**: https://explorepune-guide.vercel.app/places/jangli-maharaj-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.5273° N, 73.8459° E
@@ -898,7 +874,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   The serene marble samadhi shrine of the 19th-century realized ascetic saint Sadguru Jangli Maharaj, who attained Mahasamadhi here in 1890. Nestled in Shivajinagar, the temple complex features an eternal sacred flame (dhuni), an open courtyard shaded by holy trees, and a peaceful meditation hall. Pune's famous commercial artery, Jangali Maharaj (JM) Road, was named in eternal homage to this saint.
 
-## 75. Khunya Murlidhar Temple (Historic Krishna Shrine) (खुन्या मुरलीधर मंदिर (पेशवेकालीन ऐतिहासिक मंदिर, सदाशिव पेठ))
+## 73. Khunya Murlidhar Temple (Historic Krishna Shrine) (खुन्या मुरलीधर मंदिर (पेशवेकालीन ऐतिहासिक मंदिर, सदाशिव पेठ))
 - **URL**: https://explorepune-guide.vercel.app/places/khunya-murlidhar-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.5134° N, 73.8492° E
@@ -910,7 +886,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Consecrated in 1797 CE by wealthy merchant Sadashiv Dinkar Gadre (Dada Gadre) in Sadashiv Peth. The divine idols of Lord Krishna (Murlidhar) and Radha were masterfully sculpted from pure white and black Makrana marble by renowned Jaipur sculptor Bakhatram. The temple acquired its dramatic epithet 'Khunya' after a fierce armed skirmish erupted on consecration day between Gadre's guards and mercenaries hired to halt the ceremony. Features rare Tanjore-style wall murals.
 
-## 76. Chavand Fort (Prasannagad) (चावंड किल्ला (प्रसन्नगड, जुन्नर))
+## 74. Chavand Fort (Prasannagad) (चावंड किल्ला (प्रसन्नगड, जुन्नर))
 - **URL**: https://explorepune-guide.vercel.app/places/chavand-fort
 - **Category**: FORTS
 - **Coordinates**: 19.2394° N, 73.7197° E
@@ -922,7 +898,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Ancient Satavahana-era hill fort near Junnar in Pune District, also known as Prasannagad. Rebuilt by Chhatrapati Shivaji Maharaj in the 17th century. Famous for its rock-cut cave temples, monolithic entrance arch, and the Seven Chamunda water tanks carved into solid basalt.
 
-## 77. Hadsar Fort (Parvatgad) (हडसर किल्ला (पर्वतगड, जुन्नर))
+## 75. Hadsar Fort (Parvatgad) (हडसर किल्ला (पर्वतगड, जुन्नर))
 - **URL**: https://explorepune-guide.vercel.app/places/hadsar-fort
 - **Category**: FORTS
 - **Coordinates**: 19.2789° N, 73.8114° E
@@ -934,7 +910,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Remarkable Satavahana-period mountain citadel in Junnar taluka, Pune District. Renowned for its extraordinary stone-carved tunnel staircase, fortified bastion gates, and rock-hewn Mahadev temple with a deep sanctum tank.
 
-## 78. Jivdhan Fort (Guardian of Naneghat) (जीवधन किल्ला (नाणेघाटाचा पहारेकरी))
+## 76. Jivdhan Fort (Guardian of Naneghat) (जीवधन किल्ला (नाणेघाटाचा पहारेकरी))
 - **URL**: https://explorepune-guide.vercel.app/places/jivdhan-fort
 - **Category**: FORTS
 - **Coordinates**: 19.2947° N, 73.6828° E
@@ -946,7 +922,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Formidable hill fortress in the Western Ghats of Pune District, strategically commanding the ancient Naneghat trade corridor. Famous among trekkers for its Kalyan Darwaza rock-cut steps, storehouses, and the colossal 300-foot Vanarlingi pinnacle.
 
-## 79. Naneghat Ancient Mountain Pass & Inscriptions (नाणेघाट ऐतिहासिक व्यापारी मार्ग व शिलालेख)
+## 77. Naneghat Ancient Mountain Pass & Inscriptions (नाणेघाट ऐतिहासिक व्यापारी मार्ग व शिलालेख)
 - **URL**: https://explorepune-guide.vercel.app/places/naneghat-pass-caves
 - **Category**: HERITAGE
 - **Coordinates**: 19.2986° N, 73.6789° E
@@ -958,7 +934,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Ancient mountain pass dating back to the 1st Century BCE Satavahana Empire, linking Kalyan harbor to Junnar and Paithan. Contains the historic rock-cut toll-pot and world-famous Brahmi inscriptions commissioned by Queen Naganika listing Vedic sacrifices and the earliest recorded Indian numeral system.
 
-## 80. Tulja Buddhist Caves (Junnar) (तुळजा लेणी (बौद्ध चैत्य व विहार, जुन्नर))
+## 78. Tulja Buddhist Caves (Junnar) (तुळजा लेणी (बौद्ध चैत्य व विहार, जुन्नर))
 - **URL**: https://explorepune-guide.vercel.app/places/tulja-caves-junnar
 - **Category**: HERITAGE
 - **Coordinates**: 19.2064° N, 73.8406° E
@@ -966,11 +942,11 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Admission Fee**: Free Entry (₹0)
 - **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
-- **Best Season to Visit**: All Year (Morning 7:00 AM - 11:00 AM ideal)
+- **Best Season to Visit**: October to February (Morning 9:00 AM - 11:30 AM)
 - **Historical & Cultural Context**:
   Group of 11 Buddhist rock-cut caves carved in the 1st Century BCE into the Tuljabai hill near Junnar, Pune District. Features a rare circular Chaitya hall with a central stupa and 12 octagonal pillars, protected as a monument of national importance.
 
-## 81. Manmodi Buddhist Caves & Amba-Ambika Complex (मानमोडी लेणी (अंबा-अंबिका बौद्ध समूह, जुन्नर))
+## 79. Manmodi Buddhist Caves & Amba-Ambika Complex (मानमोडी लेणी (अंबा-अंबिका बौद्ध समूह, जुन्नर))
 - **URL**: https://explorepune-guide.vercel.app/places/manmodi-caves-junnar
 - **Category**: HERITAGE
 - **Coordinates**: 19.1967° N, 73.8828° E
@@ -982,7 +958,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Sprawling group of 40 rock-hewn caves on Manmodi Hill, Junnar, Pune District, spanning 2nd Century BCE to 3rd Century CE. Features the Bhimasena, Amba-Ambika, and Bhutalinga groups with ornate semi-circular chaitya windows and Western Kshatrapa donor inscriptions.
 
-## 82. Nana Wada (Historic Residence of Nana Phadnavis) (नाना वाडा (नाना फडणवीस ऐतिहासिक वाडा, बुधवार पेठ))
+## 80. Nana Wada (Historic Residence of Nana Phadnavis) (नाना वाडा (नाना फडणवीस ऐतिहासिक वाडा, बुधवार पेठ))
 - **URL**: https://explorepune-guide.vercel.app/places/nana-wada
 - **Category**: HERITAGE
 - **Coordinates**: 18.5185° N, 73.8559° E
@@ -994,31 +970,31 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Grand 1780 CE Peshwa-era mansion constructed by chief minister Nana Phadnavis in Budhwar Peth. Showcases classic Maratha timber architecture with Cyprus-shaped Suru pillars, carved brackets, and an authentic PMC heritage museum dedicated to Indian freedom fighters.
 
-## 83. Sangam Ghat & Sangameshwar Temple (संगम घाट व संगमेश्वर ऐतिहासिक शिवमंदिर (पुणे))
+## 81. Sangam Ghat & Sangameshwar Temple (संगम घाट व संगमेश्वर ऐतिहासिक शिवमंदिर (पुणे))
 - **URL**: https://explorepune-guide.vercel.app/places/sangam-ghat-sangameshwar-temple
 - **Category**: HERITAGE
 - **Coordinates**: 18.5303° N, 73.8606° E
 - **Address**: Near Sangam Bridge, approaching from RTO end, RB Motilal Road, Pune - 411001
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: 09:00 AM - 06:00 PM (Open all 7 days)
+- **Visiting Hours**: 06:00 AM - 09:00 PM (Daily) (Open all 7 days)
 - **Recommended Visit Duration**: ~1 hours (60 minutes)
 - **Best Season to Visit**: 6:00 AM - 10:00 AM & 5:00 PM - 8:00 PM
 - **Historical & Cultural Context**:
   Sacred confluence (Sangam) of Pune's Mula and Mutha rivers near Shivajinagar. Features stone-paved Peshwa ghats and the 18th-century Sangameshwar and Trimbakeshwar Shiva temples built in classic Hemadpanthi basalt stone style.
 
-## 84. Vighnahar Ganpati Mandir, Ozar (Ashtavinayak #7) (विघ्नहर गणपती मंदिर, ओझर (अष्टविनायक))
+## 82. Vighnahar Ganpati Mandir, Ozar (Ashtavinayak #7) (विघ्नहर गणपती मंदिर, ओझर (अष्टविनायक))
 - **URL**: https://explorepune-guide.vercel.app/places/ojas-ganpati-ozar
 - **Category**: TEMPLES
 - **Coordinates**: 19.1925° N, 73.9589° E
 - **Address**: Ozar, Junnar Taluka, Pune District, Maharashtra 410504
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
+- **Visiting Hours**: 05:00 AM - 09:30 PM (Daily) (Open all 7 days)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Early morning aarti 5:30 AM & Angarki Chaturthi)
 - **Historical & Cultural Context**:
   Revered 7th shrine of the sacred Ashtavinayak pilgrimage, situated on the banks of the Kukadi River in Junnar taluka, Pune District. The temple features a golden dome (Shikhara), deepamalas, and a self-manifested east-facing idol adorned with ruby eyes.
 
-## 85. Siddhivinayak Ganpati Mandir, Siddhatek (Ashtavinayak #2) (सिद्धिविनायक गणपती मंदिर, सिद्धटेक (अष्टविनायक))
+## 83. Siddhivinayak Ganpati Mandir, Siddhatek (Ashtavinayak #2) (सिद्धिविनायक गणपती मंदिर, सिद्धटेक (अष्टविनायक))
 - **URL**: https://explorepune-guide.vercel.app/places/siddhatek-siddhivinayak-ganpati
 - **Category**: TEMPLES
 - **Coordinates**: 18.3972° N, 74.6736° E
@@ -1028,12 +1004,12 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Recommended Visit Duration**: ~1.5 hours (90 minutes)
 - **Best Season to Visit**: All Year (Bhadrapada Ganeshotsav & Maghi Chaturthi)
 - **Historical & Cultural Context**:
-  Second temple in the Ashtavinayak sequence, perched atop a hillock on the northern bank of the Bhima River in Pune District border. Renowned for its unique right-facing trunk (Siddhi Vinayaka) and black stone sanctum renovated by Queen Ahilyabai Holkar.
+  Second temple in the Ashtavinayak sequence, perched atop a hillock on the northern bank of the Bhima River in Ahilyanagar (Ahmednagar) District across the Bhima River from the Pune District border. Renowned for its unique right-facing trunk (Siddhi Vinayaka) and black stone sanctum renovated by Queen Ahilyabai Holkar.
 
-## 86. Baneshwar Shiva Temple & Forest Sanctuary (बाणेश्वर ऐतिहासिक शिवमंदिर व निसर्ग अभयारण्य (नसरापूर))
+## 84. Baneshwar Shiva Temple & Forest Sanctuary (बाणेश्वर ऐतिहासिक शिवमंदिर व निसर्ग अभयारण्य (नसरापूर))
 - **URL**: https://explorepune-guide.vercel.app/places/banneshwar-temple-nasrapur
 - **Category**: TEMPLES
-- **Coordinates**: 18.2867° N, 73.9219° E
+- **Coordinates**: 18.2557° N, 73.8742° E
 - **Address**: Nasrapur, Bhor Taluka, Off NH-48, Pune District, Maharashtra 412213
 - **Admission Fee**: Free Entry (₹0)
 - **Visiting Hours**: 06:00 AM - 09:00 PM (Open all 7 days)
@@ -1042,7 +1018,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Scenic 1749 CE temple sanctuary established by Peshwa Nanasaheb in Nasrapur, Bhor taluka, Pune District. Features a historic bell captured from the Portuguese at Vasai Fort in 1739, a subterranean Shivling spring, and a conserved deer and bird park.
 
-## 87. Shree Katraj Tirth (Agam Mandir) (श्री कात्रज जैन तीर्थ व आगम मंदिर (कात्रज, पुणे))
+## 85. Shree Katraj Tirth (Agam Mandir) (श्री कात्रज जैन तीर्थ व आगम मंदिर (कात्रज, पुणे))
 - **URL**: https://explorepune-guide.vercel.app/places/katraj-jain-temple-agam-mandir
 - **Category**: TEMPLES
 - **Coordinates**: 18.4489° N, 73.8603° E
@@ -1054,7 +1030,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Spectacular white marble Jain temple complex crowning Katraj Hill overlooking Pune valley. Features an imposing 12-foot idol of Bhagwan Mahavira and the sacred Agam Mandir where authentic Jain scriptures are engraved upon copper plates.
 
-## 88. Blades of Glory Cricket Museum (ब्लेड्स ऑफ ग्लोरी क्रिकेट म्युझियम (सहकार नगर, पुणे))
+## 86. Blades of Glory Cricket Museum (ब्लेड्स ऑफ ग्लोरी क्रिकेट म्युझियम (सहकार नगर, पुणे))
 - **URL**: https://explorepune-guide.vercel.app/places/blades-of-glory-cricket-museum
 - **Category**: MUSEUMS
 - **Coordinates**: 18.4878° N, 73.8542° E
@@ -1066,7 +1042,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   World's largest cricket memorabilia museum, recognized by the World Records Academy. Established by former player Rohan Pate in Sahakar Nagar, displaying over 75,000 pieces of cricket memorabilia and artifacts dating back to the early 1900s, including signed bats of all Triple Centurions, World Cup jerseys, and Sachin Tendulkar & Virat Kohli zones.
 
-## 89. Vikram Pendse Cycles & Vintage Museum (विक्रम पेंडसे सायकल व विंटेज म्युझियम (कर्वे नगर, पुणे))
+## 87. Vikram Pendse Cycles & Vintage Museum (विक्रम पेंडसे सायकल व विंटेज म्युझियम (कर्वे नगर, पुणे))
 - **URL**: https://explorepune-guide.vercel.app/places/vikram-pendse-cycles-museum
 - **Category**: MUSEUMS
 - **Coordinates**: 18.4908° N, 73.8189° E
@@ -1078,19 +1054,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Unique 3-story private museum in Karve Nagar housing over 150 vintage bicycles spanning from an 1888 penny-farthing to World War II paratrooper fold-up bikes, alongside vintage toys, antique gramophones, and historic clocks.
 
-## 90. Pune Railway Heritage Museum & Art Gallery (पुणे रेल्वे वारसा संग्रहालय व आर्ट गॅलरी (पुणे स्टेशन))
-- **URL**: https://explorepune-guide.vercel.app/places/pune-rail-museum
-- **Category**: MUSEUMS
-- **Coordinates**: 18.5294° N, 73.8761° E
-- **Address**: Near Pune Railway Station, Tadiwala Road, Sangamvadi, Pune, Maharashtra 411001
-- **Admission Fee**: ₹50 per adult
-- **Visiting Hours**: 10:00 AM - 06:00 PM (Tue–Sun) (Closed Mondays)
-- **Recommended Visit Duration**: ~1 hours (60 minutes)
-- **Best Season to Visit**: 10:00 AM - 6:00 PM (Closed Mondays)
-- **Historical & Cultural Context**:
-  Central Railway heritage exhibition facility at Pune Junction railway premises on Tadiwala Road. Features working track models, 19th-century steam and electric locomotive equipment, brass signaling clocks, and the historical evolution of the Deccan Queen.
-
-## 91. Kune Waterfalls Viewpoint (Lonavala-Khandala) (कुणे धबधबा व्ह्यूपॉइंट (लोणावळा-खंडाळा दरी))
+## 88. Kune Waterfalls Viewpoint (Lonavala-Khandala) (कुणे धबधबा व्ह्यूपॉइंट (लोणावळा-खंडाळा दरी))
 - **URL**: https://explorepune-guide.vercel.app/places/kune-falls-viewpoint
 - **Category**: NATURE
 - **Coordinates**: 18.7619° N, 73.3769° E
@@ -1102,7 +1066,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Spectacular 200-meter (660 ft) three-tiered waterfall cascading down the Sahyadri mountains in the Khandala-Lonavala valley, Pune District. Ranked as India's 14th highest waterfall, best experienced against lush monsoon cloudscapes.
 
-## 92. Varasgaon Dam & Reservoir (Veer Baji Pasalkar) (वरसगाव धरण (वीर बाजी पासलकर जलाशय))
+## 89. Varasgaon Dam & Reservoir (Veer Baji Pasalkar) (वरसगाव धरण (वीर बाजी पासलकर जलाशय))
 - **URL**: https://explorepune-guide.vercel.app/places/varasgaon-dam
 - **Category**: NATURE
 - **Coordinates**: 18.3969° N, 73.6186° E
@@ -1114,7 +1078,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Major gravity dam and pristine lake built upon the Mose River adjacent to Panshet, in Velhe taluka, Pune District. Named after early Maratha warrior Veer Baji Pasalkar, it provides water to Pune city and offers tranquil views of Sahyadri peaks.
 
-## 93. Chitale Bandhu Mithaiwale (Bajirao Road Heritage Branch) (चितळे बंधू मिठाईवाले (बाजीराव रस्ता मुख्य शाखा))
+## 90. Chitale Bandhu Mithaiwale (Bajirao Road Heritage Branch) (चितळे बंधू मिठाईवाले (बाजीराव रस्ता मुख्य शाखा))
 - **URL**: https://explorepune-guide.vercel.app/places/chitale-bandhu-bakarwadi
 - **Category**: FOOD
 - **Coordinates**: 18.5147° N, 73.8524° E
@@ -1126,7 +1090,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Established in 1950 by Bhaskar Rao Chitale, Chitale Bandhu Mithaiwale is Pune’s most legendary confectionery and snack institution. World-renowned for its spiral-rolled crispy Puneri Bakarwadi, melt-in-mouth Amba Barfi (Mango Fudge), Gulab Jamun, and seasonal Shrikhand.
 
-## 94. Bedekar Tea Stall & Misal (Narayan Peth) (बेडेकर टी स्टॉल व मिसळ (नारायण पेठ))
+## 91. Bedekar Tea Stall & Misal (Narayan Peth) (बेडेकर टी स्टॉल व मिसळ (नारायण पेठ))
 - **URL**: https://explorepune-guide.vercel.app/places/bedekar-tea-stall-misal
 - **Category**: FOOD
 - **Coordinates**: 18.5178° N, 73.8509° E
@@ -1138,7 +1102,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Founded in 1948 in the historic heart of Narayan Peth, Bedekar Misal is the birthplace of the signature sweetish-spicy Puneri Misal. Served traditionally with sliced soft white bread instead of ladi pav, topped with crunchy poha chivda, shev, and a separate piping hot kat (tarri gravy).
 
-## 95. Kayani Bakery (East Street, Pune Camp) (कयानी बेकरी (ईस्ट स्ट्रीट, पुणे कॅम्प))
+## 92. Kayani Bakery (East Street, Pune Camp) (कयानी बेकरी (ईस्ट स्ट्रीट, पुणे कॅम्प))
 - **URL**: https://explorepune-guide.vercel.app/places/kayani-bakery-camp
 - **Category**: FOOD
 - **Coordinates**: 18.5168° N, 73.8791° E
@@ -1146,11 +1110,11 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Admission Fee**: Standard Municipal / Trust Fee
 - **Visiting Hours**: 7:30 AM - 1:00 PM, 3:30 PM - 7:00 PM (Sunday)
 - **Recommended Visit Duration**: ~0.5 hours (30 minutes)
-- **Best Season to Visit**: Monday to Saturday (7:30 AM to 1 PM, 3:30 PM to 8 PM; Closed Sundays)
+- **Best Season to Visit**: Morning 7:30 AM - 1:00 PM & Evening 3:30 PM - 7:00 PM (Closed Sundays)
 - **Historical & Cultural Context**:
   Established in August 1955 by Parsi brothers Khodadad and Hormuz Irani on East Street, Kayani Bakery is internationally famous for its authentic butter Shrewsbury Biscuits, rich Mawa Cake, Brazil Nut Biscuits, and wine biscuits.
 
-## 96. Katakirr Misal (Karve Nagar / Deccan) (काटाकिर्र मिसळ (कर्वे नगर / डेक्कन))
+## 93. Katakirr Misal (Karve Nagar / Deccan) (काटाकिर्र मिसळ (कर्वे नगर / डेक्कन))
 - **URL**: https://explorepune-guide.vercel.app/places/katakirr-misal-karve-nagar
 - **Category**: FOOD
 - **Coordinates**: 18.4905° N, 73.8182° E
@@ -1162,7 +1126,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Famous across Maharashtra for its fiery, aromatic red tarri and spicy rassa. Katakirr allows visitors to choose their spice levels: Teekha (Spicy), Medium, or Light, accompanied by curd (dahi), farsan, fresh chopped onions, and lemon wedges.
 
-## 97. Sujata Mastani (Sadashiv Peth - Original 1967 Branch) (सुजाता मस्तानी (सदाशिव पेठ - मूळ शाखा १९६७))
+## 94. Sujata Mastani (Sadashiv Peth - Original 1967 Branch) (सुजाता मस्तानी (सदाशिव पेठ - मूळ शाखा १९६७))
 - **URL**: https://explorepune-guide.vercel.app/places/sujata-mastani-sadashiv-peth
 - **Category**: FOOD
 - **Coordinates**: 18.5134° N, 73.8512° E
@@ -1174,7 +1138,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   The birthplace of Pune’s signature dessert drink "Mastani" — a luscious, dense milkshake concoction crowned with a rich scoop of homemade ice cream and garnished with slivered dry fruits. Created in 1967 by late Sharadrao Kondhalkar, named after the legendary warrior queen Mastani.
 
-## 98. Bhuleshwar Temple (भुलेश्वर मंदिर (यवत))
+## 95. Bhuleshwar Temple (भुलेश्वर मंदिर (यवत))
 - **URL**: https://explorepune-guide.vercel.app/places/bhuleshwar-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.4358° N, 74.2411° E
@@ -1186,7 +1150,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Protected by the Archaeological Survey of India (ASI), Bhuleshwar Temple is a 13th-century Yadava-era Shiva temple perched on a hillock near Yavat in Purandar taluka, about 45 km from Pune. Built in black basalt Hemadpanti style, it is renowned for its intricate classical stone sculptures, fortified outer wall, and unique Nandi Mandapa. The temple sits atop the hill inside the historic Daulatmangal (Mangalgad) fort ramparts built in 1629.
 
-## 99. Morya Gosavi Samadhi Mandir (मोरया गोसावी समाधी मंदिर, चिंचवड)
+## 96. Morya Gosavi Samadhi Mandir (मोरया गोसावी समाधी मंदिर, चिंचवड)
 - **URL**: https://explorepune-guide.vercel.app/places/morya-gosavi-mandir-chinchwad
 - **Category**: TEMPLES
 - **Coordinates**: 18.626° N, 73.7782° E
@@ -1198,7 +1162,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Situated on the banks of the Pavana River in Chinchwad Gaon, this 17th-century temple houses the Sanjeevan Samadhi of Sant Morya Gosavi, the revered Ganapatya saint associated with the chant "Ganpati Bappa Morya". The Maratha-style complex features stone arches, a gold-plated kalash, and riverside ghats.
 
-## 100. Bhigwan Bird Sanctuary (Kumbhargaon) (भिगवण पक्षी अभयारण्य (कुंभारगाव))
+## 97. Bhigwan Bird Sanctuary (Kumbhargaon) (भिगवण पक्षी अभयारण्य (कुंभारगाव))
 - **URL**: https://explorepune-guide.vercel.app/places/bhigwan-bird-sanctuary
 - **Category**: NATURE
 - **Coordinates**: 18.3035° N, 74.8315° E
@@ -1210,7 +1174,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Known as the "Bharatpur of Maharashtra", Bhigwan (Kumbhargaon) sits on the Ujani Dam backwaters in Indapur taluka, ~105 km from Pune along NH-65. Every winter from November to March, thousands of migratory Greater Flamingos, painted storks, bar-headed geese, and waders gather across its shallow wetlands.
 
-## 101. Mayureshwar Wildlife Sanctuary (मयूरेश्वर वन्यजीव अभयारण्य (सुपा))
+## 98. Mayureshwar Wildlife Sanctuary (मयूरेश्वर वन्यजीव अभयारण्य (सुपा))
 - **URL**: https://explorepune-guide.vercel.app/places/mayureshwar-wildlife-sanctuary
 - **Category**: NATURE
 - **Coordinates**: 18.335° N, 74.3708° E
@@ -1222,7 +1186,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located near Supe in Baramati taluka of Pune district (~74 km from Pune), Mayureshwar Wildlife Sanctuary is a dedicated dry-deciduous grassland reserve managed by the Maharashtra Forest Department. It is one of the prime habitats near Pune for the Indian Gazelle (Chinkara), Indian grey wolf, striped hyena, and grassland birds.
 
-## 102. Pimpri-Chinchwad Science Park & Planetarium (पिंपरी-चिंचवड सायन्स पार्क आणि तारांगण)
+## 99. Pimpri-Chinchwad Science Park & Planetarium (पिंपरी-चिंचवड सायन्स पार्क आणि तारांगण)
 - **URL**: https://explorepune-guide.vercel.app/places/pimpri-chinchwad-science-park
 - **Category**: MUSEUMS
 - **Coordinates**: 18.6403° N, 73.8° E
@@ -1234,7 +1198,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Jointly developed by PCMC and the National Council of Science Museums, Pimpri-Chinchwad Science Park is a hands-on science center featuring themed galleries on Automobiles, Energy, Climate Change, and Fun Science, alongside an outdoor Dino Park and a 3D/Taramandal Planetarium.
 
-## 103. Dr. Babasaheb Ambedkar Museum & Memorial (डॉ. बाबासाहेब आंबेडकर संग्रहालय आणि स्मारक)
+## 100. Dr. Babasaheb Ambedkar Museum & Memorial (डॉ. बाबासाहेब आंबेडकर संग्रहालय आणि स्मारक)
 - **URL**: https://explorepune-guide.vercel.app/places/dr-babasaheb-ambedkar-museum-pune
 - **Category**: MUSEUMS
 - **Coordinates**: 18.5242° N, 73.8299° E
@@ -1246,7 +1210,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Maintained by Symbiosis Society on Senapati Bapat Road, this dignified museum and memorial houses personal belongings, rare photographs, Bharat Ratna memorabilia, manuscripts, and life-history exhibits dedicated to Dr. B. R. Ambedkar, principal architect of the Constitution of India.
 
-## 104. Mahatma Phule Mandai (महात्मा फुले मंडई (शुक्रवार पेठ))
+## 101. Mahatma Phule Mandai (महात्मा फुले मंडई (शुक्रवार पेठ))
 - **URL**: https://explorepune-guide.vercel.app/places/mahatma-phule-mandai
 - **Category**: HERITAGE
 - **Coordinates**: 18.5129° N, 73.8563° E
@@ -1258,7 +1222,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Completed in 1886 in Shukrawar Peth as Lord Reay Market and renamed in 1938 after Mahatma Jyotirao Phule, this Grade-I PMC heritage structure is Pune’s largest wholesale produce market. Its Neo-Gothic octagonal 80-foot central tower and eight radiating basalt wings make it a celebrated architectural landmark.
 
-## 105. Tulapur (Sangameshwar & Sambhaji Maharaj Samadhi) (तुळापूर (संगमेश्वर मंदिर आणि छत्रपती संभाजी महाराज समाधी))
+## 102. Tulapur (Sangameshwar & Sambhaji Maharaj Samadhi) (तुळापूर (संगमेश्वर मंदिर आणि छत्रपती संभाजी महाराज समाधी))
 - **URL**: https://explorepune-guide.vercel.app/places/tulapur-sangameshwar
 - **Category**: HERITAGE
 - **Coordinates**: 18.6697° N, 73.9964° E
@@ -1270,7 +1234,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located ~28 km northeast of Pune at the sacred Triveni Sangam of the Bhima, Bhama, and Indrayani rivers in Haveli taluka, Tulapur is home to the historic Sangameshwar Shiva Temple and the memorial site honoring Chhatrapati Sambhaji Maharaj’s supreme sacrifice in 1689.
 
-## 106. Bhatghar Dam (भाटघर धरण (भोर))
+## 103. Bhatghar Dam (भाटघर धरण (भोर))
 - **URL**: https://explorepune-guide.vercel.app/places/bhatghar-dam
 - **Category**: NATURE
 - **Coordinates**: 18.1772° N, 73.8397° E
@@ -1282,7 +1246,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Completed in 1927 across the Yelwandi River near Bhor (~50 km south of Pune), Bhatghar Dam is a historic 57.92-meter-high stone masonry gravity dam. Framed by lush Sahyadri hills, its massive reservoir and 81 arched waste-weir gates draw monsoon and winter sightseers.
 
-## 107. Kundamala (Indrayani River) (कुंडमाळा (इंद्रायणी नदी, तळेगाव))
+## 104. Kundamala (Indrayani River) (कुंडमाळा (इंद्रायणी नदी, तळेगाव))
 - **URL**: https://explorepune-guide.vercel.app/places/kundamala-talegaon
 - **Category**: NATURE
 - **Coordinates**: 18.725° N, 73.655° E
@@ -1294,10 +1258,10 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Situated on the Indrayani River near Begdewadi and Talegaon Dabhade in Maval taluka (~35 km northwest of Pune), Kundamala is celebrated for its dramatic basalt rock potholes (kunds) carved by swirling river currents, a pedestrian bridge, and a riverside shrine.
 
-## 108. Necklace Point, Bhor (नेकलेस पॉईंट (भोर))
+## 105. Necklace Point, Bhor (नेकलेस पॉईंट (भोर))
 - **URL**: https://explorepune-guide.vercel.app/places/necklace-point-bhor
 - **Category**: NATURE
-- **Coordinates**: 18.1775° N, 73.8425° E
+- **Coordinates**: 18.1864° N, 73.895° E
 - **Address**: Bhor-Bhatghar Road, Bhor Taluka, Pune District, Maharashtra 412206
 - **Admission Fee**: Free Entry (₹0)
 - **Visiting Hours**: Open 24 hours (Daylight hours recommended) (Open all 7 days)
@@ -1306,19 +1270,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Just 5 km from Bhatghar Dam in Bhor taluka (~48 km from Pune), Necklace Point is a scenic hillside viewpoint overlooking a near-circular horseshoe meander of the Nira-Gunjawani river confluence wrapping around a lush green hillock like a jeweled pendant.
 
-## 109. Bhakti-Shakti Memorial & Garden (भक्ती-शक्ती स्मारक आणि उद्यान, निगडी)
-- **URL**: https://explorepune-guide.vercel.app/places/bhakti-shakti-garden-nigdi
-- **Category**: PARKS
-- **Coordinates**: 18.6642° N, 73.7714° E
-- **Address**: Sector 23, Nigdi Pradhikaran, Old Mumbai-Pune Highway, Pimpri-Chinchwad, Pune 411044
-- **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: 05:00 AM - 09:00 PM (Open all 7 days)
-- **Recommended Visit Duration**: ~0.8 hours (45 minutes)
-- **Best Season to Visit**: Early morning (06:00 AM - 08:30 AM) or evening (05:00 PM - 08:30 PM)
-- **Historical & Cultural Context**:
-  Standing at the northern gateway of Pimpri-Chinchwad in Nigdi Pradhikaran, Bhakti-Shakti features a monumental sculpture depicting the historic meeting of Chhatrapati Shivaji Maharaj (Shakti) and Sant Tukaram Maharaj (Bhakti), surrounded by a landscaped municipal garden.
-
-## 110. Cafe Goodluck (Deccan) (कॅफे गुडलक (डेक्कन जिमखाना))
+## 106. Cafe Goodluck (Deccan) (कॅफे गुडलक (डेक्कन जिमखाना))
 - **URL**: https://explorepune-guide.vercel.app/places/cafe-goodluck-deccan
 - **Category**: FOOD
 - **Coordinates**: 18.5173° N, 73.8415° E
@@ -1330,7 +1282,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Established in 1935 by Hussain Ali Yakhshi at Goodluck Chowk on Fergusson College Road, Cafe Goodluck is one of Pune’s oldest and most beloved Irani cafes, famous for its bun maska, Irani chai, keema pav, and classic marble-top tables.
 
-## 111. Garden Vada Pav Centre (Camp) (गार्डन वडा पाव सेंटर (कॅम्प))
+## 107. Garden Vada Pav Centre (Camp) (गार्डन वडा पाव सेंटर (कॅम्प))
 - **URL**: https://explorepune-guide.vercel.app/places/garden-vada-pav-camp
 - **Category**: FOOD
 - **Coordinates**: 18.5195° N, 73.8785° E
@@ -1342,7 +1294,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Founded in 1972 by Kashinath and Parvati Naiku opposite JJ Garden on Boottee Street in Pune Camp, Garden Vada Pav is a legendary Puneri street-food institution known for its oversized golden-fried batata vada, custom-baked soft pav, green chutney, crispy chura, and spiced masala taak.
 
-## 112. Tambdi Jogeshwari Temple (Gramadevata) (तांबडी जोगेश्वरी मंदिर (पुण्याची ग्रामदेवता))
+## 108. Tambdi Jogeshwari Temple (Gramadevata) (तांबडी जोगेश्वरी मंदिर (पुण्याची ग्रामदेवता))
 - **URL**: https://explorepune-guide.vercel.app/places/tambdi-jogeshwari-temple
 - **Category**: TEMPLES
 - **Coordinates**: 18.5166° N, 73.8546° E
@@ -1354,7 +1306,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Revered as the Gramadevata (presiding guardian goddess) of Pune city, Shri Tambdi Jogeshwari Temple in Budhwar Peth dates back to 1545 AD and received Peshwa patronage around 1705. Young Chhatrapati Shivaji Maharaj and Rajmata Jijabai famously worshipped here during Pune’s 1636 rehabilitation, and its Ganeshotsav idol holds the honor of Manacha Dusra Ganpati.
 
-## 113. Ekvira Devi Temple (Karla) (एकवीरा देवी मंदिर (कार्ला))
+## 109. Ekvira Devi Temple (Karla) (एकवीरा देवी मंदिर (कार्ला))
 - **URL**: https://explorepune-guide.vercel.app/places/ekvira-devi-temple-karla
 - **Category**: TEMPLES
 - **Coordinates**: 18.7837° N, 73.4703° E
@@ -1366,7 +1318,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Perched atop the Karla hill right beside the ancient ASI-protected Karla Buddhist Caves in Maval taluka, Ekvira Devi Temple is a deeply revered coastal-and-Sahyadri pilgrimage shrine reached by climbing roughly 350 to 500 stone steps.
 
-## 114. Ramdara Temple (Loni Kalbhor) (रामदरा मंदिर (लोणी काळभोर))
+## 110. Ramdara Temple (Loni Kalbhor) (रामदरा मंदिर (लोणी काळभोर))
 - **URL**: https://explorepune-guide.vercel.app/places/ramdara-temple-loni-kalbhor
 - **Category**: TEMPLES
 - **Coordinates**: 18.4437° N, 74.0174° E
@@ -1378,7 +1330,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Tucked amidst tranquil greenery near Zendewadi in Loni Kalbhor (~28 km southeast of Pune off NH-65), Ramdara Temple is a serene stone shrine dedicated to Lord Shiva, Lord Ram, Sita, and Lakshman, set beside a scenic pond.
 
-## 115. Neelkantheshwar Temple (Panshet) (नीलकंठेश्वर मंदिर (पानशेत))
+## 111. Neelkantheshwar Temple (Panshet) (नीलकंठेश्वर मंदिर (पानशेत))
 - **URL**: https://explorepune-guide.vercel.app/places/neelkantheshwar-temple-panshet
 - **Category**: TEMPLES
 - **Coordinates**: 18.4059° N, 73.6446° E
@@ -1390,7 +1342,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Perched atop a scenic hill overlooking the Khadakwasla and Panshet backwaters near Kondhur (~45 km southwest of Pune), Neelkantheshwar Temple is reached via a 1.5 km uphill walk and is famed for hundreds of colorful mythological sculptures.
 
-## 116. Sant Sopandev Samadhi & Sangameshwar Temple (संत सोपानदेव समाधी आणि संगमेश्वर मंदिर (सासवड))
+## 112. Sant Sopandev Samadhi & Sangameshwar Temple (संत सोपानदेव समाधी आणि संगमेश्वर मंदिर (सासवड))
 - **URL**: https://explorepune-guide.vercel.app/places/sant-sopandev-samadhi-saswad
 - **Category**: TEMPLES
 - **Coordinates**: 18.3467° N, 74.0241° E
@@ -1402,7 +1354,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located at the confluence of the Karha and Chambli rivers in Saswad (Purandar taluka, ~33 km southeast of Pune), this sacred Warkari shrine preserves the Sanjeevan Samadhi of Sant Sopandev, younger brother of Sant Dnyaneshwar Maharaj, alongside Peshwa-era stone architecture.
 
-## 117. Chakan Fort (Sangram Durg) (चाकण किल्ला (संग्रामदुर्ग))
+## 113. Chakan Fort (Sangram Durg) (चाकण किल्ला (संग्रामदुर्ग))
 - **URL**: https://explorepune-guide.vercel.app/places/chakan-fort-sangram-durg
 - **Category**: FORTS
 - **Coordinates**: 18.7606° N, 73.8635° E
@@ -1414,7 +1366,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Renamed Sangram Durg by Chhatrapati Shivaji Maharaj in 1647, Chakan Fort in Khed taluka (~32 km north of Pune) is a rare Maratha land fort (Bhuikot) famed for Killedar Firangoji Narsala’s heroic 56-day defense with 320 warriors against Shaista Khan’s 20,000-strong Mughal army in 1660.
 
-## 118. Vadhu Budruk (Sambhaji Maharaj Samadhi) (वढू बुद्रुक (छत्रपती संभाजी महाराज समाधी))
+## 114. Vadhu Budruk (Sambhaji Maharaj Samadhi) (वढू बुद्रुक (छत्रपती संभाजी महाराज समाधी))
 - **URL**: https://explorepune-guide.vercel.app/places/vadhu-budruk-sambhaji-samadhi
 - **Category**: HERITAGE
 - **Coordinates**: 18.6647° N, 74.0384° E
@@ -1426,7 +1378,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Situated in Shirur taluka ~29 km northeast of Pune near the Bhima River, Vadhu Budruk holds the Samadhi of Dharmaveer Chhatrapati Sambhaji Maharaj, where his final rites were performed by loyal local villagers in March 1689.
 
-## 119. Koregaon Bhima Vijay Stambh (Perne) (कोरेगाव भीमा विजय स्तंभ (पेरणे))
+## 115. Koregaon Bhima Vijay Stambh (Perne) (कोरेगाव भीमा विजय स्तंभ (पेरणे))
 - **URL**: https://explorepune-guide.vercel.app/places/koregaon-bhima-vijay-stambh
 - **Category**: HERITAGE
 - **Coordinates**: 18.6456° N, 74.0592° E
@@ -1438,7 +1390,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located at Perne along the Pune–Ahilyanagar highway (~30 km northeast of Pune), the Vijay Stambh (Victory Pillar) is an 1821 stone obelisk commemorating the 1818 Battle of Koregaon Bhima, visited by Dr. B. R. Ambedkar on January 1, 1927 as a historic symbol of courage and social dignity.
 
-## 120. Temghar Dam (Mulshi) (टेमघर धरण (मुळशी))
+## 116. Temghar Dam (Mulshi) (टेमघर धरण (मुळशी))
 - **URL**: https://explorepune-guide.vercel.app/places/temghar-dam-mulshi
 - **Category**: NATURE
 - **Coordinates**: 18.4525° N, 73.5558° E
@@ -1450,7 +1402,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Built across the Mutha River in Mulshi taluka along the scenic Pune–Lavasa corridor (~40 km west of Pune), Temghar Dam is a 42.5-meter-high gravity dam completed in 2000–2001, offering dramatic monsoon mist and Sahyadri ridge views.
 
-## 121. Dimbhe Dam (Ambegaon) (डिंभे धरण (आंबेगाव))
+## 117. Dimbhe Dam (Ambegaon) (डिंभे धरण (आंबेगाव))
 - **URL**: https://explorepune-guide.vercel.app/places/dimbhe-dam-ambegaon
 - **Category**: NATURE
 - **Coordinates**: 19.1147° N, 73.7222° E
@@ -1462,31 +1414,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Constructed across the Ghod River in Ambegaon taluka en route to Bhimashankar (~95 km north of Pune), Dimbhe Dam is a major 67-meter-high gravity dam completed in 1992–93 as part of the Kukadi Irrigation Project, framed by forested Western Ghats foothills.
 
-## 122. Kamala Nehru Park (Erandwane) (कमला नेहरू उद्यान (एरंडवणे))
-- **URL**: https://explorepune-guide.vercel.app/places/kamala-nehru-park-pune
-- **Category**: PARKS
-- **Coordinates**: 18.5169° N, 73.8347° E
-- **Address**: Dr. Ketkar Road, near Bhandarkar Road, Erandwane, Pune, Maharashtra 411004
-- **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: 06:00 AM - 11:00 AM & 04:00 PM - 08:00 PM (Open all 7 days)
-- **Recommended Visit Duration**: ~0.8 hours (45 minutes)
-- **Best Season to Visit**: Morning (06:00 AM - 10:00 AM) or evening (04:30 PM - 08:00 PM)
-- **Historical & Cultural Context**:
-  Located off Bhandarkar Road in Erandwane, Kamala Nehru Park is a beloved Pune Municipal Corporation (PMC) neighborhood park known for its shaded jogging paths, bonsai garden, children’s play zone, and a retired HAL HF-24 Marut fighter aircraft on display.
-
-## 123. Baner-Pashan Biodiversity Park (Baner Tekdi) (बाणेर-पाषाण जैवविविधता उद्यान (बाणेर टेकडी))
-- **URL**: https://explorepune-guide.vercel.app/places/baner-pashan-biodiversity-park
-- **Category**: PARKS
-- **Coordinates**: 18.5478° N, 73.7833° E
-- **Address**: Pashan Hill Trail, Baner-Pashan Link, Pune, Maharashtra 411021
-- **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: 05:30 AM - 06:30 PM (Open all 7 days)
-- **Recommended Visit Duration**: ~1 hours (60 minutes)
-- **Best Season to Visit**: Early morning (05:45 AM - 08:30 AM) or sunset
-- **Historical & Cultural Context**:
-  Separating Baner and Pashan in western Pune, Baner-Pashan Biodiversity Park is a green urban hillock (tekdi) featuring easy ridge walking trails, native plantation zones, birdwatching spots, and a hilltop temple overlooking the city.
-
-## 124. Vaishali Restaurant (FC Road) (वैशाली रेस्टॉरंट (एफसी रोड))
+## 118. Vaishali Restaurant (FC Road) (वैशाली रेस्टॉरंट (एफसी रोड))
 - **URL**: https://explorepune-guide.vercel.app/places/vaishali-restaurant-fc-road
 - **Category**: FOOD
 - **Coordinates**: 18.5209° N, 73.8412° E
@@ -1498,7 +1426,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Founded in 1954 by Jagannath B. Shetty opposite Fergusson College on FC Road, Vaishali is one of Pune’s most iconic South Indian restaurants and student-culture landmarks, famous for its Mysore Masala Dosa, SPDP, filter coffee, and shaded courtyard.
 
-## 125. Vohuman Cafe (वोहुमन कॅफे (ढोले पाटील रोड))
+## 119. Vohuman Cafe (वोहुमन कॅफे (ढोले पाटील रोड))
 - **URL**: https://explorepune-guide.vercel.app/places/vohuman-cafe-pune
 - **Category**: FOOD
 - **Coordinates**: 18.5324° N, 73.8769° E
@@ -1510,7 +1438,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Started on August 15, 1978 by Hormuz Irani near Ruby Hall Clinic off Dhole Patil Road, Vohuman Cafe is an iconic Pune morning-breakfast institution celebrated for its cheese omelette, bun maska, Irani chai, and warm hospitality.
 
-## 126. Shivsrushti Historical Theme Park (शिवसृष्टी ऐतिहासिक थीम पार्क (आंबेगाव बुद्रुक))
+## 120. Shivsrushti Historical Theme Park (शिवसृष्टी ऐतिहासिक थीम पार्क (आंबेगाव बुद्रुक))
 - **URL**: https://explorepune-guide.vercel.app/places/shivsrushti-ambegaon-pune
 - **Category**: MUSEUMS
 - **Coordinates**: 18.457° N, 73.8358° E
@@ -1522,7 +1450,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located at Ambegaon Budruk off the Katraj-Pune Bypass, Shivsrushti is a grand historical theme park conceptualized by Padma Vibhushan Shivshahir Babasaheb Purandare, showcasing the life and era of Chhatrapati Shivaji Maharaj through immersive galleries like Sarkarwada, Durg Vaibhav, and Ranangan.
 
-## 127. Mahalaxmi Mandir (Sarasbaug) (महालक्ष्मी मंदिर (सारसबाग))
+## 121. Mahalaxmi Mandir (Sarasbaug) (महालक्ष्मी मंदिर (सारसबाग))
 - **URL**: https://explorepune-guide.vercel.app/places/mahalaxmi-temple-sarasbaug
 - **Category**: TEMPLES
 - **Coordinates**: 18.5037° N, 73.855° E
@@ -1534,7 +1462,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Standing opposite Sarasbaug near Swargate, Shri Mahalaxmi Mandir is a pristine white-marble temple sculpted in Dravidian-influenced style, enshrining 6-foot marble idols of Goddess Maha Saraswati, Goddess Mahalaxmi, and Goddess Mahakali.
 
-## 128. Dashabhuja Ganpati Temple (Karve Road) (दशभुजा गणपती मंदिर (कर्वे रोड))
+## 122. Dashabhuja Ganpati Temple (Karve Road) (दशभुजा गणपती मंदिर (कर्वे रोड))
 - **URL**: https://explorepune-guide.vercel.app/places/dashabhuja-ganpati-temple-pune
 - **Category**: TEMPLES
 - **Coordinates**: 18.5058° N, 73.8258° E
@@ -1546,7 +1474,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Dating back to the 18th-century Peshwa era and managed by Shri Devdeveshwar Sansthan, Dashabhuja Ganpati Temple on Karve Road is revered for its rare ten-armed, right-trunked (Dakshinavarta) Ganesha idol.
 
-## 129. Shri Lakshmi Narasimha Temple (Nira Narsingpur) (श्री लक्ष्मी नरसिंह मंदिर (नीरा नरसिंगपूर))
+## 123. Shri Lakshmi Narasimha Temple (Nira Narsingpur) (श्री लक्ष्मी नरसिंह मंदिर (नीरा नरसिंगपूर))
 - **URL**: https://explorepune-guide.vercel.app/places/nira-narsingpur-temple
 - **Category**: TEMPLES
 - **Coordinates**: 17.971° N, 75.1321° E
@@ -1558,23 +1486,23 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Situated at the southeastern tip of Pune district in Indapur taluka where the Nira and Bhima rivers meet, this grand Peshwa-era black-stone temple completed in 1787 houses two rare idols of Lord Narasimha (one sculpted in sand, one in black basalt).
 
-## 130. Morachi Chincholi (Peacock Village) (मोराची चिंचोली (मोर अभयारण्य व कृषी पर्यटन))
+## 124. Morachi Chincholi (Peacock Village) (मोराची चिंचोली (मोर अभयारण्य व कृषी पर्यटन))
 - **URL**: https://explorepune-guide.vercel.app/places/morachi-chincholi-peacock-sanctuary
 - **Category**: NATURE
 - **Coordinates**: 18.8155° N, 74.1565° E
 - **Address**: Morachi Chincholi, Shirur Taluka, Pune District, Maharashtra 412218
 - **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: 09:00 AM - 06:00 PM (Agri-tourism day packages; village open all day) (Open all 7 days)
+- **Visiting Hours**: Village open 24 hours (Peacock sighting 6:30–9:00 AM; Agri-tourism centers 9:00 AM - 6:00 PM) (Open all 7 days)
 - **Recommended Visit Duration**: ~4 hours (240 minutes)
 - **Best Season to Visit**: Early morning (06:30 AM - 09:00 AM) & late afternoon for peacock sightings
 - **Historical & Cultural Context**:
   Located in Shirur taluka ~55 km northeast of Pune off the Ahilyanagar highway, Morachi Chincholi ("Tamarind Village of Peacocks") is celebrated for hundreds of free-roaming Indian Peafowl alongside community agri-tourism centers.
 
-## 131. Hadshi Temple (Shri Satya Sai Pandurang Kshetra) (हडशी मंदिर (श्री सत्य साई पांडुरंग क्षेत्र, मुळशी))
+## 125. Hadshi Temple (Shri Satya Sai Pandurang Kshetra) (हडशी मंदिर (श्री सत्य साई पांडुरंग क्षेत्र, मुळशी))
 - **URL**: https://explorepune-guide.vercel.app/places/hadshi-temple-mulshi
 - **Category**: TEMPLES
 - **Coordinates**: 18.5837° N, 73.5079° E
-- **Address**: Hadshi, Post Vadgaon Maval, Mulshi Taluka, Pune District, Maharashtra 411014
+- **Address**: Shri Satya Sai Pandurang Kshetra, Hadshi, Mulshi Taluka, Pune District, Maharashtra 412108
 - **Admission Fee**: Free Entry (₹0)
 - **Visiting Hours**: 07:00 AM - 08:00 PM (Open all 7 days)
 - **Recommended Visit Duration**: ~2 hours (120 minutes)
@@ -1582,7 +1510,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Set amidst green hills in Mulshi taluka (~42 km west of Pune), Hadshi Temple (Pandurang Kshetra) combines a tranquil Vitthal-Rukmini and Ganesha sanctuary with terraced gardens and the Om-shaped Sant Darshan Museum.
 
-## 132. Induri Fort (Sarsenapati Dabhade Killa) (इंदुरी किल्ला (सरसेनापती दाभाडे भुईकोट))
+## 126. Induri Fort (Sarsenapati Dabhade Killa) (इंदुरी किल्ला (सरसेनापती दाभाडे भुईकोट))
 - **URL**: https://explorepune-guide.vercel.app/places/induri-fort-maval
 - **Category**: FORTS
 - **Coordinates**: 18.7361° N, 73.7141° E
@@ -1594,7 +1522,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Constructed in 1720–21 by Sarsenapati Khanderao Dabhade on the banks of the Indrayani River near Talegaon Dabhade in Maval taluka, Induri Fort is a well-preserved Maratha land fort (Bhuikot) with 9 bastions, 30-40 ft stone walls, and the Kadjai Devi temple.
 
-## 133. Manikdoh Dam (Junnar) (माणिकडोह धरण (जुन्नर))
+## 127. Manikdoh Dam (Junnar) (माणिकडोह धरण (जुन्नर))
 - **URL**: https://explorepune-guide.vercel.app/places/manikdoh-dam-junnar
 - **Category**: NATURE
 - **Coordinates**: 19.2353° N, 73.7914° E
@@ -1606,7 +1534,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Completed in 1984 on the Kukadi River near Junnar (~92 km north of Pune), Manikdoh Dam is a 51.8-meter-high irrigation reservoir set amidst scenic Sahyadri peaks near Shivneri and Lenyadri.
 
-## 134. Dorabjee & Sons (Est. 1878) (दोराबजी अँड सन्स (स्थापना १८७८, कॅम्प))
+## 128. Dorabjee & Sons (Est. 1878) (दोराबजी अँड सन्स (स्थापना १८७८, कॅम्प))
 - **URL**: https://explorepune-guide.vercel.app/places/dorabjee-and-sons-camp
 - **Category**: FOOD
 - **Coordinates**: 18.5162° N, 73.8768° E
@@ -1618,7 +1546,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Founded in 1878 by Sorabjee Dorabjee in Pune Camp, Dorabjee & Sons is Pune’s oldest surviving Parsi-Irani eatery, celebrated for slow-cooked mutton biryani, dhansak, patra ni machhi, and lagan nu custard.
 
-## 135. Marz-O-Rin (MG Road) (मार्झ-ओ-रिन (एमजी रोड, कॅम्प))
+## 129. Marz-O-Rin (MG Road) (मार्झ-ओ-रिन (एमजी रोड, कॅम्प))
 - **URL**: https://explorepune-guide.vercel.app/places/marz-o-rin-mg-road
 - **Category**: FOOD
 - **Coordinates**: 18.5165° N, 73.8791° E
@@ -1630,7 +1558,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Established in 1965 in a heritage stone building on MG Road in Pune Camp, Marz-O-Rin is a Puneri institution famous for its signature chicken & veg chutney sandwiches, macaroni, cold coffee, and balcony seating.
 
-## 136. Durvankur Dining Hall (Tilak Road) (दुर्वांकुर डायनिंग हॉल (टिळक रोड))
+## 130. Durvankur Dining Hall (Tilak Road) (दुर्वांकुर डायनिंग हॉल (टिळक रोड))
 - **URL**: https://explorepune-guide.vercel.app/places/durvankur-dining-hall-pune
 - **Category**: FOOD
 - **Coordinates**: 18.51° N, 73.845° E
@@ -1642,7 +1570,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located near Hatti Ganapati Chowk on Tilak Road in Sadashiv Peth, Durvankur Dining Hall is one of Pune’s most celebrated traditional Maharashtrian vegetarian thali restaurants, famous for unlimited bhakri, puran poli, aamras (seasonal), and farsan.
 
-## 137. Tulshibaug Heritage Market (तुळशीबाग पारंपरिक बाजार (बुधवार पेठ))
+## 131. Tulshibaug Heritage Market (तुळशीबाग पारंपरिक बाजार (बुधवार पेठ))
 - **URL**: https://explorepune-guide.vercel.app/places/tulshibaug-heritage-market
 - **Category**: HERITAGE
 - **Coordinates**: 18.5142° N, 73.8562° E
@@ -1654,7 +1582,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Grown around the 1763–1795 Peshwa-era Tulshibaug Ram Mandir opposite Vishrambaug Wada in Budhwar Peth, Tulshibaug is Pune’s iconic pedestrian street bazaar for traditional brassware, puja items, bangles, apparel, and Puneri street food.
 
-## 138. Kirkee (Khadki) War Cemetery (खडकी युद्ध स्मारक स्मशानभूमी (CWGC))
+## 132. Kirkee (Khadki) War Cemetery (खडकी युद्ध स्मारक स्मशानभूमी (CWGC))
 - **URL**: https://explorepune-guide.vercel.app/places/khadki-war-cemetery-pune
 - **Category**: HERITAGE
 - **Coordinates**: 18.552° N, 73.8564° E
@@ -1666,7 +1594,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Maintained by the Commonwealth War Graves Commission (CWGC) on Mula Road in Khadki Cantonment, Kirkee War Cemetery honors nearly 2,300 Commonwealth soldiers from World War I and World War II, alongside the Kirkee Memorials commemorating servicemen across India and Pakistan.
 
-## 139. St. Patrick's Cathedral (Camp) (सेंट पॅट्रिक कॅथेड्रल (कॅम्प))
+## 133. St. Patrick's Cathedral (Camp) (सेंट पॅट्रिक कॅथेड्रल (कॅम्प))
 - **URL**: https://explorepune-guide.vercel.app/places/st-patricks-cathedral-pune
 - **Category**: HERITAGE
 - **Coordinates**: 18.5088° N, 73.8982° E
@@ -1678,7 +1606,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located beside Empress Garden on Prince of Wales Drive in Pune Camp, St. Patrick’s Cathedral celebrated its first Mass on December 8, 1850 and was designated a cathedral in 1886. Its Neo-Gothic architecture, stained-glass windows, and serene sanctuary draw heritage lovers.
 
-## 140. Andharban Dark Forest Trail (Pimpri, Mulshi) (अंधारबन जंगल ट्रेक (पिंपरी, मुळशी))
+## 134. Andharban Dark Forest Trail (Pimpri, Mulshi) (अंधारबन जंगल ट्रेक (पिंपरी, मुळशी))
 - **URL**: https://explorepune-guide.vercel.app/places/andharban-trek-mulshi
 - **Category**: NATURE
 - **Coordinates**: 18.5103° N, 73.4175° E
@@ -1690,19 +1618,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Starting near Pimpri village in Mulshi/Tamhini Ghat (~65 km west of Pune), the 13 km Andharban ("Dark Forest") descending trail winds through dense Sahyadri canopy, Tamhini waterfalls, and Kundalika valley ridges down toward Bhira.
 
-## 141. Bird Valley Udyan (Chinchwad) (बर्ड व्हॅली उद्यान (चिंचवड))
-- **URL**: https://explorepune-guide.vercel.app/places/bird-valley-udyan-chinchwad
-- **Category**: PARKS
-- **Coordinates**: 18.6572° N, 73.8017° E
-- **Address**: Near Maruti Mandir, Vidya Nagar, MIDC, Chinchwad, PCMC, Pune 411019
-- **Admission Fee**: ₹10 per adult
-- **Visiting Hours**: 12:00 PM - 07:00 PM (Morning walker hours 06:00 AM - 09:00 AM) (Open all 7 days)
-- **Recommended Visit Duration**: ~1 hours (60 minutes)
-- **Best Season to Visit**: Evening (04:30 PM - 07:00 PM)
-- **Historical & Cultural Context**:
-  Located near Vidya Nagar in Chinchwad MIDC, Bird Valley Udyan is a popular Pimpri-Chinchwad municipal lakefront park featuring shaded walking tracks, paddle boating, kids play zones, and evening laser fountains.
-
-## 142. Peshwe Energy Park (Sarasbaug) (पेशवे ऊर्जा उद्यान (सारसबाग))
+## 135. Peshwe Energy Park (Sarasbaug) (पेशवे ऊर्जा उद्यान (सारसबाग))
 - **URL**: https://explorepune-guide.vercel.app/places/peshwe-energy-park-sarasbaug
 - **Category**: PARKS
 - **Coordinates**: 18.5024° N, 73.8522° E
@@ -1714,7 +1630,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Situated beside Sarasbaug at the foot of Parvati Hill, PMC’s Peshwe Energy Park (Peshwe Udyan) is an educational park showcasing solar and wind renewable-energy models, children’s train rides, and shaded gardens.
 
-## 143. Nira Deoghar Dam (Bhor) (नीरा देवघर धरण (भोर))
+## 136. Nira Deoghar Dam (Bhor) (नीरा देवघर धरण (भोर))
 - **URL**: https://explorepune-guide.vercel.app/places/nira-deoghar-dam-bhor
 - **Category**: NATURE
 - **Coordinates**: 18.1003° N, 73.7214° E
@@ -1726,7 +1642,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Built across the Nira River in Bhor taluka (~65 km southwest of Pune), Nira Deoghar Dam is a 58.5-meter-high earthfill and masonry dam surrounded by rugged Western Ghats ridges and seasonal waterfalls.
 
-## 144. Pimpalgaon Joga Dam (Junnar) (पिंपळगाव जोगा धरण (जुन्नर))
+## 137. Pimpalgaon Joga Dam (Junnar) (पिंपळगाव जोगा धरण (जुन्नर))
 - **URL**: https://explorepune-guide.vercel.app/places/pimpalgaon-joga-dam-junnar
 - **Category**: NATURE
 - **Coordinates**: 19.3247° N, 73.8367° E
@@ -1738,7 +1654,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Completed in 1999 on the Pushpavati River near Malshej Ghat in Junnar taluka, Pimpalgaon Joga Dam is a tranquil 28.6-meter-high reservoir famous for winter migratory birds and Sahyadri reflections.
 
-## 145. Kataldhar Waterfall (Lonavala) (काटलधार धबधबा (लोणावळा))
+## 138. Kataldhar Waterfall (Lonavala) (काटलधार धबधबा (लोणावळा))
 - **URL**: https://explorepune-guide.vercel.app/places/kataldhar-waterfall-lonavala
 - **Category**: NATURE
 - **Coordinates**: 18.8147° N, 73.4059° E
@@ -1750,7 +1666,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Tucked deep inside the Ulhas Valley near Fanasrai village along the Lonavala–Rajmachi ridge (~70 km from Pune), Kataldhar is a dramatic monsoon cascade reached by a 4–5 hour forest trek.
 
-## 146. Laxmi Road Heritage Shopping Street (लक्ष्मी रोड ऐतिहासिक बाजारपेठ)
+## 139. Laxmi Road Heritage Shopping Street (लक्ष्मी रोड ऐतिहासिक बाजारपेठ)
 - **URL**: https://explorepune-guide.vercel.app/places/laxmi-road-heritage-street
 - **Category**: HERITAGE
 - **Coordinates**: 18.516° N, 73.854° E
@@ -1762,7 +1678,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Stretching ~4 km from Alka Talkies Chowk to Quarter Gate across Sadashiv, Budhwar, Raviwar, and Nana Peth, Laxmi Road is Pune’s historic commercial spine famed for Paithani sarees, legacy gold jewelers, and festive Ganeshotsav processions.
 
-## 147. Shabree Restaurant (FC / Ghole Road) (शबरी रेस्टॉरंट (एफसी / घोले रोड))
+## 140. Shabree Restaurant (FC / Ghole Road) (शबरी रेस्टॉरंट (एफसी / घोले रोड))
 - **URL**: https://explorepune-guide.vercel.app/places/shabree-restaurant-fc-road
 - **Category**: FOOD
 - **Coordinates**: 18.525° N, 73.843° E
@@ -1774,7 +1690,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located inside Hotel Parichay at the FC Road–Ghole Road junction near Apte Road in Deccan Gymkhana, Shabree is one of Pune’s signature Maharashtrian thali dining rooms serving unlimited festive and regional delicacies.
 
-## 148. Blue Nile Restaurant (Camp) (ब्लू नाईल रेस्टॉरंट (कॅम्प))
+## 141. Blue Nile Restaurant (Camp) (ब्लू नाईल रेस्टॉरंट (कॅम्प))
 - **URL**: https://explorepune-guide.vercel.app/places/blue-nile-restaurant-camp
 - **Category**: FOOD
 - **Coordinates**: 18.5216° N, 73.8775° E
@@ -1786,7 +1702,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Operating since the late 1960s opposite Poona Club on Bund Garden Road in Camp, Blue Nile is an iconic Pune heritage restaurant renowned for its fragrant Irani-style mutton dum biryani and kebabs.
 
-## 149. German Bakery (Koregaon Park) (जर्मन बेकरी (कोरेगाव पार्क))
+## 142. German Bakery (Koregaon Park) (जर्मन बेकरी (कोरेगाव पार्क))
 - **URL**: https://explorepune-guide.vercel.app/places/german-bakery-koregaon-park
 - **Category**: FOOD
 - **Coordinates**: 18.5396° N, 73.8848° E
@@ -1798,7 +1714,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Founded in 1987 on North Main Road near Lane 1 in Koregaon Park, German Bakery is one of Pune’s most famous bohemian cafes, known for fresh European pastries, Shrewsbury-style bakes, chai, and all-day breakfast.
 
-## 150. Deccan College Archaeology Museum (डेक्कन कॉलेज पुरातत्त्व संग्रहालय)
+## 143. Deccan College Archaeology Museum (डेक्कन कॉलेज पुरातत्त्व संग्रहालय)
 - **URL**: https://explorepune-guide.vercel.app/places/deccan-college-archaeology-museum
 - **Category**: MUSEUMS
 - **Coordinates**: 18.5495° N, 73.8733° E
@@ -1810,7 +1726,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Situated within the historic Deccan College Post-Graduate and Research Institute in Yerawada, this archaeology museum displays artifacts spanning prehistoric Stone Age tools, Chalcolithic excavations, and ancient Indian civilizations. It features multiple galleries showcasing pottery, inscriptions, fossils, and excavated relics from sites like Inamgaon. Includes excavated Chalcolithic Jorwe-culture artifacts from the Inamgaon archaeological mounds in Shirur.
 
-## 151. St. Xavier's Church, Camp (सेंट झेवियर्स चर्च, कॅम्प)
+## 144. St. Xavier's Church, Camp (सेंट झेवियर्स चर्च, कॅम्प)
 - **URL**: https://explorepune-guide.vercel.app/places/st-xaviers-church-camp
 - **Category**: HERITAGE
 - **Coordinates**: 18.5165° N, 73.8785° E
@@ -1822,7 +1738,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Constructed between 1860 and 1864 under the Jesuit Fathers on St. Vincent Street, St. Xavier's Church is one of Pune's oldest Roman Catholic churches. Designed by Brother Schmidt in classic Gothic style, it features stone arches, stained-glass windows, timber-planked ceilings, and antique oil paintings.
 
-## 152. St. Paul's Church, Camp (सेंट पॉल्स चर्च, कॅम्प)
+## 145. St. Paul's Church, Camp (सेंट पॉल्स चर्च, कॅम्प)
 - **URL**: https://explorepune-guide.vercel.app/places/st-pauls-church-camp
 - **Category**: HERITAGE
 - **Coordinates**: 18.522199° N, 73.874994° E
@@ -1834,7 +1750,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Consecrated on March 5, 1867 near the General Post Office in Camp, St. Paul's Church is Pune's second Anglican church, built for the city's civilian population during the British era. Designed by Rev. F. Gell in Early English Gothic style inspired by Sainte-Chapelle in Paris, it boasts lancet windows, flying buttresses, gargoyles, and a marble reredos.
 
-## 153. Gandhi Bhavan, Kothrud (गांधी भवन, कोथरूड)
+## 146. Gandhi Bhavan, Kothrud (गांधी भवन, कोथरूड)
 - **URL**: https://explorepune-guide.vercel.app/places/gandhi-bhavan-kothrud
 - **Category**: HERITAGE
 - **Coordinates**: 18.4957° N, 73.8035° E
@@ -1846,7 +1762,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Managed by the Maharashtra Gandhi Smarak Nidhi founded in 1962 by Balasaheb Bharde, Gandhi Bhavan in Kothrud promotes Mahatma Gandhi's teachings and constructive social programs. The peaceful campus houses a 40,000-book library, documentary archives, and a sacred urn containing a portion of Mahatma Gandhi's ashes.
 
-## 154. Nageshwar Temple, Somwar Peth (नागेश्वर मंदिर, सोमवार पेठ)
+## 147. Nageshwar Temple, Somwar Peth (नागेश्वर मंदिर, सोमवार पेठ)
 - **URL**: https://explorepune-guide.vercel.app/places/nageshwar-temple-somwar-peth
 - **Category**: TEMPLES
 - **Coordinates**: 18.5211° N, 73.8633° E
@@ -1858,7 +1774,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   One of Pune's oldest surviving Shiva temples located in Somwar Peth near Daruwala Pul and Trishund Ganpati Temple, known for its historic stone architecture and serene atmosphere.
 
-## 155. Belbaug Vishnu Temple (बेलबाग विष्णू मंदिर)
+## 148. Belbaug Vishnu Temple (बेलबाग विष्णू मंदिर)
 - **URL**: https://explorepune-guide.vercel.app/places/belbaug-vishnu-temple-pune
 - **Category**: TEMPLES
 - **Coordinates**: 18.5157° N, 73.8556° E
@@ -1870,7 +1786,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Historic Peshwa-era Shri Vishnu Sansthan temple on Laxmi Road in Budhwar Peth, built by Nana Phadnis and managed by his descendants, featuring traditional Maratha wooden courtyard architecture.
 
-## 156. Amruteshwar Temple, Shaniwar Peth (अमृतेश्वर मंदिर, शनिवार पेठ)
+## 149. Amruteshwar Temple, Shaniwar Peth (अमृतेश्वर मंदिर, शनिवार पेठ)
 - **URL**: https://explorepune-guide.vercel.app/places/amruteshwar-temple-shaniwar-peth
 - **Category**: TEMPLES
 - **Coordinates**: 18.5208° N, 73.8535° E
@@ -1882,7 +1798,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Historic 18th-century Peshwa-era Shiva temple situated on the banks of the Mutha River near Apte Ghat in Shaniwar Peth, forming part of the Amruteshwar-Siddheshwar Temple Complex.
 
-## 157. Prati Balaji Temple, Ketkawale (प्रति बालाजी मंदिर, केतकवळे)
+## 150. Prati Balaji Temple, Ketkawale (प्रति बालाजी मंदिर, केतकवळे)
 - **URL**: https://explorepune-guide.vercel.app/places/prati-balaji-temple-ketkawale
 - **Category**: TEMPLES
 - **Coordinates**: 18.2567° N, 73.9325° E
@@ -1894,7 +1810,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A faithful architectural replica of the Tirumala Tirupati Venkateswara Temple situated in Ketkawale village in Purandar taluka, about 45-50 km south of Pune, offering Tirupati-style rituals and laddoo prasad.
 
-## 158. Prati Shirdi Sai Baba Temple, Shirgaon (प्रति शिर्डी साईबाबा मंदिर, शिरगाव)
+## 151. Prati Shirdi Sai Baba Temple, Shirgaon (प्रति शिर्डी साईबाबा मंदिर, शिरगाव)
 - **URL**: https://explorepune-guide.vercel.app/places/prati-shirdi-shirgaon-pune
 - **Category**: TEMPLES
 - **Coordinates**: 18.683° N, 73.6864° E
@@ -1906,7 +1822,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A renowned replica of the Shirdi Sai Baba temple located at Shirgaon near Somatane Phata off the Old Pune-Mumbai Highway, following the traditional Shirdi aarti schedule.
 
-## 159. Chinmaya Vibhooti, Kolwan (चिन्मय विभूती, कोळवण)
+## 152. Chinmaya Vibhooti, Kolwan (चिन्मय विभूती, कोळवण)
 - **URL**: https://explorepune-guide.vercel.app/places/chinmaya-vibhooti-kolwan-mulshi
 - **Category**: TEMPLES
 - **Coordinates**: 18.5825° N, 73.5392° E
@@ -1918,7 +1834,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A 70-acre spiritual vision and retreat center of Chinmaya Mission nestled in the Sahyadri valley at Kolwan, Mulshi, featuring the Pranav Ganesh Mandir, Maruti Mandir, and residential camps.
 
-## 160. Kanifnath Mandir, Bopdev Ghat (कानिफनाथ मंदिर, बोपदेव घाट)
+## 153. Kanifnath Mandir, Bopdev Ghat (कानिफनाथ मंदिर, बोपदेव घाट)
 - **URL**: https://explorepune-guide.vercel.app/places/kanifnath-temple-bopdev-ghat
 - **Category**: TEMPLES
 - **Coordinates**: 18.4142° N, 73.9525° E
@@ -1930,7 +1846,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Hilltop shrine dedicated to Saint Kanifnath Maharaj of the Navnath Sampradaya near Bopgaon off Bopdev Ghat and Saswad Road, known for panoramic views and its narrow cave-like inner sanctum.
 
-## 161. Shrimant Bhausaheb Rangari Ganpati (श्रीमंत भाऊसाहेब रंगारी गणपती)
+## 154. Shrimant Bhausaheb Rangari Ganpati (श्रीमंत भाऊसाहेब रंगारी गणपती)
 - **URL**: https://explorepune-guide.vercel.app/places/shrimant-bhausaheb-rangari-ganpati
 - **Category**: TEMPLES
 - **Coordinates**: 18.5175° N, 73.8553° E
@@ -1942,7 +1858,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Recognized as India's first public (Sarvajanik) Ganeshotsav mandal, established in 1892 in Budhwar Peth near Shaniwar Wada, featuring the historic Bhausaheb Rangari Bhavan.
 
-## 162. Guruji Talim Mandal Ganpati (गुरुजी तालीम मंडळ गणपती)
+## 155. Guruji Talim Mandal Ganpati (गुरुजी तालीम मंडळ गणपती)
 - **URL**: https://explorepune-guide.vercel.app/places/guruji-talim-ganpati-pune
 - **Category**: TEMPLES
 - **Coordinates**: 18.5162° N, 73.8569° E
@@ -1954,7 +1870,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   The third honored Ganpati of Pune (Manacha Tisra Ganpati) among the Manache Paach Ganpati, located on Laxmi Road near Tulshibaug and historically celebrated as a symbol of Hindu-Muslim unity.
 
-## 163. Sant Jagnade Maharaj Samadhi, Sudumbare (संत संताजी जगनाडे महाराज समाधी मंदिर, सुदुंबरे)
+## 156. Sant Jagnade Maharaj Samadhi, Sudumbare (संत संताजी जगनाडे महाराज समाधी मंदिर, सुदुंबरे)
 - **URL**: https://explorepune-guide.vercel.app/places/sant-jagnade-maharaj-samadhi-sudumbare
 - **Category**: TEMPLES
 - **Coordinates**: 18.7553° N, 73.7567° E
@@ -1966,7 +1882,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Sacred samadhi temple of Sant Santaji Jagnade Maharaj (devotee and scribe of Sant Tukaram Maharaj) in Sudumbare village, Maval, near Dehu and Talegaon Dabhade.
 
-## 164. Raireshwar Plateau & Temple (रायरेश्वर पठार व मंदिर)
+## 157. Raireshwar Plateau & Temple (रायरेश्वर पठार व मंदिर)
 - **URL**: https://explorepune-guide.vercel.app/places/raireshwar-plateau-bhor
 - **Category**: NATURE
 - **Coordinates**: 18.0463° N, 73.7205° E
@@ -1978,7 +1894,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located in Bhor taluka of Pune district at an elevation of ~1,373 m (4,505 ft), Raireshwar Plateau is a historic Sahyadri tableland famous for the ancient Shiva temple where Chhatrapati Shivaji Maharaj took the oath of Hindavi Swarajya in 1645. Known for its iron-ladder ascent, seasonal wildflower blooms, and panoramic views of Kenjalgad and Pandavgad.
 
-## 165. Ghangad Fort (घनगड किल्ला)
+## 158. Ghangad Fort (घनगड किल्ला)
 - **URL**: https://explorepune-guide.vercel.app/places/ghangad-fort-mulshi
 - **Category**: FORTS
 - **Coordinates**: 18.5458° N, 73.3596° E
@@ -1990,7 +1906,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Situated near Ekole village in the Mulshi-Lonavala region of Pune district at roughly 3,000 ft (~900 m) elevation, Ghangad is a compact hill fort historically used as a watchtower over the Tamhini Ghat and Konkan trade routes. The summit is reached via a steep rock patch and an iron ladder, offering views of Tailbaila and Korigad.
 
-## 166. Tailbaila Fort (तैलबैला किल्ला)
+## 159. Tailbaila Fort (तैलबैला किल्ला)
 - **URL**: https://explorepune-guide.vercel.app/places/tailbaila-fort-mulshi
 - **Category**: FORTS
 - **Coordinates**: 18.5711° N, 73.3397° E
@@ -2002,7 +1918,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located near Tailbaila village in Mulshi taluka at an elevation of ~3,322 ft (1,012 m), Tailbaila is renowned for its dramatic twin vertical basalt dykes rising above the Sahyadri ridge. While the hike to the base saddle and temple is easy-to-moderate, scaling the sheer rock walls requires technical rock-climbing gear and expertise.
 
-## 167. Narayangad Fort (नारायणगड किल्ला)
+## 160. Narayangad Fort (नारायणगड किल्ला)
 - **URL**: https://explorepune-guide.vercel.app/places/narayangad-fort-junnar
 - **Category**: FORTS
 - **Coordinates**: 19.2828° N, 74.0323° E
@@ -2014,7 +1930,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Rising as an isolated hill fort near Narayangaon and Khodad in Junnar taluka at ~2,710 ft (826 m), Narayangad features ruined bastions, rock-cut water cisterns, and a summit shrine of Hastabai Devi. It offers sweeping views of the Ghod-Kukadi valley and the Giant Metrewave Radio Telescope (GMRT) dishes at Khodad.
 
-## 168. Bhorgiri Fort (भोरगिरी किल्ला)
+## 161. Bhorgiri Fort (भोरगिरी किल्ला)
 - **URL**: https://explorepune-guide.vercel.app/places/bhorgiri-fort-bhimashankar
 - **Category**: FORTS
 - **Coordinates**: 19.0494° N, 73.5683° E
@@ -2026,7 +1942,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Also called Bhorgad, Bhorgiri Fort sits near Bhimashankar in Khed taluka of Pune district at ~2,000–2,510 ft elevation. Serving as a gateway to the Bhimashankar Wildlife Sanctuary trail, the fort features ancient rock-cut caves, water cisterns, and a Koteshwar temple nestled amid dense Sahyadri forest.
 
-## 169. Shelarwadi Buddhist Caves (Ghoradeshwar) (शेलारवाडी बौद्ध लेणी (घोराडेश्वर))
+## 162. Shelarwadi Buddhist Caves (Ghoradeshwar) (शेलारवाडी बौद्ध लेणी (घोराडेश्वर))
 - **URL**: https://explorepune-guide.vercel.app/places/shelarwadi-caves-maval
 - **Category**: HERITAGE
 - **Coordinates**: 18.6922° N, 73.7042° E
@@ -2038,7 +1954,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Widely known as Ghoradeshwar or Ghorawadi Caves, the Shelarwadi Caves are rock-cut Buddhist viharas and chaityas dating to the 3rd–4th century CE near Dehu Road in Maval taluka. Reached via ~300–350 stone steps, the main cave now houses an active Ghoradeshwar Shiva Linga shrine alongside Sant Tukaram carvings.
 
-## 170. Bhamchandra Caves (भामचंद्र लेणी)
+## 163. Bhamchandra Caves (भामचंद्र लेणी)
 - **URL**: https://explorepune-guide.vercel.app/places/bhamchandra-caves-khed
 - **Category**: HERITAGE
 - **Coordinates**: 18.765° N, 73.775° E
@@ -2050,7 +1966,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Located on Bhamchandra hill near Bhamboli village and Chakan MIDC in Khed taluka (~11 km from Dehu), these ancient rock-cut caves are deeply revered in the Varkari tradition as a meditation retreat of 17th-century saint Sant Tukaram Maharaj. Reached by a 20–30 minute uphill trek.
 
-## 171. Bhandara Dongar (भंडारा डोंगर)
+## 164. Bhandara Dongar (भंडारा डोंगर)
 - **URL**: https://explorepune-guide.vercel.app/places/bhandara-dongar-dehu
 - **Category**: TEMPLES
 - **Coordinates**: 18.7518° N, 73.7333° E
@@ -2062,7 +1978,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Bhandara Dongar (Sant Tukaram Maharaj Tapobhoomi) is a serene hilltop and spiritual plateau near Dehu in Pune district. It is the revered site where Sant Tukaram Maharaj composed and meditated on his Abhangas, featuring a newly built temple complex and panoramic views of the Indrayani valley.
 
-## 172. Andhra Dam (Andhra Valley) (आंध्रा धरण (आंध्रा व्हॅली))
+## 165. Andhra Dam (Andhra Valley) (आंध्रा धरण (आंध्रा व्हॅली))
 - **URL**: https://explorepune-guide.vercel.app/places/andhra-dam-maval
 - **Category**: NATURE
 - **Coordinates**: 18.798° N, 73.6411° E
@@ -2074,7 +1990,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A tranquil reservoir in the Andhra Valley of Maval taluka surrounded by lush Sahyadri hills, popular for scenic drives, monsoon mist, and lakeside relaxation.
 
-## 173. Vadivale (Uksan) Dam (वडीवळे (उकसान) धरण)
+## 166. Vadivale (Uksan) Dam (वडीवळे (उकसान) धरण)
 - **URL**: https://explorepune-guide.vercel.app/places/wadivale-dam-kamshet
 - **Category**: NATURE
 - **Coordinates**: 18.8246° N, 73.51° E
@@ -2086,7 +2002,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   An earthfill irrigation dam near Kamshet in Maval taluka set amidst the Western Ghats, known for quiet backwaters, camping spots, and proximity to Kamshet paragliding sites.
 
-## 174. Yedgaon Dam (येडगाव धरण)
+## 167. Yedgaon Dam (येडगाव धरण)
 - **URL**: https://explorepune-guide.vercel.app/places/yedgaon-dam-junnar
 - **Category**: NATURE
 - **Coordinates**: 19.1718° N, 74.0036° E
@@ -2098,7 +2014,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A major earthfill and gravity dam built across the Kukadi River near Narayangaon and Junnar, offering wide reservoir views with the Sahyadri backdrop close to Ozar and Shivneri Fort.
 
-## 175. Chas Kaman Dam (चास कमान धरण)
+## 168. Chas Kaman Dam (चास कमान धरण)
 - **URL**: https://explorepune-guide.vercel.app/places/chas-kaman-dam-khed
 - **Category**: NATURE
 - **Coordinates**: 18.9608° N, 73.7856° E
@@ -2110,7 +2026,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Built across the Bhima River in Khed taluka near Rajgurunagar, Chas Kaman Dam is an irrigation and hydro project surrounded by peaceful backwaters and green Sahyadri slopes en route to Bhimashankar.
 
-## 176. Madhe Ghat Waterfall (मढे घाट धबधबा)
+## 169. Madhe Ghat Waterfall (मढे घाट धबधबा)
 - **URL**: https://explorepune-guide.vercel.app/places/madhe-ghat-waterfall-velhe
 - **Category**: NATURE
 - **Coordinates**: 18.1975° N, 73.5744° E
@@ -2122,7 +2038,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Also known as Laxmi Waterfall, Madhe Ghat is a dramatic ~150-foot monsoon waterfall in Velhe taluka overlooking dense Sahyadri valleys, historically linked to the route to Torna and Raigad.
 
-## 177. Bopdev Ghat Viewpoint (बोपदेव घाट व्ह्यूपॉइंट)
+## 170. Bopdev Ghat Viewpoint (बोपदेव घाट व्ह्यूपॉइंट)
 - **URL**: https://explorepune-guide.vercel.app/places/bopdev-ghat-viewpoint
 - **Category**: NATURE
 - **Coordinates**: 18.4395° N, 73.8952° E
@@ -2134,7 +2050,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A popular mountain pass and scenic ridge along the Kondhwa–Saswad Road offering panoramic views of Pune city, sunrise mist, sunset skies, and cycling or motorbike routes.
 
-## 178. Dive Ghat Viewpoint (दिवे घाट व्ह्यूपॉइंट)
+## 171. Dive Ghat Viewpoint (दिवे घाट व्ह्यूपॉइंट)
 - **URL**: https://explorepune-guide.vercel.app/places/dive-ghat-viewpoint
 - **Category**: NATURE
 - **Coordinates**: 18.3799° N, 74.0263° E
@@ -2146,7 +2062,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A dramatic winding mountain pass on the Pune–Saswad (Pandharpur) Road known for sweeping valley bends, monsoon waterfalls, Mastani Lake views nearby, and the annual Wari pilgrimage route.
 
-## 179. Durga Devi Tekdi (दुर्गा देवी टेकडी)
+## 172. Durga Devi Tekdi (दुर्गा देवी टेकडी)
 - **URL**: https://explorepune-guide.vercel.app/places/durga-devi-tekdi-nigdi
 - **Category**: PARKS
 - **Coordinates**: 18.67° N, 73.7578° E
@@ -2158,7 +2074,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A well-maintained urban hillock and ecological park in Nigdi Pradhikaran (PCMC), featuring tree-lined walking trails, a Durga Devi temple at the summit, children's play areas, and panoramic Pimpri-Chinchwad views.
 
-## 180. Hanuman Tekdi (हनुमान टेकडी)
+## 173. Hanuman Tekdi (हनुमान टेकडी)
 - **URL**: https://explorepune-guide.vercel.app/places/hanuman-tekdi-sb-road
 - **Category**: PARKS
 - **Coordinates**: 18.5239° N, 73.8175° E
@@ -2170,7 +2086,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Part of the central Vetal-ARAI hill range off Senapati Bapat Road, Hanuman Tekdi is a beloved urban green lung in Pune known for morning walks, trail runs, native flora, and a hilltop Hanuman temple.
 
-## 181. Jambhulwadi Lake (जांभुळवाडी तलाव)
+## 174. Jambhulwadi Lake (जांभुळवाडी तलाव)
 - **URL**: https://explorepune-guide.vercel.app/places/jambhulwadi-lake-katraj
 - **Category**: NATURE
 - **Coordinates**: 18.436° N, 73.8421° E
@@ -2182,7 +2098,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A serene reservoir tucked behind the Katraj hills on Pune's southern edge, surrounded by rolling green slopes and popular for peaceful morning walks, photography, and sunset views.
 
-## 182. Roopali Restaurant (रूपाली रेस्टॉरंट)
+## 175. Roopali Restaurant (रूपाली रेस्टॉरंट)
 - **URL**: https://explorepune-guide.vercel.app/places/roopali-restaurant-fc-road
 - **Category**: FOOD
 - **Coordinates**: 18.5218° N, 73.8445° E
@@ -2194,7 +2110,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Iconic open-air and indoor South Indian and North Indian vegetarian restaurant on Fergusson College Road, famous for filter coffee, dosas, and student-era nostalgia.
 
-## 183. Hotel Wadeshwar (हॉटेल वाडेश्वर)
+## 176. Hotel Wadeshwar (हॉटेल वाडेश्वर)
 - **URL**: https://explorepune-guide.vercel.app/places/hotel-wadeshwar-fc-road
 - **Category**: FOOD
 - **Coordinates**: 18.5225° N, 73.8432° E
@@ -2206,7 +2122,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Beloved pure vegetarian eatery on FC Road known for South Indian breakfast classics, Maharashtrian snacks, idli-sambar, sabudana vada, and filter coffee.
 
-## 184. Hotel Shreyas (हॉटेल श्रेयस)
+## 177. Hotel Shreyas (हॉटेल श्रेयस)
 - **URL**: https://explorepune-guide.vercel.app/places/hotel-shreyas-apte-road
 - **Category**: FOOD
 - **Coordinates**: 18.5195° N, 73.8434° E
@@ -2218,7 +2134,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Heritage Maharashtrian dining institution on Apte Road renowned for its authentic unlimited vegetarian Puneri thali featuring puran poli, ukdiche modak, and seasonal specials.
 
-## 185. Gujar Mastani House (गुजर मस्तानी हाऊस)
+## 178. Gujar Mastani House (गुजर मस्तानी हाऊस)
 - **URL**: https://explorepune-guide.vercel.app/places/gujar-mastani-budhwar-peth
 - **Category**: FOOD
 - **Coordinates**: 18.5185° N, 73.8542° E
@@ -2230,7 +2146,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Historic dessert parlour in Budhwar Peth credited as the birthplace of Pune's iconic Mango and Dry Fruit Mastani.
 
-## 186. Shree Krishna Bhuvan Misal (श्री कृष्ण भुवन मिसळ)
+## 179. Shree Krishna Bhuvan Misal (श्री कृष्ण भुवन मिसळ)
 - **URL**: https://explorepune-guide.vercel.app/places/shree-krishna-bhuvan-misal
 - **Category**: FOOD
 - **Coordinates**: 18.515° N, 73.855° E
@@ -2242,7 +2158,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Legendary old-Pune eatery near Tulshibaug and Shanipar, celebrated for its classic Puneri Misal Pav topped with farsan, potatoes, and traditional spicy rassa.
 
-## 187. Prabha Vishranti Gruha (प्रभा विश्रांती गृह)
+## 180. Prabha Vishranti Gruha (प्रभा विश्रांती गृह)
 - **URL**: https://explorepune-guide.vercel.app/places/prabha-vishranti-gruha-pune
 - **Category**: FOOD
 - **Coordinates**: 18.5152° N, 73.8485° E
@@ -2254,7 +2170,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Iconic heritage snack house opposite Kesari Wada on Kelkar Road, famous for freshly fried batata vada, sabudana vada, and piyush served in limited daily batches.
 
-## 188. Asha Dining Hall (आशा डायनिंग हॉल)
+## 181. Asha Dining Hall (आशा डायनिंग हॉल)
 - **URL**: https://explorepune-guide.vercel.app/places/asha-dining-hall-apte-road
 - **Category**: FOOD
 - **Coordinates**: 18.5173° N, 73.8385° E
@@ -2266,7 +2182,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Classic, homely pure-vegetarian Maharashtrian thali dining hall on Apte Road known for simple, satvik, unlimited seasonal meals.
 
-## 189. Laxminarayan Chiwda (लक्ष्मीनारायण चिवडा)
+## 182. Laxminarayan Chiwda (लक्ष्मीनारायण चिवडा)
 - **URL**: https://explorepune-guide.vercel.app/places/laxminarayan-chiwda-bhavani-peth
 - **Category**: FOOD
 - **Coordinates**: 18.5104° N, 73.8694° E
@@ -2278,7 +2194,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Iconic Pune heritage snack brand in Bhavani Peth, famous for its signature potato, poha, and cornflakes chiwda varieties.
 
-## 190. Ballaleshwar Ganpati Mandir, Pali (Ashtavinayak #3) (श्री बल्लाळेश्वर गणपती मंदिर, पाली (अष्टविनायक #३))
+## 183. Ballaleshwar Ganpati Mandir, Pali (Ashtavinayak #3) (श्री बल्लाळेश्वर गणपती मंदिर, पाली (अष्टविनायक #३))
 - **URL**: https://explorepune-guide.vercel.app/places/ballaleshwar-ganpati-pali
 - **Category**: TEMPLES
 - **Coordinates**: 18.5352° N, 73.2239° E
@@ -2290,7 +2206,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   The third temple of the sacred Ashtavinayak pilgrimage, uniquely named after Ganesha's young devotee Ballal. Nestled between Sarasgad Fort and the Amba River in Pali (Raigad district, outside Pune district), the east-facing Peshwa-era stone sanctum is aligned so morning sun rays illuminate the idol.
 
-## 191. Shree Ek Mukhi Datta Mandir, Narayanpur (श्री एकमुखी दत्त मंदिर, नारायणपूर)
+## 184. Shree Ek Mukhi Datta Mandir, Narayanpur (श्री एकमुखी दत्त मंदिर, नारायणपूर)
 - **URL**: https://explorepune-guide.vercel.app/places/ek-mukhi-datta-mandir-narayanpur
 - **Category**: TEMPLES
 - **Coordinates**: 18.3016° N, 73.975° E
@@ -2302,7 +2218,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A revered Datta shrine at the foothills of Purandar Fort in Narayanpur, about 35 km south of Pune. Known for its rare single-faced (Ek Mukhi) Dattatreya idol, serene spiritual complex, and Thursday / Pournima mahaprasad traditions.
 
-## 192. Malshej Ghat (माळशेज घाट)
+## 185. Malshej Ghat (माळशेज घाट)
 - **URL**: https://explorepune-guide.vercel.app/places/malshej-ghat
 - **Category**: NATURE
 - **Coordinates**: 19.3326° N, 73.7745° E
@@ -2314,7 +2230,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A dramatic Western Ghats mountain pass on NH 61 bordering Pune and Thane districts near Junnar. Famous for misty cliffs, cascading roadside monsoon waterfalls, and seasonal migratory flamingos near Pimpalgaon Joga Dam.
 
-## 193. Duke's Nose (Nagphani Peak), Lonavala (ड्यूक्स नोज (नागफणी शिखर), लोणावळा)
+## 186. Duke's Nose (Nagphani Peak), Lonavala (ड्यूक्स नोज (नागफणी शिखर), लोणावळा)
 - **URL**: https://explorepune-guide.vercel.app/places/dukes-nose-nagphani-lonavala
 - **Category**: NATURE
 - **Coordinates**: 18.74° N, 73.36° E
@@ -2326,7 +2242,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   An iconic cliff peak between Lonavala and Khandala named after the Duke of Wellington and locally called Nagphani (cobra hood). Accessible via a 1–1.5 hour trail from Kurvande Village or a longer scenic ridge walk from Khandala.
 
-## 194. Giant Metrewave Radio Telescope (GMRT), Khodad (जायंट मीटरवेव्ह रेडिओ टेलिस्कोप (GMRT), खोडद)
+## 187. Giant Metrewave Radio Telescope (GMRT), Khodad (जायंट मीटरवेव्ह रेडिओ टेलिस्कोप (GMRT), खोडद)
 - **URL**: https://explorepune-guide.vercel.app/places/gmrt-khodad-narayangaon
 - **Category**: MUSEUMS
 - **Coordinates**: 19.0965° N, 74.0497° E
@@ -2338,7 +2254,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Operated by NCRA-TIFR near Narayangaon, GMRT is one of the world's largest low-frequency radio telescope arrays featuring 30 fully steerable 45-metre parabolic dishes. Public visits are held strictly on Fridays by prior email registration, plus an open house on National Science Day (Feb 28 & Mar 1).
 
-## 195. Tung Fort (Kathingad) (तुंग किल्ला (कठीणगड))
+## 188. Tung Fort (Kathingad) (तुंग किल्ला (कठीणगड))
 - **URL**: https://explorepune-guide.vercel.app/places/tung-fort
 - **Category**: FORTS
 - **Coordinates**: 18.6597° N, 73.4634° E
@@ -2350,7 +2266,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   A sharp conical hill fort (1,075 m) overlooking Pawna Lake in Maval, built before 1600 CE and captured by Chhatrapati Shivaji Maharaj. Known as Kathingad for its steep, narrow ridge climb from Tungwadi base village.
 
-## 196. Appa Balwant Chowk (ABC Book Market) (अप्पा बळवंत चौक (एबीसी पुस्तक बाजार))
+## 189. Appa Balwant Chowk (ABC Book Market) (अप्पा बळवंत चौक (एबीसी पुस्तक बाजार))
 - **URL**: https://explorepune-guide.vercel.app/places/appa-balwant-chowk-abc
 - **Category**: HERITAGE
 - **Coordinates**: 18.5172° N, 73.8535° E
@@ -2362,7 +2278,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Pune's iconic century-old literary intersection in Budhwar Peth, famous for dozens of Marathi and English bookstores, academic publishers, and heritage stationery shops.
 
-## 197. Seven Wonders Dream Park (Sahakar Nagar) (सेव्हन वंडर्स ड्रीम पार्क, सहकार नगर)
+## 190. Seven Wonders Dream Park (Sahakar Nagar) (सेव्हन वंडर्स ड्रीम पार्क, सहकार नगर)
 - **URL**: https://explorepune-guide.vercel.app/places/seven-wonders-dream-park
 - **Category**: PARKS
 - **Coordinates**: 18.493° N, 73.8537° E
@@ -2374,19 +2290,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Popular PMC landscaped family park (Late Yashwantrao Chavan Udyan) in Sahakar Nagar featuring scaled architectural replicas of the Seven Wonders of the World.
 
-## 198. Chittaranjan Vatika (Model Colony) (चित्तरंजन वाटिका, मॉडेल कॉलनी)
-- **URL**: https://explorepune-guide.vercel.app/places/chittaranjan-vatika
-- **Category**: PARKS
-- **Coordinates**: 18.5325° N, 73.8386° E
-- **Address**: Model Colony, Shivajinagar, Pune, Maharashtra 411016
-- **Admission Fee**: Free Entry (₹0)
-- **Visiting Hours**: 06:00 AM - 11:00 AM & 04:00 PM - 09:00 PM (Daily) (Open all 7 days)
-- **Recommended Visit Duration**: ~1 hours (60 minutes)
-- **Best Season to Visit**: Morning 06:00-10:00 AM & Evening 04:30-08:30 PM
-- **Historical & Cultural Context**:
-  A serene PMC neighborhood botanical park in Model Colony favored for shaded stone jogging tracks, mature rain trees, and peaceful morning walks.
-
-## 199. Cafe Yezdan (Camp) (कॅफे येझदान, कॅम्प)
+## 191. Cafe Yezdan (Camp) (कॅफे येझदान, कॅम्प)
 - **URL**: https://explorepune-guide.vercel.app/places/cafe-yezdan-camp
 - **Category**: FOOD
 - **Coordinates**: 18.5161° N, 73.8821° E
@@ -2398,7 +2302,7 @@ Verification Timestamp: 2026-12-17 (Indian Standard Time)
 - **Historical & Cultural Context**:
   Classic heritage Irani cafe at Sharbatwalla Chowk in Camp, beloved for freshly baked bun maska, Irani chai, and old-Camp nostalgia.
 
-## 200. Laxmibai Dagdusheth Halwai Datta Mandir (लक्ष्मीबाई दगडूशेठ हलवाई दत्त मंदिर)
+## 192. Laxmibai Dagdusheth Halwai Datta Mandir (लक्ष्मीबाई दगडूशेठ हलवाई दत्त मंदिर)
 - **URL**: https://explorepune-guide.vercel.app/places/dagdusheth-halwai-datta-mandir
 - **Category**: TEMPLES
 - **Coordinates**: 18.5147° N, 73.8566° E

@@ -1054,7 +1054,7 @@ export default function ChatWidget() {
                       </p>
 
                       <div className="chat-welcome-badges">
-                        <span className="chat-welcome-pill">✓ 200 Verified Places</span>
+                        <span className="chat-welcome-pill">✓ 192 Verified Places</span>
                         <span className="chat-welcome-pill">PMPML &amp; Metro</span>
                         <span className="chat-welcome-pill">3D Atlas</span>
                         <span className="chat-welcome-pill">🚨 112 Safety</span>

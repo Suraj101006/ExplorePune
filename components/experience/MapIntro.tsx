@@ -66,8 +66,8 @@ export default function MapIntro({
 
         <p className="text-xs sm:text-sm text-white/70 leading-relaxed mb-6 font-sans">
           {isMr
-            ? 'सह्याद्रीच्या उत्तुंग गड-किल्ल्यांपासून ते पुणे शहरातील ऐतिहासिक वाडे आणि १५ तालुक्यांमधील २०० पडताळलेली पर्यटन स्थाने थेट नकाशावर शोधा.'
-            : 'Explore 200 verified heritage forts, Peshwa wadas, temples, and natural reservoirs across all 15 talukas with multi-layer geospatial cartography.'}
+            ? 'सह्याद्रीच्या उत्तुंग गड-किल्ल्यांपासून ते पुणे शहरातील ऐतिहासिक वाडे आणि १५ तालुक्यांमधील १९२ पडताळलेली पर्यटन स्थाने थेट नकाशावर शोधा.'
+            : 'Explore 192 verified heritage forts, Peshwa wadas, temples, and natural reservoirs across all 15 talukas with multi-layer geospatial cartography.'}
         </p>
 
         {/* Feature Highlights Grid */}

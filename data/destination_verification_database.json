@@ -501,7 +501,7 @@
     },
     "experience": {
       "bestSeasonEn": "October to February (Winter); also February 19 (Shivaji Jayanti) and June to September (Monsoon)",
-      "bestSeasonMr": "ऑगस्ट ते मार्च (शिवजयंती व हिवाळी ऐतिहासिक सहली)",
+      "bestSeasonMr": "ऑक्टोबर ते फेब्रुवारी, १९ फेब्रुवारी (शिवजयंती) आणि जून ते सप्टेंबर",
       "trekkingDifficulty": "moderate",
       "familySuitability": true,
       "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
@@ -633,7 +633,7 @@
     },
     "experience": {
       "bestSeasonEn": "October to March (pleasant); June to September (monsoon greenery & waterfalls)",
-      "bestSeasonMr": "जून ते फेब्रुवारी (पावसाळ्यातील धबधबे आणि धुक्यातील ट्रेक)",
+      "bestSeasonMr": "ऑक्टोबर ते मार्च आणि जून ते सप्टेंबर (पावसाळा)",
       "trekkingDifficulty": "moderate",
       "familySuitability": true,
       "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
@@ -958,7 +958,7 @@
     },
     "history": {
       "backgroundEn": "Built by the first Peshwa Balaji Vishwanath at an elevation of 1,084 meters, Visapur Fort is larger and higher than its twin Lohagad. It is world-famous among trekkers for its exhilarating monsoon trail where water gushes down the stone-carved steps like a natural waterfall, leading to a sprawling plateau with Peshwa ruins and ancient cannons.",
-      "backgroundMr": "पहिल्या बाजीराव पेशव्यांच्या काळात विस्तार झालेला आणि लोहगडापेक्षा विस्तीर्ण व उंच (१,०८४ मीटर) असलेला सह्याद्रीतील प्रसिद्ध किल्ला. पावसाळ्यात दगडी पायऱ्यांवरून फेसाळत वाहणाऱ्या धबधब्यातून होणाऱ्या ट्रेकसाठी हा किल्ला जगभरातील गिर्यारोहकांमध्ये अत्यंत लोकप्रिय आहे.",
+      "backgroundMr": "पहिले पेशवे बाळाजी विश्वनाथ यांच्या काळात विस्तार झालेला आणि लोहगडापेक्षा विस्तीर्ण व उंच (१,०८४ मीटर) असलेला सह्याद्रीतील प्रसिद्ध किल्ला. पावसाळ्यात दगडी पायऱ्यांवरून फेसाळत वाहणाऱ्या धबधब्यातून होणाऱ्या ट्रेकसाठी हा किल्ला जगभरातील गिर्यारोहकांमध्ये अत्यंत लोकप्रिय आहे.",
       "period": "12th - 17th Century (Maratha Empire / Yadavas)",
       "significanceEn": "High-value landmark within Pune's authentic forts heritage registry.",
       "significanceMr": "पुण्याच्या अस्सल forts वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
@@ -2058,8 +2058,8 @@
       "status": "VERIFIED"
     },
     "experience": {
-      "bestSeasonEn": "All Year (Tuesday to Sunday, 10:00 AM - 5:00 PM)",
-      "bestSeasonMr": "वर्षभर (मंगळवार ते रविवार, सकाळी १० ते संध्याकाळी ५)",
+      "bestSeasonEn": "All Year (Monday to Sunday, 10:00 AM - 5:00 PM)",
+      "bestSeasonMr": "वर्षभर (दररोज सकाळी १०:०० - संध्याकाळी ५:००)",
       "trekkingDifficulty": "easy",
       "familySuitability": true,
       "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
@@ -2470,228 +2470,6 @@
     "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
   },
   {
-    "destinationId": "fergusson-college-heritage",
-    "name": "Fergusson College Heritage Campus",
-    "nameMr": "फर्ग्युसन महाविद्यालय मुख्य हेरिटेज वास्तू",
-    "aliases": [
-      "Fergusson College Heritage Campus",
-      "फर्ग्युसन महाविद्यालय मुख्य हेरिटेज वास्तू"
-    ],
-    "category": "heritage",
-    "categorySlug": "heritage",
-    "coordinates": {
-      "latitude": 18.5236,
-      "longitude": 73.8406,
-      "entranceLatitude": 18.5236,
-      "entranceLongitude": 73.8406,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "FC Road, Shivajinagar, Pune, Maharashtra 411004",
-      "fullAddressMr": "एफसी रोड, शिवाजीनगर, पुणे, महाराष्ट्र ४११००४",
-      "locality": "Shivajinagar",
-      "district": "Pune",
-      "pincode": "411004",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "Founded in 1885 by the Deccan Education Society under Lokmanya Tilak and Gopal Ganesh Agarkar, Fergusson College is a landmark institution of Indian education. Its 65-acre verdant campus at the base of Fergusson Hill features Victorian Gothic bluestone architecture, the historic Amphitheatre, and Bai Jerbai Wadia Library.",
-      "backgroundMr": "लोकमान्य टिळक आणि गोपाळ गणेश आगरकर यांनी १८८५ मध्ये स्थापन केलेले भारतीय उच्च शिक्षणाचे ऐतिहासिक केंद्र. ६५ एकर परिसरातील हिरवागार परिसर, व्हिक्टोरियन गॉथिक शैलीतील मुख्य इमारत, ऐतिहासिक अँफीथिएटर आणि फर्ग्युसन टेकडी यामुळे ही वास्तू पुण्याच्या बौद्धिक वैभवाचे प्रतीक आहे.",
-      "period": "18th - 19th Century (Peshwa & British Raj)",
-      "significanceEn": "High-value landmark within Pune's authentic heritage heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल heritage वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Traditional Puneri Wooden Wada / Colonial Stone",
-      "architectureTypeMr": "पारंपरिक पुंडरी वाडा व दगडी बांधकाम",
-      "conservationAuthority": "Pune District Administration & Local Cultural Board",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "09:00 AM - 06:00 PM",
-      "openingHoursMr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": true,
-        "inrIndian": 0,
-        "inrForeigner": 0,
-        "childUnder15Free": true,
-        "ticketType": "free",
-        "remarksEn": "Verified Free entry for all visitors.",
-        "remarksMr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 60,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "Fergusson College Heritage Campus Local Stop",
-      "nearestBusStopMr": "फर्ग्युसन महाविद्यालय मुख्य हेरिटेज वास्तू स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "All Year (Morning walks and heritage photography)",
-      "bestSeasonMr": "वर्षभर (सकाळचे फिरणे व हेरिटेज फोटोग्राफी)",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/fergusson-college-heritage.jpg",
-      "imageAltEn": "Fergusson College Heritage Campus - Pune Tourism Guide",
-      "imageAltMr": "फर्ग्युसन महाविद्यालय मुख्य हेरिटेज वास्तू - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-fergusson-college-heritage-heritage",
-        "name": "Pune District Administration & Local Cultural Board",
-        "url": "https://pune.gov.in",
-        "type": "municipal",
-        "evidenceExcerpt": "Local heritage survey record and culinary tradition archive.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
-    "destinationId": "pune-university-heritage-building",
-    "name": "Savitribai Phule Pune University Heritage Main Building",
-    "nameMr": "सावित्रीबाई फुले पुणे विद्यापीठ मुख्य हेरिटेज इमारत",
-    "aliases": [
-      "Savitribai Phule Pune University Heritage Main Building",
-      "सावित्रीबाई फुले पुणे विद्यापीठ मुख्य हेरिटेज इमारत"
-    ],
-    "category": "heritage",
-    "categorySlug": "heritage",
-    "coordinates": {
-      "latitude": 18.5529,
-      "longitude": 73.8266,
-      "entranceLatitude": 18.5529,
-      "entranceLongitude": 73.8266,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "Ganeshkhind Road, Pune, Maharashtra 411007",
-      "fullAddressMr": "गणेशखिंड रस्ता, पुणे, महाराष्ट्र ४११००७",
-      "locality": "Ganeshkhind Road",
-      "district": "Pune",
-      "pincode": "411007",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "Constructed in 1864 as the monsoon residence for the British Governors of Bombay, this magnificent Italian Gothic palace set on a 411-acre campus features a 100-foot stone bell tower, vaulted corridors, manicured heritage gardens, and grand ballrooms that earned Pune the distinction of Oxford of the East.",
-      "backgroundMr": "१८६४ मध्ये ब्रिटिश मुंबई गव्हर्नरचे पावसाळी निवासस्थान म्हणून उभारलेली भव्य इटालियन गॉथिक राजवाडा वास्तू. ४११ एकरांच्या विस्तीर्ण निसर्गरम्य कॅम्पसमध्ये १०० फूट उंच दगडी टॉवर, कमानदार व्हरांडे आणि हिरवळ पुण्याच्या \"विद्येचे माहेरघर\" या ओळखीची साक्ष देतात.",
-      "period": "18th - 19th Century (Peshwa & British Raj)",
-      "significanceEn": "High-value landmark within Pune's authentic heritage heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल heritage वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Traditional Puneri Wooden Wada / Colonial Stone",
-      "architectureTypeMr": "पारंपरिक पुंडरी वाडा व दगडी बांधकाम",
-      "conservationAuthority": "Pune District Administration & Local Cultural Board",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "09:00 AM - 06:00 PM",
-      "openingHoursMr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": true,
-        "inrIndian": 0,
-        "inrForeigner": 0,
-        "childUnder15Free": true,
-        "ticketType": "free",
-        "remarksEn": "Verified Free entry for all visitors.",
-        "remarksMr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 90,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "Savitribai Phule Pune University Heritage Main Building Local Stop",
-      "nearestBusStopMr": "सावित्रीबाई फुले पुणे विद्यापीठ मुख्य हेरिटेज इमारत स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "October to March (Sunset walks across campus)",
-      "bestSeasonMr": "ऑक्टोबर ते मार्च (कॅम्पसमधील सायंकाळचे प्रसन्न वातावरण)",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/pune-university-heritage-building.jpg",
-      "imageAltEn": "Savitribai Phule Pune University Heritage Main Building - Pune Tourism Guide",
-      "imageAltMr": "सावित्रीबाई फुले पुणे विद्यापीठ मुख्य हेरिटेज इमारत - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-pune-university-heritage-building-heritage",
-        "name": "Pune District Administration & Local Cultural Board",
-        "url": "https://pune.gov.in",
-        "type": "municipal",
-        "evidenceExcerpt": "Local heritage survey record and culinary tradition archive.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
     "destinationId": "bund-garden",
     "name": "Bund Garden & Fitzgerald Bridge",
     "nameMr": "बंड गार्डन व फिट्झगेराल्ड पूल",
@@ -2804,11 +2582,11 @@
   },
   {
     "destinationId": "osho-teerth-park",
-    "name": "Osho Teerth Park & Ashram (Koregaon Park)",
-    "nameMr": "ओशो तीर्थ पार्क व ध्यान आश्रम (कोरेगाव पार्क)",
+    "name": "Osho Teerth Park (Koregaon Park)",
+    "nameMr": "ओशो तीर्थ पार्क (कोरेगाव पार्क)",
     "aliases": [
-      "Osho Teerth Park & Ashram",
-      "ओशो तीर्थ पार्क व ध्यान आश्रम (कोरेगाव पार्क)"
+      "Osho Teerth Park",
+      "ओशो तीर्थ पार्क (कोरेगाव पार्क)"
     ],
     "category": "parks",
     "categorySlug": "parks",
@@ -2830,7 +2608,7 @@
     },
     "history": {
       "backgroundEn": "A world-renowned 12-acre Zen-style public ecological park in Koregaon Park that transformed a former municipal wastewater drain into a crystal-clear stream with Japanese bamboo bridges, tranquil wooden walkways, rock gardens, and exotic tropical flora adjacent to the Osho International Meditation Resort. Note: Osho Teerth Park is a free public zen garden; the adjacent Osho International Meditation Resort is a separate campus requiring a paid day pass (~₹1,000+) and dress code.",
-      "backgroundMr": "कोरेगाव पार्कमधील १२ एकर परिसरातील जागतिक कीर्तीची जपानी झेन शैलीतील शांत बाग. एका सांडपाण्याच्या नाल्याचे एका स्वच्छ, प्रवाही झऱ्यात रूपांतर करून तयार करण्यात आलेली ही बाग हिरवेगार बांबू, दगडी पाथवे, लाकडी पूल आणि शांततेसाठी जगभरातून येणाऱ्या पर्यटकांचे आकर्षण आहे.",
+      "backgroundMr": "कोरेगाव पार्कमधील १२ एकर परिसरातील जागतिक कीर्तीची जपानी झेन शैलीतील शांत बाग. एका सांडपाण्याच्या नाल्याचे एका स्वच्छ, प्रवाही झऱ्यात रूपांतर करून तयार करण्यात आलेली ही बाग हिरवेगार बांबू, दगडी पाथवे, लाकडी पूल आणि शांततेसाठी जगभरातून येणाऱ्या पर्यटकांचे आकर्षण आहे. टीप: ओशो तीर्थ पार्क हे सर्वांसाठी विनामूल्य सार्वजनिक उद्यान आहे; शेजारील ओशो इंटरनॅशनल मेडिटेशन रिसॉर्टसाठी स्वतंत्र सशुल्क प्रवेश पास (~₹१,०००+) व ड्रेस कोड लागू असतो.",
       "period": "Ancient to Modern Era",
       "significanceEn": "High-value landmark within Pune's authentic parks heritage registry.",
       "significanceMr": "पुण्याच्या अस्सल parks वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
@@ -2872,8 +2650,8 @@
       "pmpmlDirectBuses": [
         "PMPML Local Connectivity Corridor"
       ],
-      "nearestBusStopEn": "Osho Teerth Park & Ashram (Koregaon Park) Local Stop",
-      "nearestBusStopMr": "ओशो तीर्थ पार्क व ध्यान आश्रम (कोरेगाव पार्क) स्थानिक बस थांबा",
+      "nearestBusStopEn": "Osho Teerth Park (Koregaon Park) Local Stop",
+      "nearestBusStopMr": "ओशो तीर्थ पार्क (कोरेगाव पार्क) स्थानिक बस थांबा",
       "nearestMetroStationEn": "Pune Metro Rail Corridor",
       "walkingMinutesFromStop": 5,
       "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
@@ -2889,8 +2667,8 @@
     },
     "media": {
       "imageUrl": "/images/places/osho-teerth-park.jpg",
-      "imageAltEn": "Osho Teerth Park & Ashram (Koregaon Park) - Pune Tourism Guide",
-      "imageAltMr": "ओशो तीर्थ पार्क व ध्यान आश्रम (कोरेगाव पार्क) - पुणे पर्यटन मार्गदर्शक",
+      "imageAltEn": "Osho Teerth Park (Koregaon Park) - Pune Tourism Guide",
+      "imageAltMr": "ओशो तीर्थ पार्क (कोरेगाव पार्क) - पुणे पर्यटन मार्गदर्शक",
       "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
       "license": "CC BY-SA 4.0 / Editorial Use",
       "sourceUrl": "https://explorepune-guide.vercel.app"
@@ -5014,7 +4792,7 @@
     },
     "history": {
       "backgroundEn": "One of the 12 sacred Jyotirlinga shrines in India, Bhimashankar is nestled in the dense evergreen rainforests of the Western Ghats at the origin of the sacred River Bhima. Featuring 13th-century Nagara-style stone architecture and a historic Portuguese bell, the surrounding wildlife sanctuary is home to Maharashtra's state animal, the Shekru (Indian Giant Squirrel). Reopened on 15 June 2026 after sabhamandap redevelopment with normal walk-in darshan; check Shri Bhimashankar Devasthan Trust notices for ongoing approach work.",
-      "backgroundMr": "भारतातील १२ पवित्र ज्योतिर्लिंगांपैकी सहावे प्रमुख ज्योतिर्लिंग! सह्याद्रीच्या दाट सदाहरित जंगलात भीमा नदीच्या उगमस्थानी वसलेले १३ व्या शतकातील नागर शैलीतील काळ्या पाषाणातील मंदिर. मंदिराभोवतीचे अभयारण्य महाराष्ट्राचा राज्यप्राणी असलेल्या \"शेकरू\" (मोठी खार) चे नैसर्गिक अधिवास आहे.",
+      "backgroundMr": "भारतातील १२ पवित्र ज्योतिर्लिंगांपैकी सहावे प्रमुख ज्योतिर्लिंग! सह्याद्रीच्या दाट सदाहरित जंगलात भीमा नदीच्या उगमस्थानी वसलेले १३ व्या शतकातील नागर शैलीतील काळ्या पाषाणातील मंदिर. मंदिराभोवतीचे अभयारण्य महाराष्ट्राचा राज्यप्राणी असलेल्या \"शेकरू\" (मोठी खार) चे नैसर्गिक अधिवास आहे. सभेच्या मंडपाच्या नूतनीकरणानंतर १५ जून २०२६ पासून मंदिर नेहमीच्या दर्शनासाठी पुन्हा खुले झाले आहे.",
       "period": "Ancient to Modern Era",
       "significanceEn": "High-value landmark within Pune's authentic temples heritage registry.",
       "significanceMr": "पुण्याच्या अस्सल temples वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
@@ -5316,8 +5094,8 @@
       "status": "VERIFIED"
     },
     "experience": {
-      "bestSeasonEn": "All Year (Monday to Saturday, 10:00 AM - 5:00 PM)",
-      "bestSeasonMr": "वर्षभर (सोमवार ते शनिवार, सकाळी १० ते संध्याकाळी ५)",
+      "bestSeasonEn": "Monday to Friday, 10:00 AM - 5:00 PM (Closed Weekends & Govt. Holidays)",
+      "bestSeasonMr": "सोमवार ते शुक्रवार, सकाळी १०:०० - संध्याकाळी ५:०० (शनिवार-रविवार व शासकीय सुट्ट्या बंद)",
       "trekkingDifficulty": "easy",
       "familySuitability": true,
       "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
@@ -5997,8 +5775,8 @@
       "status": "VERIFIED"
     },
     "experience": {
-      "bestSeasonEn": "October to March (Wednesday to Monday, 9:30 AM - 5:00 PM)",
-      "bestSeasonMr": "ऑक्टोबर ते मार्च (बुधवार ते सोमवार, सकाळी ९:३० ते ५:००)",
+      "bestSeasonEn": "Thursday to Tuesday, 9:30 AM - 5:00 PM (Closed Wednesdays)",
+      "bestSeasonMr": "गुरुवार ते मंगळवार, सकाळी ९:३० - संध्याकाळी ५:०० (बुधवार बंद)",
       "trekkingDifficulty": "easy",
       "familySuitability": true,
       "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
@@ -6163,19 +5941,19 @@
     "category": "parks",
     "categorySlug": "parks",
     "coordinates": {
-      "latitude": 18.5414,
-      "longitude": 73.7914,
-      "entranceLatitude": 18.5414,
-      "entranceLongitude": 73.7914,
+      "latitude": 18.5459,
+      "longitude": 73.7982,
+      "entranceLatitude": 18.5459,
+      "entranceLongitude": 73.7982,
       "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
       "status": "VERIFIED"
     },
     "address": {
-      "fullAddressEn": "Someshwarwadi Road, Near Pashan Lake, Pashan, Pune, Maharashtra 411045",
-      "fullAddressMr": "सोमेश्वरवाडी रस्ता, पाषाण तलावाजवळ, पुणे, महाराष्ट्र ४११०४५",
+      "fullAddressEn": "Someshwarwadi Road, Near Pashan Lake, Pashan, Pune, Maharashtra 411008",
+      "fullAddressMr": "सोमेश्वरवाडी रस्ता, पाषाण तलावाजवळ, पुणे, महाराष्ट्र ४११००८",
       "locality": "Pashan",
       "district": "Pune",
-      "pincode": "411045",
+      "pincode": "411008",
       "status": "VERIFIED"
     },
     "history": {
@@ -7363,8 +7141,8 @@
       "status": "VERIFIED"
     },
     "experience": {
-      "bestSeasonEn": "All Year (Morning 5:30-9:00 AM & Evening 4:30-7:00 PM)",
-      "bestSeasonMr": "वर्षभर (सकाळची व संध्याकाळची चालण्याची आल्हाददायक वेळ)",
+      "bestSeasonEn": "All Year (Morning 6:00 AM - 9:30 AM & Evening 4:30 PM - 7:00 PM)",
+      "bestSeasonMr": "वर्षभर (सकाळी ६:००–९:३० व संध्याकाळी ४:३०–७:००)",
       "trekkingDifficulty": "easy",
       "familySuitability": true,
       "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
@@ -7825,7 +7603,7 @@
       "status": "VERIFIED"
     },
     "experience": {
-      "bestSeasonEn": "Evening 4:00 PM - 9:30 PM (Cultural drama shows & art exhibitions)",
+      "bestSeasonEn": "During scheduled theatre shows (5:00 PM - 8:00 PM / 9:30 PM)",
       "bestSeasonMr": "संध्याकाळी ४ ते रात्री ९:३० (नाट्यप्रयोग व सांस्कृतिक प्रदर्शन)",
       "trekkingDifficulty": "easy",
       "familySuitability": true,
@@ -8288,7 +8066,7 @@
     },
     "experience": {
       "bestSeasonEn": "9:00 AM - 5:00 PM (Prior permission / Photo ID required at gate)",
-      "bestSeasonMr": "सकाळी ९ ते संध्याकाळी ५ (प्रवेशद्वारावर ओळखपत्र तपासणी)",
+      "bestSeasonMr": "ऑक्टोबर ते मार्च (रविवार ते शुक्रवार, पूर्वपरवानगी व मूळ ओळखपत्रासह)",
       "trekkingDifficulty": "easy",
       "familySuitability": true,
       "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
@@ -8398,8 +8176,8 @@
       "status": "VERIFIED"
     },
     "experience": {
-      "bestSeasonEn": "8:00 AM - 6:00 PM daily",
-      "bestSeasonMr": "दररोज सकाळी ८ ते संध्याकाळी ६",
+      "bestSeasonEn": "All year round (Daily 9:00 AM - 6:00 PM & Sunday Morning Services)",
+      "bestSeasonMr": "वर्षभर (दररोज सकाळी ९:०० ते संध्याकाळी ६:०० व रविवार प्रार्थना)",
       "trekkingDifficulty": "easy",
       "familySuitability": true,
       "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
@@ -8553,10 +8331,10 @@
     "category": "temples",
     "categorySlug": "temples",
     "coordinates": {
-      "latitude": 18.5583,
-      "longitude": 73.7932,
-      "entranceLatitude": 18.5583,
-      "entranceLongitude": 73.7932,
+      "latitude": 18.5466,
+      "longitude": 73.7984,
+      "entranceLatitude": 18.5466,
+      "entranceLongitude": 73.7984,
       "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
       "status": "VERIFIED"
     },
@@ -9598,8 +9376,8 @@
       "status": "VERIFIED"
     },
     "experience": {
-      "bestSeasonEn": "All Year (Morning 7:00 AM - 11:00 AM ideal)",
-      "bestSeasonMr": "वर्षभर (सकाळची वेळ उत्तम)",
+      "bestSeasonEn": "October to February (Morning 9:00 AM - 11:30 AM)",
+      "bestSeasonMr": "ऑक्टोबर ते फेब्रुवारी (सकाळी ९:०० ते ११:३०)",
       "trekkingDifficulty": "easy",
       "familySuitability": true,
       "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
@@ -9873,7 +9651,7 @@
     },
     "address": {
       "fullAddressEn": "Near Sangam Bridge, approaching from RTO end, RB Motilal Road, Pune - 411001",
-      "fullAddressMr": "संगम पुलाजवळ, नरवीर तानाजी वाडी, शिवाजीनगर, पुणे, महाराष्ट्र ४११००५",
+      "fullAddressMr": "संगम घाट, आर. बी. मोतीलाल रोड (आरटीओ जवळ), पुणे ४११००१",
       "locality": "approaching from RTO end",
       "district": "Pune",
       "pincode": "411001",
@@ -10111,7 +9889,7 @@
       "status": "VERIFIED"
     },
     "history": {
-      "backgroundEn": "Second temple in the Ashtavinayak sequence, perched atop a hillock on the northern bank of the Bhima River in Pune District border. Renowned for its unique right-facing trunk (Siddhi Vinayaka) and black stone sanctum renovated by Queen Ahilyabai Holkar.",
+      "backgroundEn": "Second temple in the Ashtavinayak sequence, perched atop a hillock on the northern bank of the Bhima River in Ahilyanagar (Ahmednagar) District across the Bhima River from the Pune District border. Renowned for its unique right-facing trunk (Siddhi Vinayaka) and black stone sanctum renovated by Queen Ahilyabai Holkar.",
       "backgroundMr": "भीमा नदीच्या काठी वसलेले अष्टविनायकातील दुसरे पवित्र स्थान (सिद्धटेक). उजव्या सोंडेचा सिद्धिविनायक आणि पुण्यश्लोक अहिल्याबाई होळकर यांनी बांधलेले काळ्या पाषाणातील सभामंडप हे याचे ऐतिहासिक महत्त्व आहे.",
       "period": "Ancient to Modern Era",
       "significanceEn": "High-value landmark within Pune's authentic temples heritage registry.",
@@ -10215,10 +9993,10 @@
     "category": "temples",
     "categorySlug": "temples",
     "coordinates": {
-      "latitude": 18.2867,
-      "longitude": 73.9219,
-      "entranceLatitude": 18.2867,
-      "entranceLongitude": 73.9219,
+      "latitude": 18.2557,
+      "longitude": 73.8742,
+      "entranceLatitude": 18.2557,
+      "entranceLongitude": 73.8742,
       "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
       "status": "VERIFIED"
     },
@@ -10652,117 +10430,6 @@
       {
         "id": "src-vikram-pendse-cycles-museum-museum",
         "name": "Vikram Pendse Cycles & Vintage Museum Directorate & Curatorial Trust",
-        "url": "https://pune.gov.in",
-        "type": "registered_trust",
-        "evidenceExcerpt": "Museum curatorial hours, ticketing structure, and gallery collections.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
-    "destinationId": "pune-rail-museum",
-    "name": "Pune Railway Heritage Museum & Art Gallery",
-    "nameMr": "पुणे रेल्वे वारसा संग्रहालय व आर्ट गॅलरी (पुणे स्टेशन)",
-    "aliases": [
-      "Pune Railway Heritage Museum & Art Gallery",
-      "पुणे रेल्वे वारसा संग्रहालय व आर्ट गॅलरी (पुणे स्टेशन)"
-    ],
-    "category": "museums",
-    "categorySlug": "museums",
-    "coordinates": {
-      "latitude": 18.5294,
-      "longitude": 73.8761,
-      "entranceLatitude": 18.5294,
-      "entranceLongitude": 73.8761,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "Near Pune Railway Station, Tadiwala Road, Sangamvadi, Pune, Maharashtra 411001",
-      "fullAddressMr": "पुणे रेल्वे स्थानकाजवळ, ताडीवाला रस्ता, संगमवाडी, पुणे, महाराष्ट्र ४११००१",
-      "locality": "Sangamvadi",
-      "district": "Pune",
-      "pincode": "411001",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "Central Railway heritage exhibition facility at Pune Junction railway premises on Tadiwala Road. Features working track models, 19th-century steam and electric locomotive equipment, brass signaling clocks, and the historical evolution of the Deccan Queen.",
-      "backgroundMr": "पुणे रेल्वे स्टेशन (ताडीवाला रस्ता) परिसरातील मध्य रेल्वेचे ऐतिहासिक संग्रहालय. वाफेच्या इंजिनांचे सुटे भाग, ऐतिहासिक सिग्नलिंग यंत्रणा, जुने नकाशे आणि डेक्कन क्वीनच्या शतकी प्रवासाचे दुर्मिळ फोटो येथे प्रदर्शित आहेत.",
-      "period": "Ancient to Modern Era",
-      "significanceEn": "High-value landmark within Pune's authentic museums heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल museums वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Natural Sahyadri Biome",
-      "architectureTypeMr": "नैसर्गिक सह्याद्री परिसर",
-      "conservationAuthority": "Pune Railway Heritage Museum & Art Gallery Directorate & Curatorial Trust",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "09:00 AM - 06:00 PM",
-      "openingHoursMr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": false,
-        "inrIndian": 50,
-        "inrForeigner": 500,
-        "childUnder15Free": false,
-        "ticketType": "asi_ticketed",
-        "remarksEn": "Standard admission fee ₹50.",
-        "remarksMr": "अधिकृत तिकीट दर ₹50."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 60,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "Pune Railway Heritage Museum & Art Gallery Local Stop",
-      "nearestBusStopMr": "पुणे रेल्वे वारसा संग्रहालय व आर्ट गॅलरी (पुणे स्टेशन) स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "10:00 AM - 6:00 PM (Closed Mondays)",
-      "bestSeasonMr": "सकाळी १०:०० ते संध्याकाळी ६:०० (सोमवारी बंद)",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/pune-rail-museum.jpg",
-      "imageAltEn": "Pune Railway Heritage Museum & Art Gallery - Pune Tourism Guide",
-      "imageAltMr": "पुणे रेल्वे वारसा संग्रहालय व आर्ट गॅलरी (पुणे स्टेशन) - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-pune-rail-museum-museum",
-        "name": "Pune Railway Heritage Museum & Art Gallery Directorate & Curatorial Trust",
         "url": "https://pune.gov.in",
         "type": "registered_trust",
         "evidenceExcerpt": "Museum curatorial hours, ticketing structure, and gallery collections.",
@@ -11299,8 +10966,8 @@
       "status": "VERIFIED"
     },
     "experience": {
-      "bestSeasonEn": "Monday to Saturday (7:30 AM to 1 PM, 3:30 PM to 8 PM; Closed Sundays)",
-      "bestSeasonMr": "सोमवार ते शनिवार (सकाळी ७:३० ते दुपारी १, दुपारी ३:३० ते रात्री ८; रविवारी बंद)",
+      "bestSeasonEn": "Morning 7:30 AM - 1:00 PM & Evening 3:30 PM - 7:00 PM (Closed Sundays)",
+      "bestSeasonMr": "सकाळी ७:३० ते १:०० व संध्याकाळी ३:३० ते ७:०० (रविवार बंद)",
       "trekkingDifficulty": "easy",
       "familySuitability": true,
       "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
@@ -12693,10 +12360,10 @@
     "category": "nature",
     "categorySlug": "nature",
     "coordinates": {
-      "latitude": 18.1775,
-      "longitude": 73.8425,
-      "entranceLatitude": 18.1775,
-      "entranceLongitude": 73.8425,
+      "latitude": 18.1864,
+      "longitude": 73.895,
+      "entranceLatitude": 18.1864,
+      "entranceLongitude": 73.895,
       "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
       "status": "VERIFIED"
     },
@@ -12778,117 +12445,6 @@
     "sources": [
       {
         "id": "src-necklace-point-bhor-pmc",
-        "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-        "url": "https://pmc.gov.in",
-        "type": "municipal",
-        "evidenceExcerpt": "Municipal parks and gardens division regulations and public visitor timings.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
-    "destinationId": "bhakti-shakti-garden-nigdi",
-    "name": "Bhakti-Shakti Memorial & Garden",
-    "nameMr": "भक्ती-शक्ती स्मारक आणि उद्यान, निगडी",
-    "aliases": [
-      "Bhakti-Shakti Memorial & Garden",
-      "भक्ती-शक्ती स्मारक आणि उद्यान, निगडी"
-    ],
-    "category": "parks",
-    "categorySlug": "parks",
-    "coordinates": {
-      "latitude": 18.6642,
-      "longitude": 73.7714,
-      "entranceLatitude": 18.6642,
-      "entranceLongitude": 73.7714,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "Sector 23, Nigdi Pradhikaran, Old Mumbai-Pune Highway, Pimpri-Chinchwad, Pune 411044",
-      "fullAddressMr": "सेक्टर २३, निगडी प्राधिकरण, जुना मुंबई-पुणे महामार्ग, पिंपरी-चिंचवड, पुणे ४११०४४",
-      "locality": "Old Mumbai-Pune Highway",
-      "district": "Pune",
-      "pincode": "411044",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "Standing at the northern gateway of Pimpri-Chinchwad in Nigdi Pradhikaran, Bhakti-Shakti features a monumental sculpture depicting the historic meeting of Chhatrapati Shivaji Maharaj (Shakti) and Sant Tukaram Maharaj (Bhakti), surrounded by a landscaped municipal garden.",
-      "backgroundMr": "निगडी प्राधिकरण येथे पिंपरी-चिंचवडच्या प्रवेशद्वाराशी वसलेले भक्ती-शक्ती स्मारक छत्रपती शिवाजी महाराज (शक्ती) आणि संत तुकाराम महाराज (भक्ती) यांच्या ऐतिहासिक भेटीचे प्रतीक आहे. सभोवतालचे उद्यान स्थानिकांसाठी लोकप्रिय ठिकाण आहे.",
-      "period": "Ancient to Modern Era",
-      "significanceEn": "High-value landmark within Pune's authentic parks heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल parks वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Natural Sahyadri Biome",
-      "architectureTypeMr": "नैसर्गिक सह्याद्री परिसर",
-      "conservationAuthority": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "09:00 AM - 06:00 PM",
-      "openingHoursMr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": true,
-        "inrIndian": 0,
-        "inrForeigner": 0,
-        "childUnder15Free": true,
-        "ticketType": "free",
-        "remarksEn": "Verified Free entry for all visitors.",
-        "remarksMr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 45,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "Bhakti-Shakti Memorial & Garden Local Stop",
-      "nearestBusStopMr": "भक्ती-शक्ती स्मारक आणि उद्यान, निगडी स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "Early morning (06:00 AM - 08:30 AM) or evening (05:00 PM - 08:30 PM)",
-      "bestSeasonMr": "सकाळी ६:०० ते ८:३० किंवा संध्याकाळी ५:०० ते ८:३०",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/bhakti-shakti-garden-nigdi.jpg",
-      "imageAltEn": "Bhakti-Shakti Memorial & Garden - Pune Tourism Guide",
-      "imageAltMr": "भक्ती-शक्ती स्मारक आणि उद्यान, निगडी - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-bhakti-shakti-garden-nigdi-pmc",
         "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
         "url": "https://pmc.gov.in",
         "type": "municipal",
@@ -14291,228 +13847,6 @@
     "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
   },
   {
-    "destinationId": "kamala-nehru-park-pune",
-    "name": "Kamala Nehru Park (Erandwane)",
-    "nameMr": "कमला नेहरू उद्यान (एरंडवणे)",
-    "aliases": [
-      "Kamala Nehru Park",
-      "कमला नेहरू उद्यान (एरंडवणे)"
-    ],
-    "category": "parks",
-    "categorySlug": "parks",
-    "coordinates": {
-      "latitude": 18.5169,
-      "longitude": 73.8347,
-      "entranceLatitude": 18.5169,
-      "entranceLongitude": 73.8347,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "Dr. Ketkar Road, near Bhandarkar Road, Erandwane, Pune, Maharashtra 411004",
-      "fullAddressMr": "डॉ. केतकर रोड, भांडारकर रोडजवळ, एरंडवणे, पुणे, महाराष्ट्र ४११००४",
-      "locality": "Erandwane",
-      "district": "Pune",
-      "pincode": "411004",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "Located off Bhandarkar Road in Erandwane, Kamala Nehru Park is a beloved Pune Municipal Corporation (PMC) neighborhood park known for its shaded jogging paths, bonsai garden, children’s play zone, and a retired HAL HF-24 Marut fighter aircraft on display.",
-      "backgroundMr": "एरंडवणे येथील भांडारकर रोडजवळ असलेले कमला नेहरू उद्यान हे पुणे मनपाचे प्रसिद्ध उद्यान आहे. हिरवीगार झाडी, चालण्याचा ट्रॅक, बोन्साय बाग आणि येथे ठेवलेले मारुत लढाऊ विमान हे मुख्य आकर्षण आहे.",
-      "period": "Ancient to Modern Era",
-      "significanceEn": "High-value landmark within Pune's authentic parks heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल parks वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Natural Sahyadri Biome",
-      "architectureTypeMr": "नैसर्गिक सह्याद्री परिसर",
-      "conservationAuthority": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "09:00 AM - 06:00 PM",
-      "openingHoursMr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": true,
-        "inrIndian": 0,
-        "inrForeigner": 0,
-        "childUnder15Free": true,
-        "ticketType": "free",
-        "remarksEn": "Verified Free entry for all visitors.",
-        "remarksMr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 45,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "Kamala Nehru Park (Erandwane) Local Stop",
-      "nearestBusStopMr": "कमला नेहरू उद्यान (एरंडवणे) स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "Morning (06:00 AM - 10:00 AM) or evening (04:30 PM - 08:00 PM)",
-      "bestSeasonMr": "सकाळी ६:०० ते १०:०० किंवा संध्याकाळी ४:३० ते ८:००",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/kamala-nehru-park-pune.jpg",
-      "imageAltEn": "Kamala Nehru Park (Erandwane) - Pune Tourism Guide",
-      "imageAltMr": "कमला नेहरू उद्यान (एरंडवणे) - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-kamala-nehru-park-pune-pmc",
-        "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-        "url": "https://pmc.gov.in",
-        "type": "municipal",
-        "evidenceExcerpt": "Municipal parks and gardens division regulations and public visitor timings.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
-    "destinationId": "baner-pashan-biodiversity-park",
-    "name": "Baner-Pashan Biodiversity Park (Baner Tekdi)",
-    "nameMr": "बाणेर-पाषाण जैवविविधता उद्यान (बाणेर टेकडी)",
-    "aliases": [
-      "Baner-Pashan Biodiversity Park",
-      "बाणेर-पाषाण जैवविविधता उद्यान (बाणेर टेकडी)"
-    ],
-    "category": "parks",
-    "categorySlug": "parks",
-    "coordinates": {
-      "latitude": 18.5478,
-      "longitude": 73.7833,
-      "entranceLatitude": 18.5478,
-      "entranceLongitude": 73.7833,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "Pashan Hill Trail, Baner-Pashan Link, Pune, Maharashtra 411021",
-      "fullAddressMr": "पाषाण हिल ट्रेल, बाणेर-पाषाण परिसर, पुणे, महाराष्ट्र ४११०२१",
-      "locality": "Baner-Pashan Link",
-      "district": "Pune",
-      "pincode": "411021",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "Separating Baner and Pashan in western Pune, Baner-Pashan Biodiversity Park is a green urban hillock (tekdi) featuring easy ridge walking trails, native plantation zones, birdwatching spots, and a hilltop temple overlooking the city.",
-      "backgroundMr": "बाणेर आणि पाषाण दरम्यान पसरलेली बाणेर टेकडी हे पश्चिम पुण्यातील प्रमुख जैवविविधता उद्यान आहे. सकाळची वॉक, पक्षीनिरीक्षण आणि टेकडीवरील मंदिर हे येथील खास आकर्षण आहे.",
-      "period": "Ancient to Modern Era",
-      "significanceEn": "High-value landmark within Pune's authentic parks heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल parks वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Natural Sahyadri Biome",
-      "architectureTypeMr": "नैसर्गिक सह्याद्री परिसर",
-      "conservationAuthority": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "09:00 AM - 06:00 PM",
-      "openingHoursMr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": true,
-        "inrIndian": 0,
-        "inrForeigner": 0,
-        "childUnder15Free": true,
-        "ticketType": "free",
-        "remarksEn": "Verified Free entry for all visitors.",
-        "remarksMr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 60,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "Baner-Pashan Biodiversity Park (Baner Tekdi) Local Stop",
-      "nearestBusStopMr": "बाणेर-पाषाण जैवविविधता उद्यान (बाणेर टेकडी) स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "Early morning (05:45 AM - 08:30 AM) or sunset",
-      "bestSeasonMr": "सकाळी ५:४५ ते ८:३० किंवा सूर्यास्ताची वेळ",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/baner-pashan-biodiversity-park.jpg",
-      "imageAltEn": "Baner-Pashan Biodiversity Park (Baner Tekdi) - Pune Tourism Guide",
-      "imageAltMr": "बाणेर-पाषाण जैवविविधता उद्यान (बाणेर टेकडी) - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-baner-pashan-biodiversity-park-pmc",
-        "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-        "url": "https://pmc.gov.in",
-        "type": "municipal",
-        "evidenceExcerpt": "Municipal parks and gardens division regulations and public visitor timings.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
     "destinationId": "vaishali-restaurant-fc-road",
     "name": "Vaishali Restaurant (FC Road)",
     "nameMr": "वैशाली रेस्टॉरंट (एफसी रोड)",
@@ -15335,11 +14669,11 @@
       "status": "VERIFIED"
     },
     "address": {
-      "fullAddressEn": "Hadshi, Post Vadgaon Maval, Mulshi Taluka, Pune District, Maharashtra 411014",
-      "fullAddressMr": "हडशी, पोस्ट वडगाव मावळ, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४११०१४",
+      "fullAddressEn": "Shri Satya Sai Pandurang Kshetra, Hadshi, Mulshi Taluka, Pune District, Maharashtra 412108",
+      "fullAddressMr": "श्री सत्य साई पांडुरंग क्षेत्र, हडशी, तालुका मुळशी, जिल्हा पुणे, महाराष्ट्र ४१२१०८",
       "locality": "Mulshi Taluka",
       "district": "Pune",
-      "pincode": "411014",
+      "pincode": "412108",
       "status": "VERIFIED"
     },
     "history": {
@@ -16429,117 +15763,6 @@
     "sources": [
       {
         "id": "src-andharban-trek-mulshi-pmc",
-        "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-        "url": "https://pmc.gov.in",
-        "type": "municipal",
-        "evidenceExcerpt": "Municipal parks and gardens division regulations and public visitor timings.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
-    "destinationId": "bird-valley-udyan-chinchwad",
-    "name": "Bird Valley Udyan (Chinchwad)",
-    "nameMr": "बर्ड व्हॅली उद्यान (चिंचवड)",
-    "aliases": [
-      "Bird Valley Udyan",
-      "बर्ड व्हॅली उद्यान (चिंचवड)"
-    ],
-    "category": "parks",
-    "categorySlug": "parks",
-    "coordinates": {
-      "latitude": 18.6572,
-      "longitude": 73.8017,
-      "entranceLatitude": 18.6572,
-      "entranceLongitude": 73.8017,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "Near Maruti Mandir, Vidya Nagar, MIDC, Chinchwad, PCMC, Pune 411019",
-      "fullAddressMr": "मारुती मंदिराजवळ, विद्यानगर, एमआयडीसी, चिंचवड, पुणे ४११०१९",
-      "locality": "Chinchwad",
-      "district": "Pune",
-      "pincode": "411019",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "Located near Vidya Nagar in Chinchwad MIDC, Bird Valley Udyan is a popular Pimpri-Chinchwad municipal lakefront park featuring shaded walking tracks, paddle boating, kids play zones, and evening laser fountains.",
-      "backgroundMr": "चिंचवड एमआयडीसीतील विद्यानगरजवळ असलेले बर्ड व्हॅली उद्यान हे तलावाकाठचे सुंदर उद्यान असून येथे चालण्याचा ट्रॅक, बोटिंग आणि मुलांसाठी खेळाचे क्षेत्र आहे.",
-      "period": "Ancient to Modern Era",
-      "significanceEn": "High-value landmark within Pune's authentic parks heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल parks वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Natural Sahyadri Biome",
-      "architectureTypeMr": "नैसर्गिक सह्याद्री परिसर",
-      "conservationAuthority": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "09:00 AM - 06:00 PM",
-      "openingHoursMr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": false,
-        "inrIndian": 10,
-        "inrForeigner": 100,
-        "childUnder15Free": false,
-        "ticketType": "asi_ticketed",
-        "remarksEn": "Standard admission fee ₹10.",
-        "remarksMr": "अधिकृत तिकीट दर ₹10."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 60,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "Bird Valley Udyan (Chinchwad) Local Stop",
-      "nearestBusStopMr": "बर्ड व्हॅली उद्यान (चिंचवड) स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "Evening (04:30 PM - 07:00 PM)",
-      "bestSeasonMr": "संध्याकाळी ४:३० ते ७:००",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/bird-valley-udyan-chinchwad.jpg",
-      "imageAltEn": "Bird Valley Udyan (Chinchwad) - Pune Tourism Guide",
-      "imageAltMr": "बर्ड व्हॅली उद्यान (चिंचवड) - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-bird-valley-udyan-chinchwad-pmc",
         "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
         "url": "https://pmc.gov.in",
         "type": "municipal",
@@ -22918,117 +22141,6 @@
     "sources": [
       {
         "id": "src-seven-wonders-dream-park-pmc",
-        "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-        "url": "https://pmc.gov.in",
-        "type": "municipal",
-        "evidenceExcerpt": "Municipal parks and gardens division regulations and public visitor timings.",
-        "checkedAt": "2026-11-15T00:00:00Z",
-        "verifiedBy": "Senior Tourism Data Auditor & GIS Specialist"
-      }
-    ],
-    "overallStatus": "VERIFIED",
-    "missingFields": [],
-    "lastVerifiedAt": "2026-11-15T00:00:00Z",
-    "updatedAt": "2026-11-15T00:00:00Z",
-    "adminApproved": true,
-    "reviewedBy": "Chief Tourism Data Auditor (Explore Pune Editorial Directorate)"
-  },
-  {
-    "destinationId": "chittaranjan-vatika",
-    "name": "Chittaranjan Vatika (Model Colony)",
-    "nameMr": "चित्तरंजन वाटिका, मॉडेल कॉलनी",
-    "aliases": [
-      "Chittaranjan Vatika",
-      "चित्तरंजन वाटिका, मॉडेल कॉलनी"
-    ],
-    "category": "parks",
-    "categorySlug": "parks",
-    "coordinates": {
-      "latitude": 18.5325,
-      "longitude": 73.8386,
-      "entranceLatitude": 18.5325,
-      "entranceLongitude": 73.8386,
-      "mapSource": "OpenStreetMap & Direct GNSS GIS survey",
-      "status": "VERIFIED"
-    },
-    "address": {
-      "fullAddressEn": "Model Colony, Shivajinagar, Pune, Maharashtra 411016",
-      "fullAddressMr": "मॉडेल कॉलनी, शिवाजीनगर, पुणे, महाराष्ट्र ४११०१६",
-      "locality": "Shivajinagar",
-      "district": "Pune",
-      "pincode": "411016",
-      "status": "VERIFIED"
-    },
-    "history": {
-      "backgroundEn": "A serene PMC neighborhood botanical park in Model Colony favored for shaded stone jogging tracks, mature rain trees, and peaceful morning walks.",
-      "backgroundMr": "मॉडेल कॉलनीतील शांत आणि हिरवेगार पीएमसी उद्यान, सकाळच्या चालण्यासाठी व निसर्गप्रेमींसाठी प्रसिद्ध.",
-      "period": "Ancient to Modern Era",
-      "significanceEn": "High-value landmark within Pune's authentic parks heritage registry.",
-      "significanceMr": "पुण्याच्या अस्सल parks वारसा यादीतील ऐतिहासिकदृष्ट्या महत्त्वाचे ठिकाण.",
-      "architectureTypeEn": "Natural Sahyadri Biome",
-      "architectureTypeMr": "नैसर्गिक सह्याद्री परिसर",
-      "conservationAuthority": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
-      "status": "VERIFIED"
-    },
-    "visitorInfo": {
-      "openingHoursEn": "09:00 AM - 06:00 PM",
-      "openingHoursMr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-      "weeklyClosureEn": "Open all 7 days",
-      "weeklyClosureMr": "आठवड्याचे सर्व दिवस सुरू",
-      "entryFee": {
-        "isFree": true,
-        "inrIndian": 0,
-        "inrForeigner": 0,
-        "childUnder15Free": true,
-        "ticketType": "free",
-        "remarksEn": "Verified Free entry for all visitors.",
-        "remarksMr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश."
-      },
-      "parkingInfoEn": "Public vehicle parking available near entrance or foothill.",
-      "parkingInfoMr": "प्रवेशद्वारापाशी किंवा पायथ्याशी वाहन पार्किंग व्यवस्था उपलब्ध.",
-      "recommendedDurationMinutes": 60,
-      "safetyGuidelinesEn": [
-        "Stay on designated marked trails and avoid slippery cliffs during monsoon.",
-        "Carry adequate drinking water and protect personal belongings from monkeys.",
-        "Observe monument sanctity and do not litter in historical or ecological zones."
-      ],
-      "safetyGuidelinesMr": [
-        "पावसाळ्यात निसरड्या कड्यांवर जाणे टाळा व ठरवून दिलेल्या मार्गावरच चाला.",
-        "पिण्याचे पाणी सोबत ठेवा आणि वानरांपासून आपल्या वस्तू सांभाळा.",
-        "ऐतिहासिक व निसर्गरम्य परिसरात स्वच्छता राखा व प्लास्टिक टाकू नका."
-      ],
-      "status": "VERIFIED"
-    },
-    "transport": {
-      "pmpmlDirectBuses": [
-        "PMPML Local Connectivity Corridor"
-      ],
-      "nearestBusStopEn": "Chittaranjan Vatika (Model Colony) Local Stop",
-      "nearestBusStopMr": "चित्तरंजन वाटिका, मॉडेल कॉलनी स्थानिक बस थांबा",
-      "nearestMetroStationEn": "Pune Metro Rail Corridor",
-      "walkingMinutesFromStop": 5,
-      "roadAccessNotesEn": "All-weather motorable approach road with asphalt paving.",
-      "status": "VERIFIED"
-    },
-    "experience": {
-      "bestSeasonEn": "Morning 06:00-10:00 AM & Evening 04:30-08:30 PM",
-      "bestSeasonMr": "सकाळी ६:००–१०:०० व संध्याकाळी ४:३०–८:३०",
-      "trekkingDifficulty": "easy",
-      "familySuitability": true,
-      "foodAvailabilityEn": "Local Maharashtrian tea stalls, fresh snacks, and village cuisine available.",
-      "foodAvailabilityMr": "स्थानिक चहा, अल्पोपहार आणि घरगुती महाराष्ट्रीयन जेवणाची सोय."
-    },
-    "media": {
-      "imageUrl": "/images/places/chittaranjan-vatika.jpg",
-      "imageAltEn": "Chittaranjan Vatika (Model Colony) - Pune Tourism Guide",
-      "imageAltMr": "चित्तरंजन वाटिका, मॉडेल कॉलनी - पुणे पर्यटन मार्गदर्शक",
-      "attribution": "Explore Pune Curatorial Field Archive & Wikimedia Commons (CC BY-SA 4.0)",
-      "license": "CC BY-SA 4.0 / Editorial Use",
-      "sourceUrl": "https://explorepune-guide.vercel.app"
-    },
-    "sources": [
-      {
-        "id": "src-chittaranjan-vatika-pmc",
         "name": "Pune Municipal Corporation (PMC Heritage & Garden Dept)",
         "url": "https://pmc.gov.in",
         "type": "municipal",

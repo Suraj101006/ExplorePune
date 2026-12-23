@@ -113,7 +113,7 @@ export const PUNE_CULINARY_PITSTOPS: Array<{
     specialtyMr: 'फिल्टर कॉफी, डोसा व चाट',
     lat: 18.5235,
     lng: 73.8415,
-    vicinitySlug: 'fergusson-college-heritage',
+    vicinitySlug: 'vaishali-restaurant-fc-road',
   },
   {
     name: 'Rupali Restaurant',
@@ -123,7 +123,7 @@ export const PUNE_CULINARY_PITSTOPS: Array<{
     specialtyMr: 'पारंपरिक नाश्ता आणि खुले वातावरण',
     lat: 18.5222,
     lng: 73.8418,
-    vicinitySlug: 'fergusson-college-heritage',
+    vicinitySlug: 'vaishali-restaurant-fc-road',
   },
   {
     name: 'Chitale Bandhu Mithaiwale',

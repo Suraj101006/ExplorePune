@@ -398,7 +398,7 @@ export default function JourneyDashboardView({
               {isMr ? 'माझी ठिकाणे' : 'Explore My Places'}
             </strong>
             <span style={{ fontSize: 11.5, color: '#64748b' }}>
-              {isMr ? 'पुण्यातील २०० ठिकाणे' : '200 Pune destinations'}
+              {isMr ? 'पुण्यातील १९२ ठिकाणे' : '192 Pune destinations'}
             </span>
           </div>
         </button>
@@ -662,7 +662,7 @@ export default function JourneyDashboardView({
               cursor: 'pointer',
             }}
           >
-            <span>{isMr ? 'सर्व २०० ठिकाणे' : 'See all 220'}</span>
+            <span>{isMr ? 'सर्व १९२ ठिकाणे' : 'See all 220'}</span>
             <ArrowRight size={14} />
           </button>
         </div>
@@ -685,7 +685,7 @@ export default function JourneyDashboardView({
             <p style={{ margin: 0, fontSize: 14, color: '#64748b' }}>
               {isMr
                 ? 'अजून कोणत्याही ठिकाणाला भेट नोंदवलेली नाही. ठिकाण निवडून प्रवास सुरू करा!'
-                : 'No destinations logged yet. Explore 200 Pune places and start logging your memories!'}
+                : 'No destinations logged yet. Explore 192 Pune places and start logging your memories!'}
             </p>
             <button
               type="button"

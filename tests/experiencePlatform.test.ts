@@ -18,7 +18,7 @@ describe('Experience Pune — Platform Comprehensive Verification Suite', () => 
   const rootDir = path.resolve(__dirname, '..');
 
   it('1. All 220 destinations exist in the catalog with valid properties and non-empty images', () => {
-    expect(ALL_106_PLACES.length).toBe(200);
+    expect(ALL_106_PLACES.length).toBe(192);
 
     ALL_106_PLACES.forEach((place) => {
       expect(place.id).toBeDefined();
@@ -56,7 +56,7 @@ describe('Experience Pune — Platform Comprehensive Verification Suite', () => 
     expect(categoryCounts['forts-adventure']).toBe(22);
     expect(categoryCounts['spiritual-experiences']).toBe(51);
     expect(categoryCounts['food-culinary']).toBe(24);
-    expect(categoryCounts['nature-outdoors']).toBe(53);
+    expect(categoryCounts['nature-outdoors']).toBe(48);
     expect(categoryCounts['hidden-gems']).toBe(6);
   });
 

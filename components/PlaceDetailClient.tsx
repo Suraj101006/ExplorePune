@@ -3012,7 +3012,7 @@ export default function PlaceDetailClient({
                   color: 'var(--clay)',
                 }}
               >
-                <span>{isMr ? 'सर्व २०० ठिकाणे पहा' : 'View all 200 places'}</span>
+                <span>{isMr ? 'सर्व १९२ ठिकाणे पहा' : 'View all 192 places'}</span>
                 <span aria-hidden="true">&rarr;</span>
               </Link>
             </div>

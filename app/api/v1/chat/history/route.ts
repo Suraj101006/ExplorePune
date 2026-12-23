@@ -6,21 +6,21 @@ import { isLimited } from '@/lib/rateLimit';
 export const dynamic = 'force-dynamic';
 
 const MessageSchema = z.object({
-  id: z.string().max(200).optional(),
+  id: z.string().max(192).optional(),
   role: z.enum(['user', 'model']),
   text: z.string().max(4000),
   createdAt: z.string().max(64).optional(),
 });
 
 const CreateSessionSchema = z.object({
-  sessionId: z.string().min(1).max(200).optional(),
+  sessionId: z.string().min(1).max(192).optional(),
   title: z.string().min(1).max(160).optional(),
   messages: z.array(MessageSchema).max(60).default([]),
   rollingSummary: z.string().max(1500).optional(),
 });
 
 const PatchSessionSchema = z.object({
-  sessionId: z.string().min(1).max(200),
+  sessionId: z.string().min(1).max(192),
   title: z.string().min(1).max(160).optional(),
   messages: z.array(MessageSchema).max(60).optional(),
   rollingSummary: z.string().max(1500).optional(),

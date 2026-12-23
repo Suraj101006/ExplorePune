@@ -78,7 +78,7 @@ export interface JourneyMilestone {
   target: number;
 }
 
-export const TOTAL_PUNE_PLACES_COUNT = 200;
+export const TOTAL_PUNE_PLACES_COUNT = 192;
 
 export interface JourneyActivity {
   id: string;
@@ -535,7 +535,7 @@ export const SEED_JOURNEYS: DayJourney[] = [
       },
       {
         placeId: 'fergusson-college-road',
-        placeSlug: 'fergusson-college-heritage',
+        placeSlug: 'vaishali-restaurant-fc-road',
         placeName: 'FC Road & Deccan Gymkhana',
         placeNameMr: 'एफसी रोड व डेक्कन जिमखाना',
         category: 'food',
@@ -961,7 +961,7 @@ export const SEED_JOURNEYS: DayJourney[] = [
       },
       {
         placeId: 'fergusson-college-road',
-        placeSlug: 'fergusson-college-heritage',
+        placeSlug: 'vaishali-restaurant-fc-road',
         placeName: 'FC Road',
         placeNameMr: 'एफसी रोड (फर्ग्युसन कॉलेज रस्ता)',
         category: 'food',

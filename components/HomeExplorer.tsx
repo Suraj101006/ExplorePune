@@ -554,8 +554,8 @@ export default function HomeExplorer({
 
           <p className="lede hero-anim-desc">
             {isMr
-              ? 'पुण्यातील २०० प्रेक्षणीय स्थळे, छत्रपती शिवाजी महाराजांचे अजिंक्य किल्ले, पेशवेकालीन वाडे, पवित्र मंदिरे, अधिकृत वेळापत्रक, तिकीट दर आणि थेट मेट्रो व पीएमपीएमएल बस मार्गदर्शक.'
-              : 'Complete curated guide to 200 Pune tourist places, Maratha hill forts, Peshwa-era wadas, sacred sanctuaries, verified opening hours, ticket fees, and Pune Metro & PMPML bus schedules.'}
+              ? 'पुण्यातील १९२ प्रेक्षणीय स्थळे, छत्रपती शिवाजी महाराजांचे अजिंक्य किल्ले, पेशवेकालीन वाडे, पवित्र मंदिरे, अधिकृत वेळापत्रक, तिकीट दर आणि थेट मेट्रो व पीएमपीएमएल बस मार्गदर्शक.'
+              : 'Complete curated guide to 192 Pune tourist places, Maratha hill forts, Peshwa-era wadas, sacred sanctuaries, verified opening hours, ticket fees, and Pune Metro & PMPML bus schedules.'}
           </p>
 
           <form className="search hero-anim-search" action="/" role="search">
@@ -2452,7 +2452,7 @@ export default function HomeExplorer({
               <p style={{ margin: '10px 0 0 0', fontSize: '13.5px', color: 'var(--muted)', lineHeight: 1.6 }}>
                 {isMr
                   ? 'पुणे मेट्रोच्या पर्पल लाईन (पीसीएमसी ते स्वारगेट) आणि ॲक्वा लाईन (वनाज ते रामवाडी) द्वारे मध्यवर्ती ठिकाणी जलद पोहोचता येते. शनिवार वाडा व दगडूशेठसाठी मंडई किंवा कसबा पेठ स्थानकावर उतरावे. सिंहगड किल्ल्यासाठी स्वारगेटवरून पीएमपीएमएल बस क्रमांक ५० उपलब्ध आहे.'
-                  : 'Pune Metro operates Line 1 (Purple Line: PCMC to Swargate) and Line 2 (Aqua Line: Vanaz to Ramwadi). For historic core sites like Shaniwar Wada and Dagdusheth, alight at Mandai or Kasba Peth Metro Stations. For Sinhagad Fort, board PMPML Bus Route 50 from Swargate to Sinhagad Foothills (Donje / Golewadi). Explore Pune provides verified bus and metro routes for all 200 destinations.'}
+                  : 'Pune Metro operates Line 1 (Purple Line: PCMC to Swargate) and Line 2 (Aqua Line: Vanaz to Ramwadi). For historic core sites like Shaniwar Wada and Dagdusheth, alight at Mandai or Kasba Peth Metro Stations. For Sinhagad Fort, board PMPML Bus Route 50 from Swargate to Sinhagad Foothills (Donje / Golewadi). Explore Pune provides verified bus and metro routes for all 192 destinations.'}
               </p>
             </details>
 

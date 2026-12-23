@@ -30,7 +30,7 @@ export default function NewBlog() {
     (async () => {
       try {
         const snap = await getDocs(
-          query(collection(db, 'places'), where('status', '==', 'published'), limit(200))
+          query(collection(db, 'places'), where('status', '==', 'published'), limit(192))
         );
         const items = snap.docs.map((d) => ({
           id: d.id,

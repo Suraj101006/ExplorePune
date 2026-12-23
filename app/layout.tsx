@@ -35,7 +35,7 @@ import SiteJsonLd from '@/components/SiteJsonLd';
 export const metadata: Metadata = {
   metadataBase: new URL('https://explorepune-guide.vercel.app'),
   title: { default: 'Explore Pune — Top Places to Visit, Historic Forts & Travel Guide', template: '%s | Explore Pune' },
-  description: 'Explore 200 historic Pune destinations with verified visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom AI trip planning.',
+  description: 'Explore 192 historic Pune destinations with verified visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom AI trip planning.',
   keywords: [
     'explore pune',
     'places to visit in pune',
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     url: 'https://explorepune-guide.vercel.app',
     siteName: 'Explore Pune',
     title: 'Explore Pune — Top Places to Visit, Historic Forts & Travel Guide',
-    description: 'Explore 200 historic Pune destinations with verified visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom AI trip planning.',
+    description: 'Explore 192 historic Pune destinations with verified visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom AI trip planning.',
     images: [
       {
         url: '/images/pune-map-hero.jpg',
@@ -100,7 +100,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Explore Pune — Top Places to Visit, Historic Forts & Travel Guide',
-    description: 'Explore 200 historic Pune destinations with verified visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom AI trip planning.',
+    description: 'Explore 192 historic Pune destinations with verified visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom AI trip planning.',
     images: ['/images/pune-map-hero.jpg', '/assets/explore-pune-logo.png'],
   },
   icons: {

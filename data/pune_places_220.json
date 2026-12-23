@@ -341,7 +341,7 @@
     "address": "Junnar, Pune District, Maharashtra 410502",
     "address_mr": "जुन्नर, पुणे जिल्हा, महाराष्ट्र ४१०५०२",
     "best_time": "October to February (Winter); also February 19 (Shivaji Jayanti) and June to September (Monsoon)",
-    "best_time_mr": "ऑगस्ट ते मार्च (शिवजयंती व हिवाळी ऐतिहासिक सहली)",
+    "best_time_mr": "ऑक्टोबर ते फेब्रुवारी, १९ फेब्रुवारी (शिवजयंती) आणि जून ते सप्टेंबर",
     "latitude": 19.1983,
     "longitude": 73.8617,
     "data_tier": "community",
@@ -397,7 +397,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "name": {
@@ -446,7 +446,7 @@
     "address": "Lohagad Ghat, Malavali, Pune District, Maharashtra 410405",
     "address_mr": "लोहगड घाट, मळवली, पुणे जिल्हा, महाराष्ट्र ४१०४०५",
     "best_time": "October to March (pleasant); June to September (monsoon greenery & waterfalls)",
-    "best_time_mr": "जून ते फेब्रुवारी (पावसाळ्यातील धबधबे आणि धुक्यातील ट्रेक)",
+    "best_time_mr": "ऑक्टोबर ते मार्च आणि जून ते सप्टेंबर (पावसाळा)",
     "latitude": 18.7083,
     "longitude": 73.4792,
     "data_tier": "community",
@@ -502,7 +502,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:०० (दररोज; दिवसा ट्रेकिंगसाठी)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "name": {
@@ -746,7 +746,7 @@
     ],
     "image_url": "/images/places/visapur-fort.jpg",
     "description": "Built by the first Peshwa Balaji Vishwanath at an elevation of 1,084 meters, Visapur Fort is larger and higher than its twin Lohagad. It is world-famous among trekkers for its exhilarating monsoon trail where water gushes down the stone-carved steps like a natural waterfall, leading to a sprawling plateau with Peshwa ruins and ancient cannons.",
-    "description_mr": "पहिल्या बाजीराव पेशव्यांच्या काळात विस्तार झालेला आणि लोहगडापेक्षा विस्तीर्ण व उंच (१,०८४ मीटर) असलेला सह्याद्रीतील प्रसिद्ध किल्ला. पावसाळ्यात दगडी पायऱ्यांवरून फेसाळत वाहणाऱ्या धबधब्यातून होणाऱ्या ट्रेकसाठी हा किल्ला जगभरातील गिर्यारोहकांमध्ये अत्यंत लोकप्रिय आहे.",
+    "description_mr": "पहिले पेशवे बाळाजी विश्वनाथ यांच्या काळात विस्तार झालेला आणि लोहगडापेक्षा विस्तीर्ण व उंच (१,०८४ मीटर) असलेला सह्याद्रीतील प्रसिद्ध किल्ला. पावसाळ्यात दगडी पायऱ्यांवरून फेसाळत वाहणाऱ्या धबधब्यातून होणाऱ्या ट्रेकसाठी हा किल्ला जगभरातील गिर्यारोहकांमध्ये अत्यंत लोकप्रिय आहे.",
     "address": "Malavali, Lonavala-Kamshet, Pune District, Maharashtra 410405",
     "address_mr": "मळवली, लोणावळा-कामशेत परिसर, पुणे जिल्हा, महाराष्ट्र ४१०४०५",
     "best_time": "July to January (Monsoon waterfall trek)",
@@ -806,7 +806,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "description": "https://pune.gov.in/en/tourist-place/lonavala-khandala/ (HTTP 200, 2026-12-16); https://maharashtratourism.gov.in/fort/lohagad/ (HTTP 200, modified 2025-03-27)",
@@ -1516,8 +1516,8 @@
     "description_mr": "१८०७ मध्ये दुसरे बाजीराव पेशवे यांनी बांधलेला तीन मजली ऐतिहासिक वाडा. सागवानी लाकडातील कोरीव नक्षीदार बाल्कनी, सुरूच्या आकाराचे खांब आणि \"पुणवडी ते पुण्यनगरी\" हे पुण्याच्या इतिहासाचे प्रदर्शन या वास्तूचे प्रमुख आकर्षण आहे.",
     "address": "RB Kumthekar Rd, Sadashiv Peth, Pune, Maharashtra 411030",
     "address_mr": "कुमठेकर रस्ता, सदाशिव पेठ, पुणे, महाराष्ट्र ४११०३०",
-    "best_time": "All Year (Tuesday to Sunday, 10:00 AM - 5:00 PM)",
-    "best_time_mr": "वर्षभर (मंगळवार ते रविवार, सकाळी १० ते संध्याकाळी ५)",
+    "best_time": "All Year (Monday to Sunday, 10:00 AM - 5:00 PM)",
+    "best_time_mr": "वर्षभर (दररोज सकाळी १०:०० - संध्याकाळी ५:००)",
     "latitude": 18.5133,
     "longitude": 73.8525,
     "data_tier": "community",
@@ -1571,9 +1571,9 @@
     },
     "opening_hours": "10:00 AM - 05:00 PM",
     "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ५:००",
-    "weekly_closure": "Open all 7 days (PMC offices closed Sunday, exhibition open)",
-    "weekly_closure_mr": "प्रदर्शन कक्ष नियमित वेळेत सुरू",
-    "last_checked": "2026-12-22",
+    "weekly_closure": "Open all 7 days",
+    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "name": "https://webadmin.pmc.gov.in/en/jsonapi/node/explore_pune_city",
@@ -1824,158 +1824,6 @@
     "lastVerified": "2026-12"
   },
   {
-    "id": "fergusson-college-heritage",
-    "slug": "fergusson-college-heritage",
-    "name": "Fergusson College Heritage Campus",
-    "name_mr": "फर्ग्युसन महाविद्यालय मुख्य हेरिटेज वास्तू",
-    "category_slug": "heritage",
-    "category": "heritage",
-    "place_categories": [
-      {
-        "slug": "heritage",
-        "name": "Wadas & Memorials"
-      }
-    ],
-    "image_url": "/images/places/fergusson-college-heritage.jpg",
-    "description": "Founded in 1885 by the Deccan Education Society under Lokmanya Tilak and Gopal Ganesh Agarkar, Fergusson College is a landmark institution of Indian education. Its 65-acre verdant campus at the base of Fergusson Hill features Victorian Gothic bluestone architecture, the historic Amphitheatre, and Bai Jerbai Wadia Library.",
-    "description_mr": "लोकमान्य टिळक आणि गोपाळ गणेश आगरकर यांनी १८८५ मध्ये स्थापन केलेले भारतीय उच्च शिक्षणाचे ऐतिहासिक केंद्र. ६५ एकर परिसरातील हिरवागार परिसर, व्हिक्टोरियन गॉथिक शैलीतील मुख्य इमारत, ऐतिहासिक अँफीथिएटर आणि फर्ग्युसन टेकडी यामुळे ही वास्तू पुण्याच्या बौद्धिक वैभवाचे प्रतीक आहे.",
-    "address": "FC Road, Shivajinagar, Pune, Maharashtra 411004",
-    "address_mr": "एफसी रोड, शिवाजीनगर, पुणे, महाराष्ट्र ४११००४",
-    "best_time": "All Year (Morning walks and heritage photography)",
-    "best_time_mr": "वर्षभर (सकाळचे फिरणे व हेरिटेज फोटोग्राफी)",
-    "latitude": 18.5236,
-    "longitude": 73.8406,
-    "data_tier": "community",
-    "status": "published",
-    "popularity_score": 94,
-    "recommended_duration_minutes": 60,
-    "place_prices": [
-      {
-        "is_free": true,
-        "amount": 0,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 0,
-    "fee_status": "free",
-    "fee_details": {
-      "adult": 0,
-      "child": 0,
-      "foreigner": 0,
-      "camera": 0,
-      "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
-      "admission": 0,
-      "vehicle_toll": "Standard public parking rates apply"
-    },
-    "verification": {
-      "status": "unverified",
-      "confidence": "high",
-      "lastChecked": "2026-11-15",
-      "sources": [
-        {
-          "name": "Pune District Administration & Local Cultural Board",
-          "url": "https://pune.gov.in",
-          "type": "municipal",
-          "checkedAt": "2026-11-15T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-23",
-    "needs_verification": true,
-    "field_sources": {
-      "name": "https://fergusson.edu/",
-      "description": "https://fergusson.edu/about-us-history"
-    },
-    "safety_notes": "Active educational campus — external viewing / prior security permission required for interior heritage buildings.",
-    "district": "Pune",
-    "operationalStatus": "Open",
-    "closedDays": [],
-    "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
-  },
-  {
-    "id": "pune-university-heritage-building",
-    "slug": "pune-university-heritage-building",
-    "name": "Savitribai Phule Pune University Heritage Main Building",
-    "name_mr": "सावित्रीबाई फुले पुणे विद्यापीठ मुख्य हेरिटेज इमारत",
-    "category_slug": "heritage",
-    "category": "heritage",
-    "place_categories": [
-      {
-        "slug": "heritage",
-        "name": "Wadas & Memorials"
-      }
-    ],
-    "image_url": "/images/places/pune-university-heritage-building.jpg",
-    "description": "Constructed in 1864 as the monsoon residence for the British Governors of Bombay, this magnificent Italian Gothic palace set on a 411-acre campus features a 100-foot stone bell tower, vaulted corridors, manicured heritage gardens, and grand ballrooms that earned Pune the distinction of Oxford of the East.",
-    "description_mr": "१८६४ मध्ये ब्रिटिश मुंबई गव्हर्नरचे पावसाळी निवासस्थान म्हणून उभारलेली भव्य इटालियन गॉथिक राजवाडा वास्तू. ४११ एकरांच्या विस्तीर्ण निसर्गरम्य कॅम्पसमध्ये १०० फूट उंच दगडी टॉवर, कमानदार व्हरांडे आणि हिरवळ पुण्याच्या \"विद्येचे माहेरघर\" या ओळखीची साक्ष देतात.",
-    "address": "Ganeshkhind Road, Pune, Maharashtra 411007",
-    "address_mr": "गणेशखिंड रस्ता, पुणे, महाराष्ट्र ४११००७",
-    "best_time": "October to March (Sunset walks across campus)",
-    "best_time_mr": "ऑक्टोबर ते मार्च (कॅम्पसमधील सायंकाळचे प्रसन्न वातावरण)",
-    "latitude": 18.5529,
-    "longitude": 73.8266,
-    "data_tier": "community",
-    "status": "published",
-    "popularity_score": 95,
-    "recommended_duration_minutes": 90,
-    "place_prices": [
-      {
-        "is_free": true,
-        "amount": 0,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 0,
-    "fee_status": "free",
-    "fee_details": {
-      "adult": 0,
-      "child": 0,
-      "foreigner": 0,
-      "camera": 0,
-      "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
-      "admission": 0,
-      "vehicle_toll": "Standard public parking rates apply"
-    },
-    "verification": {
-      "status": "unverified",
-      "confidence": "high",
-      "lastChecked": "2026-11-15",
-      "sources": [
-        {
-          "name": "Pune District Administration & Local Cultural Board",
-          "url": "https://pune.gov.in",
-          "type": "municipal",
-          "checkedAt": "2026-11-15T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-23",
-    "needs_verification": true,
-    "field_sources": {
-      "heritage_walk_notice": "http://sppudocs.unipune.ac.in/sites/news_events/Lists/News%20and%20Announcements/DispForm.aspx?ID=10349",
-      "official_portal": "https://www.unipune.ac.in/"
-    },
-    "safety_notes": "Active educational campus — external viewing / prior security permission required for interior heritage buildings.",
-    "district": "Pune",
-    "operationalStatus": "Open",
-    "closedDays": [],
-    "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
-  },
-  {
     "id": "bund-garden",
     "slug": "bund-garden",
     "name": "Bund Garden & Fitzgerald Bridge",
@@ -2054,8 +1902,8 @@
   {
     "id": "osho-teerth-park",
     "slug": "osho-teerth-park",
-    "name": "Osho Teerth Park & Ashram (Koregaon Park)",
-    "name_mr": "ओशो तीर्थ पार्क व ध्यान आश्रम (कोरेगाव पार्क)",
+    "name": "Osho Teerth Park (Koregaon Park)",
+    "name_mr": "ओशो तीर्थ पार्क (कोरेगाव पार्क)",
     "category_slug": "parks",
     "category": "parks",
     "place_categories": [
@@ -2066,7 +1914,7 @@
     ],
     "image_url": "/images/places/osho-teerth-park.jpg",
     "description": "A world-renowned 12-acre Zen-style public ecological park in Koregaon Park that transformed a former municipal wastewater drain into a crystal-clear stream with Japanese bamboo bridges, tranquil wooden walkways, rock gardens, and exotic tropical flora adjacent to the Osho International Meditation Resort. Note: Osho Teerth Park is a free public zen garden; the adjacent Osho International Meditation Resort is a separate campus requiring a paid day pass (~₹1,000+) and dress code.",
-    "description_mr": "कोरेगाव पार्कमधील १२ एकर परिसरातील जागतिक कीर्तीची जपानी झेन शैलीतील शांत बाग. एका सांडपाण्याच्या नाल्याचे एका स्वच्छ, प्रवाही झऱ्यात रूपांतर करून तयार करण्यात आलेली ही बाग हिरवेगार बांबू, दगडी पाथवे, लाकडी पूल आणि शांततेसाठी जगभरातून येणाऱ्या पर्यटकांचे आकर्षण आहे.",
+    "description_mr": "कोरेगाव पार्कमधील १२ एकर परिसरातील जागतिक कीर्तीची जपानी झेन शैलीतील शांत बाग. एका सांडपाण्याच्या नाल्याचे एका स्वच्छ, प्रवाही झऱ्यात रूपांतर करून तयार करण्यात आलेली ही बाग हिरवेगार बांबू, दगडी पाथवे, लाकडी पूल आणि शांततेसाठी जगभरातून येणाऱ्या पर्यटकांचे आकर्षण आहे. टीप: ओशो तीर्थ पार्क हे सर्वांसाठी विनामूल्य सार्वजनिक उद्यान आहे; शेजारील ओशो इंटरनॅशनल मेडिटेशन रिसॉर्टसाठी स्वतंत्र सशुल्क प्रवेश पास (~₹१,०००+) व ड्रेस कोड लागू असतो.",
     "address": "Lane 2, Koregaon Park, Pune, Maharashtra 411001",
     "address_mr": "गल्ली क्र. २, कोरेगाव पार्क, पुणे, महाराष्ट्र ४११००१",
     "best_time": "All Year (Morning 6-9 AM & Evening 3-6 PM meditation)",
@@ -2487,8 +2335,8 @@
       "foreigner": 0,
       "camera": 0,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Free darshan. Gramdaivat (presiding deity) of Pune established by Jijabai in 1630.",
-      "notes_mr": "विनामूल्य दर्शन. जिजाऊ माँसाहेबांनी १६३० मध्ये प्रतिष्ठापना केलेले पुण्याचे ग्रामदैवत.",
+      "notes": "Free darshan. Gramdaivat (presiding deity) of Pune established by Jijabai in 1639.",
+      "notes_mr": "विनामूल्य दर्शन. जिजाऊ माँसाहेबांनी १६३९ मध्ये प्रतिष्ठापना केलेले पुण्याचे ग्रामदैवत.",
       "admission": 0,
       "vehicle_toll": "Standard public parking rates apply"
     },
@@ -2521,7 +2369,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते रात्री १०:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "history": "https://kasbaganpati.org/about-us/",
@@ -3106,7 +2954,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "opening_hours": "https://gathamandir.org/ (HTTP 200; explicitly states 'गाथा मंदिर वेळ - सकाळी ६ ते रात्री ९ | आरती वेळ: सकाळी ७ वा. , संद्याकाळी ७ वा.')",
@@ -3547,7 +3395,7 @@
     ],
     "image_url": "/images/places/bhimashankar-temple.jpg",
     "description": "One of the 12 sacred Jyotirlinga shrines in India, Bhimashankar is nestled in the dense evergreen rainforests of the Western Ghats at the origin of the sacred River Bhima. Featuring 13th-century Nagara-style stone architecture and a historic Portuguese bell, the surrounding wildlife sanctuary is home to Maharashtra's state animal, the Shekru (Indian Giant Squirrel). Reopened on 15 June 2026 after sabhamandap redevelopment with normal walk-in darshan; check Shri Bhimashankar Devasthan Trust notices for ongoing approach work.",
-    "description_mr": "भारतातील १२ पवित्र ज्योतिर्लिंगांपैकी सहावे प्रमुख ज्योतिर्लिंग! सह्याद्रीच्या दाट सदाहरित जंगलात भीमा नदीच्या उगमस्थानी वसलेले १३ व्या शतकातील नागर शैलीतील काळ्या पाषाणातील मंदिर. मंदिराभोवतीचे अभयारण्य महाराष्ट्राचा राज्यप्राणी असलेल्या \"शेकरू\" (मोठी खार) चे नैसर्गिक अधिवास आहे.",
+    "description_mr": "भारतातील १२ पवित्र ज्योतिर्लिंगांपैकी सहावे प्रमुख ज्योतिर्लिंग! सह्याद्रीच्या दाट सदाहरित जंगलात भीमा नदीच्या उगमस्थानी वसलेले १३ व्या शतकातील नागर शैलीतील काळ्या पाषाणातील मंदिर. मंदिराभोवतीचे अभयारण्य महाराष्ट्राचा राज्यप्राणी असलेल्या \"शेकरू\" (मोठी खार) चे नैसर्गिक अधिवास आहे. सभेच्या मंडपाच्या नूतनीकरणानंतर १५ जून २०२६ पासून मंदिर नेहमीच्या दर्शनासाठी पुन्हा खुले झाले आहे.",
     "address": "Bhimashankar, Khed Taluka, Pune District, Maharashtra 410509",
     "address_mr": "भीमाशंकर, खेड तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०९",
     "best_time": "July to February (Monsoon waterfalls & Mahashivratri)",
@@ -3601,7 +3449,7 @@
     "opening_hours_mr": "सकाळी ५:०० ते रात्री ९:३० (दररोज; १५ जून २०२६ पासून पुन्हा खुले)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": false,
     "field_sources": {
       "opening_hours": "https://bhimashankar.in",
@@ -3688,8 +3536,8 @@
     "opening_hours": "10:00 AM - 05:30 PM (Daily; closed Jan 26, Aug 15, Anant Chaturdashi)",
     "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ५:३० (दररोज; २६ जानेवारी, १५ ऑगस्ट, अनंत चतुर्दशी बंद)",
     "weekly_closure": "Open all 7 days (Closed on 26th Jan, 15th Aug, and Anant Chaturdashi & next day)",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू (तिकीट खिडकी संध्याकाळी ५:०० वाजता बंद होते)",
-    "last_checked": "2026-12-22",
+    "weekly_closure_mr": "२६ जानेवारी, १५ ऑगस्ट आणि अनंत चतुर्दशी व दुसऱ्या दिवशी बंद",
+    "last_checked": "2026-12-23",
     "needs_verification": false,
     "field_sources": {
       "opening_hours": "https://rajakelkarmuseum.org",
@@ -3722,8 +3570,8 @@
     "description_mr": "महाराष्ट्र राज्य आदिवासी संशोधन व प्रशिक्षण संस्थेचे हे संग्रहालय राज्यातील भिल्ल, गोंड, वारली, माडिया अशा विविध आदिवासी जमातींच्या समृद्ध लोकजीवनाचे दर्शन घडवते. मूळ वारली चित्रे, मुखवटे, संगीत वाद्ये, दागिने आणि आदिवासी घरांच्या प्रतिकृती येथे मांडल्या आहेत.",
     "address": "28, Queen's Garden Road, Band Garden, Pune, Maharashtra 411001",
     "address_mr": "२८, क्वीन्स गार्डन रोड, बंड गार्डनजवळ, पुणे, महाराष्ट्र ४११००१",
-    "best_time": "All Year (Monday to Saturday, 10:00 AM - 5:00 PM)",
-    "best_time_mr": "वर्षभर (सोमवार ते शनिवार, सकाळी १० ते संध्याकाळी ५)",
+    "best_time": "Monday to Friday, 10:00 AM - 5:00 PM (Closed Weekends & Govt. Holidays)",
+    "best_time_mr": "सोमवार ते शुक्रवार, सकाळी १०:०० - संध्याकाळी ५:०० (शनिवार-रविवार व शासकीय सुट्ट्या बंद)",
     "latitude": 18.5317,
     "longitude": 73.8825,
     "data_tier": "community",
@@ -3741,13 +3589,13 @@
     "fee_status": "paid",
     "fee_details": {
       "adult": 10,
-      "child": 10,
+      "child": 5,
       "foreigner": 200,
       "camera": 50,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "₹10 for Indians, ₹200 for Foreigners. Closed Saturdays, Sundays & Govt. Holidays.",
-      "notes_mr": "आदिवासी संशोधन व प्रशिक्षण संस्था (टीआरटीआय) शासकीय संग्रहालय: भारतीय प्रौढ (१२ वर्षांवरील) ₹३०, ज्येष्ठ नागरिक (६५ वर्षांवरील) ₹२०, मुले (६-१२ वर्षे) ₹१० (६ वर्षांखालील मोफत), परदेशी प्रौढ ₹३००, परदेशी मुले ₹२००.",
-      "admission": 30,
+      "notes": "₹10 for Indian adults, ₹5 for children, ₹200 for foreign nationals. Closed Saturdays, Sundays & Govt. Holidays.",
+      "notes_mr": "भारतीय प्रौढ ₹१०, मुले ₹५, परदेशी नागरिक ₹२००. शनिवार, रविवार व शासकीय सुट्ट्या बंद.",
+      "admission": 10,
       "vehicle_toll": "Standard public parking rates apply"
     },
     "verification": {
@@ -4189,8 +4037,8 @@
     "description_mr": "कात्रज तलावाकाठी १३० एकरांवर विस्तारलेले आधुनिक प्राणीसंग्रहालय व प्रसिद्ध सर्पोद्यान! १६० हून अधिक जातींचे दुर्मिळ साप, पांढरा वाघ, बिबट्या, अस्वल, हत्ती आणि प्राणी अनाथालय येथे असून लहान मुलांच्या शैक्षणिक सहलीसाठी हे उत्तम ठिकाण आहे.",
     "address": "Pune-Satara Road, Katraj, Pune, Maharashtra 411046",
     "address_mr": "पुणे-सातारा रस्ता, कात्रज, पुणे, महाराष्ट्र ४११०४६",
-    "best_time": "October to March (Wednesday to Monday, 9:30 AM - 5:00 PM)",
-    "best_time_mr": "ऑक्टोबर ते मार्च (बुधवार ते सोमवार, सकाळी ९:३० ते ५:००)",
+    "best_time": "Thursday to Tuesday, 9:30 AM - 5:00 PM (Closed Wednesdays)",
+    "best_time_mr": "गुरुवार ते मंगळवार, सकाळी ९:३० - संध्याकाळी ५:०० (बुधवार बंद)",
     "latitude": 18.4558,
     "longitude": 73.8564,
     "data_tier": "community",
@@ -4200,20 +4048,20 @@
     "place_prices": [
       {
         "is_free": false,
-        "amount": 40,
+        "amount": 60,
         "currency": "INR"
       }
     ],
-    "entry_fee": 40,
+    "entry_fee": 60,
     "fee_status": "paid",
     "fee_details": {
-      "adult": 40,
+      "adult": 60,
       "child": 20,
-      "foreigner": 100,
+      "foreigner": 150,
       "camera": 50,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "₹40 for Indians, ₹100 for Foreigners. Closed on Wednesdays.",
-      "notes_mr": "कात्रज प्राणीसंग्रहालय: प्रौढ (४ फूट ४ इंचापेक्षा जास्त) ₹६०, मुले (४ फूट ४ इंचापेक्षा कमी) ₹२०, परदेशी नागरिक ₹१५०, स्टिल कॅमेरा ₹५०, व्हिडिओ कॅमेरा ₹२००, बॅटरी कार: प्रौढ ₹५० / मुले ₹३०.",
+      "notes": "Official Katraj Zoo rates: ₹60 Adults, ₹20 Children, ₹150 Foreigners (Free for differently abled). Closed Wednesdays.",
+      "notes_mr": "अधिकृत दर: प्रौढ ₹६०, मुले ₹२०, परदेशी नागरिक ₹१५० (दिव्यांगांसाठी मोफत). बुधवार बंद.",
       "admission": 60,
       "vehicle_toll": "Standard public parking rates apply"
     },
@@ -4352,12 +4200,12 @@
     "image_url": "/images/places/gram-sanskruti-udyan.jpg",
     "description": "Maharashtra's first mock rural heritage theme park located in Pashan near Someshwar Temple. Spanning expansive landscaped grounds, it features over 700 life-sized statues that vividly recreate ancient Maharashtra's traditional village life, 12 Balutedar artisans, rural homes, cattle sheds, and traditional customs.",
     "description_mr": "पाषाण येथील सोमेश्वर मंदिराशेजारी वसलेले महाराष्ट्रातील पहिले ग्रामीण संस्कृती थीम पार्क. ७०० हून अधिक हुबेहूब मानवी आकाराच्या पुतळ्यांद्वारे पारंपरिक १२ बलुतेदार पद्धत, जुन्या काळातील खेडेगाव, ग्रामपंचायत, शेती आणि ग्रामीण जीवनशैलीचे जिवंत दर्शन येथे घडते.",
-    "address": "Someshwarwadi Road, Near Pashan Lake, Pashan, Pune, Maharashtra 411045",
-    "address_mr": "सोमेश्वरवाडी रस्ता, पाषाण तलावाजवळ, पुणे, महाराष्ट्र ४११०४५",
+    "address": "Someshwarwadi Road, Near Pashan Lake, Pashan, Pune, Maharashtra 411008",
+    "address_mr": "सोमेश्वरवाडी रस्ता, पाषाण तलावाजवळ, पुणे, महाराष्ट्र ४११००८",
     "best_time": "All Year (Morning 10:00 AM - Evening 7:00 PM)",
     "best_time_mr": "वर्षभर (सकाळी १० ते संध्याकाळी ७ कौटुंबिक सहलीसाठी)",
-    "latitude": 18.5414,
-    "longitude": 73.7914,
+    "latitude": 18.5459,
+    "longitude": 73.7982,
     "data_tier": "community",
     "status": "published",
     "popularity_score": 90,
@@ -4399,7 +4247,7 @@
     "opening_hours_mr": "सकाळी १०:०० ते सायंकाळी ८:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "opening_hours": "https://www.pmc.gov.in/en/garden-list/late-sanjay-mahadeo-nimhan-gram-sanskruti-garden",
@@ -5113,8 +4961,8 @@
     "description_mr": "दक्षिण पुण्यात सहकारनगरलगत पसरलेली हिरवीगार टेकडी आणि संरक्षित वनक्षेत्र. वाहनांना बंदी असलेला हा परिसर शांत मॉर्निंग वॉक, मोर-लांडोरांचे दर्शन, विविध पक्षी, तळजाई मातेचे मंदिर आणि शुद्ध ऑक्सिजनसाठी पुणेकरांचे अत्यंत लाडके निसर्गस्थान आहे.",
     "address": "Taljai Forest Reserve, Sahakar Nagar, Pune, Maharashtra 411009",
     "address_mr": "तळजाई वनक्षेत्र, सहकार नगर, पुणे, महाराष्ट्र ४११००९",
-    "best_time": "All Year (Morning 5:30-9:00 AM & Evening 4:30-7:00 PM)",
-    "best_time_mr": "वर्षभर (सकाळची व संध्याकाळची चालण्याची आल्हाददायक वेळ)",
+    "best_time": "All Year (Morning 6:00 AM - 9:30 AM & Evening 4:30 PM - 7:00 PM)",
+    "best_time_mr": "वर्षभर (सकाळी ६:००–९:३० व संध्याकाळी ४:३०–७:००)",
     "latitude": 18.4764,
     "longitude": 73.8431,
     "data_tier": "community",
@@ -5158,7 +5006,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते ११:००, संध्याकाळी ४:०० ते रात्री ९:०० (पुणे मनपा कै. एस. डी. शिंदे उद्यान, तळजाई टेकडी)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "opening_hours": "https://www.pmc.gov.in/en/b/all-garden-list (backed by https://webadmin.pmc.gov.in/api/basic-page/all-garden-list?lang=en — Sr. No. 128: Late S.D. Shinde Garden, S.No. 67 to 72, Taljai Hill, Pune; Timings: 6:00 AM to 11:00 AM, 4:00 PM to 9:00 PM; Weekly Off: No; Entry Fee: Free)",
@@ -5434,7 +5282,7 @@
     "description_mr": "पु. ल. देशपांडे यांच्या संकल्पनेतून १९६८ मध्ये जेएम रस्त्यावर मुठा नदीकाठी उभारण्यात आलेले महाराष्ट्राच्या नाट्य व संगीत संस्कृतीचे हृदयस्थान. संगीत रंगभूमीचे अनभिषिक्त सम्राट नारायण श्रीपाद राजहंस (बालगंधर्व) यांच्या स्मरणार्थ हे नाट्यगृह बांधण्यात आले. संगीत नाटके, प्रायोगिक नाटके आणि साहित्य संमेलनांचा समृद्ध वारसा येथे जपला जातो. आवारात कला दालन आणि छत्रपती संभाजी उद्यान लगत आहे.",
     "address": "Jangali Maharaj Road, Shivajinagar, Pune, Maharashtra 411005",
     "address_mr": "जंगली महाराज रस्ता, शिवाजीनगर, पुणे, महाराष्ट्र ४११००५",
-    "best_time": "Evening 4:00 PM - 9:30 PM (Cultural drama shows & art exhibitions)",
+    "best_time": "During scheduled theatre shows (5:00 PM - 8:00 PM / 9:30 PM)",
     "best_time_mr": "संध्याकाळी ४ ते रात्री ९:३० (नाट्यप्रयोग व सांस्कृतिक प्रदर्शन)",
     "latitude": 18.522594,
     "longitude": 73.848694,
@@ -5457,8 +5305,8 @@
       "foreigner": 0,
       "camera": 0,
       "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
+      "notes": "Premises and art gallery access are free; stage plays and concerts require separate tickets.",
+      "notes_mr": "परिसर व कलादालन प्रवेश मोफत; नाट्यप्रयोग व कार्यक्रमांसाठी स्वतंत्र तिकीट लागू.",
       "admission": 0,
       "vehicle_toll": "Standard public parking rates apply"
     },
@@ -5479,7 +5327,7 @@
     "opening_hours_mr": "सकाळी ९:०० ते ११:००, दुपारी १२:३० ते ३:३०, संध्याकाळी ५:०० ते रात्री ८:००, रात्री ९:३० ते १२:३० (प्रयोग सत्रे; बुकिंग कार्यालय: सकाळी १०:३० ते संध्याकाळी ५:३०)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "description": "https://webadmin.pmc.gov.in/api/theaters-detail-page/bal-gandharva-ranga-mandir?lang=en",
@@ -5754,7 +5602,7 @@
     "address": "Moledina Road, Camp, Pune, Maharashtra 411001",
     "address_mr": "मोलेदिना रस्ता, कॅम्प, पुणे, महाराष्ट्र ४११००१",
     "best_time": "9:00 AM - 5:00 PM (Prior permission / Photo ID required at gate)",
-    "best_time_mr": "सकाळी ९ ते संध्याकाळी ५ (प्रवेशद्वारावर ओळखपत्र तपासणी)",
+    "best_time_mr": "ऑक्टोबर ते मार्च (रविवार ते शुक्रवार, पूर्वपरवानगी व मूळ ओळखपत्रासह)",
     "latitude": 18.5173,
     "longitude": 73.8779,
     "data_tier": "community",
@@ -5794,19 +5642,21 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "opening_hours": "09:00 AM - 06:00 PM (Sun–Fri; prior permission & photo ID required)",
+    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:०० (रवि–शुक्र; पूर्वपरवानगी व ओळखपत्र आवश्यक)",
+    "weekly_closure": "Closed Saturdays (Shabbat) & Jewish Holidays",
+    "weekly_closure_mr": "शनिवार (शब्बाथ) आणि ज्यू सणांच्या दिवशी बंद",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "description": "https://kenesetheliyahoo.com/ohel-david-synagogue-150-years/",
       "trust_site": "https://kenesetheliyahoo.com/"
     },
     "district": "Pune",
-    "operationalStatus": "Open",
-    "closedDays": [],
+    "operationalStatus": "Prior Permission Required",
+    "closedDays": [
+      "Saturday"
+    ],
     "bookingMode": "Free Entry",
     "lastVerified": "2026-12"
   },
@@ -5828,8 +5678,8 @@
     "description_mr": "१८२५ मध्ये बिशप रेजिनाल्ड हेबर यांनी प्रतिष्ठापना केलेले दख्खनच्या पठारावरील सर्वात जुने ख्रिस्ती प्रार्थनास्थळ! \"मदर चर्च ऑफ द डेक्कन\" म्हणून ओळखल्या जाणाऱ्या या देखण्या गॉथिक चर्चमध्ये १९व्या शतकातील पाईप ऑर्गन आणि अँग्लो-मराठा युद्धातील सैनिकांची दुर्मीळ ऐतिहासिक स्मारके व रंगीत काचेची शिल्पे आहेत.",
     "address": "Solapur Road, Camp, Pune, Maharashtra 411001",
     "address_mr": "सोलापूर रस्ता, कॅम्प, पुणे, महाराष्ट्र ४११००१",
-    "best_time": "8:00 AM - 6:00 PM daily",
-    "best_time_mr": "दररोज सकाळी ८ ते संध्याकाळी ६",
+    "best_time": "All year round (Daily 9:00 AM - 6:00 PM & Sunday Morning Services)",
+    "best_time_mr": "वर्षभर (दररोज सकाळी ९:०० ते संध्याकाळी ६:०० व रविवार प्रार्थना)",
     "latitude": 18.5082,
     "longitude": 73.8824,
     "data_tier": "community",
@@ -5873,7 +5723,7 @@
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "incredibleindia": "https://www.incredibleindia.gov.in/en/maharashtra/pune/st-marys-church"
@@ -5984,8 +5834,8 @@
     "address_mr": "सोमेश्वरवाडी, पाषाण, पुणे, महाराष्ट्र ४११००८",
     "best_time": "Year round (Mornings 6:00 AM - 11:30 AM & Shravan month)",
     "best_time_mr": "वर्षभर (सकाळची वेळ व श्रावण मास)",
-    "latitude": 18.5583,
-    "longitude": 73.7932,
+    "latitude": 18.5466,
+    "longitude": 73.7984,
     "data_tier": "community",
     "status": "published",
     "popularity_score": 92,
@@ -6033,7 +5883,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "name": "https://adc-ecos.enlightcloud.com/1133pmcwebsitev2/s3fs-public/2025-04/The%20heritage%20list%20submitted%20to%20the%20government%20for%20approval%20on%202.4.25..pdf",
@@ -6648,8 +6498,8 @@
     "description_mr": "जुन्नरजवळील तुळजाबाई टेकडीत इ.स.पूर्व पहिल्या शतकात कोरलेला ११ बौद्ध लेण्यांचा समूह. मध्यभागी स्तूपासह १२ अष्टकोनी खांब असलेला गोलाकार चैत्यगृह हे येथील वास्तुकलेचे अद्वितीय वैशिष्ट्य आहे.",
     "address": "Tuljapur Road, Junnar Taluka, Pune District, Maharashtra 410502",
     "address_mr": "तुळजापूर रस्ता, जुन्नर तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०२",
-    "best_time": "All Year (Morning 7:00 AM - 11:00 AM ideal)",
-    "best_time_mr": "वर्षभर (सकाळची वेळ उत्तम)",
+    "best_time": "October to February (Morning 9:00 AM - 11:30 AM)",
+    "best_time_mr": "ऑक्टोबर ते फेब्रुवारी (सकाळी ९:०० ते ११:३०)",
     "latitude": 19.2064,
     "longitude": 73.8406,
     "data_tier": "community",
@@ -6692,7 +6542,7 @@
     "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "asi_portal": "https://asi.nic.in/",
@@ -6877,7 +6727,7 @@
     "description": "Sacred confluence (Sangam) of Pune's Mula and Mutha rivers near Shivajinagar. Features stone-paved Peshwa ghats and the 18th-century Sangameshwar and Trimbakeshwar Shiva temples built in classic Hemadpanthi basalt stone style.",
     "description_mr": "मुळा व मुठा नद्यांचा पवित्र संगम (शिवाजीनगर जवळ). पेशवेकालीन दगडी घाट आणि १८ व्या शतकातील संगमेश्वर व त्र्यंबकेश्वर यांची हेमाडपंथी धाटणीची ऐतिहासिक शिवमंदिरे येथे स्थित आहेत.",
     "address": "Near Sangam Bridge, approaching from RTO end, RB Motilal Road, Pune - 411001",
-    "address_mr": "संगम पुलाजवळ, नरवीर तानाजी वाडी, शिवाजीनगर, पुणे, महाराष्ट्र ४११००५",
+    "address_mr": "संगम घाट, आर. बी. मोतीलाल रोड (आरटीओ जवळ), पुणे ४११००१",
     "best_time": "6:00 AM - 10:00 AM & 5:00 PM - 8:00 PM",
     "best_time_mr": "सकाळी ६:०० ते १०:०० आणि संध्याकाळी ५:०० ते ८:००",
     "latitude": 18.5303,
@@ -6918,11 +6768,11 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:००",
+    "opening_hours": "06:00 AM - 09:00 PM (Daily)",
+    "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:०० (दररोज)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "address": "https://www.pmc.gov.in/en/b/grade-lists (API: https://webadmin.pmc.gov.in/api/basic-page/grade-lists?lang=en)"
@@ -6997,11 +6847,11 @@
         }
       ]
     },
-    "opening_hours": "06:00 AM - 09:00 PM",
-    "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
+    "opening_hours": "05:00 AM - 09:30 PM (Daily)",
+    "opening_hours_mr": "सकाळी ५:०० ते रात्री ९:३० (दररोज)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "address": "https://shreevighnaharganpatiozar.com/contact/ & https://donation.shreevighnaharganpatiozar.com/",
@@ -7031,7 +6881,7 @@
       }
     ],
     "image_url": "/images/places/siddhatek-siddhivinayak-ganpati.jpg",
-    "description": "Second temple in the Ashtavinayak sequence, perched atop a hillock on the northern bank of the Bhima River in Pune District border. Renowned for its unique right-facing trunk (Siddhi Vinayaka) and black stone sanctum renovated by Queen Ahilyabai Holkar.",
+    "description": "Second temple in the Ashtavinayak sequence, perched atop a hillock on the northern bank of the Bhima River in Ahilyanagar (Ahmednagar) District across the Bhima River from the Pune District border. Renowned for its unique right-facing trunk (Siddhi Vinayaka) and black stone sanctum renovated by Queen Ahilyabai Holkar.",
     "description_mr": "भीमा नदीच्या काठी वसलेले अष्टविनायकातील दुसरे पवित्र स्थान (सिद्धटेक). उजव्या सोंडेचा सिद्धिविनायक आणि पुण्यश्लोक अहिल्याबाई होळकर यांनी बांधलेले काळ्या पाषाणातील सभामंडप हे याचे ऐतिहासिक महत्त्व आहे.",
     "address": "Siddhatek (Deulwadi), P.O. Jalalpur, Karjat Taluka, Ahmednagar (Ahilyanagar) District, Maharashtra 414403 (Ahilyanagar (Ahmednagar) District — Outside Pune District)",
     "address_mr": "सिद्धटेक (देऊळवाडी), पो. जलालपूर, कर्जत तालुका, अहिल्यानगर (अहमदनगर) जिल्हा, महाराष्ट्र ४१४४०३",
@@ -7085,7 +6935,7 @@
     "opening_hours_mr": "सकाळी ५:०० ते रात्री ९:३०",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "opening_hours": "https://siddhatek.chinchwaddeosthan.org/siddhatek/?lang=en",
@@ -7121,8 +6971,8 @@
     "address_mr": "नसरापूर, भोर तालुका, पुणे-बंगलोर महामार्ग, पुणे जिल्हा, महाराष्ट्र ४१२२१३",
     "best_time": "July to February (Monsoon greenery and winter season)",
     "best_time_mr": "जुलै ते फेब्रुवारी (पावसाळी हिरवळ व हिवाळा)",
-    "latitude": 18.2867,
-    "longitude": 73.9219,
+    "latitude": 18.2557,
+    "longitude": 73.8742,
     "data_tier": "community",
     "status": "published",
     "popularity_score": 90,
@@ -7169,7 +7019,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "forest_management": "https://mahaforest.gov.in/writereaddata/managementpdf/1792044887_MANAGEMENT_FILE.pdf",
@@ -7409,82 +7259,6 @@
     "lastVerified": "2026-12"
   },
   {
-    "id": "pune-rail-museum",
-    "slug": "pune-rail-museum",
-    "name": "Pune Railway Heritage Museum & Art Gallery",
-    "name_mr": "पुणे रेल्वे वारसा संग्रहालय व आर्ट गॅलरी (पुणे स्टेशन)",
-    "category_slug": "museums",
-    "category": "museums",
-    "place_categories": [
-      {
-        "slug": "museums",
-        "name": "Museums & Reformers"
-      }
-    ],
-    "image_url": "/images/places/pune-rail-museum.jpg",
-    "description": "Central Railway heritage exhibition facility at Pune Junction railway premises on Tadiwala Road. Features working track models, 19th-century steam and electric locomotive equipment, brass signaling clocks, and the historical evolution of the Deccan Queen.",
-    "description_mr": "पुणे रेल्वे स्टेशन (ताडीवाला रस्ता) परिसरातील मध्य रेल्वेचे ऐतिहासिक संग्रहालय. वाफेच्या इंजिनांचे सुटे भाग, ऐतिहासिक सिग्नलिंग यंत्रणा, जुने नकाशे आणि डेक्कन क्वीनच्या शतकी प्रवासाचे दुर्मिळ फोटो येथे प्रदर्शित आहेत.",
-    "address": "Near Pune Railway Station, Tadiwala Road, Sangamvadi, Pune, Maharashtra 411001",
-    "address_mr": "पुणे रेल्वे स्थानकाजवळ, ताडीवाला रस्ता, संगमवाडी, पुणे, महाराष्ट्र ४११००१",
-    "best_time": "10:00 AM - 6:00 PM (Closed Mondays)",
-    "best_time_mr": "सकाळी १०:०० ते संध्याकाळी ६:०० (सोमवारी बंद)",
-    "latitude": 18.5294,
-    "longitude": 73.8761,
-    "data_tier": "community",
-    "status": "published",
-    "popularity_score": 87,
-    "recommended_duration_minutes": 60,
-    "place_prices": [
-      {
-        "is_free": false,
-        "amount": 50,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 50,
-    "fee_status": "paid",
-    "fee_details": {
-      "admission": 50,
-      "adult": 50,
-      "child": 50,
-      "foreigner": null,
-      "parking": "Public vehicle parking available near entrance or foothill.",
-      "notes": "Standard admission fee ₹50.",
-      "notes_mr": "अधिकृत तिकीट दर ₹50.",
-      "vehicle_toll": "Standard public parking rates apply"
-    },
-    "verification": {
-      "status": "unverified",
-      "confidence": "high",
-      "lastChecked": "2026-11-15",
-      "sources": [
-        {
-          "name": "Pune Railway Heritage Museum & Art Gallery Directorate & Curatorial Trust",
-          "url": "https://pune.gov.in",
-          "type": "registered_trust",
-          "checkedAt": "2026-11-15T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "10:00 AM - 06:00 PM (Tue–Sun)",
-    "opening_hours_mr": "सकाळी १०:०० ते संध्याकाळी ६:०० (मंगळवार–रविवार)",
-    "weekly_closure": "Closed Mondays",
-    "weekly_closure_mr": "सोमवार बंद",
-    "last_checked": "2026-12-22",
-    "needs_verification": true,
-    "field_sources": {
-      "official_railway_check": "No page found on cr.indianrailways.gov.in or indianrailways.gov.in for Pune Railway Heritage Museum & Art Gallery (2026-12-17).",
-      "news_context": "https://www.punekarnews.in/pune-railway-station-celebrates-170-years-of-heritage-with-photo-gallery-inauguration/"
-    },
-    "district": "Pune",
-    "operationalStatus": "Open",
-    "closedDays": [
-      "Monday"
-    ],
-    "bookingMode": "Counter & Online",
-    "lastVerified": "2026-12"
-  },
-  {
     "id": "kune-falls-viewpoint",
     "slug": "kune-falls-viewpoint",
     "name": "Kune Waterfalls Viewpoint (Lonavala-Khandala)",
@@ -7669,8 +7443,8 @@
     "fee_status": "not_applicable",
     "fee_details": {
       "admission": 0,
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
+      "notes": "No entry ticket; menu / à la carte pricing applies.",
+      "notes_mr": "प्रवेश शुल्क नाही; मेनूनुसार खाद्यपदार्थांचे दर लागू.",
       "adult": 0,
       "child": 0,
       "foreigner": 0,
@@ -7744,8 +7518,8 @@
     "fee_status": "not_applicable",
     "fee_details": {
       "admission": 0,
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
+      "notes": "No entry ticket; menu / à la carte pricing applies.",
+      "notes_mr": "प्रवेश शुल्क नाही; मेनूनुसार खाद्यपदार्थांचे दर लागू.",
       "adult": 0,
       "child": 0,
       "foreigner": 0,
@@ -7801,8 +7575,8 @@
     "description_mr": "१९५५ मध्ये स्थापन झालेली कॅम्प परिसरातील सुप्रसिद्ध पारशी-इराणी बेकरी. जगप्रसिद्ध बटर श्रुजबेरी बिस्किटे, मावा केक, ब्राझिल नट कुकीज आणि खारी बिस्किटांसाठी देश-विदेशातील पर्यटकांचे आकर्षण केंद्र.",
     "address": "6, East Street, Hulshur, Camp, Pune, Maharashtra 411001",
     "address_mr": "६, ईस्ट स्ट्रीट, लष्कर (कॅम्प), पुणे, महाराष्ट्र ४११००१",
-    "best_time": "Monday to Saturday (7:30 AM to 1 PM, 3:30 PM to 8 PM; Closed Sundays)",
-    "best_time_mr": "सोमवार ते शनिवार (सकाळी ७:३० ते दुपारी १, दुपारी ३:३० ते रात्री ८; रविवारी बंद)",
+    "best_time": "Morning 7:30 AM - 1:00 PM & Evening 3:30 PM - 7:00 PM (Closed Sundays)",
+    "best_time_mr": "सकाळी ७:३० ते १:०० व संध्याकाळी ३:३० ते ७:०० (रविवार बंद)",
     "latitude": 18.5168,
     "longitude": 73.8791,
     "data_tier": "community",
@@ -7821,8 +7595,8 @@
     "fee_status": "not_applicable",
     "fee_details": {
       "admission": 0,
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
+      "notes": "No entry ticket; menu / à la carte pricing applies.",
+      "notes_mr": "प्रवेश शुल्क नाही; मेनूनुसार खाद्यपदार्थांचे दर लागू.",
       "adult": 0,
       "child": 0,
       "foreigner": 0,
@@ -7846,7 +7620,7 @@
     "opening_hours_mr": "सकाळी ७:३० ते दुपारी १:००, दुपारी ३:३० ते संध्याकाळी ७:००",
     "weekly_closure": "Sunday",
     "weekly_closure_mr": "रविवारी बंद",
-    "last_checked": "2026-12-17",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "opening_hours": "https://www.kayanibakerypune.com/contact",
@@ -7902,8 +7676,8 @@
     "fee_status": "not_applicable",
     "fee_details": {
       "admission": 0,
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
+      "notes": "No entry ticket; menu / à la carte pricing applies.",
+      "notes_mr": "प्रवेश शुल्क नाही; मेनूनुसार खाद्यपदार्थांचे दर लागू.",
       "adult": 0,
       "child": 0,
       "foreigner": 0,
@@ -7976,8 +7750,8 @@
     "fee_status": "not_applicable",
     "fee_details": {
       "admission": 0,
-      "notes": "Verified Free entry for all visitors.",
-      "notes_mr": "सर्व पर्यटकांसाठी विनामूल्य प्रवेश.",
+      "notes": "No entry ticket; menu / à la carte pricing applies.",
+      "notes_mr": "प्रवेश शुल्क नाही; मेनूनुसार खाद्यपदार्थांचे दर लागू.",
       "adult": 0,
       "child": 0,
       "foreigner": 0,
@@ -8880,8 +8654,8 @@
     "address_mr": "भोर-भाटघर रस्ता, भोर तालुका, पुणे जिल्हा, महाराष्ट्र ४१२२०६",
     "best_time": "July to December (Monsoon & post-monsoon greenery)",
     "best_time_mr": "जुलै ते डिसेंबर (पावसाळा आणि हिवाळ्यातील हिरवळ)",
-    "latitude": 18.1775,
-    "longitude": 73.8425,
+    "latitude": 18.1864,
+    "longitude": 73.895,
     "data_tier": "verified",
     "status": "published",
     "popularity_score": 84,
@@ -8920,87 +8694,12 @@
     "opening_hours_mr": "२४ तास खुले (दिवसा भेट देणे योग्य)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": false,
     "field_sources": {
       "entry_fee": {
         "status": "confirmed",
         "source_url": "https://hireacamp.com",
-        "source_date": "2026-12-22"
-      }
-    },
-    "district": "Pune",
-    "operationalStatus": "Open",
-    "closedDays": [],
-    "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
-  },
-  {
-    "id": "bhakti-shakti-garden-nigdi",
-    "slug": "bhakti-shakti-garden-nigdi",
-    "name": "Bhakti-Shakti Memorial & Garden",
-    "name_mr": "भक्ती-शक्ती स्मारक आणि उद्यान, निगडी",
-    "category_slug": "parks",
-    "category": "parks",
-    "place_categories": [
-      {
-        "slug": "parks",
-        "name": "Parks & Botanical Gardens"
-      }
-    ],
-    "image_url": "/images/places/bhakti-shakti-garden-nigdi.jpg",
-    "description": "Standing at the northern gateway of Pimpri-Chinchwad in Nigdi Pradhikaran, Bhakti-Shakti features a monumental sculpture depicting the historic meeting of Chhatrapati Shivaji Maharaj (Shakti) and Sant Tukaram Maharaj (Bhakti), surrounded by a landscaped municipal garden.",
-    "description_mr": "निगडी प्राधिकरण येथे पिंपरी-चिंचवडच्या प्रवेशद्वाराशी वसलेले भक्ती-शक्ती स्मारक छत्रपती शिवाजी महाराज (शक्ती) आणि संत तुकाराम महाराज (भक्ती) यांच्या ऐतिहासिक भेटीचे प्रतीक आहे. सभोवतालचे उद्यान स्थानिकांसाठी लोकप्रिय ठिकाण आहे.",
-    "address": "Sector 23, Nigdi Pradhikaran, Old Mumbai-Pune Highway, Pimpri-Chinchwad, Pune 411044",
-    "address_mr": "सेक्टर २३, निगडी प्राधिकरण, जुना मुंबई-पुणे महामार्ग, पिंपरी-चिंचवड, पुणे ४११०४४",
-    "best_time": "Early morning (06:00 AM - 08:30 AM) or evening (05:00 PM - 08:30 PM)",
-    "best_time_mr": "सकाळी ६:०० ते ८:३० किंवा संध्याकाळी ५:०० ते ८:३०",
-    "latitude": 18.6642,
-    "longitude": 73.7714,
-    "data_tier": "verified",
-    "status": "published",
-    "popularity_score": 80,
-    "recommended_duration_minutes": 45,
-    "place_prices": [
-      {
-        "is_free": true,
-        "amount": 0,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 0,
-    "fee_status": "free",
-    "fee_details": {
-      "admission": 0,
-      "adult": 0,
-      "child": 0,
-      "foreigner": 0,
-      "notes": "Free public entry.",
-      "notes_mr": "सार्वजनिक प्रवेश विनामूल्य."
-    },
-    "verification": {
-      "status": "verified",
-      "confidence": "high",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        {
-          "name": "Pimpri Chinchwad Municipal Corporation (PCMC)",
-          "url": "https://www.pcmcindia.gov.in",
-          "type": "municipal",
-          "checkedAt": "2026-12-22T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "05:00 AM - 09:00 PM",
-    "opening_hours_mr": "सकाळी ५:०० ते रात्री ९:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
-    "needs_verification": false,
-    "field_sources": {
-      "name": {
-        "status": "confirmed",
-        "source_url": "https://www.pcmcindia.gov.in",
         "source_date": "2026-12-22"
       }
     },
@@ -9953,156 +9652,6 @@
     "lastVerified": "2026-12"
   },
   {
-    "id": "kamala-nehru-park-pune",
-    "slug": "kamala-nehru-park-pune",
-    "name": "Kamala Nehru Park (Erandwane)",
-    "name_mr": "कमला नेहरू उद्यान (एरंडवणे)",
-    "category_slug": "parks",
-    "category": "parks",
-    "place_categories": [
-      {
-        "slug": "parks",
-        "name": "Parks & Botanical Gardens"
-      }
-    ],
-    "image_url": "/images/places/kamala-nehru-park-pune.jpg",
-    "description": "Located off Bhandarkar Road in Erandwane, Kamala Nehru Park is a beloved Pune Municipal Corporation (PMC) neighborhood park known for its shaded jogging paths, bonsai garden, children’s play zone, and a retired HAL HF-24 Marut fighter aircraft on display.",
-    "description_mr": "एरंडवणे येथील भांडारकर रोडजवळ असलेले कमला नेहरू उद्यान हे पुणे मनपाचे प्रसिद्ध उद्यान आहे. हिरवीगार झाडी, चालण्याचा ट्रॅक, बोन्साय बाग आणि येथे ठेवलेले मारुत लढाऊ विमान हे मुख्य आकर्षण आहे.",
-    "address": "Dr. Ketkar Road, near Bhandarkar Road, Erandwane, Pune, Maharashtra 411004",
-    "address_mr": "डॉ. केतकर रोड, भांडारकर रोडजवळ, एरंडवणे, पुणे, महाराष्ट्र ४११००४",
-    "best_time": "Morning (06:00 AM - 10:00 AM) or evening (04:30 PM - 08:00 PM)",
-    "best_time_mr": "सकाळी ६:०० ते १०:०० किंवा संध्याकाळी ४:३० ते ८:००",
-    "latitude": 18.5169,
-    "longitude": 73.8347,
-    "data_tier": "verified",
-    "status": "published",
-    "popularity_score": 83,
-    "recommended_duration_minutes": 45,
-    "place_prices": [
-      {
-        "is_free": true,
-        "amount": 0,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 0,
-    "fee_status": "free",
-    "fee_details": {
-      "admission": 0,
-      "adult": 0,
-      "child": 0,
-      "foreigner": 0,
-      "notes": "Free public PMC park entry.",
-      "notes_mr": "सार्वजनिक प्रवेश विनामूल्य."
-    },
-    "verification": {
-      "status": "verified",
-      "confidence": "high",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        {
-          "name": "Pune Municipal Corporation (PMC Gardens)",
-          "url": "https://www.pmc.gov.in",
-          "type": "municipal",
-          "checkedAt": "2026-12-22T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "06:00 AM - 11:00 AM & 04:00 PM - 08:00 PM",
-    "opening_hours_mr": "सकाळी ६:०० ते ११:०० आणि संध्याकाळी ४:०० ते रात्री ८:००",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
-    "needs_verification": false,
-    "field_sources": {
-      "opening_hours": {
-        "status": "confirmed",
-        "source_url": "https://www.pmc.gov.in",
-        "source_date": "2026-12-22"
-      }
-    },
-    "district": "Pune",
-    "operationalStatus": "Open",
-    "closedDays": [],
-    "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
-  },
-  {
-    "id": "baner-pashan-biodiversity-park",
-    "slug": "baner-pashan-biodiversity-park",
-    "name": "Baner-Pashan Biodiversity Park (Baner Tekdi)",
-    "name_mr": "बाणेर-पाषाण जैवविविधता उद्यान (बाणेर टेकडी)",
-    "category_slug": "parks",
-    "category": "parks",
-    "place_categories": [
-      {
-        "slug": "parks",
-        "name": "Parks & Botanical Gardens"
-      }
-    ],
-    "image_url": "/images/places/baner-pashan-biodiversity-park.jpg",
-    "description": "Separating Baner and Pashan in western Pune, Baner-Pashan Biodiversity Park is a green urban hillock (tekdi) featuring easy ridge walking trails, native plantation zones, birdwatching spots, and a hilltop temple overlooking the city.",
-    "description_mr": "बाणेर आणि पाषाण दरम्यान पसरलेली बाणेर टेकडी हे पश्चिम पुण्यातील प्रमुख जैवविविधता उद्यान आहे. सकाळची वॉक, पक्षीनिरीक्षण आणि टेकडीवरील मंदिर हे येथील खास आकर्षण आहे.",
-    "address": "Pashan Hill Trail, Baner-Pashan Link, Pune, Maharashtra 411021",
-    "address_mr": "पाषाण हिल ट्रेल, बाणेर-पाषाण परिसर, पुणे, महाराष्ट्र ४११०२१",
-    "best_time": "Early morning (05:45 AM - 08:30 AM) or sunset",
-    "best_time_mr": "सकाळी ५:४५ ते ८:३० किंवा सूर्यास्ताची वेळ",
-    "latitude": 18.5478,
-    "longitude": 73.7833,
-    "data_tier": "verified",
-    "status": "published",
-    "popularity_score": 84,
-    "recommended_duration_minutes": 60,
-    "place_prices": [
-      {
-        "is_free": true,
-        "amount": 0,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 0,
-    "fee_status": "free",
-    "fee_details": {
-      "admission": 0,
-      "adult": 0,
-      "child": 0,
-      "foreigner": 0,
-      "notes": "Free entry.",
-      "notes_mr": "प्रवेश विनामूल्य."
-    },
-    "verification": {
-      "status": "verified",
-      "confidence": "high",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        {
-          "name": "Wikipedia — Baner Hill",
-          "url": "https://en.wikipedia.org/wiki/Baner_Hill",
-          "type": "reference",
-          "checkedAt": "2026-12-22T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "05:30 AM - 06:30 PM",
-    "opening_hours_mr": "सकाळी ५:३० ते संध्याकाळी ६:३०",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
-    "needs_verification": false,
-    "field_sources": {
-      "name": {
-        "status": "confirmed",
-        "source_url": "https://en.wikipedia.org/wiki/Baner_Hill",
-        "source_date": "2026-12-22"
-      }
-    },
-    "district": "Pune",
-    "operationalStatus": "Open",
-    "closedDays": [],
-    "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
-  },
-  {
     "id": "vaishali-restaurant-fc-road",
     "slug": "vaishali-restaurant-fc-road",
     "name": "Vaishali Restaurant (FC Road)",
@@ -10290,12 +9839,12 @@
     "entry_fee": 200,
     "fee_status": "paid",
     "fee_details": {
-      "admission": 250,
+      "admission": 200,
       "adult": 200,
       "child": 100,
       "foreigner": 250,
       "notes": "₹200 (Ages 3+), ₹100 (Students w/ ID). Online booking mandatory (no venue tickets).",
-      "notes_mr": "येथे प्रत्यक्ष तिकीट खिडकीवर तिकीट विकले जात नाही — shivsrushti.com वरून ऑनलाइन आगाऊ बुकिंग अनिवार्य आहे."
+      "notes_mr": "प्रौढ व ३+ वर्षे मुले ₹२००, विद्यार्थी (ओळखपत्रासह) ₹१००. ऑनलाइन बुकिंग अनिवार्य (काउंटरवर तिकीट नाही)."
     },
     "verification": {
       "status": "verified",
@@ -10601,7 +10150,7 @@
       "child": 0,
       "foreigner": 0,
       "notes": "Village roads are free to visit. Individual private agri-tourism centers charge optional day-picnic meal/activity packages (~₹650-₹800 adults, ₹300-₹600 children) — confirm directly with your chosen farm center.",
-      "notes_mr": "गावात प्रवेश विनामूल्य आहे. खाजगी कृषी पर्यटन केंद्रांचे जेवण व उपक्रमांचे पॅकेजेस (अंदाजे ₹६५०-₹८००) वेगवेगळे असतात."
+      "notes_mr": "गावातील प्रवेश मोफत; कृषी पर्यटन पॅकेजसाठी मुले ₹३००–₹६०० व प्रौढ ₹५००–₹८०० शुल्क लागू."
     },
     "verification": {
       "status": "unverified",
@@ -10616,11 +10165,11 @@
         }
       ]
     },
-    "opening_hours": "09:00 AM - 06:00 PM (Agri-tourism day packages; village open all day)",
-    "opening_hours_mr": "सकाळी ९:०० ते संध्याकाळी ६:०० (कृषी पर्यटन पॅकेज वेळा)",
+    "opening_hours": "Village open 24 hours (Peacock sighting 6:30–9:00 AM; Agri-tourism centers 9:00 AM - 6:00 PM)",
+    "opening_hours_mr": "गाव २४ तास खुले (मोर दर्शन सकाळी ६:३०–९:००; कृषी पर्यटन केंद्रे सकाळी ९:०० ते संध्याकाळी ६:००)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "entry_fee": {
@@ -10651,8 +10200,8 @@
     "image_url": "/images/places/hadshi-temple-mulshi.jpg",
     "description": "Set amidst green hills in Mulshi taluka (~42 km west of Pune), Hadshi Temple (Pandurang Kshetra) combines a tranquil Vitthal-Rukmini and Ganesha sanctuary with terraced gardens and the Om-shaped Sant Darshan Museum.",
     "description_mr": "मुळशी तालुक्यातील हिरव्यागार डोंगरांमध्ये वसलेले हडशी मंदिर (पांडुरंग क्षेत्र) शांत विठ्ठल-रखुमाई मंदिर, निसर्गरम्य उद्यान आणि ॐ आकाराच्या संत दर्शन संग्रहालयासाठी प्रसिद्ध आहे.",
-    "address": "Hadshi, Post Vadgaon Maval, Mulshi Taluka, Pune District, Maharashtra 411014",
-    "address_mr": "हडशी, पोस्ट वडगाव मावळ, मुळशी तालुका, पुणे जिल्हा, महाराष्ट्र ४११०१४",
+    "address": "Shri Satya Sai Pandurang Kshetra, Hadshi, Mulshi Taluka, Pune District, Maharashtra 412108",
+    "address_mr": "श्री सत्य साई पांडुरंग क्षेत्र, हडशी, तालुका मुळशी, जिल्हा पुणे, महाराष्ट्र ४१२१०८",
     "best_time": "July to February (09:00 AM - 06:00 PM)",
     "best_time_mr": "जुलै ते फेब्रुवारी (सकाळी ९:०० ते संध्याकाळी ६:००)",
     "latitude": 18.5837,
@@ -10677,7 +10226,7 @@
       "foreigner": 0,
       "parking": "Nominal parking ~₹10-₹20",
       "notes": "Main temple entry is free. Optional Sant Darshan Museum charges ~₹150-₹200 (adults) and ~₹100 (children) — confirm museum ticket rate at counter.",
-      "notes_mr": "मुख्य मंदिरात प्रवेश विनामूल्य आहे. संत दर्शन संग्रहालयासाठी अंदाजे ₹१५०-₹२०० तिकीट आकारले जाते."
+      "notes_mr": "मंदिर दर्शन विनामूल्य; संग्रहालयासाठी नाममात्र प्रवेश शुल्क (अंदाजे ₹१०० मुले / ₹२०० प्रौढ)."
     },
     "verification": {
       "status": "unverified",
@@ -10696,7 +10245,7 @@
     "opening_hours_mr": "सकाळी ७:०० ते रात्री ८:००",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "entry_fee": {
@@ -11149,7 +10698,7 @@
     "opening_hours_mr": "सकाळी १०:०० ते रात्री ९:३० (काही दुकाने सोमवारी बंद)",
     "weekly_closure": "Open daily (select shops closed Mondays)",
     "weekly_closure_mr": "दररोज सुरू (काही दुकाने सोमवारी बंद)",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": false,
     "field_sources": {
       "name": {
@@ -11160,9 +10709,7 @@
     },
     "district": "Pune",
     "operationalStatus": "Open",
-    "closedDays": [
-      "Monday"
-    ],
+    "closedDays": [],
     "bookingMode": "Free Entry",
     "lastVerified": "2026-12"
   },
@@ -11382,7 +10929,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते ११:३० (प्रवेश वेळ; सायंकाळी ४:३० पूर्वी बाहेर पडणे आवश्यक)",
     "weekly_closure": "Open all 7 days (Subject to Forest Dept weather advisories)",
     "weekly_closure_mr": "दररोज सुरू (वन विभागाच्या हवामान सूचनेनुसार)",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": false,
     "field_sources": {
       "opening_hours": {
@@ -11395,82 +10942,7 @@
     "district": "Pune",
     "operationalStatus": "Seasonal / Monsoon Advisory",
     "closedDays": [],
-    "bookingMode": "Counter & Online",
-    "lastVerified": "2026-12"
-  },
-  {
-    "id": "bird-valley-udyan-chinchwad",
-    "slug": "bird-valley-udyan-chinchwad",
-    "name": "Bird Valley Udyan (Chinchwad)",
-    "name_mr": "बर्ड व्हॅली उद्यान (चिंचवड)",
-    "category_slug": "parks",
-    "category": "parks",
-    "place_categories": [
-      {
-        "slug": "parks",
-        "name": "Parks & Botanical Gardens"
-      }
-    ],
-    "image_url": "/images/places/bird-valley-udyan-chinchwad.jpg",
-    "description": "Located near Vidya Nagar in Chinchwad MIDC, Bird Valley Udyan is a popular Pimpri-Chinchwad municipal lakefront park featuring shaded walking tracks, paddle boating, kids play zones, and evening laser fountains.",
-    "description_mr": "चिंचवड एमआयडीसीतील विद्यानगरजवळ असलेले बर्ड व्हॅली उद्यान हे तलावाकाठचे सुंदर उद्यान असून येथे चालण्याचा ट्रॅक, बोटिंग आणि मुलांसाठी खेळाचे क्षेत्र आहे.",
-    "address": "Near Maruti Mandir, Vidya Nagar, MIDC, Chinchwad, PCMC, Pune 411019",
-    "address_mr": "मारुती मंदिराजवळ, विद्यानगर, एमआयडीसी, चिंचवड, पुणे ४११०१९",
-    "best_time": "Evening (04:30 PM - 07:00 PM)",
-    "best_time_mr": "संध्याकाळी ४:३० ते ७:००",
-    "latitude": 18.6572,
-    "longitude": 73.8017,
-    "data_tier": "verified",
-    "status": "published",
-    "popularity_score": 81,
-    "recommended_duration_minutes": 60,
-    "place_prices": [
-      {
-        "is_free": false,
-        "amount": 10,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 10,
-    "fee_status": "paid",
-    "fee_details": {
-      "admission": 10,
-      "adult": 10,
-      "child": 10,
-      "foreigner": 10,
-      "notes": "Park entry ₹10/person; optional boating (~₹50-₹100) and evening laser show (~₹20) charged separately.",
-      "notes_mr": "उद्यान प्रवेश ₹१०; बोटिंग (₹५०-₹१००) आणि लेझर शो (₹२०) वेगळे शुल्क."
-    },
-    "verification": {
-      "status": "verified",
-      "confidence": "high",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        {
-          "name": "PCMC Park Visitor Guides",
-          "url": "https://www.trekbook.in",
-          "type": "secondary_verified",
-          "checkedAt": "2026-12-22T00:00:00Z"
-        }
-      ]
-    },
-    "opening_hours": "12:00 PM - 07:00 PM (Morning walker hours 06:00 AM - 09:00 AM)",
-    "opening_hours_mr": "दुपारी १२:०० ते संध्याकाळी ७:०० (सकाळी ६:०० ते ९:०० मॉर्निंग वॉक)",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "last_checked": "2026-12-22",
-    "needs_verification": false,
-    "field_sources": {
-      "entry_fee": {
-        "status": "confirmed",
-        "source_url": "https://www.trekbook.in",
-        "source_date": "2026-12-22"
-      }
-    },
-    "district": "Pune",
-    "operationalStatus": "Open",
-    "closedDays": [],
-    "bookingMode": "Counter & Online",
+    "bookingMode": "Online Mandatory",
     "lastVerified": "2026-12"
   },
   {
@@ -11836,7 +11308,7 @@
     "opening_hours_mr": "सकाळी १०:०० ते रात्री ९:३०",
     "weekly_closure": "Most shops closed on Mondays",
     "weekly_closure_mr": "बहुतांश दुकाने दर सोमवारी बंद",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": false,
     "field_sources": {
       "weekly_closure": {
@@ -11847,9 +11319,7 @@
     },
     "district": "Pune",
     "operationalStatus": "Open",
-    "closedDays": [
-      "Monday"
-    ],
+    "closedDays": [],
     "bookingMode": "Free Entry",
     "lastVerified": "2026-12"
   },
@@ -12228,10 +11698,10 @@
       ]
     },
     "opening_hours": "Weekday Masses: 6:00, 6:30, 7:00 AM & 7:00 PM; Sun Masses: 6:30, 7:30, 8:30, 9:30 AM & 5:30 PM; Office: Mon–Sat 10:00 AM – 12:00 PM & 5:00 PM – 6:00 PM",
-    "opening_hours_mr": "आठवड्याचे दिवस प्रार्थना: सकाळी ६:००, ६:३०, ७:०० व संध्याकाळी ७:००; रविवार: सकाळी ६:३०, ७:३०, ८:३०, ९:३० व संध्याकाळी ५:३०",
+    "opening_hours_mr": "आठवड्याचे दिवस प्रार्थना: सकाळी ६:००, ६:३०, ७:०० व संध्याकाळी ७:००; रविवार: सकाळी ६:३०, ७:३०, ८:३०, ९:३० व संध्याकाळी ५:३०; पॅरिश कार्यालय: सोम–शनि सकाळी १०:००–१२:०० व सायं. ५:००–६:००",
     "weekly_closure": "Open daily (Parish office closed Sundays)",
     "weekly_closure_mr": "दररोज खुले (रविवारी कार्यालय बंद)",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "opening_hours": "https://poonadiocese.org",
@@ -12240,9 +11710,7 @@
     },
     "district": "Pune",
     "operationalStatus": "Open",
-    "closedDays": [
-      "Sunday"
-    ],
+    "closedDays": [],
     "bookingMode": "Free Entry",
     "lastVerified": "2026-12"
   },
@@ -13414,8 +12882,8 @@
     "address_mr": "नारायणगड किल्ला, गडाचीवाडी / खोडद, नारायणगाव, जुन्नर तालुका, पुणे जिल्हा, महाराष्ट्र ४१०५०४",
     "best_time": "June to February (monsoon greenery and pleasant winter mornings)",
     "best_time_mr": "जून ते फेब्रुवारी (पावसाळी हिरवळ आणि हिवाळ्यातील आल्हाददायक सकाळ)",
-    "latitude": 19.2828,
-    "longitude": 74.0323,
+    "latitude": 19.1151,
+    "longitude": 74.0337,
     "data_tier": "verified",
     "status": "published",
     "popularity_score": 78,
@@ -14129,7 +13597,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ५:०० (धुक्यामुळे व निसरड्या वाटांमुळे सूर्यास्तानंतर टाळावे)",
     "weekly_closure": "Open daily",
     "weekly_closure_mr": "दररोज खुले",
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "needs_verification": true,
     "field_sources": {
       "entry_fee": {
@@ -14141,7 +13609,7 @@
     "district": "Pune",
     "operationalStatus": "Seasonal / Monsoon Advisory",
     "closedDays": [],
-    "bookingMode": "Counter & Online",
+    "bookingMode": "Counter Only",
     "lastVerified": "2026-12"
   },
   {
@@ -15688,7 +15156,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "needs_verification": false,
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "verification": {
       "status": "verified",
       "confidence": "high",
@@ -15710,77 +15178,7 @@
     "district": "Pune",
     "operationalStatus": "Open",
     "closedDays": [],
-    "bookingMode": "Counter & Online",
-    "lastVerified": "2026-12"
-  },
-  {
-    "id": "chittaranjan-vatika",
-    "slug": "chittaranjan-vatika",
-    "name": "Chittaranjan Vatika (Model Colony)",
-    "name_mr": "चित्तरंजन वाटिका, मॉडेल कॉलनी",
-    "category_slug": "parks",
-    "category": "parks",
-    "place_categories": [
-      {
-        "slug": "parks",
-        "name": "Parks & Botanical Gardens"
-      }
-    ],
-    "image_url": "/images/places/chittaranjan-vatika.jpg",
-    "description": "A serene PMC neighborhood botanical park in Model Colony favored for shaded stone jogging tracks, mature rain trees, and peaceful morning walks.",
-    "description_mr": "मॉडेल कॉलनीतील शांत आणि हिरवेगार पीएमसी उद्यान, सकाळच्या चालण्यासाठी व निसर्गप्रेमींसाठी प्रसिद्ध.",
-    "address": "Model Colony, Shivajinagar, Pune, Maharashtra 411016",
-    "address_mr": "मॉडेल कॉलनी, शिवाजीनगर, पुणे, महाराष्ट्र ४११०१६",
-    "best_time": "Morning 06:00-10:00 AM & Evening 04:30-08:30 PM",
-    "best_time_mr": "सकाळी ६:००–१०:०० व संध्याकाळी ४:३०–८:३०",
-    "latitude": 18.5325,
-    "longitude": 73.8386,
-    "data_tier": "verified",
-    "status": "published",
-    "popularity_score": 80,
-    "recommended_duration_minutes": 60,
-    "place_prices": [
-      {
-        "is_free": true,
-        "amount": 0,
-        "currency": "INR"
-      }
-    ],
-    "entry_fee": 0,
-    "fee_status": "free",
-    "fee_details": {
-      "adult": 0,
-      "child": 0,
-      "foreigner": 0,
-      "notes": "Free entry (PMC public garden)."
-    },
-    "opening_hours": "06:00 AM - 11:00 AM & 04:00 PM - 09:00 PM (Daily)",
-    "opening_hours_mr": "सकाळी ६:००–११:०० व संध्याकाळी ४:००–९:०० (दररोज)",
-    "weekly_closure": "Open all 7 days",
-    "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "needs_verification": false,
-    "last_checked": "2026-12-22",
-    "verification": {
-      "status": "verified",
-      "confidence": "high",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        {
-          "name": "PMC Garden Dept",
-          "url": "https://pmc.gov.in",
-          "type": "municipal",
-          "checkedAt": "2026-12-22T00:00:00Z"
-        }
-      ]
-    },
-    "field_sources": {
-      "opening_hours": "https://pmc.gov.in",
-      "entry_fee": "https://pmc.gov.in"
-    },
-    "district": "Pune",
-    "operationalStatus": "Open",
-    "closedDays": [],
-    "bookingMode": "Free Entry",
+    "bookingMode": "Counter Only",
     "lastVerified": "2026-12"
   },
   {

@@ -10,8 +10,8 @@ describe('Master Destination Research & Fact-Checking Verification Suite (220 Pl
   const places106 = JSON.parse(fs.readFileSync(places106Path, 'utf8'));
 
   it('1. Database contains exactly 220 destination records with zero omissions', () => {
-    expect(verificationDb.length).toBe(200);
-    expect(places106.length).toBe(200);
+    expect(verificationDb.length).toBe(192);
+    expect(places106.length).toBe(192);
   });
 
   it('2. Zero duplicate destination IDs, slugs, or normalized names exist', () => {
@@ -27,8 +27,8 @@ describe('Master Destination Research & Fact-Checking Verification Suite (220 Pl
       nameSet.add(normName);
     });
 
-    expect(idSet.size).toBe(200);
-    expect(nameSet.size).toBe(200);
+    expect(idSet.size).toBe(192);
+    expect(nameSet.size).toBe(192);
   });
 
   it('3. All coordinates are valid, correctly ordered (Lat, Lng), and within Pune & Sahyadri geographic boundaries', () => {
@@ -111,7 +111,7 @@ describe('Master Destination Research & Fact-Checking Verification Suite (220 Pl
       }
     });
 
-    expect(freeCount + paidCount + notApplicableCount).toBe(200);
+    expect(freeCount + paidCount + notApplicableCount).toBe(192);
   });
 
   it('8. All destinations have bilingual Marathi and English titles and physical addresses', () => {

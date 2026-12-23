@@ -4,14 +4,14 @@ import WebsiteGuideClient from '@/components/WebsiteGuideClient';
 export const metadata: Metadata = {
   title: 'Website Guide & Explorer’s Handbook',
   description:
-    'The official interactive handbook for Explore Pune. Master the 200-destination master registry, AI trip planner, Pune Metro Lines 1 & 2 transit guides, Sinhagad night safety rules, and Sahyadri trail itineraries through a digital notebook experience.',
+    'The official interactive handbook for Explore Pune. Master the 192-destination master registry, AI trip planner, Pune Metro Lines 1 & 2 transit guides, Sinhagad night safety rules, and Sahyadri trail itineraries through a digital notebook experience.',
   alternates: {
     canonical: '/help/website-guide',
   },
   openGraph: {
     title: 'Website Guide & Explorer’s Handbook | Explore Pune',
     description:
-      'Learn how to navigate Pune like a local: 200 verified destinations, AI trip planning, public transit guides, interactive travel checklists, and achievement medals.',
+      'Learn how to navigate Pune like a local: 192 verified destinations, AI trip planning, public transit guides, interactive travel checklists, and achievement medals.',
     url: '/help/website-guide',
     siteName: 'Explore Pune',
     type: 'article',
@@ -38,7 +38,7 @@ const guideJsonLd = {
   '@type': 'TechArticle',
   headline: 'Explore Pune Interactive Website Guide & Explorer Handbook',
   description:
-    'Comprehensive interactive guide and digital notebook for travelers using Explore Pune to discover 200 heritage sites, forts, and trails.',
+    'Comprehensive interactive guide and digital notebook for travelers using Explore Pune to discover 192 heritage sites, forts, and trails.',
   inLanguage: ['en-IN', 'mr-IN'],
   author: [
     { '@type': 'Person', name: 'Suraj Dhok' },

@@ -465,54 +465,6 @@
       }
     },
     {
-      "id": "fergusson-college-heritage",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8406,
-          18.5236
-        ]
-      },
-      "properties": {
-        "id": "fergusson-college-heritage",
-        "slug": "fergusson-college-heritage",
-        "name": "Fergusson College Heritage Campus",
-        "name_mr": "फर्ग्युसन महाविद्यालय मुख्य हेरिटेज वास्तू",
-        "category": "heritage",
-        "address": "FC Road, Shivajinagar, Pune, Maharashtra 411004",
-        "opening_hours": "09:00 AM - 06:00 PM",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 94,
-        "url": "https://explorepune-guide.vercel.app/places/fergusson-college-heritage"
-      }
-    },
-    {
-      "id": "pune-university-heritage-building",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8266,
-          18.5529
-        ]
-      },
-      "properties": {
-        "id": "pune-university-heritage-building",
-        "slug": "pune-university-heritage-building",
-        "name": "Savitribai Phule Pune University Heritage Main Building",
-        "name_mr": "सावित्रीबाई फुले पुणे विद्यापीठ मुख्य हेरिटेज इमारत",
-        "category": "heritage",
-        "address": "Ganeshkhind Road, Pune, Maharashtra 411007",
-        "opening_hours": "09:00 AM - 06:00 PM",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 95,
-        "url": "https://explorepune-guide.vercel.app/places/pune-university-heritage-building"
-      }
-    },
-    {
       "id": "bund-garden",
       "type": "Feature",
       "geometry": {
@@ -549,8 +501,8 @@
       "properties": {
         "id": "osho-teerth-park",
         "slug": "osho-teerth-park",
-        "name": "Osho Teerth Park & Ashram (Koregaon Park)",
-        "name_mr": "ओशो तीर्थ पार्क व ध्यान आश्रम (कोरेगाव पार्क)",
+        "name": "Osho Teerth Park (Koregaon Park)",
+        "name_mr": "ओशो तीर्थ पार्क (कोरेगाव पार्क)",
         "category": "parks",
         "address": "Lane 2, Koregaon Park, Pune, Maharashtra 411001",
         "opening_hours": "06:00 AM - 09:00 AM & 03:00 PM - 06:00 PM (Daily)",
@@ -1178,7 +1130,7 @@
         "category": "parks",
         "address": "Pune-Satara Road, Katraj, Pune, Maharashtra 411046",
         "opening_hours": "09:30 AM - 05:00 PM (Thu–Tue)",
-        "entry_fee": 40,
+        "entry_fee": 60,
         "fee_status": "paid",
         "popularity_score": 95,
         "url": "https://explorepune-guide.vercel.app/places/rajiv-gandhi-zoological-park"
@@ -1214,8 +1166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          73.7914,
-          18.5414
+          73.7982,
+          18.5459
         ]
       },
       "properties": {
@@ -1224,7 +1176,7 @@
         "name": "Gram Sanskruti Udyan (Village Culture Park, Pashan)",
         "name_mr": "ग्राम संस्कृती उद्यान (पाषाण)",
         "category": "parks",
-        "address": "Someshwarwadi Road, Near Pashan Lake, Pashan, Pune, Maharashtra 411045",
+        "address": "Someshwarwadi Road, Near Pashan Lake, Pashan, Pune, Maharashtra 411008",
         "opening_hours": "10:00 AM - 08:00 PM",
         "entry_fee": 50,
         "fee_status": "paid",
@@ -1657,7 +1609,7 @@
         "name_mr": "ओहेल डेव्हिड सिनेगॉग (लाल देऊळ, पुणे कॅम्प)",
         "category": "heritage",
         "address": "Moledina Road, Camp, Pune, Maharashtra 411001",
-        "opening_hours": "09:00 AM - 06:00 PM",
+        "opening_hours": "09:00 AM - 06:00 PM (Sun–Fri; prior permission & photo ID required)",
         "entry_fee": 0,
         "fee_status": "free",
         "popularity_score": 93,
@@ -1718,8 +1670,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          73.7932,
-          18.5583
+          73.7984,
+          18.5466
         ]
       },
       "properties": {
@@ -1993,7 +1945,7 @@
         "name_mr": "संगम घाट व संगमेश्वर ऐतिहासिक शिवमंदिर (पुणे)",
         "category": "heritage",
         "address": "Near Sangam Bridge, approaching from RTO end, RB Motilal Road, Pune - 411001",
-        "opening_hours": "09:00 AM - 06:00 PM",
+        "opening_hours": "06:00 AM - 09:00 PM (Daily)",
         "entry_fee": 0,
         "fee_status": "free",
         "popularity_score": 87,
@@ -2017,7 +1969,7 @@
         "name_mr": "विघ्नहर गणपती मंदिर, ओझर (अष्टविनायक)",
         "category": "temples",
         "address": "Ozar, Junnar Taluka, Pune District, Maharashtra 410504",
-        "opening_hours": "06:00 AM - 09:00 PM",
+        "opening_hours": "05:00 AM - 09:30 PM (Daily)",
         "entry_fee": 0,
         "fee_status": "free",
         "popularity_score": 96,
@@ -2054,8 +2006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          73.9219,
-          18.2867
+          73.8742,
+          18.2557
         ]
       },
       "properties": {
@@ -2142,30 +2094,6 @@
         "fee_status": "paid",
         "popularity_score": 88,
         "url": "https://explorepune-guide.vercel.app/places/vikram-pendse-cycles-museum"
-      }
-    },
-    {
-      "id": "pune-rail-museum",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8761,
-          18.5294
-        ]
-      },
-      "properties": {
-        "id": "pune-rail-museum",
-        "slug": "pune-rail-museum",
-        "name": "Pune Railway Heritage Museum & Art Gallery",
-        "name_mr": "पुणे रेल्वे वारसा संग्रहालय व आर्ट गॅलरी (पुणे स्टेशन)",
-        "category": "museums",
-        "address": "Near Pune Railway Station, Tadiwala Road, Sangamvadi, Pune, Maharashtra 411001",
-        "opening_hours": "10:00 AM - 06:00 PM (Tue–Sun)",
-        "entry_fee": 50,
-        "fee_status": "paid",
-        "popularity_score": 87,
-        "url": "https://explorepune-guide.vercel.app/places/pune-rail-museum"
       }
     },
     {
@@ -2582,8 +2510,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          73.8425,
-          18.1775
+          73.895,
+          18.1864
         ]
       },
       "properties": {
@@ -2598,30 +2526,6 @@
         "fee_status": "free",
         "popularity_score": 84,
         "url": "https://explorepune-guide.vercel.app/places/necklace-point-bhor"
-      }
-    },
-    {
-      "id": "bhakti-shakti-garden-nigdi",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.7714,
-          18.6642
-        ]
-      },
-      "properties": {
-        "id": "bhakti-shakti-garden-nigdi",
-        "slug": "bhakti-shakti-garden-nigdi",
-        "name": "Bhakti-Shakti Memorial & Garden",
-        "name_mr": "भक्ती-शक्ती स्मारक आणि उद्यान, निगडी",
-        "category": "parks",
-        "address": "Sector 23, Nigdi Pradhikaran, Old Mumbai-Pune Highway, Pimpri-Chinchwad, Pune 411044",
-        "opening_hours": "05:00 AM - 09:00 PM",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 80,
-        "url": "https://explorepune-guide.vercel.app/places/bhakti-shakti-garden-nigdi"
       }
     },
     {
@@ -2913,54 +2817,6 @@
       }
     },
     {
-      "id": "kamala-nehru-park-pune",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8347,
-          18.5169
-        ]
-      },
-      "properties": {
-        "id": "kamala-nehru-park-pune",
-        "slug": "kamala-nehru-park-pune",
-        "name": "Kamala Nehru Park (Erandwane)",
-        "name_mr": "कमला नेहरू उद्यान (एरंडवणे)",
-        "category": "parks",
-        "address": "Dr. Ketkar Road, near Bhandarkar Road, Erandwane, Pune, Maharashtra 411004",
-        "opening_hours": "06:00 AM - 11:00 AM & 04:00 PM - 08:00 PM",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 83,
-        "url": "https://explorepune-guide.vercel.app/places/kamala-nehru-park-pune"
-      }
-    },
-    {
-      "id": "baner-pashan-biodiversity-park",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.7833,
-          18.5478
-        ]
-      },
-      "properties": {
-        "id": "baner-pashan-biodiversity-park",
-        "slug": "baner-pashan-biodiversity-park",
-        "name": "Baner-Pashan Biodiversity Park (Baner Tekdi)",
-        "name_mr": "बाणेर-पाषाण जैवविविधता उद्यान (बाणेर टेकडी)",
-        "category": "parks",
-        "address": "Pashan Hill Trail, Baner-Pashan Link, Pune, Maharashtra 411021",
-        "opening_hours": "05:30 AM - 06:30 PM",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 84,
-        "url": "https://explorepune-guide.vercel.app/places/baner-pashan-biodiversity-park"
-      }
-    },
-    {
       "id": "vaishali-restaurant-fc-road",
       "type": "Feature",
       "geometry": {
@@ -3121,7 +2977,7 @@
         "name_mr": "मोराची चिंचोली (मोर अभयारण्य व कृषी पर्यटन)",
         "category": "nature",
         "address": "Morachi Chincholi, Shirur Taluka, Pune District, Maharashtra 412218",
-        "opening_hours": "09:00 AM - 06:00 PM (Agri-tourism day packages; village open all day)",
+        "opening_hours": "Village open 24 hours (Peacock sighting 6:30–9:00 AM; Agri-tourism centers 9:00 AM - 6:00 PM)",
         "entry_fee": 0,
         "fee_status": "free",
         "popularity_score": 87,
@@ -3144,7 +3000,7 @@
         "name": "Hadshi Temple (Shri Satya Sai Pandurang Kshetra)",
         "name_mr": "हडशी मंदिर (श्री सत्य साई पांडुरंग क्षेत्र, मुळशी)",
         "category": "temples",
-        "address": "Hadshi, Post Vadgaon Maval, Mulshi Taluka, Pune District, Maharashtra 411014",
+        "address": "Shri Satya Sai Pandurang Kshetra, Hadshi, Mulshi Taluka, Pune District, Maharashtra 412108",
         "opening_hours": "07:00 AM - 08:00 PM",
         "entry_fee": 0,
         "fee_status": "free",
@@ -3366,30 +3222,6 @@
         "fee_status": "paid",
         "popularity_score": 91,
         "url": "https://explorepune-guide.vercel.app/places/andharban-trek-mulshi"
-      }
-    },
-    {
-      "id": "bird-valley-udyan-chinchwad",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8017,
-          18.6572
-        ]
-      },
-      "properties": {
-        "id": "bird-valley-udyan-chinchwad",
-        "slug": "bird-valley-udyan-chinchwad",
-        "name": "Bird Valley Udyan (Chinchwad)",
-        "name_mr": "बर्ड व्हॅली उद्यान (चिंचवड)",
-        "category": "parks",
-        "address": "Near Maruti Mandir, Vidya Nagar, MIDC, Chinchwad, PCMC, Pune 411019",
-        "opening_hours": "12:00 PM - 07:00 PM (Morning walker hours 06:00 AM - 09:00 AM)",
-        "entry_fee": 10,
-        "fee_status": "paid",
-        "popularity_score": 81,
-        "url": "https://explorepune-guide.vercel.app/places/bird-valley-udyan-chinchwad"
       }
     },
     {
@@ -3998,8 +3830,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.0323,
-          19.2828
+          74.0337,
+          19.1151
         ]
       },
       "properties": {
@@ -4734,30 +4566,6 @@
         "fee_status": "paid",
         "popularity_score": 83,
         "url": "https://explorepune-guide.vercel.app/places/seven-wonders-dream-park"
-      }
-    },
-    {
-      "id": "chittaranjan-vatika",
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          73.8386,
-          18.5325
-        ]
-      },
-      "properties": {
-        "id": "chittaranjan-vatika",
-        "slug": "chittaranjan-vatika",
-        "name": "Chittaranjan Vatika (Model Colony)",
-        "name_mr": "चित्तरंजन वाटिका, मॉडेल कॉलनी",
-        "category": "parks",
-        "address": "Model Colony, Shivajinagar, Pune, Maharashtra 411016",
-        "opening_hours": "06:00 AM - 11:00 AM & 04:00 PM - 09:00 PM (Daily)",
-        "entry_fee": 0,
-        "fee_status": "free",
-        "popularity_score": 80,
-        "url": "https://explorepune-guide.vercel.app/places/chittaranjan-vatika"
       }
     },
     {

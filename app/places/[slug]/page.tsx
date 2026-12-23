@@ -38,8 +38,8 @@ export async function generateStaticParams() {
 }
 
 const SLUG_ALIASES: Record<string, string> = {
-  'fc-road': 'fergusson-college-heritage',
-  'fergusson-college-road': 'fergusson-college-heritage',
+  'fc-road': 'vaishali-restaurant-fc-road',
+  'fergusson-college-road': 'vaishali-restaurant-fc-road',
   'koregaon-park': 'osho-teerth-park',
   'pu-la-deshpande-garden': 'okayama-friendship-garden',
   'pul-deshpande-garden': 'okayama-friendship-garden',

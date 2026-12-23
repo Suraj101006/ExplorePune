@@ -33,7 +33,7 @@ describe('Interactive Website Guide & Explorer Handbook Suite', () => {
     const ch1 = chMap.get('welcome');
     expect(ch1).toBeDefined();
     expect(ch1?.titleEn).toContain('Welcome to Explore Pune');
-    expect(ch1?.subtitleEn).toContain('200-Place Master Registry');
+    expect(ch1?.subtitleEn).toContain('192-Place Master Registry');
 
     // Chapter 02: Bilingual Search & Category Navigation
     const ch2 = chMap.get('discover');
@@ -66,7 +66,7 @@ describe('Interactive Website Guide & Explorer Handbook Suite', () => {
     const ch7 = chMap.get('my-journey');
     expect(ch7).toBeDefined();
     expect(ch7?.titleEn).toContain('My Journey & Cinematic Reels');
-    expect(ch7?.subtitleEn).toContain('200-Template Video Engine');
+    expect(ch7?.subtitleEn).toContain('192-Template Video Engine');
 
     // Chapter 08: Milestones & Badges
     const ch8 = chMap.get('profile-and-achievements');

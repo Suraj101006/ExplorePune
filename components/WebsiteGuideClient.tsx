@@ -65,7 +65,7 @@ export const GUIDE_CHAPTERS: GuideChapterMeta[] = [
     number: '01',
     titleEn: 'Welcome to Explore Pune',
     titleMr: 'एक्सप्लोर पुणे मध्ये आपले स्वागत',
-    subtitleEn: 'The Philosophy, 200-Place Master Registry & Architecture',
+    subtitleEn: 'The Philosophy, 192-Place Master Registry & Architecture',
     subtitleMr: 'संकल्पना, २२० अधिकृत ठिकाणे आणि पुणे वारसा मार्गदर्शक',
     readTime: '2 min',
     icon: '🏛️',
@@ -143,7 +143,7 @@ export const GUIDE_CHAPTERS: GuideChapterMeta[] = [
     number: '07',
     titleEn: 'My Journey & Cinematic Reels',
     titleMr: 'माझी सफर व सिनेमॅटिक रील्स',
-    subtitleEn: 'Tracking Visits, Logging Memories & 200-Template Video Engine',
+    subtitleEn: 'Tracking Visits, Logging Memories & 192-Template Video Engine',
     subtitleMr: 'भेट दिलेल्या ठिकाणांची नोंद, आठवणी आणि ५-अंकी रील्स',
     readTime: '3 min',
     icon: '🎬',
@@ -832,8 +832,8 @@ export default function WebsiteGuideClient() {
                     </h1>
                     <p style={{ fontSize: 16, color: 'var(--muted)', lineHeight: 1.6, margin: 0, maxWidth: 720 }}>
                       {isMr
-                        ? 'पुण्यनगरीतील २०० प्रमाणित ऐतिहासिक किल्ले, पेशवेकालीन वाडे, प्रसिद्ध मंदिरे, निसर्ग टेकड्या, सार्वजनिक वाहतूक (मेट्रो व पीएमपीएमएल) आणि एआय सहल नियोजनाचा परिपूर्ण वापर कसा करावा याचे प्रात्यक्षिकांसह मार्गदर्शन.'
-                        : 'Learn how to navigate 200 verified Sahyadri hill forts, Peshwa wadas, ancient rock-cut caves, public transit corridors, and custom AI journey tools with ease.'}
+                        ? 'पुण्यनगरीतील १९२ प्रमाणित ऐतिहासिक किल्ले, पेशवेकालीन वाडे, प्रसिद्ध मंदिरे, निसर्ग टेकड्या, सार्वजनिक वाहतूक (मेट्रो व पीएमपीएमएल) आणि एआय सहल नियोजनाचा परिपूर्ण वापर कसा करावा याचे प्रात्यक्षिकांसह मार्गदर्शन.'
+                        : 'Learn how to navigate 192 verified Sahyadri hill forts, Peshwa wadas, ancient rock-cut caves, public transit corridors, and custom AI journey tools with ease.'}
                     </p>
                   </div>
 
@@ -1009,7 +1009,7 @@ export default function WebsiteGuideClient() {
                     <ul style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 8, fontSize: 14, color: 'var(--ink-secondary)' }}>
                       <li>
                         <strong>{isMr ? '२२० मास्टर नोंदणी:' : '220 Master Registry:'}</strong>{' '}
-                        {isMr ? 'सर्व २०० ठिकाणे प्रत्यक्ष पडताळलेली आहेत. एकही ठिकाण अस्पष्ट किंवा अंदाजे नाही.' : 'Every single landmark is fully mapped with coordinates, ticket fees, operating hours, and historical provenance.'}
+                        {isMr ? 'सर्व १९२ ठिकाणे प्रत्यक्ष पडताळलेली आहेत. एकही ठिकाण अस्पष्ट किंवा अंदाजे नाही.' : 'Every single landmark is fully mapped with coordinates, ticket fees, operating hours, and historical provenance.'}
                       </li>
                       <li>
                         <strong>{isMr ? 'थेट सार्वजनिक वाहतूक जोडणी:' : 'Integrated Transit Engine:'}</strong>{' '}
@@ -1057,8 +1057,8 @@ export default function WebsiteGuideClient() {
 
                   <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--ink)', margin: 0 }}>
                     {isMr
-                      ? 'पुण्यातील २०० ठिकाणे शोधण्यासाठी मुख्य पृष्ठावर अत्याधुनिक द्विभाषिक शोध (Bilingual Search) आणि ७ प्रमुख श्रेणींची गोल स्क्रोलिंग बॅज प्रणाली दिलेली आहे. तुम्ही इंग्रजी किंवा मराठी कोणत्याही भाषेत नाव टाईप करून त्वरित ठिकाण शोधू शकता.'
-                      : 'Browsing across 200 destinations is streamlined through fuzzy bilingual search and a native-scrolling category navigation bar. Whether you search "Sinhagad" in English or "सिंहगड" in Devanagari Marathi, results filter instantly with sub-millisecond edge resolution.'}
+                      ? 'पुण्यातील १९२ ठिकाणे शोधण्यासाठी मुख्य पृष्ठावर अत्याधुनिक द्विभाषिक शोध (Bilingual Search) आणि ७ प्रमुख श्रेणींची गोल स्क्रोलिंग बॅज प्रणाली दिलेली आहे. तुम्ही इंग्रजी किंवा मराठी कोणत्याही भाषेत नाव टाईप करून त्वरित ठिकाण शोधू शकता.'
+                      : 'Browsing across 192 destinations is streamlined through fuzzy bilingual search and a native-scrolling category navigation bar. Whether you search "Sinhagad" in English or "सिंहगड" in Devanagari Marathi, results filter instantly with sub-millisecond edge resolution.'}
                   </p>
 
                   {/* Interactive Category Selector Demo */}

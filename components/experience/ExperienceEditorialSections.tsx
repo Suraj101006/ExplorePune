@@ -317,7 +317,7 @@ export default function ExperienceEditorialSections({
           </h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 12 }}>
             {[
-              { href: '/destinations', title: 'All 200 Destinations', desc: 'Browse complete curated guides', Icon: Compass },
+              { href: '/destinations', title: 'All 192 Destinations', desc: 'Browse complete curated guides', Icon: Compass },
               { href: '/planner', title: 'Trip Planner', desc: 'Build time-aware itineraries', Icon: Route },
               { href: '/pmpml', title: 'PMPML Bus & Metro', desc: '315 routes & 6,745 GTFS stops', Icon: Bus },
               { href: '/journey', title: 'My Journey', desc: 'Track visits & memory reels', Icon: Footprints },
