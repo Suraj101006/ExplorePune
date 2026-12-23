@@ -1,5 +1,38 @@
 [
   {
+    "id": "mail_1798033562617_jysik",
+    "timestamp": "2026-12-23T13:46:02.617Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 790827",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 790827\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "790827"
+    }
+  },
+  {
+    "id": "mail_1798033557361_z4l2h",
+    "timestamp": "2026-12-23T13:45:57.361Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 576245",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 576245\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "576245"
+    }
+  },
+  {
+    "id": "mail_1798033557356_hr1su",
+    "timestamp": "2026-12-23T13:45:57.356Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 766940",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 766940\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "766940"
+    }
+  },
+  {
     "id": "mail_1797967491098_hxjxt",
     "timestamp": "2026-12-22T19:24:51.098Z",
     "type": "auth_verification_code",
@@ -1076,45 +1109,6 @@
       "userName": "surajdhok10",
       "planTitle": "Plan 1: Royal Peshwa Wadas & Palaces",
       "stopsCount": 4
-    }
-  },
-  {
-    "id": "mail_1792655604941_vfnue",
-    "timestamp": "2026-10-22T07:53:24.941Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "suraj10.pp@gmail.com",
-    "subject": "Your Custom Pune Itinerary & PDF Guide: Best of Pune Citadels & Trails 🗺️ | ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nBest of Pune Citadels & Trails\n\nDear Suraj Dhok,\n\nThank you for using Explore Pune! Your custom itinerary starting from Shaniwar Wada at 08:30 AM has been created.\nTotal Duration: ~5 hrs\nEstimated Entry/Transit Cost: ₹120\n\nStops:\n1. Shaniwar Wada (08:30 AM - 10:00 AM) - Stay: 90m\n2. Sinhagad Fort (11:15 AM - 01:30",
-    "metadata": {
-      "userName": "Suraj Dhok",
-      "planTitle": "Best of Pune Citadels & Trails",
-      "stopsCount": 2
-    }
-  },
-  {
-    "id": "mail_1792655582984_p1yva",
-    "timestamp": "2026-10-22T07:53:02.984Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "explorepune232@gmail.com",
-    "subject": "Your Custom Pune Itinerary & PDF Guide: Heritage Heart of Pune (Live Test) 🗺️ | ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nHeritage Heart of Pune (Live Test)\n\nDear Suraj Dhok,\n\nThank you for using Explore Pune! Your custom itinerary starting from Pune Railway Station at 09:00 AM has been created.\nTotal Duration: ~4 hrs\nEstimated Entry/Transit Cost: ₹150\n\nStops:\n1. Shaniwar Wada (09:30 AM - 11:00 AM) - Stay: 90m\n\nAttached PDF:\nWe have ",
-    "metadata": {
-      "userName": "Suraj Dhok",
-      "planTitle": "Heritage Heart of Pune (Live Test)",
-      "stopsCount": 1
-    }
-  },
-  {
-    "id": "mail_1792655388766_uva8q",
-    "timestamp": "2026-10-22T07:49:48.766Z",
-    "type": "itinerary_pdf_dispatch",
-    "to": "explorepune232@gmail.com",
-    "subject": "Your Custom Pune Itinerary & PDF Guide: Heritage Heart of Pune 🗺️ | ExplorePune Team",
-    "preview": "\nExplore Pune | Itinerary Planner\n==================================================\nHeritage Heart of Pune\n\nDear Suraj,\n\nThank you for using Explore Pune! Your custom itinerary starting from Pune Railway Station at 09:00 AM has been created.\nTotal Duration: ~4 hrs\nEstimated Entry/Transit Cost: ₹150\n\nStops:\n1. Shaniwar Wada (09:30 AM - 11:00 AM) - Stay: 90m\n\nAttached PDF:\nWe have attached your off",
-    "metadata": {
-      "userName": "Suraj",
-      "planTitle": "Heritage Heart of Pune",
-      "stopsCount": 1
     }
   }
 ]
