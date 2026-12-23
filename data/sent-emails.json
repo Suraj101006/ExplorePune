@@ -1,5 +1,335 @@
 [
   {
+    "id": "mail_1798038277604_zt9xz",
+    "timestamp": "2026-12-23T15:04:37.604Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 333476",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 333476\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "333476"
+    }
+  },
+  {
+    "id": "mail_1798038269474_gm9h3",
+    "timestamp": "2026-12-23T15:04:29.474Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 841411",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 841411\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "841411"
+    }
+  },
+  {
+    "id": "mail_1798038269391_cu0ul",
+    "timestamp": "2026-12-23T15:04:29.391Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 169346",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 169346\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "169346"
+    }
+  },
+  {
+    "id": "mail_1798037958933_lwt1q",
+    "timestamp": "2026-12-23T14:59:18.933Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 800110",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 800110\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "800110"
+    }
+  },
+  {
+    "id": "mail_1798037949974_jtih8",
+    "timestamp": "2026-12-23T14:59:09.974Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 728984",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 728984\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "728984"
+    }
+  },
+  {
+    "id": "mail_1798037949888_a9gn3",
+    "timestamp": "2026-12-23T14:59:09.888Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 227335",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 227335\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "227335"
+    }
+  },
+  {
+    "id": "mail_1798037858792_8w3jz",
+    "timestamp": "2026-12-23T14:57:38.792Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 913799",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 913799\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "913799"
+    }
+  },
+  {
+    "id": "mail_1798037848061_7wefe",
+    "timestamp": "2026-12-23T14:57:28.061Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 213958",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 213958\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "213958"
+    }
+  },
+  {
+    "id": "mail_1798037847989_r6idx",
+    "timestamp": "2026-12-23T14:57:27.989Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 889232",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 889232\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "889232"
+    }
+  },
+  {
+    "id": "mail_1798037519696_7vala",
+    "timestamp": "2026-12-23T14:51:59.697Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 324591",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 324591\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "324591"
+    }
+  },
+  {
+    "id": "mail_1798037502143_l3rdt",
+    "timestamp": "2026-12-23T14:51:42.143Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 840078",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 840078\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "840078"
+    }
+  },
+  {
+    "id": "mail_1798037502088_kjzq1",
+    "timestamp": "2026-12-23T14:51:42.088Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 121594",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 121594\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "121594"
+    }
+  },
+  {
+    "id": "mail_1798037205134_wzhmm",
+    "timestamp": "2026-12-23T14:46:45.134Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 807559",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 807559\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "807559"
+    }
+  },
+  {
+    "id": "mail_1798037198948_kcm42",
+    "timestamp": "2026-12-23T14:46:38.948Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 668449",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 668449\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "668449"
+    }
+  },
+  {
+    "id": "mail_1798037198872_xid25",
+    "timestamp": "2026-12-23T14:46:38.872Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 852988",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 852988\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "852988"
+    }
+  },
+  {
+    "id": "mail_1798037143599_q6qog",
+    "timestamp": "2026-12-23T14:45:43.599Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 412402",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 412402\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "412402"
+    }
+  },
+  {
+    "id": "mail_1798037133592_4z0wf",
+    "timestamp": "2026-12-23T14:45:33.592Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 994525",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 994525\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "994525"
+    }
+  },
+  {
+    "id": "mail_1798037133584_fv1zl",
+    "timestamp": "2026-12-23T14:45:33.584Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 999201",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 999201\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "999201"
+    }
+  },
+  {
+    "id": "mail_1798036868831_21ch8",
+    "timestamp": "2026-12-23T14:41:08.831Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 938864",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 938864\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "938864"
+    }
+  },
+  {
+    "id": "mail_1798036860127_qblvm",
+    "timestamp": "2026-12-23T14:41:00.127Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 522780",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 522780\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "522780"
+    }
+  },
+  {
+    "id": "mail_1798036859978_c6ttm",
+    "timestamp": "2026-12-23T14:40:59.978Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 680167",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 680167\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "680167"
+    }
+  },
+  {
+    "id": "mail_1798036463297_q84k1",
+    "timestamp": "2026-12-23T14:34:23.297Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 144134",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 144134\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "144134"
+    }
+  },
+  {
+    "id": "mail_1798036452971_6lwnr",
+    "timestamp": "2026-12-23T14:34:12.971Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 160157",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 160157\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "160157"
+    }
+  },
+  {
+    "id": "mail_1798036452952_i7adx",
+    "timestamp": "2026-12-23T14:34:12.952Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 319505",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 319505\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "319505"
+    }
+  },
+  {
+    "id": "mail_1798035977528_1276q",
+    "timestamp": "2026-12-23T14:26:17.528Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 505244",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 505244\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "505244"
+    }
+  },
+  {
+    "id": "mail_1798035963295_9cw11",
+    "timestamp": "2026-12-23T14:26:03.295Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 452300",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 452300\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "452300"
+    }
+  },
+  {
+    "id": "mail_1798035963148_4unbz",
+    "timestamp": "2026-12-23T14:26:03.148Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 181595",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 181595\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "181595"
+    }
+  },
+  {
+    "id": "mail_1798035571045_p9tgu",
+    "timestamp": "2026-12-23T14:19:31.045Z",
+    "type": "auth_verification_code",
+    "to": "audit-qa-tester@puneheritage.org",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 605518",
+    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 605518\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "605518"
+    }
+  },
+  {
+    "id": "mail_1798035561451_1mrio",
+    "timestamp": "2026-12-23T14:19:21.451Z",
+    "type": "auth_verification_code",
+    "to": "e2e-serverless@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 851978",
+    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 851978\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "851978"
+    }
+  },
+  {
+    "id": "mail_1798035561308_hveu3",
+    "timestamp": "2026-12-23T14:19:21.308Z",
+    "type": "auth_verification_code",
+    "to": "api-explorer@punetour.in",
+    "subject": "🔐 Explore Pune Sign-In Verification Code: 105368",
+    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 105368\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
+    "metadata": {
+      "code": "105368"
+    }
+  },
+  {
     "id": "mail_1798035075501_x139f",
     "timestamp": "2026-12-23T14:11:15.501Z",
     "type": "auth_verification_code",
@@ -767,336 +1097,6 @@
     "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 960409\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
     "metadata": {
       "code": "960409"
-    }
-  },
-  {
-    "id": "mail_1797959065492_qm6f2",
-    "timestamp": "2026-12-22T17:04:25.492Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 861818",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 861818\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "861818"
-    }
-  },
-  {
-    "id": "mail_1797959060254_g82wj",
-    "timestamp": "2026-12-22T17:04:20.254Z",
-    "type": "auth_verification_code",
-    "to": "e2e-serverless@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 848113",
-    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 848113\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "848113"
-    }
-  },
-  {
-    "id": "mail_1797959060153_tc07a",
-    "timestamp": "2026-12-22T17:04:20.153Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 813285",
-    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 813285\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "813285"
-    }
-  },
-  {
-    "id": "mail_1797959014225_cpqn4",
-    "timestamp": "2026-12-22T17:03:34.225Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 357541",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 357541\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "357541"
-    }
-  },
-  {
-    "id": "mail_1797959004399_teqt1",
-    "timestamp": "2026-12-22T17:03:24.399Z",
-    "type": "auth_verification_code",
-    "to": "e2e-serverless@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 779797",
-    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 779797\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "779797"
-    }
-  },
-  {
-    "id": "mail_1797959004291_zwsrj",
-    "timestamp": "2026-12-22T17:03:24.291Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 109691",
-    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 109691\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "109691"
-    }
-  },
-  {
-    "id": "mail_1797958460812_morgq",
-    "timestamp": "2026-12-22T16:54:20.812Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 868974",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 868974\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "868974"
-    }
-  },
-  {
-    "id": "mail_1797958404652_l5cyh",
-    "timestamp": "2026-12-22T16:53:24.652Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 245986",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 245986\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "245986"
-    }
-  },
-  {
-    "id": "mail_1797958400320_99zkv",
-    "timestamp": "2026-12-22T16:53:20.320Z",
-    "type": "auth_verification_code",
-    "to": "e2e-serverless@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 177249",
-    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 177249\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "177249"
-    }
-  },
-  {
-    "id": "mail_1797958400303_58rry",
-    "timestamp": "2026-12-22T16:53:20.303Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 879867",
-    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 879867\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "879867"
-    }
-  },
-  {
-    "id": "mail_1797958350510_x234s",
-    "timestamp": "2026-12-22T16:52:30.510Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 949068",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 949068\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "949068"
-    }
-  },
-  {
-    "id": "mail_1797958340414_xy0dm",
-    "timestamp": "2026-12-22T16:52:20.414Z",
-    "type": "auth_verification_code",
-    "to": "e2e-serverless@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 435354",
-    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 435354\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "435354"
-    }
-  },
-  {
-    "id": "mail_1797958340325_9zltp",
-    "timestamp": "2026-12-22T16:52:20.325Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 180891",
-    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 180891\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "180891"
-    }
-  },
-  {
-    "id": "mail_1797958263567_1qh5z",
-    "timestamp": "2026-12-22T16:51:03.567Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 202137",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 202137\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "202137"
-    }
-  },
-  {
-    "id": "mail_1797958248342_dctzn",
-    "timestamp": "2026-12-22T16:50:48.342Z",
-    "type": "auth_verification_code",
-    "to": "e2e-serverless@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 752079",
-    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 752079\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "752079"
-    }
-  },
-  {
-    "id": "mail_1797958248218_zgbfo",
-    "timestamp": "2026-12-22T16:50:48.218Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 606409",
-    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 606409\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "606409"
-    }
-  },
-  {
-    "id": "mail_1797517688203_eobyi",
-    "timestamp": "2026-12-17T14:28:08.203Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 933459",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 933459\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "933459"
-    }
-  },
-  {
-    "id": "mail_1797517682813_veogj",
-    "timestamp": "2026-12-17T14:28:02.813Z",
-    "type": "auth_verification_code",
-    "to": "e2e-serverless@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 995469",
-    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 995469\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "995469"
-    }
-  },
-  {
-    "id": "mail_1797517682804_twxvy",
-    "timestamp": "2026-12-17T14:28:02.804Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 737845",
-    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 737845\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "737845"
-    }
-  },
-  {
-    "id": "mail_1797517631142_84kco",
-    "timestamp": "2026-12-17T14:27:11.142Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 691776",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 691776\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "691776"
-    }
-  },
-  {
-    "id": "mail_1797517623344_2mqi9",
-    "timestamp": "2026-12-17T14:27:03.344Z",
-    "type": "auth_verification_code",
-    "to": "e2e-serverless@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 259472",
-    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 259472\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "259472"
-    }
-  },
-  {
-    "id": "mail_1797517623337_s94pp",
-    "timestamp": "2026-12-17T14:27:03.337Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 731027",
-    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 731027\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "731027"
-    }
-  },
-  {
-    "id": "mail_1797493934201_uu2s4",
-    "timestamp": "2026-12-17T07:52:14.201Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 763707",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 763707\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "763707"
-    }
-  },
-  {
-    "id": "mail_1797493921465_vtyey",
-    "timestamp": "2026-12-17T07:52:01.465Z",
-    "type": "auth_verification_code",
-    "to": "e2e-serverless@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 370477",
-    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 370477\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "370477"
-    }
-  },
-  {
-    "id": "mail_1797493921458_rqiuy",
-    "timestamp": "2026-12-17T07:52:01.458Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 164687",
-    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 164687\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "164687"
-    }
-  },
-  {
-    "id": "mail_1797418788449_ndvqe",
-    "timestamp": "2026-12-16T10:59:48.449Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 742761",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 742761\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "742761"
-    }
-  },
-  {
-    "id": "mail_1797270301366_pqjo9",
-    "timestamp": "2026-12-14T17:45:01.366Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 448929",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 448929\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "448929"
-    }
-  },
-  {
-    "id": "mail_1797269871346_y0fe5",
-    "timestamp": "2026-12-14T17:37:51.346Z",
-    "type": "auth_verification_code",
-    "to": "audit-qa-tester@puneheritage.org",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 807658",
-    "preview": "Hello QA Auditor! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 807658\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "807658"
-    }
-  },
-  {
-    "id": "mail_1797269862420_l72q4",
-    "timestamp": "2026-12-14T17:37:42.420Z",
-    "type": "auth_verification_code",
-    "to": "e2e-serverless@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 864083",
-    "preview": "Hello Heritage Lover! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 864083\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "864083"
-    }
-  },
-  {
-    "id": "mail_1797269862405_va7re",
-    "timestamp": "2026-12-14T17:37:42.405Z",
-    "type": "auth_verification_code",
-    "to": "api-explorer@punetour.in",
-    "subject": "🔐 Explore Pune Sign-In Verification Code: 772309",
-    "preview": "Hello Tanmay! 👋\n\nUse the following 6-digit verification code to securely sign in to your Explore Pune account:\n\n👉 772309\n\nThis verification code will expire in 10 minutes.\nFor your security, never share this code with anyone.\n\nWarm regards,\nSuraj Dhok, Sahil Jadhav & Ishan Kakade\nExplore Pune Team\nhttps://explorepune-guide.vercel.app",
-    "metadata": {
-      "code": "772309"
     }
   }
 ]

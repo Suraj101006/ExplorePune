@@ -14,6 +14,8 @@ import { ExperiencePlace } from '@/lib/experience/types';
 import {
   getPuneTalukasGeoJson,
   getPuneRiversGeoJson,
+  getPuneHighwaysGeoJson,
+  calculateDistanceKm,
   PUNE_TALUKAS,
   TalukaDefinition,
 } from '@/lib/experience/puneDistrictData';
@@ -27,7 +29,7 @@ import {
   sampleDemElevationMeters,
 } from '@/lib/experience/puneTerrainBuilder';
 import { CATEGORY_CONFIGS, resolvePlaceCategory } from './CategoryPinIcons';
-import { MapLayerState } from './DistrictMapControls';
+import { MapLayerState, TimeOfDayKey } from './DistrictMapControls';
 
 export interface Pune3DTerrainHandle {
   flyToPlace: (place: ExperiencePlace) => void;
@@ -51,6 +53,7 @@ export interface Pune3DTerrainHandle {
 
 interface Pune3DTerrainModelProps {
   layerState: MapLayerState;
+  timeOfDay?: TimeOfDayKey;
   selectedPlace: ExperiencePlace | null;
   selectedTalukaId?: string | null;
   filteredPlaces: ExperiencePlace[];
@@ -83,6 +86,7 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
   function Pune3DTerrainModel(
     {
       layerState,
+      timeOfDay = 'afternoon',
       selectedPlace,
       selectedTalukaId,
       filteredPlaces,
@@ -94,14 +98,13 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
   ) {
     const containerRef = useRef<HTMLDivElement | null>(null);
     const canvasHostRef = useRef<HTMLDivElement | null>(null);
-    const labelRefs = useRef<Map<string, HTMLDivElement>>(new Map());
-    const pinRefs = useRef<Map<string, HTMLButtonElement>>(new Map());
 
     const [loading, setLoading] = useState(true);
     const [loadError, setLoadError] = useState<string | null>(null);
     const [webglUnsupported, setWebglUnsupported] = useState(false);
-    const [talukaList, setTalukaList] = useState<Array<{ id: string; name: string }>>([]);
     const [demReady, setDemReady] = useState(false);
+    const [hoveredPinPlace, setHoveredPinPlace] = useState<ExperiencePlace | null>(null);
+    const [hoverScreenPos, setHoverScreenPos] = useState<{ x: number; y: number } | null>(null);
     const prefersReducedMotionRef = useRef(false);
 
     // Mutable Three.js refs
@@ -112,10 +115,31 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
     const demRef = useRef<DemHeightfield | null>(null);
     const talukaNodesRef = useRef<Map<string, TalukaRuntimeNode>>(new Map());
     const riverGroupRef = useRef<THREE.Group | null>(null);
+    const highwayGroupRef = useRef<THREE.Group | null>(null);
+    const beaconGroupRef = useRef<THREE.Group | null>(null);
+    const beaconMeshesRef = useRef<THREE.Mesh[]>([]);
+    const nearbyArcsGroupRef = useRef<THREE.Group | null>(null);
+    const selectionRingRef = useRef<THREE.Mesh | null>(null);
+    const selectionBeamRef = useRef<THREE.Mesh | null>(null);
+    const sunLightRef = useRef<THREE.DirectionalLight | null>(null);
+    const hemiLightRef = useRef<THREE.HemisphereLight | null>(null);
+    const rimLightRef = useRef<THREE.DirectionalLight | null>(null);
+    const skyUniformsRef = useRef<{
+      uTopColor: { value: THREE.Color };
+      uHorizonColor: { value: THREE.Color };
+    } | null>(null);
+    const starsMatRef = useRef<THREE.PointsMaterial | null>(null);
 
     const hoveredIdRef = useRef<string | null>(null);
+    const hoveredBeaconSlugRef = useRef<string | null>(null);
     const selectedIdRef = useRef<string | null>(selectedTalukaId ?? null);
     selectedIdRef.current = selectedTalukaId ?? null;
+    const selectedPlaceRef = useRef<ExperiencePlace | null>(selectedPlace);
+    selectedPlaceRef.current = selectedPlace;
+    const hoveredPinPlaceRef = useRef<ExperiencePlace | null>(hoveredPinPlace);
+    hoveredPinPlaceRef.current = hoveredPinPlace;
+    const highwaysVisibleRef = useRef(layerState.highways);
+    highwaysVisibleRef.current = layerState.highways;
 
     // Camera fly animation target
     const camAnimRef = useRef<{
@@ -312,12 +336,370 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
       [animateCameraTo, flyToTalukaInternal]
     );
 
-    // Sync river layer visibility
+    // Sync river and highway layer visibility
     useEffect(() => {
       if (riverGroupRef.current) {
         riverGroupRef.current.visible = layerState.rivers;
       }
-    }, [layerState.rivers]);
+      if (highwayGroupRef.current) {
+        highwayGroupRef.current.visible = layerState.highways;
+      }
+    }, [layerState.rivers, layerState.highways]);
+
+    // Sync 3D landmark beacons on DEM terrain for all filtered places (zero permanent text labels)
+    useEffect(() => {
+      const scene = sceneRef.current;
+      const dem = demRef.current;
+      if (!scene || !dem || !demReady) return;
+
+      if (beaconGroupRef.current) {
+        scene.remove(beaconGroupRef.current);
+        beaconGroupRef.current.traverse((obj) => {
+          if (obj instanceof THREE.Mesh) {
+            obj.geometry?.dispose();
+            if (Array.isArray(obj.material)) obj.material.forEach((m) => m.dispose());
+            else obj.material?.dispose();
+          }
+        });
+        beaconGroupRef.current = null;
+      }
+      beaconMeshesRef.current = [];
+
+      if (!layerState.markers) return;
+
+      const group = new THREE.Group();
+      const stemGeo = new THREE.CylinderGeometry(0.06, 0.06, 1.05, 6);
+      const orbGeo = new THREE.OctahedronGeometry(0.32, 1);
+      const hitGeo = new THREE.SphereGeometry(0.65, 8, 8);
+      const baseRingGeo = new THREE.RingGeometry(0.24, 0.38, 16);
+      baseRingGeo.rotateX(-Math.PI / 2);
+
+      const matCache = new Map<string, THREE.MeshStandardMaterial>();
+      const ringMatCache = new Map<string, THREE.MeshBasicMaterial>();
+      const stemMat = new THREE.MeshBasicMaterial({
+        color: '#cbd5e1',
+        transparent: true,
+        opacity: 0.42,
+      });
+      const hitMat = new THREE.MeshBasicMaterial({
+        transparent: true,
+        opacity: 0,
+        depthWrite: false,
+      });
+
+      const interactiveMeshes: THREE.Mesh[] = [];
+
+      for (const place of filteredPlaces) {
+        const cat = resolvePlaceCategory(place);
+        const cfg = CATEGORY_CONFIGS[cat];
+        let orbMat = matCache.get(cfg.color);
+        if (!orbMat) {
+          orbMat = new THREE.MeshStandardMaterial({
+            color: cfg.color,
+            emissive: cfg.color,
+            emissiveIntensity: 0.65,
+            roughness: 0.28,
+            metalness: 0.15,
+          });
+          matCache.set(cfg.color, orbMat);
+        }
+        let ringMat = ringMatCache.get(cfg.color);
+        if (!ringMat) {
+          ringMat = new THREE.MeshBasicMaterial({
+            color: cfg.color,
+            transparent: true,
+            opacity: 0.45,
+            side: THREE.DoubleSide,
+          });
+          ringMatCache.set(cfg.color, ringMat);
+        }
+
+        const [wx, wz] = projectLngLatToWorldXZ(place.longitude, place.latitude);
+        const elev = sampleDemElevationMeters(dem, place.longitude, place.latitude);
+        const wy = elevationToWorldY(elev);
+
+        const baseRing = new THREE.Mesh(baseRingGeo, ringMat);
+        baseRing.position.set(wx, wy + 0.08, wz);
+        group.add(baseRing);
+
+        const stem = new THREE.Mesh(stemGeo, stemMat);
+        stem.position.set(wx, wy + 0.54, wz);
+        group.add(stem);
+
+        const orb = new THREE.Mesh(orbGeo, orbMat);
+        orb.position.set(wx, wy + 1.15, wz);
+        group.add(orb);
+
+        // Invisible larger hit target for effortless mouse/touch raycasting
+        const hitMesh = new THREE.Mesh(hitGeo, hitMat);
+        hitMesh.position.set(wx, wy + 1.05, wz);
+        hitMesh.userData = { place, visualOrb: orb };
+        group.add(hitMesh);
+        interactiveMeshes.push(hitMesh);
+      }
+
+      scene.add(group);
+      beaconGroupRef.current = group;
+      beaconMeshesRef.current = interactiveMeshes;
+
+      return () => {
+        if (beaconGroupRef.current === group && sceneRef.current) {
+          sceneRef.current.remove(group);
+        }
+        beaconMeshesRef.current = [];
+        stemGeo.dispose();
+        orbGeo.dispose();
+        hitGeo.dispose();
+        baseRingGeo.dispose();
+        stemMat.dispose();
+        hitMat.dispose();
+        matCache.forEach((m) => m.dispose());
+        ringMatCache.forEach((m) => m.dispose());
+      };
+    }, [filteredPlaces, demReady, layerState.markers]);
+
+    // Sync nearby destination 3D connection arcs when a place is selected
+    useEffect(() => {
+      const scene = sceneRef.current;
+      const dem = demRef.current;
+      if (!scene || !dem || !demReady) return;
+
+      if (nearbyArcsGroupRef.current) {
+        scene.remove(nearbyArcsGroupRef.current);
+        nearbyArcsGroupRef.current.traverse((obj) => {
+          if (obj instanceof THREE.Line) {
+            obj.geometry?.dispose();
+            (obj.material as THREE.Material)?.dispose();
+          }
+        });
+        nearbyArcsGroupRef.current = null;
+      }
+
+      if (!selectedPlace) return;
+
+      const nearby = filteredPlaces
+        .filter((p) => p.slug !== selectedPlace.slug)
+        .map((p) => ({
+          place: p,
+          distKm: calculateDistanceKm(
+            selectedPlace.latitude,
+            selectedPlace.longitude,
+            p.latitude,
+            p.longitude
+          ),
+        }))
+        .sort((a, b) => a.distKm - b.distKm)
+        .slice(0, 3);
+
+      if (nearby.length === 0) return;
+
+      const arcsGroup = new THREE.Group();
+      const [sx, sz] = projectLngLatToWorldXZ(selectedPlace.longitude, selectedPlace.latitude);
+      const sy = elevationToWorldY(
+        sampleDemElevationMeters(dem, selectedPlace.longitude, selectedPlace.latitude)
+      ) + 0.5;
+
+      const arcMat = new THREE.LineBasicMaterial({
+        color: '#fbbf24',
+        transparent: true,
+        opacity: 0.65,
+      });
+
+      for (const item of nearby) {
+        const [tx, tz] = projectLngLatToWorldXZ(item.place.longitude, item.place.latitude);
+        const ty = elevationToWorldY(
+          sampleDemElevationMeters(dem, item.place.longitude, item.place.latitude)
+        ) + 0.5;
+        const midX = (sx + tx) / 2;
+        const midZ = (sz + tz) / 2;
+        const dist = Math.hypot(tx - sx, tz - sz);
+        const midY = Math.max(sy, ty) + Math.min(8, Math.max(2.2, dist * 0.22));
+        const curve = new THREE.QuadraticBezierCurve3(
+          new THREE.Vector3(sx, sy, sz),
+          new THREE.Vector3(midX, midY, midZ),
+          new THREE.Vector3(tx, ty, tz)
+        );
+        const arcGeo = new THREE.BufferGeometry().setFromPoints(curve.getPoints(24));
+        arcsGroup.add(new THREE.Line(arcGeo, arcMat));
+      }
+
+      scene.add(arcsGroup);
+      nearbyArcsGroupRef.current = arcsGroup;
+
+      return () => {
+        if (nearbyArcsGroupRef.current === arcsGroup && sceneRef.current) {
+          sceneRef.current.remove(arcsGroup);
+        }
+        arcsGroup.traverse((obj) => {
+          if (obj instanceof THREE.Line) {
+            obj.geometry?.dispose();
+          }
+        });
+        arcMat.dispose();
+      };
+    }, [selectedPlace, filteredPlaces, demReady]);
+
+    // Sync dynamic 3D lighting, sun angle, sky dome gradient & starfield by TimeOfDay
+    useEffect(() => {
+      const sun = sunLightRef.current;
+      const hemi = hemiLightRef.current;
+      const rim = rimLightRef.current;
+      const sky = skyUniformsRef.current;
+      const starsMat = starsMatRef.current;
+      const scene = sceneRef.current;
+      if (!sun || !hemi || !rim || !sky || !scene) return;
+
+      type TodPreset = {
+        sunPos: [number, number, number];
+        sunColor: string;
+        sunIntensity: number;
+        hemiSky: string;
+        hemiGround: string;
+        hemiIntensity: number;
+        rimColor: string;
+        rimIntensity: number;
+        topColor: string;
+        horizonColor: string;
+        fogColor: string;
+        starOpacity: number;
+      };
+      const presets: Partial<Record<TimeOfDayKey, TodPreset>> = {
+        morning: {
+          sunPos: [95, 38, 28],
+          sunColor: '#ffd4a3',
+          sunIntensity: 1.95,
+          hemiSky: '#c7d2fe',
+          hemiGround: '#2b1f24',
+          hemiIntensity: 0.85,
+          rimColor: '#f472b6',
+          rimIntensity: 0.42,
+          topColor: '#090d1f',
+          horizonColor: '#2d1e2f',
+          fogColor: '#131224',
+          starOpacity: 0.35,
+        },
+        afternoon: {
+          sunPos: [-70, 95, 58],
+          sunColor: '#fff1d0',
+          sunIntensity: 2.25,
+          hemiSky: '#c4dcff',
+          hemiGround: '#2a221a',
+          hemiIntensity: 0.9,
+          rimColor: '#6ea8ff',
+          rimIntensity: 0.48,
+          topColor: '#050914',
+          horizonColor: '#111d33',
+          fogColor: '#080e1c',
+          starOpacity: 0.16,
+        },
+        sunset: {
+          sunPos: [-105, 28, -22],
+          sunColor: '#ff9e44',
+          sunIntensity: 2.45,
+          hemiSky: '#fdba74',
+          hemiGround: '#1f1624',
+          hemiIntensity: 0.78,
+          rimColor: '#60a5fa',
+          rimIntensity: 0.55,
+          topColor: '#090b1a',
+          horizonColor: '#3b1f2b',
+          fogColor: '#181220',
+          starOpacity: 0.48,
+        },
+        night: {
+          sunPos: [55, 82, -45],
+          sunColor: '#93c5fd',
+          sunIntensity: 1.25,
+          hemiSky: '#475569',
+          hemiGround: '#090d16',
+          hemiIntensity: 0.55,
+          rimColor: '#fbbf24',
+          rimIntensity: 0.38,
+          topColor: '#03050c',
+          horizonColor: '#0b1426',
+          fogColor: '#050812',
+          starOpacity: 0.85,
+        },
+      };
+
+      const p = (presets[timeOfDay] || presets.afternoon)!;
+      sun.position.set(...p.sunPos);
+      sun.color.set(p.sunColor);
+      sun.intensity = p.sunIntensity;
+      hemi.color.set(p.hemiSky);
+      hemi.groundColor.set(p.hemiGround);
+      hemi.intensity = p.hemiIntensity;
+      rim.color.set(p.rimColor);
+      rim.intensity = p.rimIntensity;
+      sky.uTopColor.value.set(p.topColor);
+      sky.uHorizonColor.value.set(p.horizonColor);
+      scene.fog = new THREE.FogExp2(p.fogColor, 0.0024);
+      if (starsMat) starsMat.opacity = p.starOpacity;
+    }, [timeOfDay, demReady]);
+
+    // Sync animated 3D golden selection beacon & pulsing halo ring
+    useEffect(() => {
+      const scene = sceneRef.current;
+      const dem = demRef.current;
+      if (!scene || !dem || !demReady) return;
+
+      if (selectionRingRef.current) {
+        scene.remove(selectionRingRef.current);
+        selectionRingRef.current.geometry.dispose();
+        (selectionRingRef.current.material as THREE.Material).dispose();
+        selectionRingRef.current = null;
+      }
+      if (selectionBeamRef.current) {
+        scene.remove(selectionBeamRef.current);
+        selectionBeamRef.current.geometry.dispose();
+        (selectionBeamRef.current.material as THREE.Material).dispose();
+        selectionBeamRef.current = null;
+      }
+
+      if (!selectedPlace) return;
+
+      const [wx, wz] = projectLngLatToWorldXZ(selectedPlace.longitude, selectedPlace.latitude);
+      const elev = sampleDemElevationMeters(dem, selectedPlace.longitude, selectedPlace.latitude);
+      const wy = elevationToWorldY(elev);
+
+      const ringGeo = new THREE.RingGeometry(0.65, 1.05, 32);
+      ringGeo.rotateX(-Math.PI / 2);
+      const ringMat = new THREE.MeshBasicMaterial({
+        color: '#fbbf24',
+        transparent: true,
+        opacity: 0.9,
+        side: THREE.DoubleSide,
+      });
+      const ring = new THREE.Mesh(ringGeo, ringMat);
+      ring.position.set(wx, wy + 0.18, wz);
+      scene.add(ring);
+      selectionRingRef.current = ring;
+
+      const beamGeo = new THREE.CylinderGeometry(0.14, 0.42, 7.5, 12, 1, true);
+      const beamMat = new THREE.MeshBasicMaterial({
+        color: '#fbbf24',
+        transparent: true,
+        opacity: 0.34,
+        side: THREE.DoubleSide,
+      });
+      const beam = new THREE.Mesh(beamGeo, beamMat);
+      beam.position.set(wx, wy + 3.85, wz);
+      scene.add(beam);
+      selectionBeamRef.current = beam;
+
+      return () => {
+        if (selectionRingRef.current === ring && sceneRef.current) {
+          sceneRef.current.remove(ring);
+        }
+        if (selectionBeamRef.current === beam && sceneRef.current) {
+          sceneRef.current.remove(beam);
+        }
+        ringGeo.dispose();
+        ringMat.dispose();
+        beamGeo.dispose();
+        beamMat.dispose();
+      };
+    }, [selectedPlace, demReady]);
 
     // When selectedPlace changes, highlight / frame gently
     useEffect(() => {
@@ -382,11 +764,15 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
       camera.position.copy(DEFAULT_CAM_POS);
       cameraRef.current = camera;
 
+      const isLowEnd =
+        width < 768 ||
+        (typeof navigator !== 'undefined' && (navigator.hardwareConcurrency || 8) <= 4);
+
       const renderer = new THREE.WebGLRenderer({
-        antialias: true,
+        antialias: !isLowEnd,
         powerPreference: 'high-performance',
       });
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isLowEnd ? 1.35 : 2));
       renderer.setSize(width, height);
       renderer.shadowMap.enabled = true;
       renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -415,12 +801,13 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
       // Natural atmospheric + directional Sahyadri sunlight
       const hemiLight = new THREE.HemisphereLight('#c4dcff', '#2a221a', 0.9);
       scene.add(hemiLight);
+      hemiLightRef.current = hemiLight;
 
       const sunLight = new THREE.DirectionalLight('#fff1d0', 2.25);
       sunLight.position.set(-70, 95, 58);
       sunLight.castShadow = true;
-      sunLight.shadow.mapSize.width = 2048;
-      sunLight.shadow.mapSize.height = 2048;
+      sunLight.shadow.mapSize.width = isLowEnd ? 1024 : 2048;
+      sunLight.shadow.mapSize.height = isLowEnd ? 1024 : 2048;
       sunLight.shadow.camera.near = 15;
       sunLight.shadow.camera.far = 260;
       sunLight.shadow.camera.left = -80;
@@ -429,17 +816,76 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
       sunLight.shadow.camera.bottom = -75;
       sunLight.shadow.bias = -0.0005;
       scene.add(sunLight);
+      sunLightRef.current = sunLight;
 
       const rimLight = new THREE.DirectionalLight('#6ea8ff', 0.48);
       rimLight.position.set(75, 42, -65);
       scene.add(rimLight);
+      rimLightRef.current = rimLight;
+
+      // Atmospheric Sky Dome (gradient from midnight zenith to Sahyadri horizon)
+      const skyUniforms = {
+        uTopColor: { value: new THREE.Color('#050914') },
+        uHorizonColor: { value: new THREE.Color('#111d33') },
+      };
+      skyUniformsRef.current = skyUniforms;
+      const skyGeo = new THREE.SphereGeometry(320, 32, 20);
+      const skyMat = new THREE.ShaderMaterial({
+        uniforms: skyUniforms,
+        side: THREE.BackSide,
+        depthWrite: false,
+        vertexShader: `
+          varying vec3 vWorldPosition;
+          void main() {
+            vec4 worldPosition = modelMatrix * vec4(position, 1.0);
+            vWorldPosition = worldPosition.xyz;
+            gl_Position = projectionMatrix * viewMatrix * worldPosition;
+          }
+        `,
+        fragmentShader: `
+          uniform vec3 uTopColor;
+          uniform vec3 uHorizonColor;
+          varying vec3 vWorldPosition;
+          void main() {
+            float h = normalize(vWorldPosition).y;
+            float t = pow(max(h, 0.0), 0.55);
+            gl_FragColor = vec4(mix(uHorizonColor, uTopColor, t), 1.0);
+          }
+        `,
+      });
+      const skyDome = new THREE.Mesh(skyGeo, skyMat);
+      scene.add(skyDome);
+
+      // Subtle high-altitude starfield for atmospheric depth
+      const starCount = 260;
+      const starPositions = new Float32Array(starCount * 3);
+      for (let i = 0; i < starCount; i++) {
+        const theta = Math.random() * Math.PI * 2;
+        const phi = Math.random() * Math.PI * 0.42;
+        const r = 245 + Math.random() * 40;
+        starPositions[i * 3] = r * Math.sin(phi) * Math.cos(theta);
+        starPositions[i * 3 + 1] = r * Math.cos(phi) + 12;
+        starPositions[i * 3 + 2] = r * Math.sin(phi) * Math.sin(theta);
+      }
+      const starsGeo = new THREE.BufferGeometry();
+      starsGeo.setAttribute('position', new THREE.BufferAttribute(starPositions, 3));
+      const starsMat = new THREE.PointsMaterial({
+        color: '#e2e8f0',
+        size: 0.9,
+        transparent: true,
+        opacity: 0.18,
+        depthWrite: false,
+      });
+      starsMatRef.current = starsMat;
+      const starsPoints = new THREE.Points(starsGeo, starsMat);
+      scene.add(starsPoints);
 
       // Dark studio pedestal plane receiving soft contact shadows
-      const groundGeo = new THREE.PlaneGeometry(420, 420);
+      const groundGeo = new THREE.PlaneGeometry(460, 460);
       const groundMat = new THREE.MeshStandardMaterial({
-        color: '#070b14',
+        color: '#060a14',
         roughness: 0.96,
-        metalness: 0.04,
+        metalness: 0.06,
       });
       const ground = new THREE.Mesh(groundGeo, groundMat);
       ground.rotation.x = -Math.PI / 2;
@@ -447,10 +893,41 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
       ground.receiveShadow = true;
       scene.add(ground);
 
-      // Subtle architectural grid on the dark table
-      const gridHelper = new THREE.GridHelper(240, 24, '#142038', '#0d1628');
-      gridHelper.position.y = -0.02;
-      scene.add(gridHelper);
+      // Museum-grade cartographic compass rings & radial degree ticks around Pune District
+      const compassGroup = new THREE.Group();
+      const compassMat = new THREE.MeshBasicMaterial({
+        color: '#a88746',
+        transparent: true,
+        opacity: 0.2,
+        side: THREE.DoubleSide,
+      });
+      for (const [rIn, rOut] of [
+        [76, 76.22],
+        [94, 94.18],
+        [114, 114.28],
+      ]) {
+        const ringGeo = new THREE.RingGeometry(rIn, rOut, 96);
+        ringGeo.rotateX(-Math.PI / 2);
+        const ring = new THREE.Mesh(ringGeo, compassMat);
+        ring.position.y = -0.01;
+        compassGroup.add(ring);
+      }
+      const tickMat = new THREE.LineBasicMaterial({
+        color: '#a88746',
+        transparent: true,
+        opacity: 0.18,
+      });
+      for (let i = 0; i < 12; i++) {
+        const angle = (i / 12) * Math.PI * 2;
+        const innerR = i % 3 === 0 ? 72 : 91;
+        const outerR = 117;
+        const tickGeo = new THREE.BufferGeometry().setFromPoints([
+          new THREE.Vector3(Math.cos(angle) * innerR, -0.01, Math.sin(angle) * innerR),
+          new THREE.Vector3(Math.cos(angle) * outerR, -0.01, Math.sin(angle) * outerR),
+        ]);
+        compassGroup.add(new THREE.Line(tickGeo, tickMat));
+      }
+      scene.add(compassGroup);
 
       const raycaster = new THREE.Raycaster();
       const pointerNDC = new THREE.Vector2();
@@ -462,6 +939,33 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
         pointerNDC.y = -((clientY - rect.top) / rect.height) * 2 + 1;
 
         raycaster.setFromCamera(pointerNDC, camera);
+
+        // 1. Check 3D destination markers first
+        const beaconHits = raycaster.intersectObjects(beaconMeshesRef.current, false);
+        if (beaconHits.length > 0) {
+          const hitPlace = beaconHits[0].object.userData.place as ExperiencePlace | undefined;
+          if (hitPlace) {
+            if (hoveredBeaconSlugRef.current !== hitPlace.slug) {
+              hoveredBeaconSlugRef.current = hitPlace.slug;
+              setHoveredPinPlace(hitPlace);
+            }
+            setHoverScreenPos({ x: clientX - rect.left, y: clientY - rect.top });
+            renderer.domElement.style.cursor = 'pointer';
+            if (hoveredIdRef.current) {
+              hoveredIdRef.current = null;
+              onTalukaHoverRef.current?.(null);
+            }
+            return;
+          }
+        }
+
+        if (hoveredBeaconSlugRef.current) {
+          hoveredBeaconSlugRef.current = null;
+          setHoveredPinPlace(null);
+          setHoverScreenPos(null);
+        }
+
+        // 2. Otherwise check Taluka terrain meshes
         const meshes = Array.from(talukaNodesRef.current.values()).map((n) => n.surfaceMesh);
         const hits = raycaster.intersectObjects(meshes, false);
         const hitId = hits.length > 0 ? (hits[0].object.userData.talukaId as string) : null;
@@ -491,6 +995,18 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
         pointerNDC.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
         pointerNDC.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
         raycaster.setFromCamera(pointerNDC, camera);
+
+        // 1. Check 3D destination markers first
+        const beaconHits = raycaster.intersectObjects(beaconMeshesRef.current, false);
+        if (beaconHits.length > 0) {
+          const hitPlace = beaconHits[0].object.userData.place as ExperiencePlace | undefined;
+          if (hitPlace) {
+            onSelectPlaceRef.current(hitPlace);
+            return;
+          }
+        }
+
+        // 2. Otherwise check Taluka terrain meshes
         const meshes = Array.from(talukaNodesRef.current.values()).map((n) => n.surfaceMesh);
         const hits = raycaster.intersectObjects(meshes, false);
         if (hits.length > 0) {
@@ -502,16 +1018,34 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
           }
         }
       };
+      const onDoubleClick = (e: MouseEvent) => {
+        const rect = renderer.domElement.getBoundingClientRect();
+        pointerNDC.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+        pointerNDC.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+        raycaster.setFromCamera(pointerNDC, camera);
+        const meshes = Array.from(talukaNodesRef.current.values()).map((n) => n.surfaceMesh);
+        const hits = raycaster.intersectObjects(meshes, false);
+        if (hits.length > 0) {
+          const hitId = hits[0].object.userData.talukaId as string;
+          flyToTalukaInternal(hitId);
+        }
+      };
       const onPointerLeave = () => {
         if (hoveredIdRef.current) {
           hoveredIdRef.current = null;
           onTalukaHoverRef.current?.(null);
+        }
+        if (hoveredBeaconSlugRef.current) {
+          hoveredBeaconSlugRef.current = null;
+          setHoveredPinPlace(null);
+          setHoverScreenPos(null);
         }
       };
 
       renderer.domElement.addEventListener('pointermove', onPointerMove);
       renderer.domElement.addEventListener('pointerdown', onPointerDown);
       renderer.domElement.addEventListener('pointerup', onPointerUp);
+      renderer.domElement.addEventListener('dblclick', onDoubleClick);
       renderer.domElement.addEventListener('pointerleave', onPointerLeave);
 
       // Load real DEM binary + metadata and build all Taluka terrain meshes
@@ -651,7 +1185,47 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
           scene.add(riverGroup);
           riverGroupRef.current = riverGroup;
 
-          setTalukaList(builtNodes);
+          // Draped verified Pune highways on DEM terrain
+          const highwayGroup = new THREE.Group();
+          highwayGroup.visible = highwaysVisibleRef.current;
+          const highwaysGeo = getPuneHighwaysGeoJson();
+          const highwayMat = new THREE.LineBasicMaterial({
+            color: new THREE.Color('#d4af37'),
+            transparent: true,
+            opacity: 0.34,
+          });
+          for (const hFeat of highwaysGeo.features) {
+            if (hFeat.geometry.type !== 'LineString') continue;
+            const coords = hFeat.geometry.coordinates as Array<[number, number]>;
+            const pts: THREE.Vector3[] = [];
+            for (let i = 0; i < coords.length - 1; i++) {
+              const [lng0, lat0] = coords[i];
+              const [lng1, lat1] = coords[i + 1];
+              const segs = 4;
+              for (let s = 0; s < segs; s++) {
+                const t = s / segs;
+                const lng = lng0 + (lng1 - lng0) * t;
+                const lat = lat0 + (lat1 - lat0) * t;
+                const [wx, wz] = projectLngLatToWorldXZ(lng, lat);
+                const wy = elevationToWorldY(sampleDemElevationMeters(dem, lng, lat)) + 0.12;
+                pts.push(new THREE.Vector3(wx, wy, wz));
+              }
+            }
+            const last = coords[coords.length - 1];
+            const [wxL, wzL] = projectLngLatToWorldXZ(last[0], last[1]);
+            pts.push(
+              new THREE.Vector3(
+                wxL,
+                elevationToWorldY(sampleDemElevationMeters(dem, last[0], last[1])) + 0.12,
+                wzL
+              )
+            );
+            const hGeo = new THREE.BufferGeometry().setFromPoints(pts);
+            highwayGroup.add(new THREE.Line(hGeo, highwayMat));
+          }
+          scene.add(highwayGroup);
+          highwayGroupRef.current = highwayGroup;
+
           setDemReady(true);
           setLoading(false);
         } catch (err) {
@@ -675,7 +1249,6 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
       ro.observe(host);
 
       // Render & animation loop
-      const tempVec = new THREE.Vector3();
       const animate = () => {
         if (disposed) return;
         animFrameId = requestAnimationFrame(animate);
@@ -698,6 +1271,18 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
         // Smooth Taluka golden hover elevation & glow
         const hovId = hoveredIdRef.current;
         const selId = selectedIdRef.current;
+        const nowSec = performance.now() * 0.003;
+
+        if (selectionRingRef.current) {
+          const pulse = 1 + Math.sin(nowSec * 1.4) * 0.28;
+          selectionRingRef.current.scale.set(pulse, 1, pulse);
+          const mat = selectionRingRef.current.material as THREE.MeshBasicMaterial;
+          mat.opacity = 0.55 + Math.cos(nowSec * 1.4) * 0.35;
+        }
+        if (selectionBeamRef.current) {
+          selectionBeamRef.current.rotation.y = nowSec * 0.5;
+        }
+
         talukaNodesRef.current.forEach((node) => {
           const isHovered = node.id === hovId;
           const isSelected = node.id === selId;
@@ -720,62 +1305,16 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
 
         renderer.render(scene, camera);
 
-        // Project Taluka labels & destination pins to screen coordinates without React re-renders
-        const w = host.clientWidth;
-        const h = host.clientHeight;
-        if (w > 0 && h > 0) {
-          talukaNodesRef.current.forEach((node) => {
-            const el = labelRefs.current.get(node.id);
-            if (!el) return;
-            const [cx, cy, cz] = node.built.centerWorld;
-            tempVec.set(cx, cy + node.currentLift + 0.8, cz);
-            tempVec.project(camera);
-            if (tempVec.z > 1) {
-              el.style.opacity = '0';
-              return;
-            }
-            const sx = (tempVec.x * 0.5 + 0.5) * w;
-            const sy = (-tempVec.y * 0.5 + 0.5) * h;
-            el.style.transform = `translate3d(${sx.toFixed(1)}px, ${sy.toFixed(1)}px, 0) translate(-50%, -50%)`;
-            el.style.opacity = '1';
-          });
-
-          const camDist = camera.position.distanceTo(controls.target);
-          const places = filteredPlacesRef.current;
-          const maxPins = camDist > 85 ? 24 : 48;
-          let shown = 0;
-
-          for (const place of places) {
-            const pinEl = pinRefs.current.get(place.slug);
-            if (!pinEl) continue;
-            if (shown >= maxPins && !selId) {
-              pinEl.style.display = 'none';
-              continue;
-            }
-            const [wx, wz] = projectLngLatToWorldXZ(
-              place.longitude,
-              place.latitude
-            );
-            const elev = demRef.current
-              ? sampleDemElevationMeters(
-                  demRef.current,
-                  place.longitude,
-                  place.latitude
-                )
-              : 700;
-            const wy = elevationToWorldY(elev);
-            tempVec.set(wx, wy + 0.5, wz);
-            tempVec.project(camera);
-            if (tempVec.z > 1 || Math.abs(tempVec.x) > 1.05 || Math.abs(tempVec.y) > 1.05) {
-              pinEl.style.display = 'none';
-              continue;
-            }
-            const sx = (tempVec.x * 0.5 + 0.5) * w;
-            const sy = (-tempVec.y * 0.5 + 0.5) * h;
-            pinEl.style.display = 'flex';
-            pinEl.style.transform = `translate3d(${sx.toFixed(1)}px, ${sy.toFixed(1)}px, 0) translate(-50%, -100%)`;
-            shown++;
-          }
+        // Animate hovered 3D marker scale smoothly without permanent terrain text labels
+        const hovSlug = hoveredBeaconSlugRef.current;
+        const selSlug = selectedPlaceRef.current?.slug ?? null;
+        for (const hitMesh of beaconMeshesRef.current) {
+          const orb = hitMesh.userData.visualOrb as THREE.Mesh | undefined;
+          const place = hitMesh.userData.place as ExperiencePlace | undefined;
+          if (!orb || !place) continue;
+          const targetScale =
+            place.slug === selSlug ? 1.65 : place.slug === hovSlug ? 1.45 : 1.0;
+          orb.scale.lerp(new THREE.Vector3(targetScale, targetScale, targetScale), 0.18);
         }
       };
       animFrameId = requestAnimationFrame(animate);
@@ -789,6 +1328,7 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
         renderer.domElement.removeEventListener('pointermove', onPointerMove);
         renderer.domElement.removeEventListener('pointerdown', onPointerDown);
         renderer.domElement.removeEventListener('pointerup', onPointerUp);
+        renderer.domElement.removeEventListener('dblclick', onDoubleClick);
         renderer.domElement.removeEventListener('pointerleave', onPointerLeave);
         talukaNodesRef.current.forEach((n) => {
           n.built.surfaceGeometry.dispose();
@@ -798,6 +1338,17 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
           n.borderLines.forEach((l) => l.geometry.dispose());
         });
         talukaNodesRef.current.clear();
+        skyGeo.dispose();
+        skyMat.dispose();
+        starsGeo.dispose();
+        starsMat.dispose();
+        compassMat.dispose();
+        tickMat.dispose();
+        compassGroup.traverse((obj) => {
+          if (obj instanceof THREE.Mesh || obj instanceof THREE.Line) {
+            obj.geometry?.dispose();
+          }
+        });
         groundGeo.dispose();
         groundMat.dispose();
         renderer.dispose();
@@ -834,62 +1385,51 @@ const Pune3DTerrainModel = forwardRef<Pune3DTerrainHandle, Pune3DTerrainModelPro
           </div>
         )}
 
-        {/* Projected Taluka Name Labels */}
-        <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          {talukaList.map((t) => {
-            const isSelected = selectedTalukaId === t.id;
-            return (
-              <div
-                key={t.id}
-                ref={(el) => {
-                  if (el) labelRefs.current.set(t.id, el);
-                  else labelRefs.current.delete(t.id);
+        {/* Hover-Only Glass Tooltip (Zero permanent floating labels on terrain) */}
+        {hoveredPinPlace && hoveredPinPlace.slug !== selectedPlace?.slug && hoverScreenPos && (
+          <div
+            className="pointer-events-none absolute z-30 w-64 overflow-hidden rounded-2xl border border-amber-400/40 bg-slate-950/92 shadow-2xl backdrop-blur-md"
+            style={{
+              left: `clamp(12px, ${Math.round(hoverScreenPos.x + 16)}px, calc(100% - 272px))`,
+              top: `clamp(88px, ${Math.round(hoverScreenPos.y - 24)}px, calc(100% - 170px))`,
+            }}
+          >
+            <div className="relative h-24 w-full bg-slate-900">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={hoveredPinPlace.image_url || `/images/places/${hoveredPinPlace.slug}.jpg`}
+                alt={hoveredPinPlace.name}
+                className="h-full w-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent" />
+              <span
+                className="absolute top-2 left-2 rounded-full px-2 py-0.5 text-[9.5px] font-bold uppercase tracking-wider text-slate-950"
+                style={{
+                  backgroundColor:
+                    CATEGORY_CONFIGS[resolvePlaceCategory(hoveredPinPlace)].color,
                 }}
-                style={{ opacity: 0 }}
-                className={`absolute left-0 top-0 rounded-full px-2 py-0.5 text-[10px] font-bold tracking-[0.06em] uppercase backdrop-blur-sm transition-colors ${
-                  isSelected
-                    ? 'border border-amber-400/70 bg-amber-950/85 text-amber-200 shadow-lg'
-                    : 'border border-amber-400/20 bg-slate-950/70 text-amber-100/90'
-                }`}
               >
-                {t.name}
+                {CATEGORY_CONFIGS[resolvePlaceCategory(hoveredPinPlace)].labelEn}
+              </span>
+            </div>
+            <div className="p-2.5">
+              <div className="text-xs font-bold text-white leading-tight truncate">
+                {hoveredPinPlace.name}
               </div>
-            );
-          })}
-        </div>
-
-        {/* Projected 3D Surface Destination Pins */}
-        {demReady && (
-          <div className="pointer-events-none absolute inset-0 overflow-hidden">
-            {filteredPlaces.slice(0, 60).map((place) => {
-              const cat = resolvePlaceCategory(place);
-              const cfg = CATEGORY_CONFIGS[cat];
-              const isSelected = selectedPlace?.slug === place.slug;
-              return (
-                <button
-                  key={place.slug}
-                  type="button"
-                  ref={(el) => {
-                    if (el) pinRefs.current.set(place.slug, el);
-                    else pinRefs.current.delete(place.slug);
-                  }}
-                  onClick={() => onSelectPlaceRef.current(place)}
-                  title={`${place.name} (${cfg.labelEn})`}
-                  style={{ display: 'none' }}
-                  className={`pointer-events-auto absolute left-0 top-0 flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold shadow-lg transition-transform hover:scale-110 ${
-                    isSelected
-                      ? 'z-20 border-amber-300 bg-amber-500 text-slate-950'
-                      : 'border-white/25 bg-slate-950/85 text-white hover:border-amber-300/70'
-                  }`}
-                >
-                  <span
-                    className="h-2 w-2 shrink-0 rounded-full"
-                    style={{ backgroundColor: cfg.color }}
-                  />
-                  <span className="max-w-[115px] truncate">{place.name}</span>
-                </button>
-              );
-            })}
+              {hoveredPinPlace.name_mr && (
+                <div className="text-[10.5px] text-amber-300/90 truncate mt-0.5">
+                  {hoveredPinPlace.name_mr}
+                </div>
+              )}
+              <div className="mt-1.5 flex items-center justify-between gap-2 text-[10.5px] text-slate-300">
+                <span className="truncate">
+                  {hoveredPinPlace.opening_hours || 'Open daily'}
+                </span>
+                <span className="shrink-0 font-semibold text-emerald-400">
+                  {hoveredPinPlace.entry_fee || 'Verified'}
+                </span>
+              </div>
+            </div>
           </div>
         )}
 

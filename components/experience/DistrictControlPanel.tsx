@@ -131,28 +131,10 @@ function DistrictControlPanel({
 
   return (
     <>
-      {/* Floating Toggle Button when collapsed */}
-      {isCollapsed && (
-        <button
-          type="button"
-          onClick={onToggleCollapse}
-          aria-label="Expand Pune District landmark directory"
-          className="absolute top-16 left-4 z-20 flex items-center gap-2 px-3.5 py-2.5 rounded-2xl bg-black/85 backdrop-blur-md border border-emerald-500/40 text-white shadow-2xl hover:bg-black transition-transform hover:scale-105 active:scale-95"
-        >
-          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-          <span className="text-xs font-mono font-bold uppercase tracking-wider">
-            {filteredPlaces.length} {isMr ? 'स्थाने' : 'Locations'}
-          </span>
-          <svg className="w-3.5 h-3.5 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-          </svg>
-        </button>
-      )}
-
-      {/* Main Panel Drawer */}
+      {/* Main Panel Drawer (toggled from unified top toolbar) */}
       <aside
-        style={{ maxHeight: 'calc(100% - 5rem)' }}
-        className={`absolute top-16 left-4 bottom-4 z-20 w-[340px] md:w-[390px] max-w-[calc(100vw-32px)] flex flex-col bg-black/95 backdrop-blur-2xl border border-emerald-500/40 rounded-3xl shadow-2xl overflow-hidden transition-all duration-300 text-white select-none ${
+        style={{ maxHeight: 'calc(100% - 5.5rem)' }}
+        className={`absolute top-20 left-3 bottom-4 z-30 w-[340px] md:w-[390px] max-w-[calc(100vw-24px)] flex flex-col bg-black/95 backdrop-blur-2xl border border-emerald-500/40 rounded-3xl shadow-2xl overflow-hidden transition-all duration-300 text-white select-none ${
           isCollapsed ? '-translate-x-[220%] opacity-0 pointer-events-none' : 'translate-x-0 opacity-100'
         }`}
         aria-label="Pune District Landmark Explorer"

@@ -117,8 +117,8 @@ export default function DistrictLocationDrawer({
 
   return (
     <aside
-      style={{ maxHeight: 'calc(100% - 2rem)' }}
-      className="fixed md:absolute top-auto bottom-0 md:top-4 md:bottom-4 right-0 md:right-4 z-30 w-full md:w-[420px] max-h-[85vh] md:max-h-none flex flex-col bg-[var(--card)] text-[var(--foreground)] border-t md:border border-[var(--border)] rounded-t-3xl md:rounded-3xl shadow-2xl overflow-hidden transition-all duration-300 animate-in fade-in slide-in-from-bottom md:slide-in-from-right select-none"
+      style={{ maxHeight: 'calc(100% - 5.5rem)' }}
+      className="fixed md:absolute top-auto bottom-0 md:top-28 lg:top-24 md:bottom-4 right-0 md:right-3 z-30 w-full md:w-[410px] max-h-[85vh] md:max-h-none flex flex-col bg-[var(--card)] text-[var(--foreground)] border-t md:border border-[var(--border)] rounded-t-3xl md:rounded-3xl shadow-2xl overflow-hidden transition-all duration-300 animate-in fade-in slide-in-from-bottom md:slide-in-from-right select-none"
       aria-label={`${placeName} Coordinates & Geographical Details`}
     >
       {/* Top Image Banner */}
@@ -406,7 +406,7 @@ export default function DistrictLocationDrawer({
               }`}
             >
               {isPlaceInTrail ? <Check size={13} /> : <Plus size={13} />}
-              <span>{isPlaceInTrail ? 'ADDED' : '+ TRAIL'}</span>
+              <span>{isPlaceInTrail ? 'ADDED' : 'TRAIL'}</span>
             </button>
           )}
         </div>
@@ -439,7 +439,7 @@ export default function DistrictLocationDrawer({
             className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 via-amber-600 to-orange-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 text-xs font-black shadow-lg shadow-amber-500/20 border border-amber-300 transition-all transform hover:scale-[1.01]"
           >
             <Compass size={14} className="animate-spin text-slate-950" style={{ animationDuration: '6s' }} />
-            <span>{isMr ? '🎮 ऐतिहासिक २D किल्ला खेळा (नवीन टॅब ↗)' : '🎮 PLAY 2D HISTORIC FORT GAME (NEW TAB ↗)'}</span>
+            <span>{isMr ? 'ऐतिहासिक २D किल्ला मोहीम खेळा (नवीन टॅब)' : 'PLAY 2D HISTORIC FORT GAME (NEW TAB)'}</span>
           </Link>
         )}
 

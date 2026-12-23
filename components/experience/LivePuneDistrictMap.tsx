@@ -2864,7 +2864,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
           </h3>
           <p className="text-xs text-white/60 max-w-md mb-6 leading-relaxed">
             {lang === 'mr'
-              ? 'आपल्या ब्राउझर किंवा डिव्हाइसवर हार्डवेअर WebGL सुरू नाही. तरीही आपण सर्व २२० पुणे गंतव्यस्थाने डायरेक्टरी टेबलद्वारे एक्सप्लोर करू शकता.'
+              ? 'आपल्या ब्राउझर किंवा डिव्हाइसवर हार्डवेअर WebGL सुरू नाही. तरीही आपण सर्व १९२ पुणे गंतव्यस्थाने डायरेक्टरी टेबलद्वारे एक्सप्लोर करू शकता.'
               : 'Your browser or device does not currently have hardware-accelerated WebGL enabled. You can still explore all 192 Pune landmarks via the directory list.'}
           </p>
           <div className="px-4 py-2 rounded-xl bg-white/5 border border-white/10 text-xs font-mono text-emerald-400">
@@ -2882,6 +2882,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
             <Pune3DTerrainModel
               ref={threeTerrainRef}
               layerState={layerState}
+              timeOfDay={timeOfDay}
               selectedPlace={selectedPlace}
               selectedTalukaId={selectedTaluka !== 'all' ? selectedTaluka : null}
               filteredPlaces={modelFilteredPlaces}

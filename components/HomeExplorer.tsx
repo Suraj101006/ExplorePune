@@ -621,6 +621,20 @@ export default function HomeExplorer({
               </span>
               <span>{isMr ? 'सर्व ठिकाणे पहा' : 'Explore Heritage Places'}</span>
             </a>
+            <Link
+              className="btn"
+              href="/experience"
+              style={{
+                background: 'linear-gradient(135deg, #0f172a 0%, #1e293b 100%)',
+                color: '#fbbf24',
+                border: '1px solid rgba(251, 191, 36, 0.45)',
+              }}
+            >
+              <span className="btn-icon">
+                <MapPin size={16} />
+              </span>
+              <span>{isMr ? '३डी पुणे अनुभव पहा' : 'Launch 3D Pune Explorer'}</span>
+            </Link>
             <Link className="btn outline" href="/planner">
               <span className="btn-icon">
                 <Calendar size={16} />

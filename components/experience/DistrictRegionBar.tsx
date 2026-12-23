@@ -66,7 +66,7 @@ function DistrictRegionBar({
               selectedTaluka === 'all' ? 'bg-black/30 text-black' : 'bg-white/10 text-emerald-400'
             }`}
           >
-            {talukaCounts.all || 220}
+            {talukaCounts.all || 192}
           </span>
         </button>
 
