@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getCachedPlacesData } from '@/lib/serverPlaces';
 import { Compass, Clock, Train, Mountain, Utensils, Calendar, ArrowRight } from 'lucide-react';
+import PuneTripFinderWidget, { type FinderPlaceItem } from '@/components/PuneTripFinderWidget';
 
 export const revalidate = 3600;
 
@@ -48,6 +49,23 @@ export default async function PuneTourismPillarPage() {
   const topPlaces = [...places]
     .sort((a, b) => (b.popularity_score || 0) - (a.popularity_score || 0))
     .slice(0, 12);
+
+  const finderPlaces: FinderPlaceItem[] = places.map((p) => ({
+    slug: p.slug,
+    name: p.name,
+    name_mr: p.name_mr,
+    category: p.category,
+    category_slug: p.category_slug,
+    image_url: p.image_url,
+    opening_hours: p.opening_hours,
+    entry_fee: p.entry_fee,
+    fee_status: p.fee_status,
+    recommended_duration_minutes: p.recommended_duration_minutes,
+    latitude: p.latitude,
+    longitude: p.longitude,
+    address: p.address,
+    popularity_score: p.popularity_score,
+  }));
 
   const siteUrl = 'https://explorepune-guide.vercel.app';
   const jsonLd = {
@@ -112,6 +130,9 @@ export default async function PuneTourismPillarPage() {
             </Link>
           </div>
         </header>
+
+        {/* Interactive Vibe & Distance Trip Finder */}
+        <PuneTripFinderWidget places={finderPlaces} />
 
         {/* Category Clusters */}
         <section aria-labelledby="tourism-categories">
