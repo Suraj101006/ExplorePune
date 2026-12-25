@@ -40,7 +40,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://explorepune-guide.vercel.app/</loc>
+    <loc>https://explorepune-guide.vercel.app/videos</loc>
     <video:video>
       <video:thumbnail_loc>https://explorepune-guide.vercel.app/images/pune-map-hero.jpg</video:thumbnail_loc>
       <video:title>Explore Pune — Heritage, Forts and Smart Mobility Platform Tour</video:title>
@@ -68,6 +68,7 @@
       <video:title>Explore Pune — Vertical Travel &amp; Smart Transit Ad Reel</video:title>
       <video:description>Vertical showcase of Explore Pune destination guides, 3D Pune atlas, Trip Planner, and PMPML/Metro transit.</video:description>
       <video:content_loc>https://explorepune-guide.vercel.app/videos/explore-pune-ad-vertical.mp4</video:content_loc>
+      <video:duration>30</video:duration>
       <video:publication_date>2026-12-16T12:00:00+05:30</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:requires_subscription>no</video:requires_subscription>

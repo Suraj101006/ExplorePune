@@ -25,6 +25,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'daily',
       priority: 1.0,
       images: [`${baseUrl}/images/pune-map-hero.jpg`],
+    },
+    {
+      url: `${baseUrl}/videos`,
+      lastModified: auditReleaseDate,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+      images: [`${baseUrl}/images/pune-map-hero.jpg`],
       videos: [
         {
           title: 'Explore Pune — Heritage, Forts and Smart Mobility Platform Tour',
@@ -47,6 +54,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           thumbnail_loc: `${baseUrl}/images/pune-map-hero.jpg`,
           description: 'Vertical showcase of Explore Pune destination guides, 3D Pune atlas, Trip Planner, and PMPML/Metro transit.',
           content_loc: `${baseUrl}/videos/explore-pune-ad-vertical.mp4`,
+          duration: 30,
           family_friendly: 'yes',
         },
       ],

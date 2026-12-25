@@ -58,6 +58,7 @@ export default function AppFooter() {
           <Link href="/">{t('nav.explore')}</Link>
           <Link href="/pune-tourism">{isMr ? 'पुणे पर्यटन' : 'Pune Tourism'}</Link>
           <Link href="/experience">{isMr ? '३डी नकाशा' : '3D Experience'}</Link>
+          <Link href="/videos">{isMr ? 'व्हिडिओ' : 'Videos'}</Link>
           <Link href="/journey">{t('nav.journey') || (isMr ? 'माझी सफर' : 'My Journey')}</Link>
           <Link href="/planner">{t('nav.planner')}</Link>
           <Link href="/community">{isMr ? 'समुदाय' : 'Community'}</Link>
