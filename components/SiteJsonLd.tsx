@@ -25,7 +25,7 @@ export default function SiteJsonLd() {
       `${siteUrl}/images/pune-map-hero.jpg`,
     ],
     description:
-      'The authoritative, field-verified digital guide and itinerary planner for Pune, Maharashtra — covering 220+ Maratha hill forts, Peshwa-era wadas, ancient Hemadpanthi temples, and Sahyadri nature trails.',
+      'The authoritative, field-verified digital guide and itinerary planner for Pune, Maharashtra — covering 192 Maratha hill forts, Peshwa-era wadas, ancient Hemadpanthi temples, and Sahyadri nature trails.',
     areaServed: [
       {
         '@type': 'City',
@@ -44,6 +44,8 @@ export default function SiteJsonLd() {
       'Pune Tourism',
       'Places to visit in Pune',
       'Things to do in Pune',
+      'One day trip near Pune',
+      '3D Pune District Geographical Atlas',
       'Maratha Empire History',
       'Peshwa Architecture',
       'Sahyadri Hill Forts',

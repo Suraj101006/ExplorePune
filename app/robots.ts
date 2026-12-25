@@ -11,6 +11,8 @@ export default function robots(): MetadataRoute.Robots {
     '/sinhagad/',
     '/destinations',
     '/destinations/',
+    '/pune-tourism',
+    '/pune-tourism/',
     '/places/',
     '/planner',
     '/planner/',

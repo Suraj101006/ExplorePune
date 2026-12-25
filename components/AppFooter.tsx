@@ -56,6 +56,8 @@ export default function AppFooter() {
 
         <div style={{ display: 'flex', gap: 20, fontSize: 14, alignItems: 'center', flexWrap: 'wrap' }}>
           <Link href="/">{t('nav.explore')}</Link>
+          <Link href="/pune-tourism">{isMr ? 'पुणे पर्यटन' : 'Pune Tourism'}</Link>
+          <Link href="/experience">{isMr ? '३डी नकाशा' : '3D Experience'}</Link>
           <Link href="/journey">{t('nav.journey') || (isMr ? 'माझी सफर' : 'My Journey')}</Link>
           <Link href="/planner">{t('nav.planner')}</Link>
           <Link href="/community">{isMr ? 'समुदाय' : 'Community'}</Link>
