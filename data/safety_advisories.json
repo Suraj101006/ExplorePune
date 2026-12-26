@@ -1,0 +1,57 @@
+[
+  {
+    "id": "adv-bhide-wada-construction",
+    "placeSlug": "bhide-wada",
+    "type": "closed",
+    "messageEn": "Memorial under construction (old building razed Dec 2023); public entry is not confirmed open.",
+    "messageMr": "स्मारकाचे बांधकाम सुरू आहे; सार्वजनिक प्रवेश खुला असल्याची पुष्टी नाही.",
+    "officialSourceName": "Pune Municipal Corporation (PMC)",
+    "officialSourceUrl": "https://pmc.gov.in",
+    "issuedDate": "2026-12-01",
+    "expiryDate": "2027-06-30"
+  },
+  {
+    "id": "adv-kundamala-bridge-collapse",
+    "placeSlug": "kundamala-talegaon",
+    "type": "caution",
+    "messageEn": "Safety warning: The iron pedestrian bridge collapsed on 15 June 2025. Do not cross damaged structures or enter fast river currents; monsoon prohibitory orders may restrict access.",
+    "messageMr": "सुरक्षा सूचना: १५ जून २०२५ रोजी लोखंडी पादचारी पूल कोसळला होता. नदीच्या प्रवाहात उतरू नका; पावसाळ्यात प्रतिबंधात्मक आदेश लागू असू शकतात.",
+    "officialSourceName": "Pune District Collectorate",
+    "officialSourceUrl": "https://pune.gov.in",
+    "issuedDate": "2026-12-01",
+    "expiryDate": "2027-06-30"
+  },
+  {
+    "id": "adv-bushi-dam-monsoon",
+    "placeSlug": "bushi-dam",
+    "type": "caution",
+    "messageEn": "Drowning and slip hazard on wet steps and overflow cascades; monsoon prohibitory orders in Lonavala/Maval may restrict entry during heavy rain.",
+    "messageMr": "ओल्या पायऱ्यांवर घसरण्याचा व बुडण्याचा धोका आहे; मुसळधार पावसात लोणावळा परिसरात प्रवेशबंदी असू शकते.",
+    "officialSourceName": "Pune District Collectorate",
+    "officialSourceUrl": "https://pune.gov.in",
+    "issuedDate": "2026-12-01",
+    "expiryDate": "2027-06-30"
+  },
+  {
+    "id": "adv-tamhini-ghat-landslide",
+    "placeSlug": "tamhini-ghat",
+    "type": "caution",
+    "messageEn": "Ghat road fog, slippery rock edges, and seasonal rockfall risk during rain; avoid entering unmarked waterfall streams.",
+    "messageMr": "घाट रस्त्यावर दाट धुके आणि घसरडे खडक; पावसाळ्यात अनोळखी धबधब्यांच्या प्रवाहात उतरणे टाळा.",
+    "officialSourceName": "Maharashtra Forest Department",
+    "officialSourceUrl": "https://mahaforest.gov.in",
+    "issuedDate": "2026-12-01",
+    "expiryDate": "2027-06-30"
+  },
+  {
+    "id": "adv-sinhagad-curfew",
+    "placeSlug": "sinhagad-fort",
+    "type": "caution",
+    "messageEn": "Forest Department gate timings strictly apply (06:00 AM - 06:00 PM); night trekking and monsoon cliff-edge access are restricted.",
+    "messageMr": "वनविभागाच्या वेळेचे (सकाळी ६ ते सायंकाळी ६) काटेकोर पालन करावे; रात्री ट्रेकिंगला मनाई आहे.",
+    "officialSourceName": "Maharashtra Forest Department",
+    "officialSourceUrl": "https://mahaforest.gov.in",
+    "issuedDate": "2026-12-01",
+    "expiryDate": "2027-06-30"
+  }
+]

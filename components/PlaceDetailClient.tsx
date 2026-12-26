@@ -15,6 +15,11 @@ const HeritageAudioWalkPlayer = dynamic(
   { ssr: false }
 );
 
+const SafetyCalendarBadge = dynamic(
+  () => import('@/components/SafetyCalendarBadge'),
+  { ssr: false }
+);
+
 const DestinationTransitFinder = dynamic(
   () => import('@/components/pmpml/DestinationTransitFinder'),
   { ssr: false }
@@ -840,6 +845,9 @@ export default function PlaceDetailClient({
           {/* Live Destination Status & Safety Alert Badge (never show Open + Closed simultaneously) */}
           {liveStatus && !(liveStatus.status === 'open' && !opStatus.isOpen) && (
             <LiveDestinationStatusBadge statusData={liveStatus} isMarathi={isMr} />
+          )}
+          {isFeatureEnabled('safetyCalendar') && (
+            <SafetyCalendarBadge slug={place.slug || place.id} isMarathi={isMr} />
           )}
           {place.outside_pune_district && (
             <div style={{ marginBottom: 10, display: 'inline-flex', alignItems: 'center', gap: 6, padding: '4px 10px', borderRadius: 999, background: '#fef3c7', border: '1px solid #fcd34d', color: '#92400e', fontSize: 11.5, fontWeight: 700 }}>
