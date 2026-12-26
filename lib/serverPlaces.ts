@@ -25,7 +25,7 @@ export async function getCachedPlacesData() {
 
   // Pre-seed with in-memory baseline for instant sub-millisecond response
   let cats: any[] = DEFAULT_CATEGORIES;
-  let allPlaces: any[] = Array.isArray(ALL_STRUCTURED_PLACES)
+  const allPlaces: any[] = Array.isArray(ALL_STRUCTURED_PLACES)
     ? ALL_STRUCTURED_PLACES.map((p) => ({ ...p, status: 'published' }))
     : [];
 
