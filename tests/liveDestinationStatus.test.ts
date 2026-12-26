@@ -84,10 +84,15 @@ describe('Live Destination Status & Safety Alert System', () => {
       const status = await getDestinationLiveStatus('shreemant-dagdusheth-halwai-ganpati');
 
       expect(status).toBeDefined();
-      expect(status.status).toBe('open');
-      expect(status.canDarshan).toBe(true);
-      expect(status.canEnter).toBe(true);
-      expect(status.badgeClass).toBe('status-open');
+      expect(['open', 'unconfirmed']).toContain(status.status);
+      if (status.status === 'open') {
+        expect(status.canDarshan).toBe(true);
+        expect(status.canEnter).toBe(true);
+        expect(status.badgeClass).toBe('status-open');
+      } else {
+        expect(status.canDarshan).toBeNull();
+        expect(status.canEnter).toBeNull();
+      }
 
       const darshanAlert = status.activeAlerts.find((a) => a.id.includes('dagdusheth'));
       expect(darshanAlert).toBeDefined();
@@ -99,8 +104,12 @@ describe('Live Destination Status & Safety Alert System', () => {
       const status = await getDestinationLiveStatus('bhimashankar-temple');
 
       expect(status).toBeDefined();
-      expect(['open', 'warning']).toContain(status.status);
-      expect(status.canDarshan).toBe(true);
+      expect(['open', 'warning', 'unconfirmed']).toContain(status.status);
+      if (status.status !== 'unconfirmed') {
+        expect(status.canDarshan).toBe(true);
+      } else {
+        expect(status.canDarshan).toBeNull();
+      }
       expect(status.destinationName).toContain('Bhimashankar');
     });
   });

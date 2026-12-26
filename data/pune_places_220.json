@@ -105,12 +105,13 @@
         "source_date": "2025-03-27"
       }
     },
-    "safety_notes": "Private vehicles permitted on ghat road with Forest Dept. toll (~₹50 two-wheeler / ₹100 four-wheeler). Heavy weekend congestion: arrive before 6:30 AM or visit on weekdays.",
+    "safety_notes": "Private vehicles permitted on ghat road with Forest Dept. toll (~₹50 two-wheeler / ₹100 four-wheeler). Heavy weekend congestion: arrive before 6:30 AM or visit on weekdays. Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
     "district": "Pune",
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "rajgad-fort",
@@ -215,7 +216,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "torna-fort",
@@ -320,7 +323,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "shivneri-fort",
@@ -425,7 +430,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "lohagad-fort",
@@ -526,12 +533,13 @@
         "source_date": "2026-12-15"
       }
     },
-    "safety_notes": "Temporary mid-2026 police and monsoon Section 163 restrictions have lifted; verify local forest/police weather advisories during heavy monsoon.",
+    "safety_notes": "Temporary mid-2026 police and monsoon Section 163 restrictions have lifted; verify local forest/police weather advisories during heavy monsoon. Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
     "district": "Pune",
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Counter & Online",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "malhargad-fort",
@@ -630,7 +638,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "tikona-fort",
@@ -729,7 +739,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "visapur-fort",
@@ -848,7 +860,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "purandar-fort",
@@ -939,12 +953,13 @@
         }
       ]
     },
-    "safety_notes": "Valid Government Photo ID is mandatory at the military/NCC base checkpoint. Strictly stay within permitted civilian zones.",
+    "safety_notes": "Valid Government Photo ID is mandatory at the military/NCC base checkpoint. Strictly stay within permitted civilian zones. Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
     "district": "Pune",
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "rajmachi-fort",
@@ -1052,7 +1067,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "korigad-fort",
@@ -1132,7 +1149,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "rohida-fort",
@@ -1218,7 +1237,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "shaniwar-wada",
@@ -1317,7 +1338,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Counter & Online",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "aga-khan-palace",
@@ -1897,7 +1920,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "osho-teerth-park",
@@ -1971,7 +1996,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "karla-caves",
@@ -2883,7 +2910,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "dehu-tukaram-mandir",
@@ -2966,7 +2995,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "jejuri-khandoba-temple",
@@ -3133,7 +3164,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "ranjangaon-mahaganpati",
@@ -3302,7 +3335,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "iskcon-nvcc-kondhwa",
@@ -3460,7 +3495,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "raja-dinkar-kelkar-museum",
@@ -3867,7 +3904,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Counter & Online",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "sarasbaug",
@@ -3942,7 +3981,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "empress-botanical-garden",
@@ -4105,7 +4146,9 @@
       "Wednesday"
     ],
     "bookingMode": "Counter & Online",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "sambhaji-park",
@@ -4333,7 +4376,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "pashan-lake",
@@ -4405,7 +4450,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "vetal-tekdi",
@@ -4557,7 +4604,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "panshet-dam",
@@ -4632,7 +4681,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "pawna-lake",
@@ -4706,7 +4757,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "tiger-point-lonavala",
@@ -4781,7 +4834,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "bushi-dam",
@@ -4797,7 +4852,7 @@
       }
     ],
     "image_url": "/images/places/bushi-dam.jpg",
-    "description": "A masonry dam constructed on the Indrayani River in the late 19th century in Lonavala. During the peak monsoon season, the dam overflows across wide tiered stone steps, allowing thousands of visitors to sit safely amidst cool cascading water surrounded by verdant hill slopes.",
+    "description": "A masonry dam constructed on the Indrayani River in the late 19th century in Lonavala. During the monsoon season, water overflows across wide tiered stone steps. Strong currents, sudden flash overflows, and slippery algae-covered steps pose serious drowning hazards.",
     "description_mr": "१९ व्या शतकात इंद्रायणी नदीवर बांधलेले लोणावळ्यातील जगप्रसिद्ध धरण. पावसाळ्यात धरण भरून वाहू लागल्यावर त्याच्या पायऱ्यांवरून फेसाळत कोसळणाऱ्या पाण्यात भिजण्यासाठी पुणे आणि मुंबईतील हजारो पर्यटक येथे आवर्जून भेट देतात.",
     "address": "Bushi Dam Road, Lonavala, Pune District, Maharashtra 410401",
     "address_mr": "भुशी धरण रस्ता, लोणावळा, पुणे जिल्हा, महाराष्ट्र ४१०४०१",
@@ -4851,12 +4906,13 @@
     "field_sources": {
       "description_context": "https://maharashtratourism.gov.in/nature/lonavala/"
     },
-    "safety_notes": "Monsoon safety advisory: Swimming is strictly prohibited; Pune Rural Police enforce sudden closures during heavy rainfall.",
+    "safety_notes": "Drowning and slip hazard: Six members of a family drowned here in 2024. Do not sit in overflowing cascade water. Monsoon prohibitory orders may ban entry in Lonavala/Maval; check before going.",
     "district": "Pune",
     "operationalStatus": "Seasonal / Monsoon Advisory",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes_mr": "बुडण्याचा व घसरण्याचा गंभीर धोका: २०२४ मध्ये येथे एकाच कुटुंबातील ६ जण बुडाले होते. वाहत्या पाण्यात बसू नये. लोणावळा व मावळात पावसाळी प्रवेशबंदी आदेश लागू असू शकतात; जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "tamhini-ghat",
@@ -4941,7 +4997,9 @@
     "operationalStatus": "Seasonal / Monsoon Advisory",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "taljai-hills",
@@ -5181,7 +5239,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "trishund-ganpati-temple",
@@ -5339,7 +5399,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "bhor-rajwada-palace",
@@ -5497,7 +5559,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Counter & Online",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "mahad-varadvinayak-temple",
@@ -5515,7 +5579,7 @@
     "image_url": "/images/places/mahad-varadvinayak-temple.jpg",
     "description": "One of Maharashtra's revered eight Ashta Vinayak pilgrimage shrines, situated in Mahad near the Pune-Mumbai expressway. The self-manifested deity Varadvinayak (bestower of boons and success) faces east and is flanked by Riddhi and Siddhi. The temple is famous for an eternal sacred lamp (nandadeep) that has been kept continuously burning since 1892. The stone temple is surrounded by guardian stone elephants and a holy freshwater pond.",
     "description_mr": "महाराष्ट्रातील अष्टविनायकांपैकी एक पावन तीर्थक्षेत्र, जे पुणे-मुंबई मार्गावर महड गावात वसलेले आहे. ऋषी गृत्समद यांच्या तपाने पावन झालेल्या या मंदिरात १८९२ सालापासून तेवत असलेली अखंड नंदादीप ही विशेष ओळख आहे. मंदिराच्या चारही कोपऱ्यांवर दगडी हत्ती आणि समोर पवित्र तलाव असून येथे भक्तांच्या सर्व मनोकामना पूर्ण होतात अशी श्रद्धा आहे.",
-    "address": "Mahad Village, Khalapur Taluka, Near Khopoli, Maharashtra 410203 (Raigad District — Outside Pune District)",
+    "address": "Mahad Village, Khalapur Taluka, Near Khopoli, Maharashtra 410203 (Raigad District - Outside Pune District)",
     "address_mr": "महड गाव, खालापूर तालुका, खोपोलीजवळ, महाराष्ट्र ४१०२०३",
     "best_time": "All year round (Special for Angarki Chaturthi & Ganesh Jayanti)",
     "best_time_mr": "वर्षभर (विशेषतः अंगारकी संकष्टी व गणेश जयंती)",
@@ -5581,7 +5645,8 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "outside_pune_district": "Raigad District"
   },
   {
     "id": "ohel-david-synagogue",
@@ -5893,7 +5958,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "tambat-ali-craft-quarter",
@@ -6219,7 +6286,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "hadsar-fort",
@@ -6309,7 +6378,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "jivdhan-fort",
@@ -6400,7 +6471,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "naneghat-pass-caves",
@@ -6478,7 +6551,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "tulja-caves-junnar",
@@ -6781,7 +6856,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "ojas-ganpati-ozar",
@@ -6865,7 +6942,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "siddhatek-siddhivinayak-ganpati",
@@ -6883,7 +6962,7 @@
     "image_url": "/images/places/siddhatek-siddhivinayak-ganpati.jpg",
     "description": "Second temple in the Ashtavinayak sequence, perched atop a hillock on the northern bank of the Bhima River in Ahilyanagar (Ahmednagar) District across the Bhima River from the Pune District border. Renowned for its unique right-facing trunk (Siddhi Vinayaka) and black stone sanctum renovated by Queen Ahilyabai Holkar.",
     "description_mr": "भीमा नदीच्या काठी वसलेले अष्टविनायकातील दुसरे पवित्र स्थान (सिद्धटेक). उजव्या सोंडेचा सिद्धिविनायक आणि पुण्यश्लोक अहिल्याबाई होळकर यांनी बांधलेले काळ्या पाषाणातील सभामंडप हे याचे ऐतिहासिक महत्त्व आहे.",
-    "address": "Siddhatek (Deulwadi), P.O. Jalalpur, Karjat Taluka, Ahmednagar (Ahilyanagar) District, Maharashtra 414403 (Ahilyanagar (Ahmednagar) District — Outside Pune District)",
+    "address": "Siddhatek (Deulwadi), P.O. Jalalpur, Karjat Taluka, Ahmednagar (Ahilyanagar) District, Maharashtra 414403 (Ahilyanagar (Ahmednagar) District - Outside Pune District)",
     "address_mr": "सिद्धटेक (देऊळवाडी), पो. जलालपूर, कर्जत तालुका, अहिल्यानगर (अहमदनगर) जिल्हा, महाराष्ट्र ४१४४०३",
     "best_time": "All Year (Bhadrapada Ganeshotsav & Maghi Chaturthi)",
     "best_time_mr": "वर्षभर (भाद्रपद गणेशोत्सव व माघी गणेश जयंती)",
@@ -6949,7 +7028,10 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा.",
+    "outside_pune_district": "Ahilyanagar (Ahmednagar) District"
   },
   {
     "id": "banneshwar-temple-nasrapur",
@@ -7030,7 +7112,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "katraj-jain-temple-agam-mandir",
@@ -7104,7 +7188,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "blades-of-glory-cricket-museum",
@@ -7329,7 +7415,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "varasgaon-dam",
@@ -7403,7 +7491,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "chitale-bandhu-bakarwadi",
@@ -7726,7 +7816,7 @@
       }
     ],
     "image_url": "/images/places/sujata-mastani-sadashiv-peth.jpg",
-    "description": "The birthplace of Pune’s signature dessert drink \"Mastani\" — a luscious, dense milkshake concoction crowned with a rich scoop of homemade ice cream and garnished with slivered dry fruits. Created in 1967 by late Sharadrao Kondhalkar, named after the legendary warrior queen Mastani.",
+    "description": "The birthplace of Pune’s signature dessert drink \"Mastani\" - a luscious, dense milkshake concoction crowned with a rich scoop of homemade ice cream and garnished with slivered dry fruits. Created in 1967 by late Sharadrao Kondhalkar, named after the legendary warrior queen Mastani.",
     "description_mr": "पुण्याची स्वतःची अनोखी गोड ओळख असलेल्या \"मस्तानी\" या पेयाची मूळ जन्मभूमी. १९६७ मध्ये कै. शरदराव कोंढळकर यांनी सुरू केलेले हे घट्ट मिल्कशेक आईस्क्रीम स्कूप आणि सुक्या मेव्याने सजवून दिले जाते.",
     "address": "1258/59, Sadashiv Peth, Near Nimbalkar Talim Chowk, Pune, Maharashtra 411030",
     "address_mr": "१२५८/५९, सदाशिव पेठ, निंबाळकर तालीम चौकाजवळ, पुणे, महाराष्ट्र ४११०३०",
@@ -7880,7 +7970,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "morya-gosavi-mandir-chinchwad",
@@ -7971,7 +8063,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "bhigwan-bird-sanctuary",
@@ -8051,7 +8145,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "mayureshwar-wildlife-sanctuary",
@@ -8157,7 +8253,7 @@
     "best_time_mr": "सकाळी १०:३० ते दुपारी ४:०० (तारांगण आणि ३डी शोसाठी)",
     "latitude": 18.6403,
     "longitude": 73.8,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 86,
     "recommended_duration_minutes": 120,
@@ -8196,7 +8292,7 @@
     "weekly_closure": "Closed on Mondays",
     "weekly_closure_mr": "दर सोमवारी बंद",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "name": {
         "status": "confirmed",
@@ -8244,7 +8340,7 @@
     "best_time_mr": "सकाळी ९:०० ते दुपारी ४:००",
     "latitude": 18.5242,
     "longitude": 73.8299,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 83,
     "recommended_duration_minutes": 75,
@@ -8289,7 +8385,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "name": {
         "status": "confirmed",
@@ -8421,7 +8517,7 @@
     "best_time_mr": "ऑक्टोबर ते मार्च आणि सकाळ/संध्याकाळची वेळ",
     "latitude": 18.6697,
     "longitude": 73.9964,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 87,
     "recommended_duration_minutes": 75,
@@ -8460,7 +8556,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "name": {
         "status": "confirmed",
@@ -8477,7 +8573,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "bhatghar-dam",
@@ -8557,7 +8655,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "kundamala-talegaon",
@@ -8573,8 +8673,8 @@
       }
     ],
     "image_url": "/images/places/kundamala-talegaon.jpg",
-    "description": "Situated on the Indrayani River near Begdewadi and Talegaon Dabhade in Maval taluka (~35 km northwest of Pune), Kundamala is celebrated for its dramatic basalt rock potholes (kunds) carved by swirling river currents, a pedestrian bridge, and a riverside shrine.",
-    "description_mr": "मावळ तालुक्यातील तळेगाव दाभाडे आणि बेगडेवाडीजवळ इंद्रायणी नदीवर असलेले कुंडमाळा हे नैसर्गिक दगडी कुंड (रांजणखळगे), निसर्गरम्य पूल आणि नदीकाठच्या मंदिरासाठी प्रसिद्ध आहे.",
+    "description": "Situated on the Indrayani River near Begdewadi and Talegaon Dabhade in Maval taluka (~35 km northwest of Pune), Kundamala is known for its basalt rock potholes (kunds) carved by river currents and a riverside shrine. SAFETY WARNING: The old iron pedestrian bridge collapsed on 15 June 2025; do not attempt to cross damaged/unverified structures or enter fast-flowing river currents.",
+    "description_mr": "मावळ तालुक्यातील तळेगाव दाभाडे आणि बेगडेवाडीजवळ इंद्रायणी नदीवर असलेले कुंडमाळा हे नैसर्गिक दगडी कुंड (रांजणखळगे) आणि नदीकाठच्या मंदिरासाठी ओळखले जाते. सुरक्षा इशारा: १५ जून २०२५ रोजी येथील लोखंडी पादचारी पूल कोसळला होता; नदीच्या जोरदार प्रवाहात उतरू नये व बंदी आदेशांचे पालन करावे.",
     "address": "Kundamala, near Begdewadi & Talegaon Dabhade, Maval Taluka, Pune 410506",
     "address_mr": "कुंडमाळा, बेगडेवाडी व तळेगाव दाभाडे जवळ, मावळ तालुका, पुणे ४१०५०६",
     "best_time": "July to February (Exercise strict caution near fast monsoon currents)",
@@ -8629,10 +8729,12 @@
       }
     },
     "district": "Pune",
-    "operationalStatus": "Open",
+    "operationalStatus": "Seasonal / Monsoon Advisory",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "CRITICAL SAFETY WARNING: Iron pedestrian bridge collapsed on 15 June 2025 (4 fatalities). Monsoon prohibitory orders in Maval/Lonavala may ban entry; check before going. Severe drowning and slippery rock hazards. Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "अत्यंत महत्त्वाचा सुरक्षा इशारा: १५ जून २०२५ रोजी येथील पादचारी पूल कोसळला होता. मावळ/लोणावळा परिसरात पावसाळ्यात प्रवेशबंदी आदेश लागू होऊ शकतात; जाण्यापूर्वी खात्री करा. ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "necklace-point-bhor",
@@ -8656,7 +8758,7 @@
     "best_time_mr": "जुलै ते डिसेंबर (पावसाळा आणि हिवाळ्यातील हिरवळ)",
     "latitude": 18.1864,
     "longitude": 73.895,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 84,
     "recommended_duration_minutes": 45,
@@ -8695,7 +8797,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-23",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "entry_fee": {
         "status": "confirmed",
@@ -8707,7 +8809,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "cafe-goodluck-deccan",
@@ -8818,7 +8922,7 @@
     "best_time_mr": "सकाळी ११:०० ते संध्याकाळी ८:००",
     "latitude": 18.5195,
     "longitude": 73.8785,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 90,
     "recommended_duration_minutes": 30,
@@ -8864,7 +8968,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "name": {
         "status": "confirmed",
@@ -8905,7 +9009,7 @@
     "best_time_mr": "वर्षभर; नवरात्र व गणेशोत्सव (सकाळी ६:०० ते ११:०० किंवा संध्याकाळी ५:०० ते ८:३०)",
     "latitude": 18.5166,
     "longitude": 73.8546,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 91,
     "recommended_duration_minutes": 45,
@@ -8950,7 +9054,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "name": {
         "status": "confirmed",
@@ -8991,7 +9095,7 @@
     "best_time_mr": "ऑक्टोबर ते मार्च आणि नवरात्र / चैत्र यात्रा (सकाळी ६:०० ते ११:००)",
     "latitude": 18.7837,
     "longitude": 73.4703,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 90,
     "recommended_duration_minutes": 90,
@@ -9030,7 +9134,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -9199,7 +9303,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "sant-sopandev-samadhi-saswad",
@@ -9274,7 +9380,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "chakan-fort-sangram-durg",
@@ -9349,7 +9457,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "vadhu-budruk-sambhaji-samadhi",
@@ -9373,7 +9483,7 @@
     "best_time_mr": "ऑक्टोबर ते मार्च आणि फाल्गुन अमावास्या पुण्यतिथी",
     "latitude": 18.6647,
     "longitude": 74.0384,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 86,
     "recommended_duration_minutes": 60,
@@ -9412,7 +9522,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "name": {
         "status": "confirmed",
@@ -9424,7 +9534,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "koregaon-bhima-vijay-stambh",
@@ -9574,7 +9686,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "dimbhe-dam-ambegaon",
@@ -9649,7 +9763,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "vaishali-restaurant-fc-road",
@@ -9749,7 +9865,7 @@
     "best_time_mr": "सकाळचा नाश्ता (६:३० ते १०:३०)",
     "latitude": 18.5324,
     "longitude": 73.8769,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 90,
     "recommended_duration_minutes": 45,
@@ -9789,7 +9905,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "name": {
         "status": "confirmed",
@@ -9825,7 +9941,7 @@
     "best_time_mr": "सकाळी ९:३० ते दुपारी १:३० (संपूर्ण पाहण्यासाठी ३-४ तास लागतात)",
     "latitude": 18.457,
     "longitude": 73.8358,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 92,
     "recommended_duration_minutes": 180,
@@ -9864,7 +9980,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-23",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -9900,7 +10016,7 @@
     "best_time_mr": "सकाळ-संध्याकाळची आरती (७:१५ वा.) आणि नवरात्रोत्सव",
     "latitude": 18.5037,
     "longitude": 73.855,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 90,
     "recommended_duration_minutes": 45,
@@ -9939,7 +10055,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "name": {
         "status": "confirmed",
@@ -10107,7 +10223,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "morachi-chincholi-peacock-sanctuary",
@@ -10258,7 +10376,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "induri-fort-maval",
@@ -10333,7 +10453,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "manikdoh-dam-junnar",
@@ -10408,7 +10530,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "dorabjee-and-sons-camp",
@@ -10432,7 +10556,7 @@
     "best_time_mr": "दुपारचे जेवण (१२:०० ते ३:३०)",
     "latitude": 18.5162,
     "longitude": 73.8768,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 88,
     "recommended_duration_minutes": 60,
@@ -10472,7 +10596,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -10508,7 +10632,7 @@
     "best_time_mr": "दुपार किंवा संध्याकाळचा स्नॅक्स (४:०० ते ८:३०)",
     "latitude": 18.5165,
     "longitude": 73.8791,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 88,
     "recommended_duration_minutes": 45,
@@ -10548,7 +10672,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -10584,7 +10708,7 @@
     "best_time_mr": "दुपारचे जेवण (१२:०० ते ३:००) किंवा रात्रीचे जेवण (७:३० ते १०:००)",
     "latitude": 18.51,
     "longitude": 73.845,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 89,
     "recommended_duration_minutes": 60,
@@ -10624,7 +10748,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -10735,7 +10859,7 @@
     "best_time_mr": "सकाळी ८:३० ते ११:३०",
     "latitude": 18.552,
     "longitude": 73.8564,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 82,
     "recommended_duration_minutes": 45,
@@ -10774,7 +10898,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "name": {
         "status": "confirmed",
@@ -10891,7 +11015,7 @@
     "best_time_mr": "जून ते ऑक्टोबर (पावसाळा) व नोव्हेंबर-जानेवारी; सकाळी ९:०० पूर्वी सुरुवात करावी",
     "latitude": 18.5103,
     "longitude": 73.4175,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 91,
     "recommended_duration_minutes": 300,
@@ -10930,7 +11054,7 @@
     "weekly_closure": "Open all 7 days (Subject to Forest Dept weather advisories)",
     "weekly_closure_mr": "दररोज सुरू (वन विभागाच्या हवामान सूचनेनुसार)",
     "last_checked": "2026-12-23",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -10938,12 +11062,13 @@
         "source_date": "2026-12-22"
       }
     },
-    "safety_notes": "Dense forest trail with steep valley drops, leeches, and heavy monsoon fog. Mandatory entry cutoff at 11:30 AM and exit by 04:30 PM; local guide strongly advised.",
+    "safety_notes": "Dense forest trail with steep valley drops, leeches, and heavy monsoon fog. Mandatory entry cutoff at 11:30 AM and exit by 04:30 PM; local guide strongly advised. Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
     "district": "Pune",
     "operationalStatus": "Seasonal / Monsoon Advisory",
     "closedDays": [],
     "bookingMode": "Online Mandatory",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "peshwe-energy-park-sarasbaug",
@@ -10967,7 +11092,7 @@
     "best_time_mr": "सकाळी १०:०० ते १२:३० किंवा दुपारी ३:०० ते ५:३०",
     "latitude": 18.5024,
     "longitude": 73.8522,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 80,
     "recommended_duration_minutes": 60,
@@ -11006,7 +11131,7 @@
     "weekly_closure": "Closed on Wednesdays",
     "weekly_closure_mr": "दर बुधवारी बंद",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -11095,7 +11220,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "pimpalgaon-joga-dam-junnar",
@@ -11170,7 +11297,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "kataldhar-waterfall-lonavala",
@@ -11241,12 +11370,13 @@
         "source_date": "2026-12-22"
       }
     },
-    "safety_notes": "Steep, slippery monsoon waterfall trek in Ulhas Valley; flash-flood risk during heavy rain. Avoid after dark and trek with an experienced guide.",
+    "safety_notes": "Steep, slippery monsoon waterfall trek in Ulhas Valley; flash-flood risk during heavy rain. Avoid after dark and trek with an experienced guide. Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
     "district": "Pune",
     "operationalStatus": "Seasonal / Monsoon Advisory",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "laxmi-road-heritage-street",
@@ -11270,7 +11400,7 @@
     "best_time_mr": "मंगळवार ते रविवार (सकाळी १०:३० ते रात्री ८:३०; सोमवारी बहुतांश दुकाने बंद)",
     "latitude": 18.516,
     "longitude": 73.854,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 89,
     "recommended_duration_minutes": 90,
@@ -11309,7 +11439,7 @@
     "weekly_closure": "Most shops closed on Mondays",
     "weekly_closure_mr": "बहुतांश दुकाने दर सोमवारी बंद",
     "last_checked": "2026-12-23",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "weekly_closure": {
         "status": "confirmed",
@@ -11345,7 +11475,7 @@
     "best_time_mr": "दुपारचे जेवण (१२:०० ते ३:००) किंवा रात्रीचे जेवण (७:३० ते १०:३०)",
     "latitude": 18.525,
     "longitude": 73.843,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 86,
     "recommended_duration_minutes": 60,
@@ -11385,7 +11515,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "name": {
         "status": "confirmed",
@@ -11421,7 +11551,7 @@
     "best_time_mr": "दुपारचे किंवा रात्रीचे जेवण (१२:३० ते १०:३०)",
     "latitude": 18.5216,
     "longitude": 73.8775,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 87,
     "recommended_duration_minutes": 60,
@@ -11461,7 +11591,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -11497,7 +11627,7 @@
     "best_time_mr": "सकाळचा नाश्ता किंवा संध्याकाळची कॉफी (८:३० ते १०:००)",
     "latitude": 18.5396,
     "longitude": 73.8848,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 88,
     "recommended_duration_minutes": 60,
@@ -11537,7 +11667,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -11573,7 +11703,7 @@
     "best_time_mr": "सकाळी १०:३० – दुपारी १:३० किंवा दुपारी २:३० – संध्याकाळी ५:३० (दुपारची जेवणाची वेळ वगळून)",
     "latitude": 18.5495,
     "longitude": 73.8733,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 84,
     "recommended_duration_minutes": 90,
@@ -11618,7 +11748,7 @@
     "weekly_closure": "Sundays, 1st & 3rd Saturdays, Government Holidays",
     "weekly_closure_mr": "रविवार, पहिला व तिसरा शनिवार, सरकारी सुट्ट्या",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": "https://www.dcpune.ac.in",
       "weekly_closure": "https://www.dcpune.ac.in",
@@ -11815,7 +11945,7 @@
     "best_time_mr": "सोमवार ते शनिवार, सकाळी १०:०० – दुपारी १:०० किंवा दुपारी ३:०० – संध्याकाळी ५:३०",
     "latitude": 18.4957,
     "longitude": 73.8035,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 78,
     "recommended_duration_minutes": 60,
@@ -11860,7 +11990,7 @@
     "weekly_closure": "Sundays & Public Holidays",
     "weekly_closure_mr": "रविवार व सार्वजनिक सुट्ट्या",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "history": "https://www.sahapedia.org",
       "ashes_urn": "https://indianexpress.com",
@@ -12047,7 +12177,7 @@
     "best_time_mr": "सकाळी (६:३० - दुपारी १:००) किंवा संध्याकाळी (४:३० - रात्री ९:००); महाशिवरात्री",
     "latitude": 18.5208,
     "longitude": 73.8535,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 80,
     "recommended_duration_minutes": 30,
@@ -12086,7 +12216,7 @@
     "weekly_closure": "Open all days",
     "weekly_closure_mr": "सर्व दिवस खुले",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -12098,7 +12228,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "prati-balaji-temple-ketkawale",
@@ -12122,7 +12254,7 @@
     "best_time_mr": "पहाटे (५:०० - ७:३०) किंवा आठवड्याचे दिवस; नैवेद्याच्या वेळा टाळून दर्शन घ्यावे",
     "latitude": 18.2567,
     "longitude": 73.9325,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 91,
     "recommended_duration_minutes": 90,
@@ -12161,7 +12293,7 @@
     "weekly_closure": "Open all days",
     "weekly_closure_mr": "सर्व दिवस खुले",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -12197,7 +12329,7 @@
     "best_time_mr": "गुरुवार आणि काकड आरती (पहाटे ५:१५) किंवा धूप आरती (संध्याकाळी ६:१५)",
     "latitude": 18.683,
     "longitude": 73.6864,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 89,
     "recommended_duration_minutes": 60,
@@ -12236,7 +12368,7 @@
     "weekly_closure": "Open all days",
     "weekly_closure_mr": "सर्व दिवस खुले",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -12323,7 +12455,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "kanifnath-temple-bopdev-ghat",
@@ -12347,7 +12481,7 @@
     "best_time_mr": "पहाटे किंवा संध्याकाळी सूर्यास्ताच्या वेळी",
     "latitude": 18.4142,
     "longitude": 73.9525,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 86,
     "recommended_duration_minutes": 60,
@@ -12386,7 +12520,7 @@
     "weekly_closure": "Open all days",
     "weekly_closure_mr": "सर्व दिवस खुले",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "coordinates": {
         "status": "confirmed",
@@ -12398,7 +12532,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "shrimant-bhausaheb-rangari-ganpati",
@@ -12572,7 +12708,7 @@
     "best_time_mr": "पहाटे ५:३० (काकड आरती), दुपारी १२:०० (महापूजा) किंवा रात्री ८:०० (हरिपाठ)",
     "latitude": 18.7553,
     "longitude": 73.7567,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 82,
     "recommended_duration_minutes": 45,
@@ -12611,7 +12747,7 @@
     "weekly_closure": "Open all days",
     "weekly_closure_mr": "सर्व दिवस खुले",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -12647,7 +12783,7 @@
     "best_time_mr": "जून ते फेब्रुवारी (पावसाळ्यातील रानफुले आणि हिवाळ्यातील आल्हाददायक ट्रेकिंग)",
     "latitude": 18.0463,
     "longitude": 73.7205,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 88,
     "recommended_duration_minutes": 180,
@@ -12692,7 +12828,7 @@
     "weekly_closure": "None (Open all days)",
     "weekly_closure_mr": "नाही (सर्व दिवस खुले)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "coordinates": {
         "status": "confirmed",
@@ -12784,7 +12920,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "tailbaila-fort-mulshi",
@@ -12808,7 +12946,7 @@
     "best_time_mr": "जून ते फेब्रुवारी (पावसाळा आणि हिवाळा; रॉक क्लायंबिंगसाठी कोरडा हिवाळा उत्तम)",
     "latitude": 18.5711,
     "longitude": 73.3397,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 83,
     "recommended_duration_minutes": 180,
@@ -12847,7 +12985,7 @@
     "weekly_closure": "None (Open all days)",
     "weekly_closure_mr": "नाही (सर्व दिवस खुले)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -12855,12 +12993,13 @@
         "source_date": "2026-12-22"
       }
     },
-    "safety_notes": "Exposed basalt dyke climb requiring technical rock-climbing gear for the summit pinnacle. Avoid during high winds and heavy monsoon.",
+    "safety_notes": "Exposed basalt dyke climb requiring technical rock-climbing gear for the summit pinnacle. Avoid during high winds and heavy monsoon. Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
     "district": "Pune",
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "narayangad-fort-junnar",
@@ -12884,7 +13023,7 @@
     "best_time_mr": "जून ते फेब्रुवारी (पावसाळी हिरवळ आणि हिवाळ्यातील आल्हाददायक सकाळ)",
     "latitude": 19.1151,
     "longitude": 74.0337,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 78,
     "recommended_duration_minutes": 120,
@@ -12923,7 +13062,7 @@
     "weekly_closure": "None (Open all days)",
     "weekly_closure_mr": "नाही (सर्व दिवस खुले)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "coordinates": {
         "status": "confirmed",
@@ -12935,7 +13074,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "bhorgiri-fort-bhimashankar",
@@ -13010,7 +13151,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "shelarwadi-caves-maval",
@@ -13109,7 +13252,7 @@
     "best_time_mr": "जून ते फेब्रुवारी (पावसाळी धबधबे आणि हिवाळ्यातील सकाळ)",
     "latitude": 18.765,
     "longitude": 73.775,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 79,
     "recommended_duration_minutes": 120,
@@ -13148,7 +13291,7 @@
     "weekly_closure": "None (Open all days)",
     "weekly_closure_mr": "नाही (सर्व दिवस खुले)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "entry_fee": {
         "status": "confirmed",
@@ -13160,7 +13303,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "bhandara-dongar-dehu",
@@ -13184,7 +13329,7 @@
     "best_time_mr": "जून ते फेब्रुवारी (आल्हाददायक सकाळ आणि पावसाळी हिरवळ)",
     "latitude": 18.7518,
     "longitude": 73.7333,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 87,
     "recommended_duration_minutes": 120,
@@ -13223,7 +13368,7 @@
     "weekly_closure": "None (Open all days)",
     "weekly_closure_mr": "नाही (सर्व दिवस खुले)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "coordinates": {
         "status": "confirmed",
@@ -13235,7 +13380,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "andhra-dam-maval",
@@ -13310,7 +13457,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "wadivale-dam-kamshet",
@@ -13385,7 +13534,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "yedgaon-dam-junnar",
@@ -13460,7 +13611,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "chas-kaman-dam-khed",
@@ -13535,7 +13688,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "madhe-ghat-waterfall-velhe",
@@ -13610,7 +13765,9 @@
     "operationalStatus": "Seasonal / Monsoon Advisory",
     "closedDays": [],
     "bookingMode": "Counter Only",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "bopdev-ghat-viewpoint",
@@ -13634,7 +13791,7 @@
     "best_time_mr": "जुलै ते फेब्रुवारी (सकाळी लवकर किंवा सूर्यास्ताच्या वेळी)",
     "latitude": 18.4395,
     "longitude": 73.8952,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 85,
     "recommended_duration_minutes": 60,
@@ -13673,7 +13830,7 @@
     "weekly_closure": "Open daily",
     "weekly_closure_mr": "दररोज खुले",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -13685,7 +13842,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "dive-ghat-viewpoint",
@@ -13709,7 +13868,7 @@
     "best_time_mr": "जुलै ते जानेवारी (पावसाळा आणि हिवाळ्यातील सकाळ)",
     "latitude": 18.3799,
     "longitude": 74.0263,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 83,
     "recommended_duration_minutes": 60,
@@ -13748,7 +13907,7 @@
     "weekly_closure": "Open daily",
     "weekly_closure_mr": "दररोज खुले",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "entry_fee": {
         "status": "confirmed",
@@ -13760,7 +13919,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "durga-devi-tekdi-nigdi",
@@ -13784,7 +13945,7 @@
     "best_time_mr": "वर्षभर (सकाळी लवकर आणि संध्याकाळी)",
     "latitude": 18.67,
     "longitude": 73.7578,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 82,
     "recommended_duration_minutes": 90,
@@ -13823,7 +13984,7 @@
     "weekly_closure": "Open daily",
     "weekly_closure_mr": "दररोज खुले",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "coordinates": {
         "status": "confirmed",
@@ -13934,7 +14095,7 @@
     "best_time_mr": "जुलै ते फेब्रुवारी (सकाळी लवकर किंवा सूर्यास्ताच्या वेळी)",
     "latitude": 18.436,
     "longitude": 73.8421,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 79,
     "recommended_duration_minutes": 90,
@@ -13973,7 +14134,7 @@
     "weekly_closure": "Open daily",
     "weekly_closure_mr": "दररोज खुले",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "coordinates": {
         "status": "confirmed",
@@ -13985,7 +14146,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "roopali-restaurant-fc-road",
@@ -14009,7 +14172,7 @@
     "best_time_mr": "सकाळ (७:३० – १०:३०) किंवा संध्याकाळ (५:०० – ८:३०)",
     "latitude": 18.5218,
     "longitude": 73.8445,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 90,
     "recommended_duration_minutes": 60,
@@ -14049,7 +14212,7 @@
     "weekly_closure": "None (Open daily)",
     "weekly_closure_mr": "नाही (दररोज सुरू)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -14085,7 +14248,7 @@
     "best_time_mr": "सकाळ (७:३० – १०:३०) किंवा संध्याकाळ (४:३० – ७:३०)",
     "latitude": 18.5225,
     "longitude": 73.8432,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 89,
     "recommended_duration_minutes": 45,
@@ -14125,7 +14288,7 @@
     "weekly_closure": "None (Open daily)",
     "weekly_closure_mr": "नाही (दररोज सुरू)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "address": {
         "status": "confirmed",
@@ -14161,7 +14324,7 @@
     "best_time_mr": "दुपारचे जेवण (१२:०० – २:३०) किंवा रात्रीचे जेवण (७:३० – ९:३०)",
     "latitude": 18.5195,
     "longitude": 73.8434,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 88,
     "recommended_duration_minutes": 60,
@@ -14201,7 +14364,7 @@
     "weekly_closure": "None (Open daily; closed between 3:00 PM and 7:00 PM)",
     "weekly_closure_mr": "नाही (दररोज सुरू; दुपारी ३:०० ते संध्याकाळी ७:०० दरम्यान बंद)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "address": {
         "status": "confirmed",
@@ -14237,7 +14400,7 @@
     "best_time_mr": "दुपार ते रात्र (२:०० – ९:३०)",
     "latitude": 18.5185,
     "longitude": 73.8542,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 87,
     "recommended_duration_minutes": 30,
@@ -14277,7 +14440,7 @@
     "weekly_closure": "None (Open daily)",
     "weekly_closure_mr": "नाही (दररोज सुरू)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "address": {
         "status": "confirmed",
@@ -14313,7 +14476,7 @@
     "best_time_mr": "सकाळ (८:०० – ११:३०)",
     "latitude": 18.515,
     "longitude": 73.855,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 86,
     "recommended_duration_minutes": 35,
@@ -14353,7 +14516,7 @@
     "weekly_closure": "Monday",
     "weekly_closure_mr": "सोमवार",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -14469,7 +14632,7 @@
     "best_time_mr": "दुपार (१२:०० – २:३०) किंवा रात्र (७:४५ – ९:३०)",
     "latitude": 18.5173,
     "longitude": 73.8385,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 84,
     "recommended_duration_minutes": 45,
@@ -14509,7 +14672,7 @@
     "weekly_closure": "None (Open daily; closed between 3:00 PM and 7:30 PM)",
     "weekly_closure_mr": "नाही (दररोज सुरू; दुपारी ३:०० ते संध्याकाळी ७:३० दरम्यान बंद)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "opening_hours": {
         "status": "confirmed",
@@ -14545,7 +14708,7 @@
     "best_time_mr": "सकाळ ते संध्याकाळ (१०:०० – ७:००)",
     "latitude": 18.5104,
     "longitude": 73.8694,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 86,
     "recommended_duration_minutes": 25,
@@ -14585,7 +14748,7 @@
     "weekly_closure": "None (Open daily; holiday hours may vary)",
     "weekly_closure_mr": "नाही (दररोज सुरू; सणासुदीच्या दिवशी वेळ बदलू शकते)",
     "last_checked": "2026-12-22",
-    "needs_verification": false,
+    "needs_verification": true,
     "field_sources": {
       "address": {
         "status": "confirmed",
@@ -14597,7 +14760,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Not Applicable",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "ballaleshwar-ganpati-pali",
@@ -14615,13 +14780,13 @@
     "image_url": "/images/places/ballaleshwar-ganpati-pali.jpg",
     "description": "The third temple of the sacred Ashtavinayak pilgrimage, uniquely named after Ganesha's young devotee Ballal. Nestled between Sarasgad Fort and the Amba River in Pali (Raigad district, outside Pune district), the east-facing Peshwa-era stone sanctum is aligned so morning sun rays illuminate the idol.",
     "description_mr": "अष्टविनायक यात्रेतील तिसरे आणि भक्ताच्या नावाने ओळखले जाणारे एकमेव श्री गणपती मंदिर. रायगड जिल्ह्यातील पाली येथे सरसगड किल्ला आणि अंबा नदीच्या मधोमध वसलेले हे पूर्वाभिमुख पेशवेकालीन दगडी मंदिर पुण्याच्या बाहेरील अष्टविनायक परंपरेचा अविभाज्य भाग आहे.",
-    "address": "Pali, Sudhagad Taluka, Raigad District, Maharashtra 410205 (Raigad District — Outside Pune District)",
+    "address": "Pali, Sudhagad Taluka, Raigad District, Maharashtra 410205 (Raigad District - Outside Pune District)",
     "address_mr": "पाली, तालुका सुधागड, जिल्हा रायगड, महाराष्ट्र ४१०२०५ (पुणे जिल्ह्याबाहेर)",
     "best_time": "October to March & Ganeshotsav / Maghi Utsav",
     "best_time_mr": "ऑक्टोबर ते मार्च आणि गणेशोत्सव / माघी उत्सव",
     "latitude": 18.5352,
     "longitude": 73.2239,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 88,
     "recommended_duration_minutes": 90,
@@ -14647,7 +14812,7 @@
     "opening_hours_mr": "सकाळी ५:३० ते रात्री १०:०० (दररोज)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "needs_verification": false,
+    "needs_verification": true,
     "last_checked": "2026-12-22",
     "verification": {
       "status": "verified",
@@ -14671,7 +14836,10 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा.",
+    "outside_pune_district": "Raigad District"
   },
   {
     "id": "ek-mukhi-datta-mandir-narayanpur",
@@ -14695,7 +14863,7 @@
     "best_time_mr": "गुरुवार, दत्त जयंती (डिसेंबर) आणि गुरुपौर्णिमा",
     "latitude": 18.3016,
     "longitude": 73.975,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 84,
     "recommended_duration_minutes": 75,
@@ -14719,7 +14887,7 @@
     "opening_hours_mr": "सकाळी ४:०० ते रात्री १०:३० (दररोज)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "needs_verification": false,
+    "needs_verification": true,
     "last_checked": "2026-12-22",
     "verification": {
       "status": "verified",
@@ -14742,7 +14910,9 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes": "Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "malshej-ghat",
@@ -14766,7 +14936,7 @@
     "best_time_mr": "जून ते सप्टेंबर (पावसाळा) आणि हिवाळी सकाळ",
     "latitude": 19.3326,
     "longitude": 73.7745,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 90,
     "recommended_duration_minutes": 150,
@@ -14790,8 +14960,8 @@
     "opening_hours_mr": "२४ तास खुले (सुरक्षिततेसाठी सकाळी ६:०० ते संध्याकाळी ६:०० योग्य)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "safety_notes": "Heavy monsoon fog and occasional rockfalls; avoid night driving and cliff edges.",
-    "needs_verification": false,
+    "safety_notes": "Heavy monsoon fog and occasional rockfalls; avoid night driving and cliff edges. Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "needs_verification": true,
     "last_checked": "2026-12-22",
     "verification": {
       "status": "verified",
@@ -14814,7 +14984,8 @@
     "operationalStatus": "Seasonal / Monsoon Advisory",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "dukes-nose-nagphani-lonavala",
@@ -14838,7 +15009,7 @@
     "best_time_mr": "जून ते फेब्रुवारी (सकाळी लवकर ६:०० वाजता सुरुवात उत्तम)",
     "latitude": 18.74,
     "longitude": 73.36,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 86,
     "recommended_duration_minutes": 180,
@@ -14863,7 +15034,7 @@
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
     "safety_notes": "Unfenced cliff edges and strong monsoon winds; stay back from the edge and descend before dusk.",
-    "needs_verification": false,
+    "needs_verification": true,
     "last_checked": "2026-12-22",
     "verification": {
       "status": "verified",
@@ -14910,7 +15081,7 @@
     "best_time_mr": "शुक्रवार (पूर्वनोंदणी आवश्यक) आणि राष्ट्रीय विज्ञान दिन (२८ फेब्रु. - १ मार्च)",
     "latitude": 19.0965,
     "longitude": 74.0497,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 85,
     "recommended_duration_minutes": 120,
@@ -14935,7 +15106,7 @@
     "weekly_closure": "Closed Mon–Thu, Sat & Sun (except National Science Day)",
     "weekly_closure_mr": "सोम–गुरु, शनि व रवि बंद (विज्ञान दिन अपवाद)",
     "safety_notes": "Mobile phones must be switched OFF inside the observatory campus to prevent RF interference.",
-    "needs_verification": false,
+    "needs_verification": true,
     "last_checked": "2026-12-22",
     "verification": {
       "status": "verified",
@@ -14990,7 +15161,7 @@
     "best_time_mr": "जून ते फेब्रुवारी (सकाळी ६:०० ते संध्याकाळी ६:००)",
     "latitude": 18.6597,
     "longitude": 73.4634,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 88,
     "recommended_duration_minutes": 180,
@@ -15013,8 +15184,8 @@
     "opening_hours_mr": "सकाळी ६:०० ते संध्याकाळी ६:०० (दिवसा ट्रेकिंग योग्य)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "safety_notes": "Narrow ridge paths; descend before sunset and exercise caution in monsoon.",
-    "needs_verification": false,
+    "safety_notes": "Narrow ridge paths; descend before sunset and exercise caution in monsoon. Drowning and slip hazard on wet rocks and strong currents; monsoon prohibitory orders may ban entry - check local police/district advisories before going.",
+    "needs_verification": true,
     "last_checked": "2026-12-22",
     "verification": {
       "status": "verified",
@@ -15038,7 +15209,8 @@
     "operationalStatus": "Open",
     "closedDays": [],
     "bookingMode": "Free Entry",
-    "lastVerified": "2026-12"
+    "lastVerified": "2026-12",
+    "safety_notes_mr": "ओल्या खडकांवर घसरण्याचा व पाण्याच्या प्रवाहात बुडण्याचा धोका आहे; पावसाळ्यात जिल्हा प्रशासनाचे बंदी आदेश लागू असू शकतात - जाण्यापूर्वी खात्री करा."
   },
   {
     "id": "appa-balwant-chowk-abc",
@@ -15062,7 +15234,7 @@
     "best_time_mr": "वर्षभर (सकाळी १०:०० ते रात्री ८:३०)",
     "latitude": 18.5172,
     "longitude": 73.8535,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 86,
     "recommended_duration_minutes": 60,
@@ -15085,7 +15257,7 @@
     "opening_hours_mr": "सकाळी १०:०० ते रात्री ८:३० (दररोज)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "needs_verification": false,
+    "needs_verification": true,
     "last_checked": "2026-12-22",
     "verification": {
       "status": "verified",
@@ -15132,7 +15304,7 @@
     "best_time_mr": "वर्षभर (सकाळी ६:००–११:०० व संध्याकाळी ४:००–९:००)",
     "latitude": 18.493,
     "longitude": 73.8537,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 83,
     "recommended_duration_minutes": 75,
@@ -15155,7 +15327,7 @@
     "opening_hours_mr": "सकाळी ६:००–११:०० व संध्याकाळी ४:००–९:०० (दररोज)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "needs_verification": false,
+    "needs_verification": true,
     "last_checked": "2026-12-23",
     "verification": {
       "status": "verified",
@@ -15203,7 +15375,7 @@
     "best_time_mr": "सकाळचा नाश्ता (सकाळी ६:३० ते ११:००)",
     "latitude": 18.5161,
     "longitude": 73.8821,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 84,
     "recommended_duration_minutes": 45,
@@ -15227,7 +15399,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ८:३० (दररोज)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "needs_verification": false,
+    "needs_verification": true,
     "last_checked": "2026-12-22",
     "verification": {
       "status": "verified",
@@ -15273,7 +15445,7 @@
     "best_time_mr": "गुरुवार आणि दत्त जयंती (सकाळी ६:०० ते रात्री ९:३०)",
     "latitude": 18.5147,
     "longitude": 73.8566,
-    "data_tier": "verified",
+    "data_tier": "community",
     "status": "published",
     "popularity_score": 85,
     "recommended_duration_minutes": 45,
@@ -15296,7 +15468,7 @@
     "opening_hours_mr": "सकाळी ६:०० ते रात्री ९:३० (दररोज)",
     "weekly_closure": "Open all 7 days",
     "weekly_closure_mr": "आठवड्याचे सर्व दिवस सुरू",
-    "needs_verification": false,
+    "needs_verification": true,
     "last_checked": "2026-12-22",
     "verification": {
       "status": "verified",
@@ -15320,5 +15492,48 @@
     "closedDays": [],
     "bookingMode": "Free Entry",
     "lastVerified": "2026-12"
+  },
+  {
+    "id": "bhide-wada",
+    "slug": "bhide-wada",
+    "name": "Bhide Wada (National Memorial Site)",
+    "name_mr": "भिडे वाडा (राष्ट्रीय स्मारक स्थळ)",
+    "category_slug": "heritage",
+    "category": "heritage",
+    "place_categories": [
+      {
+        "slug": "heritage",
+        "name": "Historic Wadas & Palaces"
+      }
+    ],
+    "image_url": "/images/places/bhide-wada.jpg",
+    "description": "Historic site in Budhwar Peth where Savitribai Phule, Fatima Sheikh, and Mahatma Jyotirao Phule started India's first indigenous girls' school on 1 January 1848. The original structure was demolished in December 2023 to build a national memorial; the memorial is under construction and not confirmed open for public visits.",
+    "description_mr": "बुधवार पेठेतील ऐतिहासिक स्थळ जिथे १ जानेवारी १८४८ रोजी सावित्रीबाई फुले, फातिमा शेख आणि महात्मा जोतीराव फुले यांनी भारतातील पहिली मुलींची शाळा सुरू केली. डिसेंबर २०२३ मध्ये जुनी वास्तू पाडण्यात आली असून राष्ट्रीय स्मारकाचे बांधकाम सुरू आहे; हे स्थळ सध्या पर्यटकांसाठी खुले असल्याची पुष्टी नाही.",
+    "address": "Budhwar Peth, Opposite Dagdusheth Ganpati, Pune, Maharashtra 411002",
+    "address_mr": "बुधवार पेठ, दगडूशेठ गणपती मंदिरासमोर, पुणे, महाराष्ट्र ४११००२",
+    "best_time": "Not confirmed open - Memorial under construction",
+    "best_time_mr": "सुरू असल्याची पुष्टी नाही - स्मारक बांधकाम सुरू आहे",
+    "latitude": 18.5173,
+    "longitude": 73.8566,
+    "data_tier": "community",
+    "status": "published",
+    "popularity_score": 88,
+    "recommended_duration_minutes": 15,
+    "place_prices": [],
+    "entry_fee": null,
+    "fee_status": "unverified",
+    "opening_hours": "Not verified (Memorial under construction, not confirmed open)",
+    "opening_hours_mr": "पडताळलेले नाही (स्मारक बांधकाम सुरू, प्रवेश खुला असल्याची पुष्टी नाही)",
+    "weekly_closure": "Under construction",
+    "operationalStatus": "Under Construction (Not Confirmed Open)",
+    "needs_verification": true,
+    "safety_notes": "Memorial under construction following December 2023 demolition; interior entry, exhibits, and courtyards are not confirmed open.",
+    "safety_notes_mr": "डिसेंबर २०२३ नंतर स्मारकाचे बांधकाम सुरू आहे; आतील प्रवेश व दालने खुली असल्याची पुष्टी नाही.",
+    "last_checked": "2026-12-26",
+    "lastVerified": "2026-12",
+    "district": "Pune",
+    "field_sources": {
+      "construction_status": "https://www.deccanherald.com/india/maharashtra/civic-body-razes-punes-historical-bhide-wada-to-build-a-national-memorial-to-jyotirao-phule-2797271"
+    }
   }
 ]

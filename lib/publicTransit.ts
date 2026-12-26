@@ -20,7 +20,8 @@ export interface MetroStation {
 
 export interface TransitRouteInfo {
   hasTransit: boolean;
-  transitType: 'metro_only' | 'bus_only' | 'metro_plus_bus' | 'train_plus_local' | 'intercity_bus';
+  isOfficialGtfsBus?: boolean;
+  transitType: 'metro_only' | 'bus_only' | 'metro_plus_bus' | 'train_plus_local' | 'intercity_bus' | 'walk_only' | 'unverified';
   summaryEn: string;
   summaryMr: string;
   originNameEn?: string;
@@ -605,8 +606,8 @@ const PLACE_TRANSIT_RULES: Record<string, PlaceTransitRule> = {
     nearestStopMr: 'डोणजे फाटा / सिंहगड पायथा',
     busOriginEn: 'Swargate Bus Terminal (Platform 3)',
     busOriginMr: 'स्वारगेट बस स्थानक (फलाट ३)',
-    busFrequencyEn: 'Every 30 minutes from 06:30 AM (Last return bus from base: 07:45 PM)',
-    busFrequencyMr: 'दर ३० मिनिटांनी सकाळी ६:३० पासून (पायथ्यावरून शेवटची परतीची बस: रात्री ७:४५)',
+    busFrequencyEn: 'Every 30 minutes from 06:30 AM (GTFS recorded last departure: 03:00 PM; confirm evening return timings at Donje/Swargate counter)',
+    busFrequencyMr: 'दर ३० मिनिटांनी सकाळी ६:३० पासून (GTFS नोंदीनुसार शेवटची बस दुपारी ३:००; सायंकाळच्या परतीच्या वेळेसाठी डोणजे/स्वारगेट काउंटरवर खात्री करा)',
     busFareInr: 25,
     metroAdvised: true,
     specialTransitEn: 'Recommended Route: Take Metro Line 1 (Purple) to Swargate Station. Walk 2 minutes inside the underground multimodal concourse into Swargate PMPML Terminal and board Bus 50 (Swargate ↔ Sinhagad Paytha / Donje). Note: Bus 50 is the only direct route to Donje base village; Buses 51 & 52 terminate earlier along Sinhagad Road at Khanapur/Khadakwasla. From Donje Paytha, shared Jeeps (₹70/person) drive up to the top or hikers ascend the scenic Tanaji / Kalyan Darwaza trail (~2.5 hours).',
@@ -1357,7 +1358,20 @@ export function getPublicTransitRoute(
   const busDistanceKm = totalCrowKm * 1.3;
   const busFare = directRule ? directRule.busFareInr : calculatePmpmlFare(busDistanceKm);
 
-  if (isMetroViable) {
+  const isSameMetroStation =
+    nearestMetroFromUser.station.id === nearestMetroToDest.station.id;
+
+  if (isMetroViable && isSameMetroStation) {
+    transitType = 'walk_only';
+    estimatedCost = 0;
+    const walkMins = Math.max(3, Math.round(totalCrowKm * 12));
+    stepsEn.push(
+      `Walk directly from ${originLabelEn} to ${place.name} (~${totalCrowKm.toFixed(1)} km, ~${walkMins} mins). Both points are closest to ${nearestMetroToDest.station.nameEn}, so no Metro ride is needed.`
+    );
+    stepsMr.push(
+      `${originLabelMr} येथून थेट ${place.name_mr || place.name} येथे पायी जा (~${totalCrowKm.toFixed(1)} किमी, ~${walkMins} मिनिटे). दोन्ही ठिकाणे ${nearestMetroToDest.station.nameMr} स्थानकाजवळ असल्याने मेट्रोची गरज नाही.`
+    );
+  } else if (isMetroViable) {
     transitType = nearestMetroToDest.distanceKm <= 0.8 ? 'metro_only' : 'metro_plus_bus';
     const feederCost = nearestMetroToDest.distanceKm > 0.8 ? 10 : 0;
     estimatedCost = metroFare + feederCost;
@@ -1432,25 +1446,22 @@ export function getPublicTransitRoute(
     stepsEn.push(`Alight at official PMPML Stop: "${gtfsCorridor.arrivalStop}". Walk ${gtfsCorridor.walkFromStopMeters}m (~${gtfsCorridor.walkMinutes} mins) directly into ${place.name} (Fare: ₹${busFare}).`);
     stepsMr.push(`अधिकृत पीएमपीएमएल थांबा: "${gtfsCorridor.arrivalStop}" येथे उतरा. तिथून ${gtfsCorridor.walkFromStopMeters} मी. (~${gtfsCorridor.walkMinutes} मिनिटे) चालून ${place.name_mr || place.name} मध्ये पोहोचा (तिकीट: ₹${busFare}).`);
   } else {
-    // Generic Bus Connection
-    transitType = 'bus_only';
-    estimatedCost = busFare;
+    // No verified GTFS stop, Metro station, or curated route — never invent Local Feeder / Local Stop
+    transitType = 'unverified';
+    estimatedCost = 0;
 
-    stepsEn.push(`From ${originLabelEn}, walk to nearest PMPML bus stop in your locality.`);
-    stepsMr.push(`${originLabelMr} येथून तुमच्या परिसरातील जवळच्या पीएमपीएमएल बस थांब्यापाशी जा.`);
-    stepsEn.push(`Take bus towards central transit hub (Swargate, PMC Bhavan, or Pune Station) and transfer to local destination route (Fare: ₹${busFare}).`);
-    stepsMr.push(`स्वारगेट, मनपा भवन किंवा पुणे स्टेशनकडे जाणारी बस पकडून गंतव्य स्थानाच्या मार्गावर बदल करा (तिकीट: ₹${busFare}).`);
-    stepsEn.push(`Alight within walking distance of ${place.name}.`);
-    stepsMr.push(`${place.name_mr || place.name} च्या जवळच्या थांब्यावर उतरा.`);
+    stepsEn.push(`Transit details not verified for ${place.name}. Use the exact-coordinate Google Maps link below to check live routes.`);
+    stepsMr.push(`${place.name_mr || place.name} साठी थेट सार्वजनिक वाहतूक मार्ग पडताळलेला नाही. अचूक मार्गासाठी खालील गुगल मॅप्स लिंक वापरा.`);
   }
 
   const nearestPmpmlStop = gtfsLandmark?.nearestStops?.[0];
+  const isOfficialGtfsBus = Boolean(gtfsCorridor?.hasDirectBus || nearestPmpmlStop);
 
   const nearestBusInfo = directRule
     ? {
         stopNameEn: directRule.nearestStopEn,
         stopNameMr: directRule.nearestStopMr,
-        routeNumbers: directRule.directBuses || ['PMPML Local Corridor'],
+        routeNumbers: directRule.directBuses || ['PMPML Verified Corridor'],
         distanceKm: nearestPmpmlStop ? nearestPmpmlStop.distanceKm : 0.3,
         walkingMinutes: nearestPmpmlStop ? nearestPmpmlStop.walkMinutes : 4,
       }
@@ -1462,13 +1473,7 @@ export function getPublicTransitRoute(
         distanceKm: nearestPmpmlStop.distanceKm,
         walkingMinutes: nearestPmpmlStop.walkMinutes,
       }
-    : {
-        stopNameEn: `${place.name} Local Stop`,
-        stopNameMr: `${place.name_mr || place.name} स्थानिक थांबा`,
-        routeNumbers: [`PMPML Local Feeder to ${place.name}`],
-        distanceKm: 0.4,
-        walkingMinutes: 5,
-      };
+    : undefined;
 
   const minLat = Math.min(userLat, place.latitude) - 0.015;
   const maxLat = Math.max(userLat, place.latitude) + 0.015;
@@ -1478,20 +1483,29 @@ export function getPublicTransitRoute(
   const gmapsTransitUrl = `https://www.google.com/maps/dir/?api=1&origin=${userLat.toFixed(5)},${userLng.toFixed(5)}&destination=${place.latitude.toFixed(5)},${place.longitude.toFixed(5)}&travelmode=transit`;
 
   return {
-    hasTransit: true,
+    hasTransit: Boolean(isMetroViable || directRule || isOfficialGtfsBus),
+    isOfficialGtfsBus,
     transitType,
     originNameEn: originLabelEn,
     originNameMr: originLabelMr,
-    summaryEn: isMetroViable
+    summaryEn: isMetroViable && isSameMetroStation
+      ? `Walk ~${totalCrowKm.toFixed(1)} km (Same Metro zone: ${nearestMetroToDest.station.nameEn})`
+      : isMetroViable
       ? `Pune Metro ${nearestMetroToDest.station.lineNameEn} via ${nearestMetroToDest.station.nameEn} (~${nearestMetroToDest.distanceKm} km from destination)`
       : directRule
-      ? directRule.directBuses?.[0] || `Direct PMPML Bus from ${directRule.busOriginEn}`
-      : `PMPML Bus network (~${totalCrowKm.toFixed(1)} km from ${originLabelEn})`,
-    summaryMr: isMetroViable
+      ? directRule.directBuses?.[0] || `Direct bus from ${directRule.busOriginEn}`
+      : isOfficialGtfsBus
+      ? `Official PMPML GTFS stop: ${nearestPmpmlStop?.stopName || gtfsCorridor?.arrivalStop}`
+      : 'Transit details not verified',
+    summaryMr: isMetroViable && isSameMetroStation
+      ? `पायी अंतर ~${totalCrowKm.toFixed(1)} किमी (${nearestMetroToDest.station.nameMr} परिसर)`
+      : isMetroViable
       ? `पुणे मेट्रो ${nearestMetroToDest.station.lineNameMr} (${nearestMetroToDest.station.nameMr} स्थानकावरून ${nearestMetroToDest.distanceKm} किमी)`
       : directRule
       ? directRule.directBuses?.[0] || `${directRule.busOriginMr} वरून थेट बस`
-      : `पीएमपीएमएल बस सेवा (${originLabelMr} पासून ~${totalCrowKm.toFixed(1)} किमी)`,
+      : isOfficialGtfsBus
+      ? `अधिकृत पीएमपीएमएल थांबा: ${nearestPmpmlStop?.stopName || gtfsCorridor?.arrivalStop}`
+      : 'प्रवास मार्ग पडताळलेला नाही',
     nearestMetro: isMetroViable
       ? {
           stationNameEn: nearestMetroToDest.station.nameEn,

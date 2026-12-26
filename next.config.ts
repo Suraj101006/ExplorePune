@@ -124,6 +124,21 @@ const nextConfig: NextConfig = {
         destination: "/cookies",
         permanent: true,
       },
+      {
+        source: "/places/arai-hill",
+        destination: "/places/vetal-tekdi",
+        permanent: true,
+      },
+      {
+        source: "/places/arai-tekdi",
+        destination: "/places/vetal-tekdi",
+        permanent: true,
+      },
+      {
+        source: "/places/warasgaon-dam",
+        destination: "/places/varasgaon-dam",
+        permanent: true,
+      },
     ];
   },
   async headers() {

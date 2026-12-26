@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import { permanentRedirect } from 'next/navigation';
-import { getCachedPlacesData, projectPlaceCardSummary } from '@/lib/serverPlaces';
+import { getCachedPlacesData, getPlaceCatalogStats, projectPlaceCardSummary } from '@/lib/serverPlaces';
 import HomeExplorer from '@/components/HomeExplorer';
+
+const { totalPublished: HOME_TOTAL } = getPlaceCatalogStats();
 
 export const revalidate = 1800; // 30-minute ISR for fast response times
 const PAGE = 16;
@@ -9,14 +11,14 @@ const PAGE = 16;
 export const metadata: Metadata = {
   title: 'Explore Pune — Top Places to Visit, Tourist Attractions, Forts & Trip Planner',
   description:
-    'The complete Pune tourism field guide to 192 destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
+    `The complete Pune tourism field guide to ${HOME_TOTAL} destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with timings, entry fees, metro/bus transit, and trip planning.`,
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: 'Explore Pune — Top Places to Visit, Tourist Attractions & Heritage Guide',
     description:
-      'The complete Pune tourism field guide to 192 destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
+      `The complete Pune tourism field guide to ${HOME_TOTAL} destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with timings, entry fees, metro/bus transit, and trip planning.`,
     url: '/',
     siteName: 'Explore Pune',
     locale: 'en_IN',
@@ -34,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Explore Pune — Top Places to Visit, Tourist Attractions & Heritage Guide',
     description:
-      'The complete Pune tourism field guide to 192 destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with verified timings, entry fees, metro/bus transit, and AI trip planning.',
+      `The complete Pune tourism field guide to ${HOME_TOTAL} destinations: Sinhagad Fort, Shaniwar Wada, Aga Khan Palace, Dagdusheth Ganpati, with timings, entry fees, metro/bus transit, and trip planning.`,
     images: ['/images/pune-map-hero.jpg'],
   },
 };

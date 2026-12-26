@@ -26,7 +26,7 @@ describe('Comprehensive SEO, GEO & Competitor Benchmark Verification', () => {
 
       expect(data.type).toBe('FeatureCollection');
       expect(data.features).toBeDefined();
-      expect(data.features.length).toBe(192);
+      expect(data.features.length).toBe(193);
 
       // Verify Bounding Box matches Pune Region
       expect(data.bbox).toBeDefined();

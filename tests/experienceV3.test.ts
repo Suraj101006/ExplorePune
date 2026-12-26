@@ -49,7 +49,7 @@ describe('Explore Pune Experience v3 - Advanced Interactive District Atlas', () 
   });
 
   it('verifies all 220 destinations have realistic elevation and taluka mappings', () => {
-    expect(allPlaces.length).toBe(192);
+    expect(allPlaces.length).toBe(193);
     allPlaces.forEach((place) => {
       const elevation = getElevationEstimate(place.latitude, place.longitude, place.category_slug);
       expect(elevation).toBeGreaterThanOrEqual(450);

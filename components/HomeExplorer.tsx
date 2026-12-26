@@ -554,8 +554,8 @@ export default function HomeExplorer({
 
           <p className="lede hero-anim-desc">
             {isMr
-              ? 'पुण्यातील १९२ प्रेक्षणीय स्थळे, छत्रपती शिवाजी महाराजांचे अजिंक्य किल्ले, पेशवेकालीन वाडे, पवित्र मंदिरे, अधिकृत वेळापत्रक, तिकीट दर आणि थेट मेट्रो व पीएमपीएमएल बस मार्गदर्शक.'
-              : 'Complete curated guide to 192 Pune tourist places, Maratha hill forts, Peshwa-era wadas, sacred sanctuaries, verified opening hours, ticket fees, and Pune Metro & PMPML bus schedules.'}
+              ? `पुण्यातील ${masterTotal} प्रेक्षणीय स्थळे, छत्रपती शिवाजी महाराजांचे अजिंक्य किल्ले, पेशवेकालीन वाडे, पवित्र मंदिरे, वेळापत्रक, तिकीट दर आणि मेट्रो व पीएमपीएमएल बस मार्गदर्शक.`
+              : `Curated guide to ${masterTotal} Pune tourist places, Maratha hill forts, Peshwa-era wadas, sacred sanctuaries, opening hours, ticket fees, and Pune Metro & PMPML bus schedules.`}
           </p>
 
           <form className="search hero-anim-search" action="/" role="search">

@@ -52,18 +52,8 @@ export async function getCachedPlacesData() {
       cats = fetchedCats;
     }
 
-    if (placesSnap && placesSnap.docs?.length > 0) {
-      const livePlaces = placesSnap.docs
-        .map((doc) => ({ id: doc.id, ...(doc.data() as any) }))
-        .filter((p) => p.status === 'published');
-      // Only adopt extra places from Firestore that aren't in the authoritative local JSON,
-      // never overwrite verified local JSON fields (timings, fees, coordinates) with stale Firestore docs.
-      const knownSlugs = new Set(allPlaces.map((p) => p.slug || p.id));
-      const extraFirestorePlaces = livePlaces.filter((p) => !knownSlugs.has(p.slug || p.id));
-      if (extraFirestorePlaces.length > 0) {
-        allPlaces = [...allPlaces, ...extraFirestorePlaces];
-      }
-    }
+    // Canonical local dataset is authoritative; do not append orphaned Firestore places
+    // that were removed during data cleanup (prevents 193 vs 204 count mismatches and duplicates).
   } catch (err) {
     // Clean, instant fallback to verified structured dataset
   } finally {
@@ -75,6 +65,16 @@ export async function getCachedPlacesData() {
   cacheTime = now;
 
   return { places: cachedPlaces, categories: cachedCats };
+}
+
+export function getPlaceCatalogStats() {
+  const all = Array.isArray(ALL_STRUCTURED_PLACES) ? ALL_STRUCTURED_PLACES : [];
+  const totalPublished = all.length;
+  const sourceVerified = all.filter(
+    (p: any) => p.data_tier === 'verified' && !p.needs_verification
+  ).length;
+  const needsReview = Math.max(0, totalPublished - sourceVerified);
+  return { totalPublished, sourceVerified, needsReview };
 }
 
 export function projectPlaceCardSummary(p: any) {

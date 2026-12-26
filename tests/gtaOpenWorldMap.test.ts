@@ -272,7 +272,7 @@ describe('GTA-Inspired Open-World 3D Map & Navigation System', () => {
 
     // 5. All 220 destinations coordinates sanity check
     const allPlaces = getAllPlaces();
-    expect(allPlaces.length).toBe(192);
+    expect(allPlaces.length).toBe(193);
     allPlaces.forEach((p) => {
       expect(p.latitude, `Place ${p.slug} latitude`).toBeGreaterThan(17.9);
       expect(p.latitude, `Place ${p.slug} latitude`).toBeLessThan(19.4);

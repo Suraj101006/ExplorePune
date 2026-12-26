@@ -1,4 +1,5 @@
 import React from 'react';
+import { getPlaceCatalogStats } from '@/lib/serverPlaces';
 
 /**
  * SiteJsonLd: Global Entity & Local SEO Structured Data for Explore Pune
@@ -11,6 +12,7 @@ import React from 'react';
  */
 export default function SiteJsonLd() {
   const siteUrl = 'https://explorepune-guide.vercel.app';
+  const { totalPublished } = getPlaceCatalogStats();
 
   const organizationSchema = {
     '@context': 'https://schema.org',
@@ -25,7 +27,7 @@ export default function SiteJsonLd() {
       `${siteUrl}/images/pune-map-hero.jpg`,
     ],
     description:
-      'The authoritative, field-verified digital guide and itinerary planner for Pune, Maharashtra — covering 192 Maratha hill forts, Peshwa-era wadas, ancient Hemadpanthi temples, and Sahyadri nature trails.',
+      `The authoritative digital guide and itinerary planner for Pune, Maharashtra — covering ${totalPublished} Maratha hill forts, Peshwa-era wadas, ancient Hemadpanthi temples, and Sahyadri nature trails.`,
     areaServed: [
       {
         '@type': 'City',
@@ -317,7 +319,7 @@ export default function SiteJsonLd() {
         name: 'How do I travel around Pune using Pune Metro and PMPML buses?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Pune Metro operates Line 1 (Purple Line: PCMC to Swargate) and Line 2 (Aqua Line: Vanaz to Ramwadi). For historic core sites like Shaniwar Wada and Dagdusheth, alight at Mandai or Kasba Peth Metro Stations. For Sinhagad Fort, board PMPML Bus Route 50 from Swargate to Sinhagad Foothills (Donje / Golewadi). Explore Pune provides verified bus and metro routes for all 192 destinations.',
+          text: `Pune Metro operates Line 1 (Purple Line: PCMC to Swargate) and Line 2 (Aqua Line: Vanaz to Ramwadi). For historic core sites like Shaniwar Wada and Dagdusheth, alight at Mandai or Kasba Peth Metro Stations. For Sinhagad Fort, board PMPML Bus Route 50 from Swargate to Sinhagad Foothills (Donje / Golewadi). Explore Pune covers ${totalPublished} destinations across Pune.`,
         },
       },
       {

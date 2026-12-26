@@ -78,7 +78,9 @@ export interface JourneyMilestone {
   target: number;
 }
 
-export const TOTAL_PUNE_PLACES_COUNT = 192;
+import placesMasterJson from '@/data/pune_places_220.json';
+
+export const TOTAL_PUNE_PLACES_COUNT = Array.isArray(placesMasterJson) ? placesMasterJson.length : 193;
 
 export interface JourneyActivity {
   id: string;

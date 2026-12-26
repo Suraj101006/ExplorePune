@@ -2680,7 +2680,7 @@ export default function PlannerPage() {
                   href={`https://api.whatsapp.com/send?text=${encodeURIComponent(
                     `Explore Pune Day Plan - ${activePlan.titleEn || 'Itinerary'} (${activePlan.stops?.length || 0} Stops, ₹${activePlan.knownCost}):\n${(activePlan.stops || [])
                       .map((s: any, idx: number) => `${idx + 1}. ${s.placeName} (${s.arrivalTime || ''} - ${s.departureTime || ''})`)
-                      .join('\n')}\nPlan yours: https://punetrail.web.app/planner`
+                      .join('\n')}\nPlan yours: https://explorepune-guide.vercel.app/planner`
                   )}`}
                   target="_blank"
                   rel="noreferrer"

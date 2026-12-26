@@ -371,8 +371,8 @@ export function getMarqueeItems(): MarqueeItem[] {
     {
       id: 'shaniwar-hours',
       badge: 'ASI VERIFIED',
-      textEn: 'Shaniwar Wada open 09:30 AM – 05:30 PM • ₹25 Indian, ₹300 Foreigner • Dilli Darwaza, Kasba Peth',
-      textMr: 'शनिवार वाडा वेळ स. ०९:३० ते सायं. ०५:३० • तिकीट ₹२५ (भारतीय) • दिल्ली दरवाजा, कसबा पेठ',
+      textEn: 'Shaniwar Wada open 09:00 AM - 05:30 PM • ₹20 Indian, ₹250 Foreigner • Dilli Darwaza, Shaniwar Peth',
+      textMr: 'शनिवार वाडा वेळ स. ०९:०० ते सायं. ०५:३० • तिकीट ₹२० (भारतीय) • दिल्ली दरवाजा, शनिवार पेठ',
       type: 'hours',
     },
     {

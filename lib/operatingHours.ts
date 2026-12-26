@@ -13,9 +13,9 @@ export interface OperatingStatus {
   detailMr: string;
 }
 
-export function getOperatingStatus(place: any): OperatingStatus {
+export function getOperatingStatus(place: any, referenceDate?: Date): OperatingStatus {
   // Current time in IST (UTC+5:30)
-  const now = new Date();
+  const now = referenceDate ?? new Date();
   const utcMillis = now.getTime() + now.getTimezoneOffset() * 60000;
   const istDate = new Date(utcMillis + 5.5 * 3600000);
 
@@ -83,6 +83,64 @@ export function getOperatingStatus(place: any): OperatingStatus {
         }
       }
     }
+  }
+
+  // 1b. Canonical place.opening_hours string (single hours source of truth)
+  if (
+    (typeof place.operationalStatus === 'string' && /under construction|not confirmed open/i.test(place.operationalStatus)) ||
+    (typeof place.opening_hours === 'string' && /under construction|not confirmed open/i.test(place.opening_hours))
+  ) {
+    return {
+      isOpen: false,
+      statusTextEn: 'Not Confirmed Open (Under Construction)',
+      statusTextMr: 'सुरू असल्याची पुष्टी नाही (बांधकाम सुरू)',
+      badgeClass: 'closed',
+      detailEn: place.opening_hours || 'Memorial under construction, not confirmed open',
+      detailMr: place.opening_hours_mr || 'स्मारक बांधकाम सुरू आहे, प्रवेश खुला असल्याची पुष्टी नाही',
+    };
+  }
+
+  const parsedRange = parseOpeningHoursRange(place.opening_hours);
+  if (parsedRange.opensMinuteOfDay !== undefined && parsedRange.closesMinuteOfDay !== undefined) {
+    const oH = String(Math.floor(parsedRange.opensMinuteOfDay / 60)).padStart(2, '0');
+    const oM = String(parsedRange.opensMinuteOfDay % 60).padStart(2, '0');
+    const cH = String(Math.floor(parsedRange.closesMinuteOfDay / 60)).padStart(2, '0');
+    const cM = String(parsedRange.closesMinuteOfDay % 60).padStart(2, '0');
+    const opensStr = formatTime12h(`${oH}:${oM}`);
+    const closesStr = formatTime12h(`${cH}:${cM}`);
+    const opensStrMr = formatTimeMr(`${oH}:${oM}`);
+    const closesStrMr = formatTimeMr(`${cH}:${cM}`);
+
+    if (parsedRange.opensMinuteOfDay === 0 && parsedRange.closesMinuteOfDay >= 1440) {
+      return {
+        isOpen: true,
+        statusTextEn: 'Open 24 Hours',
+        statusTextMr: '२४ तास सुरू',
+        badgeClass: 'open',
+        detailEn: place.opening_hours,
+        detailMr: place.opening_hours_mr || '२४ तास सुरू',
+      };
+    }
+
+    if (currentMinutes >= parsedRange.opensMinuteOfDay && currentMinutes < parsedRange.closesMinuteOfDay) {
+      return {
+        isOpen: true,
+        statusTextEn: `Open Now • Closes ${closesStr}`,
+        statusTextMr: `सध्या सुरू • ${closesStrMr} पर्यंत`,
+        badgeClass: 'open',
+        detailEn: `Hours: ${place.opening_hours}`,
+        detailMr: `वेळ: ${place.opening_hours_mr || `${opensStrMr} ते ${closesStrMr}`}`,
+      };
+    }
+
+    return {
+      isOpen: false,
+      statusTextEn: `Closed Now • Opens ${opensStr}`,
+      statusTextMr: `सध्या बंद • ${opensStrMr} वाजता उघडेल`,
+      badgeClass: 'closed',
+      detailEn: `Hours: ${place.opening_hours}`,
+      detailMr: `वेळ: ${place.opening_hours_mr || `${opensStrMr} ते ${closesStrMr}`}`,
+    };
   }
 
   // 2. Category Heuristics

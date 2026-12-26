@@ -31,11 +31,14 @@ import { TravelPhotoTransitionProvider } from '@/components/TravelPhotoTransitio
 import PageTransition from '@/components/PageTransition';
 import ClientInteractiveOverlays from '@/components/ClientInteractiveOverlays';
 import SiteJsonLd from '@/components/SiteJsonLd';
+import { getPlaceCatalogStats } from '@/lib/serverPlaces';
+
+const { totalPublished: TOTAL_PLACES } = getPlaceCatalogStats();
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://explorepune-guide.vercel.app'),
   title: { default: 'Explore Pune — Top Places to Visit, Historic Forts & Travel Guide', template: '%s | Explore Pune' },
-  description: 'Explore 192 historic Pune destinations with verified visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom AI trip planning.',
+  description: `Explore ${TOTAL_PLACES} Pune destinations with visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom trip planning.`,
   keywords: [
     'explore pune',
     'pune tourism',
@@ -87,7 +90,7 @@ export const metadata: Metadata = {
     url: 'https://explorepune-guide.vercel.app',
     siteName: 'Explore Pune',
     title: 'Explore Pune — Top Places to Visit, Historic Forts & Travel Guide',
-    description: 'Explore 192 historic Pune destinations with verified visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom AI trip planning.',
+    description: `Explore ${TOTAL_PLACES} Pune destinations with visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom trip planning.`,
     images: [
       {
         url: '/images/pune-map-hero.jpg',
@@ -106,7 +109,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Explore Pune — Top Places to Visit, Historic Forts & Travel Guide',
-    description: 'Explore 192 historic Pune destinations with verified visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom AI trip planning.',
+    description: `Explore ${TOTAL_PLACES} Pune destinations with visiting hours, ticket entry fees, Sahyadri trekking trails, Pune Metro & PMPML bus routes, local cuisine guides, and custom trip planning.`,
     images: ['/images/pune-map-hero.jpg', '/assets/explore-pune-logo.png'],
   },
   icons: {

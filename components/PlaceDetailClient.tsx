@@ -57,14 +57,6 @@ const PlaceMap = dynamic(() => import('@/components/PlaceMapWrapper'), {
         <span style={{ fontSize: 12, color: 'var(--muted)', display: 'block', marginBottom: 6 }}>
           Loading high-precision OpenStreetMap layer…
         </span>
-        <a
-          href="https://www.google.com/maps/search/?api=1&query=Pune+Maharashtra"
-          target="_blank"
-          rel="noopener noreferrer"
-          style={{ fontSize: 12, color: 'var(--primary)', fontWeight: 700, textDecoration: 'underline' }}
-        >
-          Open in Google Maps ↗
-        </a>
       </div>
     </div>
   ),
@@ -189,9 +181,10 @@ const TIER_MR: Record<string, string> = {
 };
 
 const TIER_EN: Record<string, string> = {
-  verified: 'Verified Details',
-  enriched: 'Public Source Info',
-  listed: 'Hours Unverified',
+  verified: 'Verified',
+  community: 'Needs review',
+  enriched: 'Needs review',
+  listed: 'Needs review',
 };
 
 function getLandmarkTimelineMilestones(slug: string): TimelineMilestone[] {
@@ -338,76 +331,6 @@ function getLandmarkTimelineMilestones(slug: string): TimelineMilestone[] {
       },
     ];
   }
-  const isFort = clean.includes('fort') || clean.includes('किल्ला');
-  const isTemple = clean.includes('temple') || clean.includes('mandir') || clean.includes('ganpati');
-  if (isFort) {
-    return [
-      {
-        year: '1650s CE',
-        yearMr: '२२०० चे दशक',
-        era: 'Maratha Swarajya',
-        eraMr: 'मराठा स्वराज्य',
-        title: 'Strategic fortification of the Sahyadri peak',
-        titleMr: 'सह्याद्रीच्या शिखरावर लष्करी तटबंदी',
-        desc: 'Reinforced with double-bastioned machis and water cisterns to guard trade corridors.',
-        descMr: 'व्यापारी मार्ग व खोऱ्यांचे रक्षण करण्यासाठी अभेद्य बुरुज व पाण्याच्या टाक्यांची निर्मिती.',
-      },
-      {
-        year: '1818 CE',
-        yearMr: '१८१८',
-        era: 'Colonial Era',
-        eraMr: 'ब्रिटिश काळ',
-        title: 'Documented in Bombay Presidency Gazetteers',
-        titleMr: 'पुरातत्व व ऐतिहासिक सर्वेक्षण',
-        desc: 'Surveyed by British military engineers for exceptional natural topography.',
-        descMr: 'सह्याद्रीतील नैसर्गिक दुर्गमतेसाठी गॅझेटियरमध्ये गौरव.',
-      },
-      {
-        year: 'Present',
-        yearMr: 'आज',
-        era: 'Protected Heritage',
-        eraMr: 'संरक्षित वारसा',
-        title: 'Iconic trekking and biodiversity sanctuary',
-        titleMr: 'ऐतिहासिक पदभ्रमण व जैवविविधता ठिकाण',
-        desc: 'Welcoming thousands of trekkers, students, and nature lovers every weekend.',
-        descMr: 'ट्रेकिंग, इतिहास आणि निसर्ग पर्यटनाचे लोकप्रिय केंद्र.',
-      },
-    ];
-  }
-  if (isTemple) {
-    return [
-      {
-        year: 'Historic Era',
-        yearMr: 'ऐतिहासिक काळ',
-        era: 'Consecration',
-        eraMr: 'प्रतिष्ठापना',
-        title: 'Consecration of the sacred sanctum & deity',
-        titleMr: 'पवित्र गर्भगृह व मूर्तीची स्थापना',
-        desc: 'Revered spiritual foundation deeply embedded in Puneri devotional traditions.',
-        descMr: 'पुण्याच्या भक्ती परंपरेत आणि पेठ संस्कृतीत आदराचे स्थान.',
-      },
-      {
-        year: '1893 CE',
-        yearMr: '१८९३',
-        era: 'Social Awakening',
-        eraMr: 'सार्वजनिक उत्सव',
-        title: 'Lokmanya Tilak endorses public community celebration',
-        titleMr: 'लोकमान्य टिळकांनी सार्वजनिक उत्सवाला प्रेरणा दिली',
-        desc: 'Transformed into a focal point of cultural unity and societal service.',
-        descMr: 'सामाजिक एकता आणि जनसेवेचे भव्य केंद्र म्हणून गौरव.',
-      },
-      {
-        year: 'Present',
-        yearMr: 'आज',
-        era: 'Living Pilgrimage',
-        eraMr: 'जागृत तीर्थक्षेत्र',
-        title: 'Devotional icon welcoming millions of pilgrims',
-        titleMr: 'लाखो भाविकांचे आराध्य दैवत',
-        desc: 'Celebrated for daily aartis, charitable healthcare, and festive fervor.',
-        descMr: 'दैनिक आरती, अन्नदान आणि सामाजिक कार्यासाठी प्रसिद्ध असलेले देवस्थान.',
-      },
-    ];
-  }
   return [];
 }
 
@@ -497,7 +420,7 @@ export default function PlaceDetailClient({
 
   const price = place.place_prices?.[0];
   const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    `${place.name}, Pune`
+    `${place.latitude},${place.longitude}`
   )}`;
 
   const defaultTransit = getPublicTransitRoute(18.5204, 73.8567, place);
@@ -547,7 +470,21 @@ export default function PlaceDetailClient({
   }, []);
 
   const guidelines = useMemo(() => getPlaceVisitorGuidelines(place), [place]);
-  const opStatus = getOperatingStatus(place);
+  const [opStatus, setOpStatus] = useState<ReturnType<typeof getOperatingStatus>>(() => ({
+    isOpen: false,
+    statusTextEn: place.opening_hours || 'Checking Hours',
+    statusTextMr: place.opening_hours_mr || 'वेळ तपासत आहे',
+    badgeClass: 'closed',
+    detailEn: place.opening_hours || 'Evaluating live IST operating hours...',
+    detailMr: place.opening_hours_mr || 'भारतीय वेळेनुसार स्थिती तपासत आहे...',
+  }));
+  useEffect(() => {
+    setOpStatus(getOperatingStatus(place));
+    const timer = setInterval(() => {
+      setOpStatus(getOperatingStatus(place));
+    }, 60_000);
+    return () => clearInterval(timer);
+  }, [place]);
   const authenticity = useMemo(() => getPlaceAuthenticity(place.slug || place.id, place), [place]);
   const milestones = useMemo(() => getLandmarkTimelineMilestones(place.slug || place.id), [place.slug, place.id]);
 
@@ -893,9 +830,14 @@ export default function PlaceDetailClient({
             </p>
           )}
 
-          {/* Live Destination Status & Safety Alert Badge */}
-          {liveStatus && (
+          {/* Live Destination Status & Safety Alert Badge (never show Open + Closed simultaneously) */}
+          {liveStatus && !(liveStatus.status === 'open' && !opStatus.isOpen) && (
             <LiveDestinationStatusBadge statusData={liveStatus} isMarathi={isMr} />
+          )}
+          {place.outside_pune_district && (
+            <div style={{ marginBottom: 10, display: 'inline-flex', alignItems: 'center', gap: 6, padding: '4px 10px', borderRadius: 999, background: '#fef3c7', border: '1px solid #fcd34d', color: '#92400e', fontSize: 11.5, fontWeight: 700 }}>
+              <span>{isMr ? `पुणे जिल्ह्याबाहेर (${place.outside_pune_district})` : `Outside Pune District (${place.outside_pune_district})`}</span>
+            </div>
           )}
 
           {/* Free Live Operating Status & Directional Compass Banner */}
@@ -1537,18 +1479,29 @@ export default function PlaceDetailClient({
                           }}
                           title={isMr ? `${name} चे अधिकृत संकेतस्थळ उघडा` : `Visit official source: ${name}`}
                         >
-                          <span
-                            style={{
-                              background: '#ecfdf5',
-                              color: '#059669',
-                              borderRadius: 4,
-                              padding: '1px 5px',
-                              fontSize: 10.5,
-                              fontWeight: 700,
-                            }}
-                          >
-                            ✓ {isMr ? 'अधिकृत प्रमाणित' : 'Officially Confirmed'}
-                          </span>
+                          {(() => {
+                            const isGovDomain = /\.(gov|nic)\.in|punemetrorail\.org|pmpml\.org|dagdushethganpati\.com|alanditemple\.org|bhimashankar\.in/i.test(
+                              url || ''
+                            );
+                            return (
+                              <span
+                                style={{
+                                  background: isGovDomain ? '#ecfdf5' : '#f1f5f9',
+                                  color: isGovDomain ? '#059669' : '#475569',
+                                  borderRadius: 4,
+                                  padding: '1px 5px',
+                                  fontSize: 10.5,
+                                  fontWeight: 700,
+                                }}
+                              >
+                                {isGovDomain
+                                  ? `✓ ${isMr ? 'अधिकृत स्रोत' : 'Official Source'}`
+                                  : isMr
+                                  ? 'संदर्भ स्रोत'
+                                  : 'Reference'}
+                              </span>
+                            );
+                          })()}
                           <span style={{ color: 'var(--ink)' }}>{name}</span>
                           <span style={{ color: 'var(--muted)', fontSize: 11 }}>({type})</span>
                           <ExternalLink size={11} style={{ color: 'var(--muted)', marginLeft: 2 }} />
@@ -2448,11 +2401,13 @@ export default function PlaceDetailClient({
                     {isMr ? 'पीएमपीएमएल (PMPML) बस सेवा' : 'PMPML City Buses'}
                   </strong>
                 </div>
-                <span style={{ fontSize: 10.5, background: '#ffedd5', color: '#c2410c', fontWeight: 800, padding: '2px 7px', borderRadius: 999 }}>
-                  {isMr ? 'अधिकृत GTFS डेटा' : 'Official GTFS'}
+                <span style={{ fontSize: 10.5, background: activeTransit.isOfficialGtfsBus ? '#ffedd5' : '#f1f5f9', color: activeTransit.isOfficialGtfsBus ? '#c2410c' : '#475569', fontWeight: 800, padding: '2px 7px', borderRadius: 999 }}>
+                  {activeTransit.isOfficialGtfsBus
+                    ? isMr ? 'अधिकृत GTFS डेटा' : 'Official GTFS'
+                    : isMr ? 'पडताळलेले नाही' : 'Not verified'}
                 </span>
               </div>
-              {activeTransit.nearestBus && (
+              {activeTransit.nearestBus ? (
                 <>
                   <div
                     style={{
@@ -2471,6 +2426,10 @@ export default function PlaceDetailClient({
                     <strong>{activeTransit.nearestBus.routeNumbers.join(', ')}</strong>
                   </div>
                 </>
+              ) : (
+                <div style={{ fontSize: 12.5, color: 'var(--muted)', marginBottom: 8, fontWeight: 600 }}>
+                  {isMr ? 'थेट पीएमपीएमएल बस मार्ग पडताळलेला नाही.' : 'Transit details not verified for this destination.'}
+                </div>
               )}
               <div
                 style={{

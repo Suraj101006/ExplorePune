@@ -381,7 +381,15 @@ export default function LiveDestinationAlertsSection({
                           gap: 4,
                         }}
                       >
-                        <span>{isMarathi ? 'मूळ अधिकृत सूचना पहा' : 'View Official Notice'}</span>
+                        <span>
+                          {alert.sourceType === 'official_order'
+                            ? isMarathi
+                              ? 'मूळ अधिकृत सूचना पहा'
+                              : 'View Official Notice'
+                            : isMarathi
+                            ? 'संदर्भ बातमी पहा'
+                            : 'View Source Report'}
+                        </span>
                         <ExternalLink size={12} />
                       </a>
                     )}

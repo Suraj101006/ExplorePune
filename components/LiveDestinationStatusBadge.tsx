@@ -154,7 +154,7 @@ export default function LiveDestinationStatusBadge({
       >
         {/* Permission Badges */}
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', alignItems: 'center' }}>
-          {canEnter !== null && (
+          {status !== 'unconfirmed' && canEnter !== null && (
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
               <span style={{ color: canEnter ? '#059669' : '#e11d48', fontWeight: 800 }}>
                 {canEnter ? '✓' : '✕'}

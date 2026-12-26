@@ -728,7 +728,14 @@ export async function getDestinationLiveStatus(
   }));
 
   // 2. Fetch live news & apply Trusted-Source, Anti-Rumor, and 1-Day / 3-Day Window Rules
-  const rawNewsItems = await fetchDestinationNewsRss(profile);
+  let rawNewsItems: RawRssItem[] = [];
+  let rssFetchSucceeded = false;
+  try {
+    rawNewsItems = await fetchDestinationNewsRss(profile);
+    rssFetchSucceeded = rawNewsItems.length > 0;
+  } catch {
+    rssFetchSucceeded = false;
+  }
 
   const activeAlerts: DestinationAlert[] = [...standingOrders];
   const newsUpdates: DestinationAlert[] = [];
@@ -823,13 +830,23 @@ export async function getDestinationLiveStatus(
     headlineMr = warnAlert?.titleMr || 'प्रशासनाकडून सावधगिरीचा इशारा देण्यात आला आहे.';
     if (warnAlert?.canEnter !== undefined) canEnter = warnAlert.canEnter;
     if (warnAlert?.canTrek !== undefined) canTrek = warnAlert.canTrek;
+  } else if (!rssFetchSucceeded) {
+    overallStatus = 'unconfirmed';
+    badgeClass = 'status-unconfirmed';
+    statusLabelEn = 'Advisory Check Unavailable';
+    statusLabelMr = 'ताजी सूचना तपासणी अनुपलब्ध';
+    headlineEn = 'Live advisory feeds could not be reached right now; confirm locally before visiting.';
+    headlineMr = 'ताज्या अधिकृत सूचना तपासता आल्या नाहीत; भेटीपूर्वी स्थानिक पातळीवर खात्री करा.';
+    canEnter = null;
+    canTrek = null;
+    canDarshan = null;
   } else {
     overallStatus = 'open';
     badgeClass = 'status-open';
-    statusLabelEn = 'Open — No active restriction found';
-    statusLabelMr = 'सुरू — कोणताही सक्रिय निर्बंध नाही';
-    headlineEn = 'No verified active restriction found in the latest available sources.';
-    headlineMr = 'ताज्या उपलब्ध स्रोतांमध्ये कोणताही सक्रिय निर्बंध आढळलेला नाही.';
+    statusLabelEn = 'No active restriction in latest feed';
+    statusLabelMr = 'ताज्या नोंदींमध्ये सक्रिय निर्बंध आढळला नाही';
+    headlineEn = 'No closure or restriction reported in the latest fetched sources.';
+    headlineMr = 'ताज्या तपासलेल्या स्रोतांमध्ये कोणताही बंद किंवा निर्बंध आढळलेला नाही.';
   }
 
   const lastVerifiedIso = nowDate.toISOString();
@@ -853,7 +870,7 @@ export async function getDestinationLiveStatus(
     lastVerifiedAt,
     lastVerifiedIso,
     sourceCount: dedupedAlerts.length + Math.min(dedupedNews.length, 5),
-    isStale: false,
+    isStale: !rssFetchSucceeded,
   };
 
   if (!nowOverride) {

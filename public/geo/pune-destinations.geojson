@@ -4615,6 +4615,24 @@
         "popularity_score": 85,
         "url": "https://explorepune-guide.vercel.app/places/dagdusheth-halwai-datta-mandir"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8566,
+          18.5173
+        ]
+      },
+      "properties": {
+        "id": "bhide-wada",
+        "slug": "bhide-wada",
+        "name": "Bhide Wada (National Memorial Site)",
+        "name_mr": "भिडे वाडा (राष्ट्रीय स्मारक स्थळ)",
+        "category": "heritage",
+        "category_slug": "heritage"
+      }
     }
   ]
 }

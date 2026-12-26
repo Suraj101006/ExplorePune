@@ -1408,6 +1408,8 @@ export function getPlaceVisitorGuidelines(place: {
   recommended_duration_minutes?: number;
   best_time?: string;
   best_time_mr?: string;
+  opening_hours?: string;
+  operationalStatus?: string;
   nearby_food?: string[] | string;
   nearby_food_mr?: string[] | string;
 }): PlaceGuidelines {
@@ -1742,6 +1744,52 @@ export function getPlaceVisitorGuidelines(place: {
         'मुळशी परिसरातील धाब्यांवर मिळणारे अस्सल पिठलं-भाकरी, झणझणीत ठेचा व कांदा',
         'पौड रस्त्यावरील इंद्रायणी भात आणि ताज्या पाण्याचे मासे/घरगुती जेवण',
       ],
+    };
+  }
+
+  // 0. UNDER CONSTRUCTION / NOT CONFIRMED OPEN (e.g. Bhide Wada)
+  if (
+    slug === 'bhide-wada' ||
+    /under construction|not confirmed open/i.test(place.opening_hours || '') ||
+    /under construction|not confirmed open/i.test(place.operationalStatus || '')
+  ) {
+    return {
+      summaryEn: `${place.name} is currently under construction as a national memorial and is not confirmed open for public entry. Do not rely on older visiting-hour or courtyard/exhibit listings.`,
+      summaryMr: `${place.name_mr || place.name} येथे राष्ट्रीय स्मारकाचे बांधकाम सुरू असून सार्वजनिक प्रवेश खुला असल्याची पुष्टी नाही. जुन्या वेळापत्रकावर अवलंबून राहू नका.`,
+      difficultyOrTypeEn: 'Memorial Under Construction (Not Confirmed Open)',
+      difficultyOrTypeMr: 'स्मारक बांधकाम सुरू (प्रवेशाची पुष्टी नाही)',
+      sections: [
+        {
+          titleEn: 'Construction & Access Notice',
+          titleMr: 'बांधकाम आणि प्रवेश सूचना',
+          icon: '🚧',
+          items: [
+            {
+              labelEn: 'Current Status',
+              labelMr: 'सद्यस्थिती',
+              descEn: 'The old structure was demolished in December 2023 and memorial construction is ongoing. Public access, courtyards, and exhibits are not confirmed open.',
+              descMr: 'डिसेंबर २०२३ मध्ये जुनी वास्तू पाडण्यात आली असून सध्या स्मारकाचे बांधकाम सुरू आहे. सार्वजनिक प्रवेश व प्रदर्शन दालने सुरू असल्याची पुष्टी नाही.',
+              tag: 'Not Confirmed Open',
+            },
+            {
+              labelEn: 'Visiting Hours & Tickets',
+              labelMr: 'वेळ व तिकीट',
+              descEn: 'Not verified — no official visiting hours or ticket pricing are published while construction is underway.',
+              descMr: 'प्रमाणित नाही — बांधकाम सुरू असल्याने अधिकृत वेळ किंवा प्रवेश शुल्क जाहीर केलेले नाही.',
+            },
+          ],
+        },
+      ],
+      proTipsEn: [
+        'Check official Pune Municipal Corporation (PMC) announcements before planning a visit.',
+        'View the site respectfully from the public road perimeter without entering active construction zones.',
+      ],
+      proTipsMr: [
+        'भेटीचे नियोजन करण्यापूर्वी पुणे महानगरपालिकेची (PMC) अधिकृत सूचना तपासा.',
+        'बांधकाम सुरू असलेल्या परिसरात प्रवेश करू नका.',
+      ],
+      nearbyCulinaryEn: culinaryEn,
+      nearbyCulinaryMr: culinaryMr,
     };
   }
 
