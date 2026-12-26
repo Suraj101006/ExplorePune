@@ -28,6 +28,8 @@ import {
 import { detectBrowserGps } from '@/lib/userLocation';
 import TravelCompass from '@/components/TravelCompass';
 import { openDirectionsModal } from '@/lib/navigationService';
+import { isFeatureEnabled } from '@/lib/featureFlags';
+import PlannerGroupVotingPanel from '@/components/PlannerGroupVotingPanel';
 import PlannerRouteImage from '@/components/planner/PlannerRouteImage';
 import { calculateDistanceKm } from '@/lib/publicTransit';
 import { X as LucideX, Plus as LucidePlus } from 'lucide-react';
@@ -2717,6 +2719,35 @@ export default function PlannerPage() {
                   </span>
                 )}
               </div>
+
+              {isFeatureEnabled('groupVoting') && activePlan?.stops?.length > 0 && (
+                <PlannerGroupVotingPanel
+                  tripTitle={isMr ? activePlan.titleMr || activePlan.titleEn || 'पुणे सहल' : activePlan.titleEn || 'Pune Trip'}
+                  stops={activePlan.stops}
+                  isMarathi={isMr}
+                  onApplyWinners={(winningIds) => {
+                    const orderMap = new Map(winningIds.map((id, idx) => [id, idx]));
+                    const filtered = (activePlan.stops || [])
+                      .filter((s: any) => orderMap.has(String(s.placeId || s.id)))
+                      .sort((a: any, b: any) => (orderMap.get(String(a.placeId || a.id)) ?? 999) - (orderMap.get(String(b.placeId || b.id)) ?? 999));
+                    if (filtered.length > 0 && result) {
+                      setResult((prev: any) => {
+                        if (!prev) return prev;
+                        if (Array.isArray(prev.plans) && prev.plans.length > 0) {
+                          const targetIdx = prev.plans[selectedPlanIndex] ? selectedPlanIndex : 0;
+                          return {
+                            ...prev,
+                            plans: prev.plans.map((p: any, i: number) =>
+                              i === targetIdx ? { ...p, stops: filtered } : p
+                            ),
+                          };
+                        }
+                        return { ...prev, stops: filtered };
+                      });
+                    }
+                  }}
+                />
+              )}
 
               {/* Interactive Email Itinerary & PDF Dispatch Box */}
               {emailModalOpen && (

@@ -256,6 +256,16 @@ service cloud.firestore {
       allow delete: if isAuthenticated() && resource.data.user_id == request.auth.uid;
     }
 
+    // Group Trip Voting: handled exclusively by server-side Next.js API routes via Firebase Admin SDK.
+    // Deny all direct client-side Firestore SDK access to protect ownerSecretHash and poll documents.
+    match /trip_polls/{pollId} {
+      allow read, write: if false;
+
+      match /{document=**} {
+        allow read, write: if false;
+      }
+    }
+
     // Default deny for any unmatched collections
     match /{document=**} {
       allow read, write: if false;

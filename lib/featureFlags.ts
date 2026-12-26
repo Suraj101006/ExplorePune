@@ -12,9 +12,9 @@ export function isFeatureEnabled(feature: ExploreFeatureKey): boolean {
     case 'audioWalks':
       return process.env.NEXT_PUBLIC_FEATURE_AUDIO_WALKS !== 'false';
     case 'groupVoting':
-      return process.env.NEXT_PUBLIC_FEATURE_GROUP_VOTING === 'true';
+      return process.env.NEXT_PUBLIC_FEATURE_GROUP_VOTING !== 'false';
     case 'safetyCalendar':
-      return process.env.NEXT_PUBLIC_FEATURE_SAFETY_CALENDAR === 'true';
+      return process.env.NEXT_PUBLIC_FEATURE_SAFETY_CALENDAR !== 'false';
     default:
       return false;
   }
