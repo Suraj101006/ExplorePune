@@ -7,6 +7,13 @@ import { useLanguage } from '@/lib/LanguageContext';
 import PlaceActions from '@/components/PlaceActions';
 import Reviews from '@/components/Reviews';
 import dynamic from 'next/dynamic';
+import { isFeatureEnabled } from '@/lib/featureFlags';
+import { getAudioWalkBySlug } from '@/lib/audioWalks';
+
+const HeritageAudioWalkPlayer = dynamic(
+  () => import('@/components/HeritageAudioWalkPlayer'),
+  { ssr: false }
+);
 
 const DestinationTransitFinder = dynamic(
   () => import('@/components/pmpml/DestinationTransitFinder'),
@@ -1024,6 +1031,10 @@ export default function PlaceDetailClient({
               <span>{isMr ? 'ऑफलाइन PDF प्रिंट' : 'Print / Save PDF'}</span>
             </button>
           </div>
+
+          {isFeatureEnabled('audioWalks') && getAudioWalkBySlug(place.slug || place.id) && (
+            <HeritageAudioWalkPlayer slug={place.slug || place.id} isMarathi={isMr} />
+          )}
 
           <div
             style={{
