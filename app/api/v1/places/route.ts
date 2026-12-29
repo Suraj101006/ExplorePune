@@ -66,8 +66,9 @@ export async function GET(req: NextRequest) {
       },
     });
   } catch (err: any) {
+    console.error('[API /api/v1/places Error]', err);
     return NextResponse.json(
-      { error: { message: err?.message || 'Failed to load places' } },
+      { error: { message: 'Failed to load places' } },
       { status: 500 }
     );
   }

@@ -32,10 +32,7 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const token =
-      body.token ||
-      body.verificationToken ||
-      req.cookies.get('ep_otp_token')?.value;
+    const token = req.cookies.get('ep_otp_token')?.value;
 
     const trimmedEmail = email.trim().toLowerCase();
     const result = verifyOtpCode(trimmedEmail, code, token);

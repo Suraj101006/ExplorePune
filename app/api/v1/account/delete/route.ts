@@ -25,7 +25,20 @@ export async function POST(req: NextRequest) {
     const uid = decoded.uid;
 
     // Delete user data from Firestore collections
-    const collections = ['profiles', 'favorites', 'visits', 'reviews', 'blogs', 'user_milestones', 'reports'];
+    const collections = [
+      'profiles',
+      'favorites',
+      'visits',
+      'reviews',
+      'blogs',
+      'user_milestones',
+      'reports',
+      'memory_photos',
+      'memories',
+      'journey_sessions',
+      'journey_preferences',
+      'email_deliveries',
+    ];
     const batch = adminDb.batch();
 
     for (const col of collections) {

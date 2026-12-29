@@ -70,7 +70,6 @@ export async function POST(req: NextRequest) {
       success: true,
       message: 'Verification code sent successfully to your email.',
       email: trimmedEmail,
-      verificationToken,
       mode: emailResult.mode,
     });
 

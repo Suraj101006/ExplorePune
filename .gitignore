@@ -58,8 +58,10 @@ next-env.d.ts
 # script test screenshots & outputs
 scripts/*.png
 
-# raw extracted datasets
+# raw extracted datasets & runtime email/feedback logs (may contain user PII)
 data/pmpml-extracted/
+data/sent-emails.json
+data/feedbacks.json
 scratch-*.js
 .agents/
 

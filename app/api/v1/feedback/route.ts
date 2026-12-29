@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { db } from '@/lib/firebase';
 import { getAdminDb, hasAdminCredentials } from '@/lib/firebaseAdmin';
 import { collection, addDoc } from 'firebase/firestore';
-import { isLimited } from '@/lib/rateLimit';
+import { isLimited, isKeyLimited } from '@/lib/rateLimit';
 import { sendFeedbackConfirmationEmail, sendFeedbackAdminNotificationEmail } from '@/lib/mail';
 import fs from 'fs/promises';
 import path from 'path';
@@ -48,6 +48,17 @@ export async function POST(req: NextRequest) {
     }
 
     const { rating, type, message, email, userName, userId, lang } = parsed.data;
+    if (isKeyLimited(email, 'feedback-recipient', 2, 3600_000)) {
+      return NextResponse.json(
+        {
+          error: {
+            code: 'RATE_LIMITED',
+            message: 'Too many feedback emails for this address. Please try again later.',
+          },
+        },
+        { status: 429, headers: { 'Retry-After': '1800' } }
+      );
+    }
     const isMr = lang === 'mr';
     const cleanUserName = userName?.trim() || email.split('@')[0];
 

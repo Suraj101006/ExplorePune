@@ -93,28 +93,36 @@ describe('IndexNow Instant Crawl & Indexing Pipeline', () => {
     });
     vi.stubGlobal('fetch', mockFetch);
 
-    const req = new NextRequest('https://explorepune-guide.vercel.app/api/v1/indexnow');
-    const response = await indexNowGet(req);
-    const data = await response.json();
+    const prevSecret = process.env.CRON_SECRET;
+    process.env.CRON_SECRET = 'test-indexnow-secret';
+    try {
+      const req = new NextRequest('https://explorepune-guide.vercel.app/api/v1/indexnow', {
+        headers: { authorization: 'Bearer test-indexnow-secret' },
+      });
+      const response = await indexNowGet(req);
+      const data = await response.json();
 
-    expect(data.success).toBe(true);
-    expect(data.mode).toBe('full-catalog');
-    // Must submit static routes + structured places (>= 90 URLs baseline, expands with live places)
-    expect(data.submittedCount).toBeGreaterThanOrEqual(95);
-    expect(data.submittedCount).toBeGreaterThanOrEqual(ALL_STRUCTURED_PLACES.length);
+      expect(data.success).toBe(true);
+      expect(data.mode).toBe('full-catalog');
+      // Must submit static routes + structured places (>= 90 URLs baseline, expands with live places)
+      expect(data.submittedCount).toBeGreaterThanOrEqual(95);
+      expect(data.submittedCount).toBeGreaterThanOrEqual(ALL_STRUCTURED_PLACES.length);
 
-    // Verify mockFetch received the payload with urlList
-    expect(mockFetch).toHaveBeenCalled();
-    const firstCallArgs = mockFetch.mock.calls[0];
-    const sentBody = JSON.parse(firstCallArgs[1].body);
-    expect(sentBody.host).toBe('explorepune-guide.vercel.app');
-    expect(sentBody.urlList.length).toBe(data.submittedCount);
-    expect(sentBody.urlList).toContain('https://explorepune-guide.vercel.app/places/sinhagad-fort');
-    expect(sentBody.urlList).toContain('https://explorepune-guide.vercel.app/places/shaniwar-wada');
-    expect(sentBody.urlList).toContain('https://explorepune-guide.vercel.app/experience');
-    expect(sentBody.urlList).toContain('https://explorepune-guide.vercel.app/help');
-
-    vi.unstubAllGlobals();
+      // Verify mockFetch received the payload with urlList
+      expect(mockFetch).toHaveBeenCalled();
+      const firstCallArgs = mockFetch.mock.calls[0];
+      const sentBody = JSON.parse(firstCallArgs[1].body);
+      expect(sentBody.host).toBe('explorepune-guide.vercel.app');
+      expect(sentBody.urlList.length).toBe(data.submittedCount);
+      expect(sentBody.urlList).toContain('https://explorepune-guide.vercel.app/places/sinhagad-fort');
+      expect(sentBody.urlList).toContain('https://explorepune-guide.vercel.app/places/shaniwar-wada');
+      expect(sentBody.urlList).toContain('https://explorepune-guide.vercel.app/experience');
+      expect(sentBody.urlList).toContain('https://explorepune-guide.vercel.app/help');
+    } finally {
+      if (prevSecret === undefined) delete process.env.CRON_SECRET;
+      else process.env.CRON_SECRET = prevSecret;
+      vi.unstubAllGlobals();
+    }
   });
 
   it('supports single URL indexing trigger on demand', async () => {
@@ -124,19 +132,27 @@ describe('IndexNow Instant Crawl & Indexing Pipeline', () => {
     });
     vi.stubGlobal('fetch', mockFetch);
 
-    const singleUrl = 'https://explorepune-guide.vercel.app/places/aga-khan-palace';
-    const req = new NextRequest(`https://explorepune-guide.vercel.app/api/v1/indexnow?url=${encodeURIComponent(singleUrl)}`);
-    const response = await indexNowGet(req);
-    const data = await response.json();
+    const prevSecret = process.env.CRON_SECRET;
+    process.env.CRON_SECRET = 'test-indexnow-secret';
+    try {
+      const singleUrl = 'https://explorepune-guide.vercel.app/places/aga-khan-palace';
+      const req = new NextRequest(`https://explorepune-guide.vercel.app/api/v1/indexnow?url=${encodeURIComponent(singleUrl)}`, {
+        headers: { authorization: 'Bearer test-indexnow-secret' },
+      });
+      const response = await indexNowGet(req);
+      const data = await response.json();
 
-    expect(data.success).toBe(true);
-    expect(data.mode).toBe('single');
-    expect(data.submittedCount).toBe(1);
+      expect(data.success).toBe(true);
+      expect(data.mode).toBe('single');
+      expect(data.submittedCount).toBe(1);
 
-    const firstCallArgs = mockFetch.mock.calls[0];
-    const sentBody = JSON.parse(firstCallArgs[1].body);
-    expect(sentBody.urlList).toEqual([singleUrl]);
-
-    vi.unstubAllGlobals();
+      const firstCallArgs = mockFetch.mock.calls[0];
+      const sentBody = JSON.parse(firstCallArgs[1].body);
+      expect(sentBody.urlList).toEqual([singleUrl]);
+    } finally {
+      if (prevSecret === undefined) delete process.env.CRON_SECRET;
+      else process.env.CRON_SECRET = prevSecret;
+      vi.unstubAllGlobals();
+    }
   });
 });

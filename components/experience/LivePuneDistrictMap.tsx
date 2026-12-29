@@ -1667,20 +1667,24 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
         const elevation = getElevationEstimate(place.latitude, place.longitude, place.category_slug);
         const pinSvg = generateCategoryPinSvg(catKey, { isSelected, isVisited });
 
+        const safeNameHtml = placeName;
+        const safeImgUrlHtml = safeImgUrl;
+        const safeTalukaHtml = escapeHtml(taluka.nameEn.split(' ')[0]);
+
         el.innerHTML = `
           <!-- Interactive Floating Hover Card -->
           <div class="pointer-events-none absolute bottom-full mb-3 left-1/2 -translate-x-1/2 w-64 p-3 rounded-2xl bg-slate-950/95 border shadow-2xl opacity-0 group-hover:opacity-100 group-hover:-translate-y-1 transition-all duration-150 z-50 text-white" style="border-color: ${catCfg.color}88;">
             <div class="relative h-24 w-full rounded-xl overflow-hidden bg-zinc-900 mb-2">
-              <img src="${safeImgUrl}" alt="${placeName}" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+              <img src="${safeImgUrlHtml}" alt="${safeNameHtml}" class="w-full h-full object-cover" loading="lazy" decoding="async" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
               <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md text-[9px] font-mono font-black uppercase tracking-wider text-white shadow-md" style="background-color: ${catCfg.color};">
                 ${lang === 'mr' ? catCfg.labelMr : catCfg.labelEn}
               </span>
               <span class="absolute bottom-1.5 right-2 px-1.5 py-0.5 rounded text-[8px] font-mono text-white/90 bg-black/80 border border-white/10">
-                ${taluka.nameEn.split(' ')[0]}
+                ${safeTalukaHtml}
               </span>
             </div>
-            <div class="font-black text-xs text-white truncate px-0.5 leading-snug">${placeName}</div>
+            <div class="font-black text-xs text-white truncate px-0.5 leading-snug">${safeNameHtml}</div>
             <div class="flex items-center justify-between text-[9px] font-mono text-white/60 mt-1 px-0.5">
               <span class="text-amber-300 font-bold">${coordsStr}</span>
               <span class="text-emerald-400 font-bold">${dist} km</span>
@@ -1694,7 +1698,7 @@ const LivePuneDistrictMap = forwardRef<DistrictMapHandle, LivePuneDistrictMapPro
           <!-- Pin Head Badge (Selected always visible, flagships when zoomed in, others on hover) -->
           <div class="marker-title-badge ${isSelected || (isFlagship && currentZoom >= 12.2) ? 'flex' : 'hidden group-hover:flex'} items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/90 text-white border text-[10px] font-mono whitespace-nowrap shadow-2xl mb-1 transition-transform group-hover:scale-105" style="border-color: ${catCfg.color}99;">
             <span class="w-2 h-2 rounded-full" style="background-color: ${catCfg.color};"></span>
-            <span class="font-bold text-white text-[10px]">${placeName}</span>
+            <span class="font-bold text-white text-[10px]">${safeNameHtml}</span>
             <span class="text-[9px] text-amber-300 font-bold ml-1">⛰️~${elevation}m</span>
           </div>
 

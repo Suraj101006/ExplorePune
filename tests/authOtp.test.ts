@@ -184,7 +184,8 @@ describe('Auth OTP Verification Engine (lib/authOtpService & API routes)', () =>
       expect(res.status).toBe(200);
       expect(json.success).toBe(true);
       expect(json.email).toBe(testEmail);
-      expect(json.verificationToken).toBeDefined();
+      expect(json.verificationToken).toBeUndefined();
+      expect(res.cookies.get('ep_otp_token')?.value).toBeDefined();
     });
 
     it('validates 6-digit code format on /api/v1/auth/verify-code', async () => {
@@ -225,7 +226,11 @@ describe('Auth OTP Verification Engine (lib/authOtpService & API routes)', () =>
 
       const verifyReq = new NextRequest('http://localhost:3000/api/v1/auth/verify-code', {
         method: 'POST',
-        body: JSON.stringify({ email, code: testCode, name: 'Heritage Lover', verificationToken: testToken }),
+        headers: {
+          'Content-Type': 'application/json',
+          cookie: `ep_otp_token=${testToken}`,
+        },
+        body: JSON.stringify({ email, code: testCode, name: 'Heritage Lover' }),
       });
       const verifyRes = await verifyCodePost(verifyReq);
       const verifyJson = await verifyRes.json();
@@ -236,10 +241,14 @@ describe('Auth OTP Verification Engine (lib/authOtpService & API routes)', () =>
       expect(verifyJson.authSecret).toBeUndefined();
       expect(verifyJson.name).toBe('Heritage Lover');
 
-      // Single-use token replay protection: reusing the same verificationToken must fail
+      // Single-use token replay protection: reusing the same verificationToken cookie must fail
       const replayReq = new NextRequest('http://localhost:3000/api/v1/auth/verify-code', {
         method: 'POST',
-        body: JSON.stringify({ email, code: testCode, name: 'Heritage Lover', verificationToken: testToken }),
+        headers: {
+          'Content-Type': 'application/json',
+          cookie: `ep_otp_token=${testToken}`,
+        },
+        body: JSON.stringify({ email, code: testCode, name: 'Heritage Lover' }),
       });
       const replayRes = await verifyCodePost(replayReq);
       expect(replayRes.status).toBe(400);

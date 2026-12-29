@@ -3,9 +3,10 @@ import { jsPDF } from 'jspdf';
 function getRuntimeLogoBase64(): string | null {
   if (typeof window === 'undefined') {
     try {
-      const req = eval('require');
-      const fs = req('fs');
-      const path = req('path');
+      const getBuiltin = (process as unknown as { getBuiltinModule?: (id: string) => any }).getBuiltinModule;
+      const fs = getBuiltin?.('fs');
+      const path = getBuiltin?.('path');
+      if (!fs || !path) return null;
       const candidate = path.join(process.cwd(), 'public', 'assets', 'explore-pune-logo.png');
       if (fs.existsSync(candidate)) {
         return `data:image/png;base64,${fs.readFileSync(candidate).toString('base64')}`;

@@ -55,7 +55,7 @@ export async function POST(req: NextRequest) {
     messageId,
     rating,
     ...(sanitizedReason ? { reason: sanitizedReason } : {}),
-    ...(sanitizedQuery ? { queryPreview: sanitizedQuery } : {}),
+    ...(sanitizedQuery ? { queryLength: sanitizedQuery.length } : {}),
   };
 
   if (process.env.NODE_ENV !== 'test') {

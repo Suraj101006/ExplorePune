@@ -1,5 +1,6 @@
 import crypto from 'crypto';
 import { z } from 'zod';
+import { getAdminDb, hasAdminCredentials } from '@/lib/firebaseAdmin';
 
 export type VoteChoice = 'yes' | 'maybe' | 'no';
 
@@ -249,58 +250,29 @@ function fromFirestoreDoc(doc: { fields?: Record<string, FirestoreValue> }): Sto
 
 export async function savePollRecord(record: StoredPollRecord): Promise<void> {
   memoryPollStore.set(record.token, record);
-  const cfg = getFirestoreRestConfig();
-  if (!cfg) return;
-
-  const url = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(
-    cfg.projectId
-  )}/databases/(default)/documents/trip_polls?documentId=${encodeURIComponent(
-    record.token
-  )}&key=${encodeURIComponent(cfg.apiKey)}`;
+  if (process.env.NODE_ENV === 'test' || !hasAdminCredentials()) return;
 
   try {
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        fields: toFirestoreFields(record as unknown as Record<string, unknown>),
-      }),
-      cache: 'no-store',
-    });
-
-    if (!res.ok) {
-      const text = await res.text().catch(() => '');
-      console.warn(`Firestore savePollRecord fallback (${res.status}): ${text}`);
-    }
+    const adminDb = await getAdminDb();
+    await adminDb.collection('trip_polls').doc(record.token).set(record);
   } catch (err) {
-    console.warn('Firestore savePollRecord network fallback:', err);
+    console.warn('Firestore Admin savePollRecord fallback:', err);
   }
 }
 
 export async function getPollRecord(token: string): Promise<StoredPollRecord | null> {
   if (!POLL_TOKEN_REGEX.test(token)) return null;
 
-  const cfg = getFirestoreRestConfig();
-  if (cfg) {
-    const url = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(
-      cfg.projectId
-    )}/databases/(default)/documents/trip_polls/${encodeURIComponent(
-      token
-    )}?key=${encodeURIComponent(cfg.apiKey)}`;
-
+  if (process.env.NODE_ENV !== 'test' && hasAdminCredentials()) {
     try {
-      const res = await fetch(url, { cache: 'no-store' });
-      if (res.status === 404) return memoryPollStore.get(token) ?? null;
-      if (res.ok) {
-        const doc = (await res.json()) as { fields?: Record<string, FirestoreValue> };
-        const data = fromFirestoreDoc(doc);
-        memoryPollStore.set(token, data);
-        return data;
-      }
-      const text = await res.text().catch(() => '');
-      console.warn(`Firestore getPollRecord fallback (${res.status}): ${text}`);
+      const adminDb = await getAdminDb();
+      const doc = await adminDb.collection('trip_polls').doc(token).get();
+      if (!doc.exists) return memoryPollStore.get(token) ?? null;
+      const data = doc.data() as StoredPollRecord;
+      memoryPollStore.set(token, data);
+      return data;
     } catch (err) {
-      console.warn('Firestore getPollRecord network fallback:', err);
+      console.warn('Firestore Admin getPollRecord fallback:', err);
     }
   }
 
@@ -324,34 +296,14 @@ export async function upsertPollVote(
 
   memoryPollStore.set(token, updated);
 
-  const cfg = getFirestoreRestConfig();
-  if (cfg) {
-    const url = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(
-      cfg.projectId
-    )}/databases/(default)/documents/trip_polls/${encodeURIComponent(
-      token
-    )}?updateMask.fieldPaths=voters&currentDocument.exists=true&key=${encodeURIComponent(
-      cfg.apiKey
-    )}`;
-
+  if (process.env.NODE_ENV !== 'test' && hasAdminCredentials()) {
     try {
-      const res = await fetch(url, {
-        method: 'PATCH',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          fields: {
-            voters: toFirestoreValue(updated.voters),
-          },
-        }),
-        cache: 'no-store',
+      const adminDb = await getAdminDb();
+      await adminDb.collection('trip_polls').doc(token).update({
+        voters: updated.voters,
       });
-
-      if (!res.ok) {
-        const text = await res.text().catch(() => '');
-        console.warn(`Firestore upsertPollVote fallback (${res.status}): ${text}`);
-      }
     } catch (err) {
-      console.warn('Firestore upsertPollVote network fallback:', err);
+      console.warn('Firestore Admin upsertPollVote fallback:', err);
     }
   }
 
@@ -372,34 +324,14 @@ export async function updatePollStatus(
 
   memoryPollStore.set(token, updated);
 
-  const cfg = getFirestoreRestConfig();
-  if (cfg) {
-    const url = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(
-      cfg.projectId
-    )}/databases/(default)/documents/trip_polls/${encodeURIComponent(
-      token
-    )}?updateMask.fieldPaths=status&currentDocument.exists=true&key=${encodeURIComponent(
-      cfg.apiKey
-    )}`;
-
+  if (process.env.NODE_ENV !== 'test' && hasAdminCredentials()) {
     try {
-      const res = await fetch(url, {
-        method: 'PATCH',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          fields: {
-            status: toFirestoreValue(status),
-          },
-        }),
-        cache: 'no-store',
+      const adminDb = await getAdminDb();
+      await adminDb.collection('trip_polls').doc(token).update({
+        status,
       });
-
-      if (!res.ok) {
-        const text = await res.text().catch(() => '');
-        console.warn(`Firestore updatePollStatus fallback (${res.status}): ${text}`);
-      }
     } catch (err) {
-      console.warn('Firestore updatePollStatus network fallback:', err);
+      console.warn('Firestore Admin updatePollStatus fallback:', err);
     }
   }
 

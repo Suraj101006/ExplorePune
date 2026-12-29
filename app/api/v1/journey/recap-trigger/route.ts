@@ -78,25 +78,35 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  // Verify Bearer token when Admin SDK is configured
+  // Require a valid Firebase ID token for all recap triggers
   const authHeader = req.headers.get('authorization');
-  if (hasAdminCredentials() && authHeader?.startsWith('Bearer ')) {
-    try {
-      const token = authHeader.slice(7).trim();
-      const adminAuth = await getAdminAuth();
-      const decoded = await adminAuth.verifyIdToken(token);
-      if (decoded.uid !== parsed.data.userId) {
-        return NextResponse.json(
-          { error: { code: 'FORBIDDEN', message: 'Token UID does not match userId.' } },
-          { status: 403 }
-        );
-      }
-    } catch {
+  if (!authHeader?.startsWith('Bearer ')) {
+    return NextResponse.json(
+      { error: { code: 'UNAUTHORIZED', message: 'Authentication required.' } },
+      { status: 401 }
+    );
+  }
+  if (!hasAdminCredentials()) {
+    return NextResponse.json(
+      { error: { code: 'SERVICE_UNAVAILABLE', message: 'Authentication service is not configured.' } },
+      { status: 503 }
+    );
+  }
+  try {
+    const token = authHeader.slice(7).trim();
+    const adminAuth = await getAdminAuth();
+    const decoded = await adminAuth.verifyIdToken(token);
+    if (decoded.uid !== parsed.data.userId) {
       return NextResponse.json(
-        { error: { code: 'UNAUTHORIZED', message: 'Invalid Firebase ID token.' } },
-        { status: 401 }
+        { error: { code: 'FORBIDDEN', message: 'Token UID does not match userId.' } },
+        { status: 403 }
       );
     }
+  } catch {
+    return NextResponse.json(
+      { error: { code: 'UNAUTHORIZED', message: 'Invalid Firebase ID token.' } },
+      { status: 401 }
+    );
   }
 
   const result = await processUserRecapPeriod(

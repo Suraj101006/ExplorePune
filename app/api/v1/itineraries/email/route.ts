@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
-import { isLimited } from '@/lib/rateLimit';
+import { isLimited, isKeyLimited } from '@/lib/rateLimit';
 import { sendItineraryEmail } from '@/lib/mail';
 
 const Schema = z.object({
@@ -84,6 +84,17 @@ export async function POST(req: NextRequest) {
     }
 
     const { email, userName, lang, itineraryData } = parsed.data;
+    if (isKeyLimited(email, 'itinerary-recipient', 3, 3600_000)) {
+      return NextResponse.json(
+        {
+          error: {
+            code: 'RATE_LIMITED',
+            message: 'Too many itinerary emails sent to this address. Please try again later.',
+          },
+        },
+        { status: 429, headers: { 'Retry-After': '1800' } }
+      );
+    }
     const isMr = lang === 'mr' || Boolean(itineraryData.isMr);
     const resolvedUserName = userName?.trim() || itineraryData.userName?.trim() || email.split('@')[0];
 

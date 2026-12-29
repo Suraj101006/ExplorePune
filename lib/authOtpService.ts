@@ -160,7 +160,7 @@ export function verifyOtpToken(
  */
 export function createAndStoreOtp(email: string, purpose: string = 'signin'): string {
   const norm = normalizeEmail(email);
-  const code = Math.floor(100000 + Math.random() * 900000).toString();
+  const code = crypto.randomInt(100000, 1000000).toString();
   const hash = hashOtp(norm, code);
   const now = Date.now();
 

@@ -382,10 +382,17 @@ describe('Live Destination Status & Safety Alert System', () => {
     it('supports daily cron refresh endpoint /api/v1/cron/refresh-status', async () => {
       clearStatusCache();
       const prevSecret = process.env.CRON_SECRET;
-      delete process.env.CRON_SECRET;
+      process.env.CRON_SECRET = 'test-cron-secret-value';
       try {
-        const req = new NextRequest(
+        const unauthReq = new NextRequest(
           'https://explorepune-guide.vercel.app/api/v1/cron/refresh-status?slugs=sinhagad-fort,dagdusheth-ganpati'
+        );
+        const unauthRes = await getCronRefreshRoute(unauthReq);
+        expect(unauthRes.status).toBe(401);
+
+        const req = new NextRequest(
+          'https://explorepune-guide.vercel.app/api/v1/cron/refresh-status?slugs=sinhagad-fort,dagdusheth-ganpati',
+          { headers: { authorization: 'Bearer test-cron-secret-value' } }
         );
         const res = await getCronRefreshRoute(req);
         expect(res.status).toBe(200);
@@ -396,6 +403,7 @@ describe('Live Destination Status & Safety Alert System', () => {
         expect(Array.isArray(body.results)).toBe(true);
       } finally {
         if (prevSecret !== undefined) process.env.CRON_SECRET = prevSecret;
+        else delete process.env.CRON_SECRET;
       }
     });
   });

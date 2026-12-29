@@ -13,14 +13,19 @@ const MAX_MAP_SIZE = 10000;
  */
 export function getClientIp(req?: Request): string {
   if (!req?.headers) return '127.0.0.1';
-  const cfIp = req.headers.get('cf-connecting-ip');
-  if (cfIp) return cfIp.trim().slice(0, 64);
+  // Prefer Vercel's platform-set client IP header (not spoofable by clients)
+  const vercelIp = req.headers.get('x-vercel-forwarded-for');
+  if (vercelIp) {
+    const ips = vercelIp.split(',').map((s) => s.trim()).filter(Boolean);
+    if (ips.length > 0) return ips[0].slice(0, 64);
+  }
   const realIp = req.headers.get('x-real-ip');
   if (realIp) return realIp.trim().slice(0, 64);
   const forwarded = req.headers.get('x-forwarded-for');
   if (forwarded) {
     const ips = forwarded.split(',').map((s) => s.trim()).filter(Boolean);
-    if (ips.length > 0) return ips[0].slice(0, 64);
+    // Use rightmost proxy-appended IP to resist client-spoofed leading values
+    if (ips.length > 0) return ips[ips.length - 1].slice(0, 64);
   }
   return '127.0.0.1';
 }
@@ -53,6 +58,26 @@ function pruneExpired(now: number, windowMs: number): void {
 export function isLimited(req: Request, bucket: string, max: number, windowMs: number): boolean {
   const ip = getClientIp(req);
   const k = `${bucket}:${ip}`;
+  const now = Date.now();
+
+  pruneExpired(now, windowMs);
+
+  const h = hits.get(k);
+  if (!h || now - h.t > windowMs) {
+    hits.set(k, { n: 1, t: now });
+    return false;
+  }
+
+  h.n++;
+  return h.n > max;
+}
+
+/**
+ * Checks rate limit for an arbitrary normalized key (e.g. recipient email address).
+ */
+export function isKeyLimited(key: string, bucket: string, max: number, windowMs: number): boolean {
+  const safeKey = key.trim().toLowerCase().slice(0, 128);
+  const k = `${bucket}:key:${safeKey}`;
   const now = Date.now();
 
   pruneExpired(now, windowMs);

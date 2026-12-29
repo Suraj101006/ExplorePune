@@ -490,13 +490,6 @@ export default function LoginPage() {
         return;
       }
 
-      if (data.verificationToken) {
-        setVerificationToken(data.verificationToken);
-        try {
-          sessionStorage.setItem('ep_reg_token', data.verificationToken);
-        } catch {}
-      }
-
       setSignUpStep('verify');
       setSignUpOtpDigits(['', '', '', '', '', '']);
       setSignUpResendTimer(60);
@@ -531,11 +524,7 @@ export default function LoginPage() {
 
     setBusy(true);
     try {
-      const tokenToVerify =
-        verificationToken ||
-        (typeof window !== 'undefined' ? sessionStorage.getItem('ep_reg_token') || '' : '');
-
-      // Step A: Verify code with secure backend OTP engine (stateless token supported)
+      // Step A: Verify code with secure backend OTP engine (reads httpOnly ep_otp_token cookie)
       const res = await fetch('/api/v1/auth/verify-code', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -543,7 +532,6 @@ export default function LoginPage() {
           email: email.trim(),
           code,
           name: name.trim(),
-          verificationToken: tokenToVerify,
         }),
       });
 

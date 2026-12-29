@@ -1,3 +1,4 @@
+import crypto from 'crypto';
 import { NextResponse, type NextRequest } from 'next/server';
 import { ALL_STRUCTURED_PLACES } from '@/lib/chatKnowledgeEngine';
 import { db } from '@/lib/firebase';
@@ -5,6 +6,17 @@ import { collection, getDocs } from 'firebase/firestore';
 import { isLimited } from '@/lib/rateLimit';
 
 export const dynamic = 'force-dynamic';
+
+function isAuthorizedIndexNow(request: NextRequest): boolean {
+  const secret = process.env.CRON_SECRET;
+  const authHeader = request.headers.get('authorization');
+  if (!secret || !authHeader) return false;
+  const expected = `Bearer ${secret}`;
+  const a = Buffer.from(authHeader, 'utf8');
+  const b = Buffer.from(expected, 'utf8');
+  if (a.length !== b.length) return false;
+  return crypto.timingSafeEqual(a, b);
+}
 
 const INDEXNOW_KEY = '404a71b2d7fc4f2b9b7342813589b21e';
 const HOST = 'explorepune-guide.vercel.app';
@@ -132,6 +144,12 @@ function filterAllowedHostUrls(urls: string[]): string[] {
 }
 
 export async function GET(request: NextRequest) {
+  if (!isAuthorizedIndexNow(request)) {
+    return NextResponse.json(
+      { success: false, error: 'Unauthorized.' },
+      { status: 401 }
+    );
+  }
   if (isLimited(request, 'indexnow-api', 15, 3600_000)) {
     return NextResponse.json(
       { success: false, error: 'Too many IndexNow submissions. Please try again later.' },
@@ -166,6 +184,12 @@ export async function GET(request: NextRequest) {
 }
 
 export async function POST(request: NextRequest) {
+  if (!isAuthorizedIndexNow(request)) {
+    return NextResponse.json(
+      { success: false, error: 'Unauthorized.' },
+      { status: 401 }
+    );
+  }
   if (isLimited(request, 'indexnow-api', 15, 3600_000)) {
     return NextResponse.json(
       { success: false, error: 'Too many IndexNow submissions. Please try again later.' },

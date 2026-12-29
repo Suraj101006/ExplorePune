@@ -316,16 +316,20 @@ describe('Comprehensive 20-Endpoint Backend API Reliability & Security Audit', (
       expect(sendRes.status).toBe(200);
       const sendJson = await sendRes.json();
       expect(sendJson.success).toBe(true);
-      expect(sendJson.verificationToken).toBeDefined();
+      expect(sendJson.verificationToken).toBeUndefined();
+      const otpCookie = sendRes.cookies.get('ep_otp_token')?.value;
+      expect(otpCookie).toBeDefined();
 
       // Attempt verification with invalid 6-digit code
       const wrongVerifyReq = new NextRequest('http://localhost:3000/api/v1/auth/verify-code', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          cookie: `ep_otp_token=${otpCookie}`,
+        },
         body: JSON.stringify({
           email: 'audit-qa-tester@puneheritage.org',
           code: '000000',
-          token: sendJson.verificationToken,
         }),
       });
       const wrongRes = await postVerifyCode(wrongVerifyReq);
@@ -455,10 +459,23 @@ describe('Comprehensive 20-Endpoint Backend API Reliability & Security Audit', (
   });
 
   describe('17. /api/v1/indexnow (GET)', () => {
-    it('returns 200 with indexnow verification payload or status', async () => {
-      const req = new NextRequest('http://localhost:3000/api/v1/indexnow');
-      const res = await getIndexNow(req);
-      expect(res.status).toBe(200);
+    it('returns 401 without CRON_SECRET and 200 with valid Bearer token', async () => {
+      const prev = process.env.CRON_SECRET;
+      process.env.CRON_SECRET = 'test-audit-cron-secret';
+      try {
+        const unauthReq = new NextRequest('http://localhost:3000/api/v1/indexnow');
+        const unauthRes = await getIndexNow(unauthReq);
+        expect(unauthRes.status).toBe(401);
+
+        const req = new NextRequest('http://localhost:3000/api/v1/indexnow', {
+          headers: { authorization: 'Bearer test-audit-cron-secret' },
+        });
+        const res = await getIndexNow(req);
+        expect(res.status).toBe(200);
+      } finally {
+        if (prev === undefined) delete process.env.CRON_SECRET;
+        else process.env.CRON_SECRET = prev;
+      }
     }, 15000);
   });
 

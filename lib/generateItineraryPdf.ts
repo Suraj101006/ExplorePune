@@ -4,10 +4,10 @@ import QRCode from 'qrcode';
 function getRuntimeLogoBase64(): string | null {
   if (typeof window === 'undefined') {
     try {
-      // Safe dynamic require prevents bundlers from resolving 'fs' on client builds
-      const req = eval('require');
-      const fs = req('fs');
-      const path = req('path');
+      const getBuiltin = (process as unknown as { getBuiltinModule?: (id: string) => any }).getBuiltinModule;
+      const fs = getBuiltin?.('fs');
+      const path = getBuiltin?.('path');
+      if (!fs || !path) return null;
       const candidate = path.join(process.cwd(), 'public', 'assets', 'explore-pune-logo.png');
       if (fs.existsSync(candidate)) {
         return `data:image/png;base64,${fs.readFileSync(candidate).toString('base64')}`;
@@ -191,8 +191,10 @@ function drawVectorQr(
 function getLocalImageBase64(relativePath: string): string | null {
   try {
     if (typeof window === 'undefined') {
-      const fs = eval('require')('fs');
-      const path = eval('require')('path');
+      const getBuiltin = (process as unknown as { getBuiltinModule?: (id: string) => any }).getBuiltinModule;
+      const fs = getBuiltin?.('fs');
+      const path = getBuiltin?.('path');
+      if (!fs || !path) return null;
       const cleanPath = relativePath.startsWith('/') ? relativePath.slice(1) : relativePath;
       const fullPath = path.join(process.cwd(), 'public', cleanPath);
       if (fs.existsSync(fullPath)) {
