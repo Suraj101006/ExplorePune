@@ -2,9 +2,11 @@
 
 import React, { useEffect, useState, useCallback } from 'react';
 import Link from 'next/link';
+import { onAuthStateChanged } from 'firebase/auth';
+import { auth } from '@/lib/firebase';
 import { useLanguage } from '@/lib/LanguageContext';
 import type { PublicPollView, VoteChoice } from '@/lib/groupVoting';
-import { Check, HelpCircle, X, Users, Clock, Trophy, RefreshCw, ArrowLeft } from 'lucide-react';
+import { Check, HelpCircle, X, Users, Clock, Trophy, RefreshCw, ArrowLeft, Lock } from 'lucide-react';
 
 interface GroupVoteClientProps {
   token: string;
@@ -32,12 +34,25 @@ export default function GroupVoteClient({ token }: GroupVoteClientProps) {
 
   const [poll, setPoll] = useState<PublicPollView | null>(null);
   const [loading, setLoading] = useState(true);
+  const [authChecked, setAuthChecked] = useState(false);
+  const [isSignedIn, setIsSignedIn] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
   const [displayName, setDisplayName] = useState('');
   const [votes, setVotes] = useState<Record<string, VoteChoice>>({});
   const [submitting, setSubmitting] = useState(false);
   const [submittedNotice, setSubmittedNotice] = useState('');
   const [voterId, setVoterId] = useState('voter_init');
+
+  useEffect(() => {
+    const unsub = onAuthStateChanged(auth, (user) => {
+      setIsSignedIn(Boolean(user));
+      if (user?.displayName) {
+        setDisplayName((prev) => prev || user.displayName || '');
+      }
+      setAuthChecked(true);
+    });
+    return () => unsub();
+  }, []);
 
   useEffect(() => {
     setVoterId(getOrCreateVoterId(token));
@@ -167,7 +182,7 @@ export default function GroupVoteClient({ token }: GroupVoteClientProps) {
         </Link>
       </div>
 
-      {loading ? (
+      {!authChecked || loading ? (
         <div
           style={{
             padding: 32,
@@ -179,6 +194,64 @@ export default function GroupVoteClient({ token }: GroupVoteClientProps) {
           }}
         >
           {isMr ? 'मतदान लोड होत आहे…' : 'Loading group trip poll…'}
+        </div>
+      ) : !isSignedIn ? (
+        <div
+          style={{
+            padding: '36px 28px',
+            borderRadius: 'var(--radius-md, 14px)',
+            border: '1.5px solid #fcd34d',
+            background: 'var(--surface, #ffffff)',
+            textAlign: 'center',
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            gap: 14,
+            boxShadow: '0 4px 18px rgba(15, 23, 42, 0.06)',
+          }}
+        >
+          <div
+            style={{
+              width: 52,
+              height: 52,
+              borderRadius: '999px',
+              background: '#fef3c7',
+              color: '#b45309',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <Lock size={24} />
+          </div>
+          <h1 style={{ margin: 0, fontSize: '21px', fontWeight: 800, color: 'var(--ink, #0f172a)' }}>
+            {isMr ? 'मतदान करण्यासाठी साइन इन करा' : 'Sign in to Access Trip Voting'}
+          </h1>
+          <p style={{ margin: 0, maxWidth: 420, fontSize: '14px', color: 'var(--muted, #475569)' }}>
+            {isMr
+              ? 'गट सहल मतदानात सहभागी होण्यासाठी कृपया प्रथम Explore Pune खात्यात साइन इन करा.'
+              : 'Trip voting is locked to signed-in members. Please sign in to view and vote on this itinerary.'}
+          </p>
+          <Link
+            href={`/login?next=${encodeURIComponent(`/planner/vote/${token}`)}`}
+            className="btn"
+            style={{
+              marginTop: 4,
+              background: '#047857',
+              color: '#ffffff',
+              padding: '10px 22px',
+              fontSize: '14px',
+              fontWeight: 800,
+              borderRadius: 10,
+              textDecoration: 'none',
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 7,
+            }}
+          >
+            <Lock size={15} />
+            <span>{isMr ? 'साइन इन करा' : 'Go to Sign In'}</span>
+          </Link>
         </div>
       ) : !poll ? (
         <div
@@ -296,7 +369,7 @@ export default function GroupVoteClient({ token }: GroupVoteClientProps) {
                   htmlFor="voter-display-name"
                   style={{ display: 'block', fontSize: '13px', fontWeight: 700, marginBottom: 6, color: 'var(--ink, #0f172a)' }}
                 >
-                  {isMr ? 'तुमचे नाव (लॉगिनची गरज नाही)' : 'Your Display Name (no sign-in needed)'}
+                  {isMr ? 'तुमचे नाव' : 'Your Display Name'}
                 </label>
                 <input
                   id="voter-display-name"

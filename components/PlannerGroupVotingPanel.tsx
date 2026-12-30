@@ -1,6 +1,9 @@
 'use client';
 
 import React, { useState, useEffect, useCallback } from 'react';
+import { useRouter } from 'next/navigation';
+import { onAuthStateChanged } from 'firebase/auth';
+import { auth } from '@/lib/firebase';
 import type { PublicPollView } from '@/lib/groupVoting';
 import { Vote, Copy, Check, Lock, Unlock } from 'lucide-react';
 
@@ -32,12 +35,21 @@ export default function PlannerGroupVotingPanel({
   isMarathi = false,
   onApplyWinners,
 }: PlannerGroupVotingPanelProps) {
+  const router = useRouter();
   const [creating, setCreating] = useState(false);
+  const [isSignedIn, setIsSignedIn] = useState(false);
   const [creds, setCreds] = useState<OwnedPollCreds | null>(null);
   const [poll, setPoll] = useState<PublicPollView | null>(null);
   const [errorMsg, setErrorMsg] = useState('');
   const [copied, setCopied] = useState(false);
   const [appliedNotice, setAppliedNotice] = useState('');
+
+  useEffect(() => {
+    const unsub = onAuthStateChanged(auth, (user) => {
+      setIsSignedIn(Boolean(user));
+    });
+    return () => unsub();
+  }, []);
 
   const refreshPoll = useCallback(async (token: string) => {
     try {
@@ -64,6 +76,10 @@ export default function PlannerGroupVotingPanel({
   }, [creds?.token, poll?.isAcceptingVotes, refreshPoll]);
 
   const handleCreatePoll = async () => {
+    if (!isSignedIn) {
+      router.push('/login?next=/planner');
+      return;
+    }
     if (!stops || stops.length === 0) return;
     setCreating(true);
     setErrorMsg('');
@@ -174,17 +190,21 @@ export default function PlannerGroupVotingPanel({
             display: 'inline-flex',
             alignItems: 'center',
             gap: 6,
-            borderColor: '#0284c7',
-            color: '#0284c7',
+            borderColor: isSignedIn ? '#0284c7' : '#d97706',
+            color: isSignedIn ? '#0284c7' : '#b45309',
             cursor: creating ? 'not-allowed' : 'pointer',
           }}
         >
-          <Vote size={15} />
+          {isSignedIn ? <Vote size={15} /> : <Lock size={15} />}
           <span>
             {creating
               ? isMarathi
                 ? 'तयार करत आहे…'
                 : 'Creating Poll…'
+              : !isSignedIn
+              ? isMarathi
+                ? 'मतदानासाठी शेअर करा (साइन इन)'
+                : 'Share for Voting (Sign in)'
               : isMarathi
               ? 'मतदानासाठी शेअर करा'
               : 'Share for Voting'}
